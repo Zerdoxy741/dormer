@@ -155,7 +155,7 @@ PRIVACY = {
 <li>si tu réponds à la question « Tout marche bien ? » posée une seule fois après ton premier jour : 👍 ou 👎, avec la version de Dormer.</li>
 </ul>
 <p><strong>Rien d'autre :</strong> pas d'identifiant, pas de numéro de série, pas de nom, pas de réglages. Le service ne fait qu'ajouter 1 à un compteur du jour (par exemple « 26 novembre : 12 Mac actifs »). Ton adresse IP sert seulement à limiter les envois contre le spam et n'est pas enregistrée. Il est donc impossible de savoir qui a envoyé quoi, ni de relier deux jours entre eux. <a href="https://github.com/Zerdoxy741/dormer/tree/main/source">Le code est public.</a></p>
-<p><strong>Pour couper :</strong> <strong>Réglages › Général › Envoyer des statistiques anonymes</strong>.</p>
+<p><strong>Pour couper :</strong> <strong>Réglages › À propos › Aide › Envoyer des statistiques anonymes</strong>.</p>
 
 <h2>Le site dormernotch.com</h2>
 <p>Le site utilise Cloudflare Web Analytics pour compter ses visites : nombre de pages vues, pays, navigateur, site d'où vient le visiteur. Il n'y a ni cookie ni suivi d'une page à l'autre ou d'un site à l'autre, et aucune donnée n'est utilisée pour te reconnaître ni pour de la publicité. On ne voit que des totaux.</p>
@@ -165,6 +165,7 @@ PRIVACY = {
 <li><strong>Mises à jour :</strong> Dormer demande à GitHub s'il existe une nouvelle version, et n'installe une mise à jour que si elle est signée avec le même certificat que l'app installée.</li>
 <li><strong>Licence Pro :</strong> ta clé de licence est vérifiée auprès de Polar, qui gère les achats.</li>
 <li><strong>Météo :</strong> la position approximative du Mac (à environ 1 km près) ou le nom de la ville est envoyé à Open-Meteo.</li>
+<li><strong>Scores en direct (ESPN) :</strong> si tu actives cette fonction, Dormer interroge directement <code>site.api.espn.com</code> pour récupérer les scores, les listes d’équipes et les classements de tennis. Les requêtes indiquent le sport et la ligue. Dormer filtre les résultats selon tes favoris sur ton Mac et charge les logos ou drapeaux fournis avec les résultats. Aucun compte ESPN n’est nécessaire. ESPN voit l’adresse IP publique utilisée pour te connecter. Tu peux couper la fonction dans <strong>Réglages › Sports › Suivre mes équipes</strong>. <a href="https://support.espn.com/hc/en-us/articles/360035445411-Privacy-Policy">Politique de confidentialité d’ESPN</a>.</li>
 <li><strong>Paroles et pochettes :</strong> le titre et l'artiste du morceau sont envoyés à lrclib.net et à la recherche iTunes d'Apple.</li>
 <li><strong>Shazam :</strong> une empreinte du son, et non l'enregistrement, est envoyée à Shazam (Apple) pour reconnaître le morceau.</li>
 <li><strong>Poser une question à Claude ou ChatGPT :</strong> la question part par l'outil Claude Code ou ChatGPT installé sur ton Mac, avec ton propre compte. Dormer n'a pas de serveur entre les deux. Une capture de l'écran n'est jointe que si tu as activé « voir l'écran ».</li>
@@ -220,7 +221,7 @@ PRIVACY = {
 <li>if you answer the "Is everything working?" question, asked once after your first day: 👍 or 👎, with the Dormer version.</li>
 </ul>
 <p><strong>Nothing else:</strong> no identifier, no serial number, no name, no settings. The service only adds 1 to a counter for the day (for example "November 26: 12 active Macs"). Your IP address is only used to limit sends against spam and isn't stored. So there is no way to know who sent what, or to link two days together. <a href="https://github.com/Zerdoxy741/dormer/tree/main/source">The code is public.</a></p>
-<p><strong>To turn it off:</strong> <strong>Settings › General › Send anonymous statistics</strong>.</p>
+<p><strong>To turn it off:</strong> <strong>Settings › About › Help › Send anonymous statistics</strong>.</p>
 
 <h2>The dormernotch.com website</h2>
 <p>The website uses Cloudflare Web Analytics to count visits: page views, country, browser, referring site. There are no cookies and no tracking across pages or sites, and no data is used to recognize you or for ads. Only totals are visible.</p>
@@ -230,6 +231,7 @@ PRIVACY = {
 <li><strong>Updates:</strong> Dormer asks GitHub whether a new version exists, and only installs an update signed with the same certificate as the installed app.</li>
 <li><strong>Pro license:</strong> your license key is checked with Polar, which handles purchases.</li>
 <li><strong>Weather:</strong> the Mac's approximate location (to about 1 km) or the city name is sent to Open-Meteo.</li>
+<li><strong>Live scores (ESPN):</strong> when you enable this feature, Dormer requests scores, team lists and tennis rankings directly from <code>site.api.espn.com</code>. The requests specify the sport and league. Dormer filters results by your favorites on your Mac and loads logos or flags provided with the results. You do not need an ESPN account. ESPN sees the public IP address used to connect. You can turn off the feature in <strong>Settings › Sports › Follow my teams</strong>. <a href="https://support.espn.com/hc/en-us/articles/360035445411-Privacy-Policy">ESPN privacy policy</a>.</li>
 <li><strong>Lyrics and artwork:</strong> the song title and artist are sent to lrclib.net and Apple's iTunes search.</li>
 <li><strong>Shazam:</strong> a sound fingerprint, not the recording, is sent to Shazam (Apple) to recognize the song.</li>
 <li><strong>Asking Claude or ChatGPT:</strong> the question goes through the Claude Code or ChatGPT tool installed on your Mac, with your own account. Dormer has no server in between. A screenshot is attached only if you turned on "see the screen".</li>
@@ -291,7 +293,7 @@ TERMS = {
 <h2>Dormer gratuit et Dormer Pro</h2>
 <ul>
 <li><strong>Gratuit :</strong> la notch, la musique, le calendrier, la météo et les autres fonctions de base restent gratuites, sans limite de durée.</li>
-<li><strong>Essai :</strong> à la première installation, toutes les fonctions Pro sont ouvertes pendant 14 jours, sans carte bancaire. À la fin de l'essai, les fonctions Pro se mettent en pause ; tes réglages sont gardés.</li>
+<li><strong>Essai :</strong> au premier lancement, l’essai des fonctions Pro démarre et dure 14 jours, sans carte bancaire. À la fin de l'essai, les fonctions Pro se mettent en pause ; tes réglages sont gardés.</li>
 <li><strong>Dormer Pro :</strong> {PRICE['fr']}, payé une seule fois, sans abonnement. Le prix affiché au moment de l'achat fait foi.</li>
 <li><strong>Mises à jour :</strong> les versions publiées après ton achat restent incluses, sans nouveau paiement.</li>
 </ul>
@@ -331,7 +333,7 @@ TERMS = {
 <h2>Free Dormer and Dormer Pro</h2>
 <ul>
 <li><strong>Free:</strong> the notch, music, calendar, weather and the other core features stay free, with no time limit.</li>
-<li><strong>Trial:</strong> on first install, every Pro feature is open for 14 days, no card needed. When the trial ends, Pro features pause; your settings are kept.</li>
+<li><strong>Trial:</strong> the 14-day Pro trial starts when you first open Dormer, no card needed. When the trial ends, Pro features pause; your settings are kept.</li>
 <li><strong>Dormer Pro:</strong> {PRICE['en']}, paid once, no subscription. The price shown at checkout is the one that applies.</li>
 <li><strong>Updates:</strong> versions released after your purchase stay included, at no extra cost.</li>
 </ul>

@@ -38,18 +38,20 @@
 | | |
 |---|---|
 | 🎵 **Music player** | Artwork, controls, scrubbing, output device, synced lyrics |
-| 🔎 **Shazam** | Ask the notch what song is playing |
-| 📡 **Shelf & AirDrop** | Drop any file on the notch to keep it or AirDrop it |
+| 🔎 **Shazam** | Identify a song with the notch for free |
+| 📡 **Shelf & AirDrop** | Store and send files via AirDrop or the macOS Share menu for free. |
 | ✨ **ChatGPT & Claude** | See when an answer is being written, get pinged when it's ready |
 | 🎚️ **MixVol** | Per-app volume, from the notch or the menu bar |
-| 📋 **Clipboard history** | Your latest copies; images get a title written on-device |
-| 🔔 **Alerts & calls** | AirPods and case battery, low battery, calls, upcoming events |
-| 🎨 **Make it yours** | Notch style, size, colors, widgets, clock, HUDs |
+| 📋 **Clipboard history** | Free history of recent copies, with on-device image titles in Pro |
+| 🧮 **Calculator** | Free scientific calculator, unit and currency conversions, and time zones |
+| 💬 **Notifications** | Notifications, replies where supported, and one-click verification codes |
+| 🔔 **Alerts & calls (Pro)** | AirPods and case battery, low battery, calls, upcoming events |
+| 🎨 **Make it yours** | Pro customization for notch style, size, colors, widgets, clock and system indicator styles |
 | 🔄 **Built-in updates** | One click, settings kept |
 
 ## Free & Pro
 
-Every download includes **14 days of Dormer Pro**, no account and no card. After that, the music player, shelf, AirDrop, calendar and weather stay free. **[Get Dormer Pro](https://buy.polar.sh/polar_cl_i0J4wAjf6ZKOnhGaEk4EFbYijV0jW689W7zpv001BK6)** to keep the companion, listen together, Shazam, AI, MixVol, clipboard, alerts and customization (one license per Mac).
+Your **14-day Dormer Pro trial** starts the first time you open Dormer. No account or card is needed. The music player, Shazam, shelf, AirDrop, macOS sharing, download tracking, calculator, clipboard history, calendar, weather, notifications and standard volume and brightness indicators stay free. **[Get Dormer Pro](https://buy.polar.sh/polar_cl_i0J4wAjf6ZKOnhGaEk4EFbYijV0jW689W7zpv001BK6)** for MixVol, live scores, AI, customization, the pixel companion, synchronized listening, quick notes, Anki, the camera mirror, copied-image titles, calls and advanced alerts (€10.99 once per Mac).
 
 ## Install
 
@@ -60,9 +62,9 @@ Every download includes **14 days of Dormer Pro**, no account and no card. After
    ```
 3. Accept permissions as they come (Accessibility, Calendar, Music, Bluetooth). Hover the notch, then click ⚙︎ for settings.
 
-Requires a MacBook with a notch and **macOS 14.2 or later**. To quit: right-click the notch › Quit Dormer.
+Requires a MacBook with Apple silicon, a notch, and **macOS 14.2 or later**. To quit: right-click the notch › Quit Dormer.
 
-**Privacy:** clipboard history stays in memory on your Mac and is never sent anywhere.
+**Privacy:** clipboard history stays in memory on your Mac. Files or screenshots you attach to an AI request are sent to the provider you choose. Anonymous usage statistics are on by default and can be turned off under Settings › About › Help.
 
 <br>
 
@@ -82,7 +84,7 @@ Requires a MacBook with a notch and **macOS 14.2 or later**. To quit: right-clic
 
 **Et aussi** : lecteur de musique et paroles, Shazam, étagère et AirDrop, ChatGPT et Claude, MixVol (volume par app), presse-papiers, alertes (AirPods, batterie, appels, événements), personnalisation, mises à jour intégrées.
 
-**Gratuit et Pro** : 14 jours de Dormer Pro offerts à chaque téléchargement. Ensuite, le lecteur, l'étagère, AirDrop, le calendrier et la météo restent gratuits. [Obtenir Dormer Pro](https://buy.polar.sh/polar_cl_i0J4wAjf6ZKOnhGaEk4EFbYijV0jW689W7zpv001BK6) (une licence par Mac).
+**Gratuit et Pro** : L’essai de 14 jours de Dormer Pro commence à la première ouverture, sans compte ni carte. Le lecteur, Shazam, l’étagère, l’envoi AirDrop, le partage macOS, le suivi des téléchargements, la calculatrice, le presse-papiers, l’agenda, la météo, les notifications et les indicateurs standard de volume et de luminosité restent gratuits. Pro ajoute notamment MixVol, les scores en direct, l’IA, la personnalisation, le compagnon, les notes rapides et les titres des images copiées. [Obtenir Dormer Pro](https://buy.polar.sh/polar_cl_i0J4wAjf6ZKOnhGaEk4EFbYijV0jW689W7zpv001BK6) (10,99 € en un paiement, une licence par Mac).
 
 **Installer**
 1. [Télécharge la dernière version](https://github.com/Zerdoxy741/dormer/releases/latest), décompresse et glisse **Dormer.app** dans **Applications**.
@@ -92,4 +94,4 @@ Requires a MacBook with a notch and **macOS 14.2 or later**. To quit: right-clic
    ```
 3. Accepte les autorisations au fur et à mesure. Survole la notch, puis l'icône ⚙︎ pour les réglages.
 
-Il faut un MacBook avec une encoche et **macOS 14.2 ou plus récent**. Pour quitter : clic droit sur la notch › Quitter Dormer.
+Il faut un MacBook à puce Apple avec encoche et **macOS 14.2 ou plus récent**. Pour quitter : clic droit sur la notch › Quitter Dormer.

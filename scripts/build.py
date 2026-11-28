@@ -79,28 +79,28 @@ PAGES = {  # language -> URL path
 TEXT = {
     "en": {
         "title": "Dormer — Dynamic Island for your MacBook notch | Free app",
-        "desc": ("Turn your MacBook notch into a Dynamic Island: music, Shazam, AirDrop shelf, "
-                 "clipboard history, ChatGPT & Claude, and a pixel cat. Free for macOS."),
+        "desc": ("Turn your MacBook notch into a Dynamic Island with free music controls, a file shelf and clipboard history. "
+                 "Dormer Pro adds per-app volume, live scores and AI."),
         "keywords": ("MacBook notch app, Dynamic Island Mac, notch music player, macOS notch, AirDrop shelf, "
                      "clipboard history Mac, per-app volume, NotchNook alternative"),
         "og_title": "Dormer — your notch, wide awake",
         "og_desc": "A Dynamic Island for your MacBook notch, with a pixel cat that lives in it.",
         "locale": "en_US",
-        "app_desc": "A Dynamic Island for your MacBook notch: music, Shazam, AirDrop shelf, AI, alerts and a pixel companion.",
+        "app_desc": "A Dynamic Island for your MacBook notch with a free music player, file shelf and clipboard history, plus optional Pro features.",
         "offer": "Free version, plus a 14-day free trial of Dormer Pro",
         "film_name": "Dormer — two minutes in the notch",
         "film_desc": "A 2-minute film showing Dormer on a MacBook: music, AI, widgets, messages and the pixel cat that lives in the notch.",
     },
     "fr": {
         "title": "Dormer — Dynamic Island pour l'encoche de ton Mac | Gratuit",
-        "desc": ("Ton encoche de MacBook devient une Dynamic Island : musique, Shazam, étagère AirDrop, "
-                 "presse-papiers, ChatGPT et Claude, et un chat en pixels. Gratuit."),
+        "desc": ("Transforme ton encoche en Dynamic Island avec lecteur, étagère et presse-papiers gratuits. "
+                 "Dormer Pro ajoute le volume par app, les scores en direct et l’IA."),
         "keywords": ("app encoche MacBook, Dynamic Island Mac, notch Mac, encoche Mac musique, étagère AirDrop, "
                      "presse-papiers Mac, volume par application, alternative à NotchNook"),
         "og_title": "Dormer — ta notch, enfin réveillée",
         "og_desc": "Une Dynamic Island pour l'encoche de ton MacBook, avec un chat en pixels qui vit dedans.",
         "locale": "fr_FR",
-        "app_desc": "Une Dynamic Island pour l'encoche de ton MacBook : musique, Shazam, étagère AirDrop, IA, alertes et un compagnon en pixels.",
+        "app_desc": "Une Dynamic Island pour l’encoche de ton MacBook avec lecteur, étagère et presse-papiers gratuits, et des fonctions Pro en option.",
         "offer": "Version gratuite, plus 14 jours d'essai gratuit de Dormer Pro",
         "film_name": "Dormer — deux minutes dans la notch",
         "film_desc": "Un film de 2 minutes qui montre Dormer sur un MacBook : musique, IA, widgets, messages et le chat en pixels qui vit dans l'encoche.",
@@ -146,7 +146,7 @@ def seo_block(page: str, lang: str) -> str:
     url = SITE + PAGES["home"][lang]
     graph = [
         {"@type": "SoftwareApplication", "name": "Dormer", "url": url, "image": f"{SITE}/icon.png",
-         "operatingSystem": "macOS 14.2+", "applicationCategory": "UtilitiesApplication",
+         "operatingSystem": "macOS 14.2+ (Apple silicon)", "applicationCategory": "UtilitiesApplication",
          "description": t["app_desc"], "downloadUrl": DOWNLOAD, "inLanguage": lang,
          "offers": [{"@type": "Offer", "price": "0", "priceCurrency": "EUR", "description": t["offer"]},
                     {"@type": "Offer", "name": "Dormer Pro", "price": f'{PRICES["Dormer"]["lifetime"]:.2f}',
@@ -250,11 +250,11 @@ ALT = {
         "nav": "Compare", "nav_home": "Home",
         "title": "Mac notch apps compared: Dormer vs NotchNook, Alcove, DynamicLake, Boring Notch & Atoll",
         "desc": ("Dormer, NotchNook, Alcove, DynamicLake, DynamicHorizon, Boring Notch and Atoll side by side: "
-                 "features, free versions, trials and what only Dormer does."),
+                 "features, free versions, trials and highlights from Dormer."),
         "h1": "Dormer next to the other notch apps.",
         "lead": ("Every notch app plays your music. Here's how the best-known ones compare, feature by feature, "
-                 "including live sports scores and what you'll only find in Dormer."),
-        "groups": {"only": "Only in Dormer", "common": "What most of them do", "price": "Price and setup"},
+                 "including live sports scores and highlights from Dormer."),
+        "groups": {"only": "Dormer highlights", "common": "What most of them do", "price": "Price and setup"},
         "rows": {"pet": "Pixel companion with games & local AI", "party": "Listen together with nearby Macs",
                  "reply": "Reply to messages from the notch", "codes": "Verification codes, copied in one click",
                  "aiscreen": "AI that sees & crops your screen (Claude, ChatGPT)", "claude": "Approve Claude Code commands in the notch",
@@ -269,14 +269,17 @@ ALT = {
                  "calc": "Calculator & conversions", "picker": "Color picker",
                  "free": "Free version", "price": "Price of the full version", "trial": "Free trial of the paid version", "macos": "Works from macOS"},
         "trial_words": {"14 d": "14 days", "yes": "Yes"},
+        "tiers": {"shelf": "Free shelf & AirDrop", "shazam": "Free", "calc": "Free",
+                  "pinch": "Calculator free · Notes Pro", "clip": "History: Free · Image titles: Pro",
+                  "hud": "Standard: Free · Custom styles: Pro"},
         "yes": "Yes", "no": "Not mentioned",
         "note": ("Based on each app's official website, checked on {date}. A dash means the feature isn't mentioned there, "
                  "not that it can't exist. Spotted a mistake? Tell us on GitHub."),
         "price_note": ("Regular prices, without sales. Dormer, NotchNook and DynamicLake prices are checked automatically every day "
                        "(confirmed on {auto}); the others were checked by hand on {manual}."),
         "sources": "Sources",
-        "only_h": "What only Dormer does",
-        "only": [("A pixel companion", "A cat (or dog, bunny, robot, ghost) lives in your notch. Feed it, level it up, play 5 games including haptic hide-and-seek, and let it speak via Apple Intelligence or a local model (Ollama, LM Studio)."),
+        "only_h": "What Dormer offers",
+        "only": [("A pixel companion", "A cat (or dog, bunny, robot, ghost) lives in your notch. Feed it, level it up, play 5 games including haptic hide-and-seek, and let it speak via Apple Intelligence (macOS 27.2 or later) or a local model (Ollama or LM Studio)."),
                  ("Live scores for matches & races", "Follow football (Champions League, Premier League, LaLiga, Ligue 1…), NBA, Formula 1 (position and lap) and ATP/WTA tennis right in the closed notch wings, with goal and kick-off banners."),
                  ("Listen together", "Friends nearby see your song in their notch and listen in sync, with Spotify or Apple Music. No server, no account."),
                  ("Reply from the notch", "A message lands in the notch: type your answer right there and send it, without opening Messages."),
@@ -290,20 +293,20 @@ ALT = {
                  ("Smart health breaks", "Gentle reminders to drink water, stretch or rest your eyes (20-20-20)—automatically paused in calls, fullscreen, Focus mode or when locked.")],
         "pick_h": "Which one should you pick?",
         "pick": ("If you want something free and open source with the basics, Boring Notch and Atoll are good picks. "
-                 "If you want the most in your notch, plus live sports, a companion and the longest free trial of the paid apps, "
-                 "try Dormer: the free version stays free, and every download includes 14 days of Pro."),
-        "cta": "Download Dormer for Mac", "home": "Back to Dormer", "meta": "For MacBooks with a notch, on macOS 14.2 or later.",
+                 "If you want live sports and a pixel companion in your notch, try Dormer. "
+                 "The 14-day Pro trial starts when you first open the app. The free features remain available afterward."),
+        "cta": "Download Dormer for Mac", "home": "Back to Dormer", "meta": "For MacBooks with Apple silicon and a notch, on macOS 14.2 or later.",
         "lang_label": "FR", "lang_aria": "Version française", "download": "Download",
     },
     "fr": {
         "nav": "Comparatif", "nav_home": "Accueil",
         "title": "Comparatif des apps de notch pour Mac : Dormer, NotchNook, Alcove, DynamicLake, Boring Notch, Atoll",
         "desc": ("Dormer, NotchNook, Alcove, DynamicLake, DynamicHorizon, Boring Notch et Atoll côte à côte : "
-                 "fonctions, versions gratuites, essais, scores en direct et ce que seul Dormer fait."),
+                 "fonctions, versions gratuites, essais, scores en direct et les points forts de Dormer."),
         "h1": "Dormer face aux autres apps de notch.",
         "lead": ("Toutes les apps de notch jouent ta musique. Voici comment les plus connues se comparent, fonction par fonction, "
-                 "y compris les scores en direct et ce que tu ne trouveras que dans Dormer."),
-        "groups": {"only": "Seulement dans Dormer", "common": "Ce que la plupart font", "price": "Prix et installation"},
+                 "y compris les scores en direct et les points forts de Dormer."),
+        "groups": {"only": "Points forts de Dormer", "common": "Ce que la plupart font", "price": "Prix et installation"},
         "rows": {"pet": "Compagnon en pixels avec jeux et IA locale", "party": "Écouter ensemble avec les Mac proches",
                  "reply": "Répondre aux messages depuis la notch", "codes": "Codes de vérification copiés en un clic",
                  "aiscreen": "IA qui voit et recadre ton écran (Claude, ChatGPT)", "claude": "Autoriser Claude Code depuis la notch",
@@ -318,14 +321,17 @@ ALT = {
                  "calc": "Calculatrice et conversions", "picker": "Pipette à couleurs",
                  "free": "Version gratuite", "price": "Prix de la version complète", "trial": "Essai gratuit de la version payante", "macos": "Marche à partir de macOS"},
         "trial_words": {"14 d": "14 jours", "yes": "Oui"},
+        "tiers": {"shelf": "Étagère et AirDrop gratuits", "shazam": "Gratuit", "calc": "Gratuit",
+                  "pinch": "Calculatrice gratuite · Notes Pro", "clip": "Historique gratuit · Titres d’images Pro",
+                  "hud": "Indicateurs gratuits · Styles Pro"},
         "yes": "Oui", "no": "Non mentionné",
         "note": ("D'après le site officiel de chaque app, consulté le {date}. Un tiret veut dire que la fonction n'y est pas mentionnée, "
                  "pas forcément qu'elle n'existe pas. Une erreur ? Dis-le-nous sur GitHub."),
         "price_note": ("Prix normaux, hors promotions. Les prix de Dormer, NotchNook et DynamicLake sont vérifiés automatiquement chaque jour "
                        "(confirmés le {auto}) ; les autres ont été relevés à la main le {manual}."),
         "sources": "Sources",
-        "only_h": "Ce que seul Dormer fait",
-        "only": [("Un compagnon en pixels", "Un chat (ou chien, lapin, robot, fantôme) vit dans ta notch. Nourris-le, fais-le monter de niveau, joue à 5 jeux dont cache-cache haptique, et laisse-le parler avec Apple Intelligence ou un modèle local (Ollama, LM Studio)."),
+        "only_h": "Ce que propose Dormer",
+        "only": [("Un compagnon en pixels", "Un chat (ou chien, lapin, robot, fantôme) vit dans ta notch. Nourris-le, fais-le monter de niveau, joue à 5 jeux dont cache-cache haptique, et laisse-le parler avec Apple Intelligence (macOS 27.2 ou plus récent) ou un modèle local (Ollama ou LM Studio)."),
                  ("Scores en direct des matchs et des courses", "Suis le football (Ligue des champions, Ligue 1, Premier League…), la NBA, la Formule 1 (position et tour) et le tennis ATP/WTA dans les ailes de la notch fermée, avec bannières au coup d'envoi et à chaque but."),
                  ("Écouter ensemble", "Tes amis proches voient ton morceau dans leur notch et l'écoutent en même temps, avec Spotify ou Musique. Sans serveur, sans compte."),
                  ("Répondre depuis la notch", "Un message arrive dans la notch : tape ta réponse directement dedans et envoie, sans ouvrir Messages."),
@@ -339,9 +345,9 @@ ALT = {
                  ("Pauses santé intelligentes", "Rappels pour boire, t'étirer ou reposer tes yeux (20-20-20) — automatiquement coupés en appel, en plein écran, en Concentration ou écran verrouillé.")],
         "pick_h": "Lequel choisir ?",
         "pick": ("Si tu veux du gratuit et open source avec l'essentiel, Boring Notch et Atoll sont de bons choix. "
-                 "Si tu veux le plus de choses dans ta notch, les scores en direct, un compagnon en prime et le plus long essai gratuit des apps payantes, "
-                 "essaie Dormer : la version gratuite reste gratuite, et chaque téléchargement inclut 14 jours de Pro."),
-        "cta": "Télécharger Dormer pour Mac", "home": "Retour à Dormer", "meta": "Pour MacBook avec encoche, sous macOS 14.2 ou plus récent.",
+                 "Pour avoir les scores en direct et un compagnon en pixels dans ta notch, essaie Dormer. "
+                 "L’essai Pro de 14 jours commence à la première ouverture. Les fonctions gratuites restent disponibles ensuite."),
+        "cta": "Télécharger Dormer pour Mac", "home": "Retour à Dormer", "meta": "Pour les MacBook à puce Apple avec encoche, sous macOS 14.2 ou plus récent.",
         "lang_label": "EN", "lang_aria": "English version", "download": "Télécharger",
     },
 }
@@ -426,11 +432,13 @@ def alt_page(lang: str) -> str:
     ld = json.dumps({"@context": "https://schema.org", "@type": "WebPage", "name": t["title"], "url": url,
                      "description": t["desc"], "inLanguage": lang,
                      "about": {"@type": "SoftwareApplication", "name": "Dormer", "url": SITE + home,
-                               "operatingSystem": "macOS 14.2+", "applicationCategory": "UtilitiesApplication"}},
+                               "operatingSystem": "macOS 14.2+ (Apple silicon)", "applicationCategory": "UtilitiesApplication"}},
                     ensure_ascii=False)
 
-    def cell(v, i):
+    def cell(key, v, i):
         cls = ' class="us"' if i == 0 else ""
+        if i == 0 and key in t["tiers"]:
+            return f'<td{cls}><span class="txt">{e(t["tiers"][key])}</span></td>'
         if v == "$price":
             return f'<td{cls}><span class="txt">{e(price_text(APPS[i], lang))}</span></td>'
         if v is True:
@@ -447,7 +455,7 @@ def alt_page(lang: str) -> str:
         body += f'<tr class="grp"><th scope="rowgroup">{e(t["groups"][g])}</th>' + "".join(
             f'<td{us if i == 0 else ""}></td>' for i in range(len(APPS))) + "</tr>"
         for key, vals in rows:
-            body += f'<tr><th scope="row">{e(t["rows"][key])}</th>' + "".join(cell(v, i) for i, v in enumerate(vals)) + "</tr>"
+            body += f'<tr><th scope="row">{e(t["rows"][key])}</th>' + "".join(cell(key, v, i) for i, v in enumerate(vals)) + "</tr>"
     only = "".join(f'<div class="card"><h3>{e(a)}</h3><p>{e(b)}</p></div>' for a, b in t["only"])
     sources = ", ".join(f'<a href="{u}" rel="nofollow noopener">{e(n)}</a>' for n, u in SOURCES.items())
     return f"""<!doctype html>

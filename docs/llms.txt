@@ -1,8 +1,8 @@
 # Dormer
 
-> Dormer is a macOS app that turns the MacBook notch into a live island: music player with Shazam, listening together with nearby Macs, AirDrop shelf, clipboard history, per-app volume, ChatGPT and Claude, alerts, and a pixel companion that lives in the notch. Free for the core features; Dormer Pro is a one-time purchase (€10.99, 14-day free trial, no subscription). Made by an independent developer in France.
+> Dormer turns the MacBook notch into a live island. The free tier includes music controls, Shazam, a file shelf with AirDrop sending and macOS sharing, download and incoming AirDrop tracking, a scientific calculator with conversions, clipboard history, notifications and standard volume and brightness indicators. Dormer Pro adds per-app volume with MixVol, live scores, AI, customization, copied-image titles, quick notes, the camera mirror and a pixel companion. Dormer Pro costs €10.99 once per Mac. The 14-day free Pro trial starts on first launch.
 
-Dormer needs a Mac with a notch and macOS 14.2 or later. It is downloaded from GitHub or with Homebrew (`brew install --cask zerdoxy741/dormer/dormer`). It is signed but not notarized by Apple, so macOS shows a warning on first launch; the versions page explains how to check the download.
+Dormer needs a MacBook with Apple silicon and a notch, running macOS 14.2 or later. It is downloaded from GitHub or with Homebrew (`brew install --cask zerdoxy741/dormer/dormer`). It is signed but not notarized by Apple, so macOS shows a warning on first launch; the versions page explains how to check the download.
 
 ## Main pages
 
