@@ -270,7 +270,7 @@ ALT = {
                  "free": "Free version", "price": "Price of the full version", "trial": "Free trial of the paid version", "macos": "Works from macOS"},
         "trial_words": {"14 d": "14 days", "yes": "Yes"},
         "tiers": {"shelf": "Free shelf & AirDrop", "shazam": "Free", "calc": "Free",
-                  "pinch": "Calculator free · Notes Pro", "clip": "History: Free · Image titles: Pro",
+                  "pinch": "Free", "clip": "History: Free · Image titles: Pro",
                   "hud": "Standard: Free · Custom styles: Pro"},
         "yes": "Yes", "no": "Not mentioned",
         "note": ("Based on each app's official website, checked on {date}. A dash means the feature isn't mentioned there, "
@@ -322,7 +322,7 @@ ALT = {
                  "free": "Version gratuite", "price": "Prix de la version complète", "trial": "Essai gratuit de la version payante", "macos": "Marche à partir de macOS"},
         "trial_words": {"14 d": "14 jours", "yes": "Oui"},
         "tiers": {"shelf": "Étagère et AirDrop gratuits", "shazam": "Gratuit", "calc": "Gratuit",
-                  "pinch": "Calculatrice gratuite · Notes Pro", "clip": "Historique gratuit · Titres d’images Pro",
+                  "pinch": "Gratuit", "clip": "Historique gratuit · Titres d’images Pro",
                   "hud": "Indicateurs gratuits · Styles Pro"},
         "yes": "Oui", "no": "Non mentionné",
         "note": ("D'après le site officiel de chaque app, consulté le {date}. Un tiret veut dire que la fonction n'y est pas mentionnée, "
