@@ -2,7 +2,7 @@
 
 > Dormer turns the MacBook notch into a live island. The free tier includes music controls, Shazam, a file shelf with AirDrop sending and macOS sharing, download and incoming AirDrop tracking, a scientific calculator with conversions, clipboard history, notifications, quick notes, the camera mirror, AirPods, battery and accessory alerts, live Claude Code and ChatGPT activity, accent color, notch size, tab order, the notch light color, microphone and camera dots, screen choice, settings backup and standard volume and brightness indicators. Dormer Pro adds per-app volume with MixVol, live scores, AI questions, files attached to AI, chats with Claude Code and Codex, their approvals and usage limits, a window switcher in the notch, progress and automatic colors for the notch light, shelf groups, notification history, advanced customization, calls and advanced alerts, Anki, copied-image titles and a pixel companion. Dormer Pro costs €10.99 once per Mac. The 14-day free Pro trial starts on first launch.
 
-Dormer needs a Mac with Apple silicon running macOS 14.2 or later. It is designed for the MacBook notch and shows a notch or a pill on screens without one. It is downloaded from GitHub or with Homebrew (`brew install --cask zerdoxy741/dormer/dormer`). It is signed but not notarized by Apple, so macOS shows a warning on first launch; the versions page explains how to check the download.
+Dormer needs a Mac with Apple silicon running macOS 14.2 or later. It is designed for the MacBook notch and shows a notch or a pill on screens without one. It is downloaded as a disk image from https://dormernotch.com/download or installed with Homebrew (`brew install --cask zerdoxy741/dormer/dormer`). It is signed and notarized by Apple; the versions page explains how to check the download.
 
 ## Main pages
 
@@ -15,7 +15,7 @@ Dormer needs a Mac with Apple silicon running macOS 14.2 or later. It is designe
 
 ## Download
 
-- [Latest release on GitHub](https://github.com/Zerdoxy741/dormer/releases/latest): Dormer.zip
+- [Download Dormer](https://dormernotch.com/download): Dormer.dmg, signed and notarized by Apple
 - [Source code](https://github.com/Zerdoxy741/dormer/tree/main/source): MIT-licensed parts of the code
 
 ## Legal

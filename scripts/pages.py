@@ -385,39 +385,35 @@ TERMS = {
 
 VERIFY = {
 "fr": f"""<h2>Vérifier ton téléchargement</h2>
-<p>Dormer n'est pas notarisé par Apple : c'est pour ça que macOS affiche un avertissement à la première ouverture. Voici comment vérifier que ton fichier vient bien de son créateur et n'a pas été modifié.</p>
+<p>Dormer est signé et notarisé par Apple. Voici comment vérifier que ton fichier vient bien de son créateur et n'a pas été modifié.</p>
 <h3>1. L'empreinte du fichier</h3>
 <p>Dans le Terminal, dans le dossier où se trouve le fichier :</p>
-<pre>shasum -a 256 Dormer.zip</pre>
+<pre>shasum -a 256 Dormer.dmg</pre>
 <p>Le résultat doit être identique à l'empreinte SHA-256 de ta version ci-dessous. Elle est aussi écrite dans les notes de la version sur GitHub.</p>
-<h3>2. Le certificat de signature</h3>
-<p>Toutes les versions sont signées avec le même certificat, <strong>{CERT_NAME}</strong>. Son empreinte SHA-256 :</p>
-<p><code>{CERT_SHA256}</code></p>
-<p>Pour la comparer :</p>
-<pre>codesign -d --extract-certificates=/tmp/dormer /Applications/Dormer.app
-openssl x509 -inform der -in /tmp/dormer0 -noout -fingerprint -sha256</pre>
-<p>Dormer fait lui-même cette vérification à chaque mise à jour : il refuse toute nouvelle version qui n'est pas signée avec ce certificat.</p>
+<h3>2. La signature et la notarisation</h3>
+<p>Dormer est signé avec un certificat « Developer ID » d'Apple (équipe <strong>Y7327TVJK6</strong>) et notarisé. Pour le vérifier :</p>
+<pre>spctl --assess --type execute --verbose=2 /Applications/Dormer.app
+codesign -dv --verbose=2 /Applications/Dormer.app</pre>
+<p>La première commande doit répondre « accepted » avec « Notarized Developer ID ». Dormer refuse toute mise à jour qui n'est pas signée par cette équipe ou par le certificat de l'app installée.</p>
 <h3>Avec Homebrew</h3>
 <pre>{BREW}</pre>
-<p>Homebrew vérifie l'empreinte du fichier pour toi. L'avertissement de macOS apparaît quand même à la première ouverture.</p>
+<p>Homebrew vérifie l'empreinte du fichier pour toi.</p>
 <h2>Toutes les versions</h2>""",
 
 "en": f"""<h2>Check your download</h2>
-<p>Dormer isn't notarized by Apple: that's why macOS shows a warning the first time you open it. Here's how to check that your file comes from its creator and hasn't been changed.</p>
+<p>Dormer is signed and notarized by Apple. Here's how to check that your file comes from its creator and hasn't been changed.</p>
 <h3>1. The file's fingerprint</h3>
 <p>In Terminal, in the folder that holds the file:</p>
-<pre>shasum -a 256 Dormer.zip</pre>
+<pre>shasum -a 256 Dormer.dmg</pre>
 <p>The result must match the SHA-256 of your version below. It's also written in the version's notes on GitHub.</p>
-<h3>2. The signing certificate</h3>
-<p>Every version is signed with the same certificate, <strong>{CERT_NAME}</strong>. Its SHA-256 fingerprint:</p>
-<p><code>{CERT_SHA256}</code></p>
-<p>To compare it:</p>
-<pre>codesign -d --extract-certificates=/tmp/dormer /Applications/Dormer.app
-openssl x509 -inform der -in /tmp/dormer0 -noout -fingerprint -sha256</pre>
-<p>Dormer runs this check itself on every update: it refuses any new version not signed with this certificate.</p>
+<h3>2. Signature and notarization</h3>
+<p>Dormer is signed with an Apple "Developer ID" certificate (team <strong>Y7327TVJK6</strong>) and notarized. To check:</p>
+<pre>spctl --assess --type execute --verbose=2 /Applications/Dormer.app
+codesign -dv --verbose=2 /Applications/Dormer.app</pre>
+<p>The first command must answer "accepted" with "Notarized Developer ID". Dormer refuses any update not signed by this team or by the installed app's certificate.</p>
 <h3>With Homebrew</h3>
 <pre>{BREW}</pre>
-<p>Homebrew checks the file's fingerprint for you. macOS still shows its warning the first time you open it.</p>
+<p>Homebrew checks the file's fingerprint for you.</p>
 <h2>All versions</h2>""",
 }
 

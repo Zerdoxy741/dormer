@@ -1,12 +1,19 @@
 [
  {
   "version": "0.9.3",
+  "build": "v43",
+  "date": "2026-12-01",
+  "notes": "",
+  "sha256": "c5c8e93fbb23b593e4a180d17a71ee6818628c2f0743db2e94c25d3601301cd7",
+  "virustotal": "https://www.virustotal.com/gui/file/c5c8e93fbb23b593e4a180d17a71ee6818628c2f0743db2e94c25d3601301cd7",
+  "url": "https://github.com/Zerdoxy741/dormer/releases/tag/v43"
+ },
+ {
+  "version": "0.9.3",
   "build": "v42",
   "date": "2026-12-01",
   "notes": "",
-  "sha256": "dd9a3f3432a80f2bded01016400b4b423ed30425567653040e3040fb0a9ba639",
-  "virustotal": "https://www.virustotal.com/gui/file/dd9a3f3432a80f2bded01016400b4b423ed30425567653040e3040fb0a9ba639",
-  "url": "https://github.com/Zerdoxy741/dormer/releases/tag/v42"
+  "sha256": "dd9a3f3432a80f2bded01016400b4b423ed30425567653040e3040fb0a9ba639"
  },
  {
   "version": "0.9.2",
