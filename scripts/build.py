@@ -24,7 +24,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent / "docs"
 SITE = "https://dormernotch.com"
-DOWNLOAD = "https://github.com/Zerdoxy741/dormer/releases/latest/download/Dormer.zip"
+DOWNLOAD = "https://dormernotch.com/download"
 BUY = "https://buy.polar.sh/polar_cl_i0J4wAjf6ZKOnhGaEk4EFbYijV0jW689W7zpv001BK6"
 LASTMOD = "2026-11-27"
 FILM_DATE = "2026-11-26T20:00:00+01:00"
@@ -196,7 +196,7 @@ def french(page: str) -> str:
 # ───────────────────────── comparison page ("Comparatif") ─────────────────────────
 # Facts about other apps come from their official websites, checked on CHECKED.
 # "—" means "not mentioned on their site", never "proven missing": say so on the page.
-CHECKED = {"en": "November 27, 2026", "fr": "27 novembre 2026"}
+CHECKED = {"en": "November 27, 2026 (new Dormer features: December 1, 2026)", "fr": "27 novembre 2026 (nouveautés de Dormer : 1er décembre 2026)"}
 APPS = ["Dormer", "NotchNook", "Alcove", "DynamicLake", "DynamicHorizon", "Boring Notch", "Atoll"]
 SOURCES = {"NotchNook": "https://lo.cafe/notchnook", "Alcove": "https://tryalcove.com",
            "DynamicLake": "https://www.dynamiclake.com", "DynamicHorizon": "https://www.dynamichorizon.app",
@@ -205,12 +205,15 @@ Y, N = True, False
 # (key, values in APPS order). Text values are shown as-is.
 MATRIX = [
     ("only", [
+        ("switcher",[Y, N, N, N, N, N, N]),
+        ("light",   [Y, N, N, N, N, N, N]),
+        ("attach",  [Y, N, N, N, N, N, N]),
+        ("agents",  [Y, N, N, N, N, N, N]),
         ("pet",     [Y, N, N, N, N, N, N]),
         ("party",   [Y, N, N, N, N, N, N]),
         ("reply",   [Y, N, N, N, N, N, N]),
         ("codes",   [Y, N, N, N, N, N, N]),
         ("aiscreen",[Y, N, N, N, N, N, N]),
-        ("claude",  [Y, N, N, N, N, N, N]),
         ("shazam",  [Y, N, N, N, N, N, N]),
         ("mixvol",  [Y, N, N, N, N, N, N]),
         ("scores",  [Y, N, N, N, N, N, N]),
@@ -219,6 +222,7 @@ MATRIX = [
         ("pinch",   [Y, N, N, N, N, N, N]),
     ]),
     ("common", [
+        ("claude",   [Y, Y, N, N, N, N, N]),
         ("music",    [Y, Y, Y, Y, Y, Y, Y]),
         ("lyrics",   [Y, Y, N, N, Y, N, N]),
         ("hud",      [Y, Y, Y, Y, Y, Y, Y]),
@@ -254,10 +258,12 @@ ALT = {
         "h1": "Dormer next to the other notch apps.",
         "lead": ("Every notch app plays your music. Here's how the best-known ones compare, feature by feature, "
                  "including live sports scores and highlights from Dormer."),
-        "groups": {"only": "Dormer highlights", "common": "What most of them do", "price": "Price and setup"},
+        "groups": {"only": "Dormer highlights", "common": "Also found elsewhere", "price": "Price and setup"},
         "rows": {"pet": "Pixel companion with games & local AI", "party": "Listen together with nearby Macs",
                  "reply": "Reply to messages from the notch", "codes": "Verification codes, copied in one click",
-                 "aiscreen": "AI that sees & crops your screen (Claude, ChatGPT)", "claude": "Approve Claude Code commands in the notch",
+                 "aiscreen": "AI that sees & crops your screen (Claude, ChatGPT)", "claude": "Approve Claude Code and Codex in the notch",
+                 "switcher": "Window switcher in the notch (⌥Tab)", "light": "Notch light showing download & timer progress",
+                 "attach": "Attach files & screenshots to an AI", "agents": "Write to Claude Code & Codex from the notch",
                  "shazam": "Shazam in the notch", "mixvol": "A volume for every app",
                  "scores": "Live scores (football, F1, NBA, tennis)", "anki": "Anki flashcards due in the notch",
                  "health": "Smart health breaks (water, stretch, 20-20-20)", "pinch": "Pinch the notch for notes & calculator",
@@ -269,7 +275,7 @@ ALT = {
                  "calc": "Calculator & conversions", "picker": "Color picker",
                  "free": "Free version", "price": "Price of the full version", "trial": "Free trial of the paid version", "macos": "Works from macOS"},
         "trial_words": {"14 d": "14 days", "yes": "Yes"},
-        "tiers": {"shelf": "Free shelf & AirDrop", "shazam": "Free", "calc": "Free",
+        "tiers": {"switcher": "Pro", "attach": "Pro", "agents": "Pro", "claude": "Pro", "light": "Color: Free · Progress: Pro", "shelf": "Free shelf & AirDrop", "shazam": "Free", "calc": "Free",
                   "pinch": "Free", "clip": "History: Free · Image titles: Pro",
                   "hud": "Standard: Free · Custom styles: Pro"},
         "yes": "Yes", "no": "Not mentioned",
@@ -285,7 +291,10 @@ ALT = {
                  ("Reply from the notch", "A message lands in the notch: type your answer right there and send it, without opening Messages."),
                  ("Verification codes", "A code from a text or an email shows up in the notch. One click copies it."),
                  ("An AI that sees & crops your screen", "Ask Claude or ChatGPT from the notch, with an optional screenshot you can crop right inside the notch. One click turns that off."),
-                 ("Claude Code approvals & AI progress", "Allow or deny Claude Code tool commands right from the notch, track active sessions, and see when ChatGPT or Claude finishes writing."),
+                 ("Window switcher", "Hold ⌥Tab to see your windows in the notch, act on them, search them or give one its own shortcut."),
+                 ("A light with progress", "It follows the notch in your color and fills up during a download or a timer."),
+                 ("Files for your AI", "Attach files or a screenshot to a chat or to a Claude Code or Codex session; nothing leaves until you press Return."),
+                 ("Claude Code approvals & AI progress", "Allow or deny Claude Code and Codex tool commands right from the notch, track active sessions, and see when ChatGPT or Claude finishes writing."),
                  ("Shazam", "What's this song? The notch listens and names it."),
                  ("A volume for every app", "Turn the browser down and keep the music up, right from the notch."),
                  ("Pinch for notes & calculator", "Pinch two fingers on the notch to send a quick note to Apple Reminders, or spread them for the scientific calculator, unit/currency conversions and world time zones."),
@@ -295,7 +304,7 @@ ALT = {
         "pick": ("If you want something free and open source with the basics, Boring Notch and Atoll are good picks. "
                  "If you want live sports and a pixel companion in your notch, try Dormer. "
                  "The 14-day Pro trial starts when you first open the app. The free features remain available afterward."),
-        "cta": "Download Dormer for Mac", "home": "Back to Dormer", "meta": "For MacBooks with Apple silicon and a notch, on macOS 14.2 or later.",
+        "cta": "Download Dormer for Mac", "home": "Back to Dormer", "meta": "For Macs with Apple silicon, on macOS 14.2 or later. Made for the notch.",
         "lang_label": "FR", "lang_aria": "Version française", "download": "Download",
     },
     "fr": {
@@ -306,10 +315,12 @@ ALT = {
         "h1": "Dormer face aux autres apps de notch.",
         "lead": ("Toutes les apps de notch jouent ta musique. Voici comment les plus connues se comparent, fonction par fonction, "
                  "y compris les scores en direct et les points forts de Dormer."),
-        "groups": {"only": "Points forts de Dormer", "common": "Ce que la plupart font", "price": "Prix et installation"},
+        "groups": {"only": "Points forts de Dormer", "common": "Ce que d’autres font aussi", "price": "Prix et installation"},
         "rows": {"pet": "Compagnon en pixels avec jeux et IA locale", "party": "Écouter ensemble avec les Mac proches",
                  "reply": "Répondre aux messages depuis la notch", "codes": "Codes de vérification copiés en un clic",
-                 "aiscreen": "IA qui voit et recadre ton écran (Claude, ChatGPT)", "claude": "Autoriser Claude Code depuis la notch",
+                 "aiscreen": "IA qui voit et recadre ton écran (Claude, ChatGPT)", "claude": "Autoriser Claude Code et Codex depuis la notch",
+                 "switcher": "Sélecteur de fenêtres dans la notch (⌥Tab)", "light": "Lumière de notch : progression des téléchargements et du minuteur",
+                 "attach": "Joindre fichiers et captures à une IA", "agents": "Écrire à Claude Code et Codex depuis la notch",
                  "shazam": "Shazam dans la notch", "mixvol": "Un volume par app",
                  "scores": "Scores en direct (foot, F1, NBA, tennis)", "anki": "Cartes Anki à réviser dans la notch",
                  "health": "Pauses santé intelligentes (eau, étirements, 20-20-20)", "pinch": "Pincement sur la notch : notes et calculatrice",
@@ -321,7 +332,7 @@ ALT = {
                  "calc": "Calculatrice et conversions", "picker": "Pipette à couleurs",
                  "free": "Version gratuite", "price": "Prix de la version complète", "trial": "Essai gratuit de la version payante", "macos": "Marche à partir de macOS"},
         "trial_words": {"14 d": "14 jours", "yes": "Oui"},
-        "tiers": {"shelf": "Étagère et AirDrop gratuits", "shazam": "Gratuit", "calc": "Gratuit",
+        "tiers": {"switcher": "Pro", "attach": "Pro", "agents": "Pro", "claude": "Pro", "light": "Couleur gratuite · Progression Pro", "shelf": "Étagère et AirDrop gratuits", "shazam": "Gratuit", "calc": "Gratuit",
                   "pinch": "Gratuit", "clip": "Historique gratuit · Titres d’images Pro",
                   "hud": "Indicateurs gratuits · Styles Pro"},
         "yes": "Oui", "no": "Non mentionné",
@@ -337,7 +348,10 @@ ALT = {
                  ("Répondre depuis la notch", "Un message arrive dans la notch : tape ta réponse directement dedans et envoie, sans ouvrir Messages."),
                  ("Codes de vérification", "Un code reçu par SMS ou par mail s'affiche dans la notch. Un clic le copie."),
                  ("Une IA qui voit et recadre ton écran", "Pose ta question à Claude ou ChatGPT depuis la notch, avec une capture d'écran que tu peux recadrer directement dedans. Un clic coupe ça."),
-                 ("Permissions Claude Code et suivi IA", "Autorise ou refuse les commandes de Claude Code depuis la notch, suis tes sessions actives et sois prévenu quand ChatGPT ou Claude a fini d'écrire."),
+                 ("Sélecteur de fenêtres", "Maintiens ⌥Tab pour voir tes fenêtres dans la notch, agis dessus, cherche-les ou donne à l’une son propre raccourci."),
+                 ("Une lumière avec progression", "Elle suit la notch dans ta couleur et se remplit pendant un téléchargement ou un minuteur."),
+                 ("Des fichiers pour ton IA", "Joins des fichiers ou une capture à un chat ou à une session Claude Code ou Codex ; rien ne part avant Entrée."),
+                 ("Permissions Claude Code et suivi IA", "Autorise ou refuse les commandes de Claude Code et Codex depuis la notch, suis tes sessions actives et sois prévenu quand ChatGPT ou Claude a fini d'écrire."),
                  ("Shazam", "C'est quoi ce morceau ? La notch écoute et te le dit."),
                  ("Un volume par app", "Baisse le navigateur et garde la musique, directement depuis la notch."),
                  ("Pincement : notes et calculatrice", "Pince deux doigts sur la notch pour envoyer une note dans Rappels, ou écarte-les pour ouvrir la calculatrice scientifique, convertir unités et devises ou vérifier les fuseaux horaires."),
@@ -347,7 +361,7 @@ ALT = {
         "pick": ("Si tu veux du gratuit et open source avec l'essentiel, Boring Notch et Atoll sont de bons choix. "
                  "Pour avoir les scores en direct et un compagnon en pixels dans ta notch, essaie Dormer. "
                  "L’essai Pro de 14 jours commence à la première ouverture. Les fonctions gratuites restent disponibles ensuite."),
-        "cta": "Télécharger Dormer pour Mac", "home": "Retour à Dormer", "meta": "Pour les MacBook à puce Apple avec encoche, sous macOS 14.2 ou plus récent.",
+        "cta": "Télécharger Dormer pour Mac", "home": "Retour à Dormer", "meta": "Pour les Mac à puce Apple, sous macOS 14.2 ou plus récent, pensé pour l'encoche.",
         "lang_label": "EN", "lang_aria": "English version", "download": "Télécharger",
     },
 }

@@ -82,18 +82,26 @@ footer a:hover{color:var(--ink)}
 <h2>Permissions</h2>
 <p>macOS asks for each permission when a feature needs it. You can say no: only the features that need it won't work.</p>
 <ul>
-<li><strong>Accessibility:</strong> to show volume and brightness in the notch instead of macOS's own overlays, and to follow calls and ChatGPT. Dormer doesn't read what you type.</li>
+<li><strong>Accessibility:</strong> to show volume and brightness in the notch instead of macOS's own overlays, to follow calls and ChatGPT, and to run the window switcher. Dormer doesn't record what you type; the switcher only reads keys while it is on screen.</li>
 <li><strong>Mac's sound:</strong> to move the equalizer with the music. The sound is analyzed live; nothing is recorded.</li>
 <li><strong>Music and Spotify:</strong> to show and control the current song.</li>
 <li><strong>Calendar and Reminders:</strong> for your next events and to snooze a reminder from the notch. Nothing leaves your Mac.</li>
 <li><strong>Microphone (optional):</strong> only for Shazam, for a few seconds, when you ask.</li>
 <li><strong>Location (optional):</strong> for the weather, rounded to about 1 km.</li>
 <li><strong>Bluetooth and local network:</strong> for the AirPods animation and to find nearby Macs running Dormer (Listen together).</li>
-<li><strong>Screen recording (optional):</strong> only if you turn on "see the screen" when asking Claude or ChatGPT, or "It looks at your screen" for the companion. In that second case, Apple's on-device AI describes the image on your Mac, then forgets it: nothing is sent. Both options are off by default.</li>
+<li><strong>Screen recording (optional):</strong> only to attach a screenshot to a question, for window switcher previews (kept in memory), or with "It looks at your screen" for the companion. In that last case, Apple's on-device AI describes the image on your Mac, then forgets it: nothing is sent. Previews and the companion's screen view are off by default.</li>
 </ul>
 
 <h2>Clipboard</h2>
 <p>Clipboard history stays in memory: it's never written to disk, never sent, and it's gone when you quit Dormer. It skips passwords: copies that password managers mark as concealed, and anything copied from Keychain Access, the Passwords app, 1Password, Bitwarden, KeePassXC, Dashlane, LastPass, Proton Pass and a few others. You can turn it off in settings.</p>
+
+<h2>Notifications, windows and files attached to AI</h2>
+<ul>
+<li><strong>Notification history (Dormer Pro, on by default):</strong> notifications shown in the notch are kept for 7 days on your Mac, readable by your account only, left out of Time Machine backups and never sent. Calls, unchecked apps and verification codes aren't recorded; without "Show content", message text isn't either. You can delete one entry, clear everything or turn the history off.</li>
+<li><strong>Window switcher (off by default):</strong> window titles and previews stay in memory. A direct shortcut to a window remembers its app, its title and the open document on your Mac.</li>
+<li><strong>Files attached to AI:</strong> they only go to the service you chose when you confirm. If Dormer has to copy something you dropped, it deletes the copy after sending or removing it, unless a coding agent has to open it: it then stays on your Mac.</li>
+<li><strong>AI usage:</strong> Dormer reads usage figures from the files Claude Code and Codex keep on your Mac, without showing your conversations or reading your credentials. For Claude's limits, it can add a status line to Claude Code's settings, only if you click "Install".</li>
+</ul>
 
 <h2>Diagnostics</h2>
 <p>When you click <strong>Settings › General › Report a problem…</strong> and then <strong>Send</strong>, Dormer sends a diagnostic to its creator. Nothing leaves without that click, and you can read everything before it's sent.</p>
@@ -127,13 +135,13 @@ footer a:hover{color:var(--ink)}
 
 <h2>Features that use the internet</h2>
 <ul>
-<li><strong>Updates:</strong> Dormer asks GitHub whether a new version exists, and only installs an update signed with the same certificate as the installed app.</li>
+<li><strong>Updates:</strong> Dormer asks GitHub whether a new version exists, and only installs an update signed with the same certificate as the installed app or with Dormer's Apple "Developer ID" certificate.</li>
 <li><strong>Pro license:</strong> your license key is checked with Polar, which handles purchases.</li>
 <li><strong>Weather:</strong> the Mac's approximate location (to about 1 km) or the city name is sent to Open-Meteo.</li>
 <li><strong>Live scores (ESPN):</strong> when you enable this feature, Dormer requests scores, team lists and tennis rankings directly from <code>site.api.espn.com</code>. The requests specify the sport and league. Dormer filters results by your favorites on your Mac and loads logos or flags provided with the results. You do not need an ESPN account. ESPN sees the public IP address used to connect. You can turn off the feature in <strong>Settings › Sports › Follow my teams</strong>. <a href="https://support.espn.com/hc/en-us/articles/360035445411-Privacy-Policy">ESPN privacy policy</a>.</li>
 <li><strong>Lyrics and artwork:</strong> the song title and artist are sent to lrclib.net and Apple's iTunes search.</li>
 <li><strong>Shazam:</strong> a sound fingerprint, not the recording, is sent to Shazam (Apple) to recognize the song.</li>
-<li><strong>Asking Claude or ChatGPT:</strong> the question goes through the Claude Code or ChatGPT tool installed on your Mac, with your own account. Dormer has no server in between. A screenshot is attached only if you turned on "see the screen".</li>
+<li><strong>Asking Claude or ChatGPT:</strong> the question goes through the Claude Code or ChatGPT tool installed on your Mac, with your own account. Dormer has no server in between. A screenshot or a file is attached only if you add it or turned on "see the screen".</li>
 <li><strong>Listen together:</strong> Macs talk directly, encrypted, over the local network or Bluetooth. No server is used.</li>
 </ul>
 

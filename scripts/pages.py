@@ -117,18 +117,26 @@ PRIVACY = {
 <h2>Les autorisations demandées</h2>
 <p>macOS te demande chaque autorisation au moment où une fonction en a besoin. Tu peux en refuser : seules les fonctions concernées ne marcheront pas.</p>
 <ul>
-<li><strong>Accessibilité :</strong> pour afficher le volume et la luminosité dans la notch à la place des fenêtres de macOS, et suivre les appels et ChatGPT. Dormer ne lit pas ce que tu tapes.</li>
+<li><strong>Accessibilité :</strong> pour afficher le volume et la luminosité dans la notch à la place des fenêtres de macOS, suivre les appels et ChatGPT, et faire marcher le sélecteur de fenêtres. Dormer n'enregistre pas ce que tu tapes ; le sélecteur ne lit les touches que lorsqu'il est affiché.</li>
 <li><strong>Son du Mac :</strong> pour animer l'égaliseur au rythme de la musique. Le son est analysé en direct, rien n'est enregistré.</li>
 <li><strong>Musique et Spotify :</strong> pour afficher et contrôler le morceau en cours.</li>
 <li><strong>Calendrier et Rappels :</strong> pour tes prochains événements et pour reporter un rappel depuis la notch. Rien ne quitte ton Mac.</li>
 <li><strong>Micro (facultatif) :</strong> seulement pour Shazam, quelques secondes, quand tu le demandes.</li>
 <li><strong>Position (facultatif) :</strong> pour la météo, arrondie à environ 1 km.</li>
 <li><strong>Bluetooth et réseau local :</strong> pour l'animation de tes AirPods et pour trouver les Mac proches qui ont Dormer (Écouter ensemble).</li>
-<li><strong>Enregistrement de l'écran (facultatif) :</strong> seulement si tu actives « voir l'écran » quand tu poses une question à Claude ou ChatGPT, ou « Il regarde ton écran » pour le compagnon. Dans ce second cas, l'image est décrite par l'IA d'Apple directement sur ton Mac, puis oubliée : rien n'est envoyé. Les deux options sont désactivées par défaut.</li>
+<li><strong>Enregistrement de l'écran (facultatif) :</strong> seulement pour joindre une capture à une question, pour les aperçus du sélecteur de fenêtres (gardés en mémoire), ou avec « Il regarde ton écran » pour le compagnon. Dans ce dernier cas, l'image est décrite par l'IA d'Apple directement sur ton Mac, puis oubliée : rien n'est envoyé. Les aperçus et le regard du compagnon sont désactivés par défaut.</li>
 </ul>
 
 <h2>Le presse-papiers</h2>
 <p>L'historique du presse-papiers reste en mémoire : il n'est jamais écrit sur le disque, jamais envoyé, et il disparaît quand tu quittes Dormer. Il ignore les mots de passe : les copies que les gestionnaires de mots de passe marquent comme confidentielles, et tout ce qui est copié depuis le Trousseau, l'app Mots de passe, 1Password, Bitwarden, KeePassXC, Dashlane, LastPass, Proton Pass et quelques autres. Tu peux le désactiver dans les réglages.</p>
+
+<h2>Notifications, fenêtres et fichiers joints à l'IA</h2>
+<ul>
+<li><strong>Historique des notifications (Dormer Pro, activé par défaut) :</strong> les notifications affichées dans la notch sont gardées 7 jours sur ton Mac, lisibles par ton compte seulement, hors des sauvegardes Time Machine, et jamais envoyées. Les appels, les apps décochées et les codes de vérification ne sont pas enregistrés ; sans « Afficher le contenu », le texte des messages ne l'est pas non plus. Tu peux supprimer une entrée, tout effacer ou désactiver l'historique.</li>
+<li><strong>Sélecteur de fenêtres (désactivé par défaut) :</strong> les titres et les aperçus des fenêtres restent en mémoire. Un raccourci direct vers une fenêtre retient sur ton Mac son application, son titre et le document ouvert.</li>
+<li><strong>Fichiers joints à l'IA :</strong> ils ne partent vers le service choisi que lorsque tu valides. Si Dormer doit faire une copie d'un contenu déposé, il l'efface après l'envoi ou le retrait, sauf si un agent de code doit l'ouvrir : elle reste alors sur ton Mac.</li>
+<li><strong>Utilisation de l'IA :</strong> Dormer lit les chiffres de consommation dans les fichiers que Claude Code et Codex gardent sur ton Mac, sans afficher tes conversations ni lire tes identifiants. Pour les limites de Claude, il peut ajouter une ligne d'état aux réglages de Claude Code, uniquement si tu cliques sur « Installer ».</li>
+</ul>
 
 <h2>Le diagnostic</h2>
 <p>Quand tu cliques sur <strong>Réglages › Général › Signaler un problème…</strong>, puis sur <strong>Envoyer</strong>, Dormer envoie un diagnostic à son créateur. Rien ne part sans ce clic, et tu peux relire tout le contenu avant l'envoi.</p>
@@ -162,13 +170,13 @@ PRIVACY = {
 
 <h2>Les fonctions qui utilisent Internet</h2>
 <ul>
-<li><strong>Mises à jour :</strong> Dormer demande à GitHub s'il existe une nouvelle version, et n'installe une mise à jour que si elle est signée avec le même certificat que l'app installée.</li>
+<li><strong>Mises à jour :</strong> Dormer demande à GitHub s'il existe une nouvelle version, et n'installe une mise à jour que si elle est signée avec le même certificat que l'app installée ou avec le certificat Apple « Developer ID » de Dormer.</li>
 <li><strong>Licence Pro :</strong> ta clé de licence est vérifiée auprès de Polar, qui gère les achats.</li>
 <li><strong>Météo :</strong> la position approximative du Mac (à environ 1 km près) ou le nom de la ville est envoyé à Open-Meteo.</li>
 <li><strong>Scores en direct (ESPN) :</strong> si tu actives cette fonction, Dormer interroge directement <code>site.api.espn.com</code> pour récupérer les scores, les listes d’équipes et les classements de tennis. Les requêtes indiquent le sport et la ligue. Dormer filtre les résultats selon tes favoris sur ton Mac et charge les logos ou drapeaux fournis avec les résultats. Aucun compte ESPN n’est nécessaire. ESPN voit l’adresse IP publique utilisée pour te connecter. Tu peux couper la fonction dans <strong>Réglages › Sports › Suivre mes équipes</strong>. <a href="https://support.espn.com/hc/en-us/articles/360035445411-Privacy-Policy">Politique de confidentialité d’ESPN</a>.</li>
 <li><strong>Paroles et pochettes :</strong> le titre et l'artiste du morceau sont envoyés à lrclib.net et à la recherche iTunes d'Apple.</li>
 <li><strong>Shazam :</strong> une empreinte du son, et non l'enregistrement, est envoyée à Shazam (Apple) pour reconnaître le morceau.</li>
-<li><strong>Poser une question à Claude ou ChatGPT :</strong> la question part par l'outil Claude Code ou ChatGPT installé sur ton Mac, avec ton propre compte. Dormer n'a pas de serveur entre les deux. Une capture de l'écran n'est jointe que si tu as activé « voir l'écran ».</li>
+<li><strong>Poser une question à Claude ou ChatGPT :</strong> la question part par l'outil Claude Code ou ChatGPT installé sur ton Mac, avec ton propre compte. Dormer n'a pas de serveur entre les deux. Une capture ou un fichier n'est joint que si tu l'ajoutes ou si tu as activé « voir l'écran ».</li>
 <li><strong>Écouter ensemble :</strong> les Mac se parlent directement, chiffrés, sur le réseau local ou en Bluetooth. Aucun serveur n'est utilisé.</li>
 </ul>
 
@@ -183,18 +191,26 @@ PRIVACY = {
 <h2>Permissions</h2>
 <p>macOS asks for each permission when a feature needs it. You can say no: only the features that need it won't work.</p>
 <ul>
-<li><strong>Accessibility:</strong> to show volume and brightness in the notch instead of macOS's own overlays, and to follow calls and ChatGPT. Dormer doesn't read what you type.</li>
+<li><strong>Accessibility:</strong> to show volume and brightness in the notch instead of macOS's own overlays, to follow calls and ChatGPT, and to run the window switcher. Dormer doesn't record what you type; the switcher only reads keys while it is on screen.</li>
 <li><strong>Mac's sound:</strong> to move the equalizer with the music. The sound is analyzed live; nothing is recorded.</li>
 <li><strong>Music and Spotify:</strong> to show and control the current song.</li>
 <li><strong>Calendar and Reminders:</strong> for your next events and to snooze a reminder from the notch. Nothing leaves your Mac.</li>
 <li><strong>Microphone (optional):</strong> only for Shazam, for a few seconds, when you ask.</li>
 <li><strong>Location (optional):</strong> for the weather, rounded to about 1 km.</li>
 <li><strong>Bluetooth and local network:</strong> for the AirPods animation and to find nearby Macs running Dormer (Listen together).</li>
-<li><strong>Screen recording (optional):</strong> only if you turn on "see the screen" when asking Claude or ChatGPT, or "It looks at your screen" for the companion. In that second case, Apple's on-device AI describes the image on your Mac, then forgets it: nothing is sent. Both options are off by default.</li>
+<li><strong>Screen recording (optional):</strong> only to attach a screenshot to a question, for window switcher previews (kept in memory), or with "It looks at your screen" for the companion. In that last case, Apple's on-device AI describes the image on your Mac, then forgets it: nothing is sent. Previews and the companion's screen view are off by default.</li>
 </ul>
 
 <h2>Clipboard</h2>
 <p>Clipboard history stays in memory: it's never written to disk, never sent, and it's gone when you quit Dormer. It skips passwords: copies that password managers mark as concealed, and anything copied from Keychain Access, the Passwords app, 1Password, Bitwarden, KeePassXC, Dashlane, LastPass, Proton Pass and a few others. You can turn it off in settings.</p>
+
+<h2>Notifications, windows and files attached to AI</h2>
+<ul>
+<li><strong>Notification history (Dormer Pro, on by default):</strong> notifications shown in the notch are kept for 7 days on your Mac, readable by your account only, left out of Time Machine backups and never sent. Calls, unchecked apps and verification codes aren't recorded; without "Show content", message text isn't either. You can delete one entry, clear everything or turn the history off.</li>
+<li><strong>Window switcher (off by default):</strong> window titles and previews stay in memory. A direct shortcut to a window remembers its app, its title and the open document on your Mac.</li>
+<li><strong>Files attached to AI:</strong> they only go to the service you chose when you confirm. If Dormer has to copy something you dropped, it deletes the copy after sending or removing it, unless a coding agent has to open it: it then stays on your Mac.</li>
+<li><strong>AI usage:</strong> Dormer reads usage figures from the files Claude Code and Codex keep on your Mac, without showing your conversations or reading your credentials. For Claude's limits, it can add a status line to Claude Code's settings, only if you click "Install".</li>
+</ul>
 
 <h2>Diagnostics</h2>
 <p>When you click <strong>Settings › General › Report a problem…</strong> and then <strong>Send</strong>, Dormer sends a diagnostic to its creator. Nothing leaves without that click, and you can read everything before it's sent.</p>
@@ -228,13 +244,13 @@ PRIVACY = {
 
 <h2>Features that use the internet</h2>
 <ul>
-<li><strong>Updates:</strong> Dormer asks GitHub whether a new version exists, and only installs an update signed with the same certificate as the installed app.</li>
+<li><strong>Updates:</strong> Dormer asks GitHub whether a new version exists, and only installs an update signed with the same certificate as the installed app or with Dormer's Apple "Developer ID" certificate.</li>
 <li><strong>Pro license:</strong> your license key is checked with Polar, which handles purchases.</li>
 <li><strong>Weather:</strong> the Mac's approximate location (to about 1 km) or the city name is sent to Open-Meteo.</li>
 <li><strong>Live scores (ESPN):</strong> when you enable this feature, Dormer requests scores, team lists and tennis rankings directly from <code>site.api.espn.com</code>. The requests specify the sport and league. Dormer filters results by your favorites on your Mac and loads logos or flags provided with the results. You do not need an ESPN account. ESPN sees the public IP address used to connect. You can turn off the feature in <strong>Settings › Sports › Follow my teams</strong>. <a href="https://support.espn.com/hc/en-us/articles/360035445411-Privacy-Policy">ESPN privacy policy</a>.</li>
 <li><strong>Lyrics and artwork:</strong> the song title and artist are sent to lrclib.net and Apple's iTunes search.</li>
 <li><strong>Shazam:</strong> a sound fingerprint, not the recording, is sent to Shazam (Apple) to recognize the song.</li>
-<li><strong>Asking Claude or ChatGPT:</strong> the question goes through the Claude Code or ChatGPT tool installed on your Mac, with your own account. Dormer has no server in between. A screenshot is attached only if you turned on "see the screen".</li>
+<li><strong>Asking Claude or ChatGPT:</strong> the question goes through the Claude Code or ChatGPT tool installed on your Mac, with your own account. Dormer has no server in between. A screenshot or a file is attached only if you add it or turned on "see the screen".</li>
 <li><strong>Listen together:</strong> Macs talk directly, encrypted, over the local network or Bluetooth. No server is used.</li>
 </ul>
 

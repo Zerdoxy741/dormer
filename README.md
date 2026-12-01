@@ -62,7 +62,7 @@ Your **14-day Dormer Pro trial** starts the first time you open Dormer. No accou
    ```
 3. Accept permissions as they come (Accessibility, Calendar, Music, Bluetooth). Hover the notch, then click ⚙︎ for settings.
 
-Requires a MacBook with Apple silicon, a notch, and **macOS 14.2 or later**. To quit: right-click the notch › Quit Dormer.
+Requires a Mac with Apple silicon and **macOS 14.2 or later**. Made for the notch; screens without one show a notch or a pill. To quit: right-click the notch › Quit Dormer.
 
 **Privacy:** clipboard history stays in memory on your Mac. Files or screenshots you attach to an AI request are sent to the provider you choose. Anonymous usage statistics are on by default and can be turned off under Settings › About › Help.
 
