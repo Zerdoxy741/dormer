@@ -826,5 +826,13 @@
  "site.llms.bf893d36bc": "## Pagine principali",
  "site.llms.babe154a32": "## Download",
  "site.llms.e8f6a0c562": "## Note legali",
- "site.llms.a322da0339": "## Contatti"
+ "site.llms.a322da0339": "## Contatti",
+ "site.home.577e95efdc": "Mostra volume e luminosità nella notch con il permesso Accessibilità. Lo stile Barra è gratuito; gli altri cinque stili e le loro impostazioni sono <span class=\"pro\">Pro</span>.",
+ "site.home.7ed2d762d2": "Colore d’accento, dimensione della notch, presentazione della notch aperta (Classico, Schede o Launcher), schede visibili e il loro ordine, riquadri del Launcher, sfondo globale dei widget, scelta dello schermo (notch o pillola sugli schermi senza notch) e backup delle impostazioni sono gratuiti. Con <span class=\"pro\">Pro</span>: widget della Home, nomi delle schede, sfondo per widget, caratteri dell’orologio ed effetti liquid glass.",
+ "site.home.e315bf7620": "Presentazioni della notch aperta (Classico, Schede o Launcher), ordine dei riquadri e sfondo globale dei widget",
+ "site.home.16926d4b47": "Colore d’accento, dimensione della notch, schede visibili e loro ordine",
+ "site.home.e00c2fa965": "Volume e luminosità nella notch (stile Barra) e aggiornamenti integrati",
+ "site.home.d9bd146c70": "Colore della luce della notch, punto di microfono o fotocamera in uso, scelta dello schermo e backup delle impostazioni",
+ "site.home.24ee687681": "Componi i widget della Home, dai un nome alle schede, scegli lo stile di volume e luminosità, indicatori di blocco maiuscole e microfono disattivato, pulsanti rapidi e orologio",
+ "site.home.31cd813601": "Modalità «Nel momento»: pillole in tempo reale, bersagli grandi al trascinamento e prima l’urgente"
 }

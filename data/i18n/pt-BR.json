@@ -826,5 +826,13 @@
  "site.llms.bf893d36bc": "## Páginas principais",
  "site.llms.babe154a32": "## Download",
  "site.llms.e8f6a0c562": "## Aviso legal",
- "site.llms.a322da0339": "## Contato"
+ "site.llms.a322da0339": "## Contato",
+ "site.home.577e95efdc": "Mostre o volume e o brilho no notch com a permissão de Acessibilidade. O estilo Barra é grátis; os outros cinco estilos e seus ajustes são <span class=\"pro\">Pro</span>.",
+ "site.home.7ed2d762d2": "Cor de destaque, tamanho do notch, apresentação do notch aberto (Clássico, Abas ou Lançador), abas visíveis e a ordem delas, blocos do Lançador, fundo global dos widgets, escolha da tela (notch ou pílula em telas sem notch) e backup dos ajustes são grátis. Com <span class=\"pro\">Pro</span>: widgets do Início, nomes das abas, fundo por widget, fontes do relógio e efeitos de vidro líquido.",
+ "site.home.e315bf7620": "Apresentações do notch aberto (Clássico, Abas ou Lançador), ordem dos blocos e fundo global dos widgets",
+ "site.home.16926d4b47": "Cor de destaque, tamanho do notch, abas visíveis e a ordem delas",
+ "site.home.e00c2fa965": "Volume e brilho no notch (estilo Barra) e atualizações integradas",
+ "site.home.d9bd146c70": "Cor da luz do notch, ponto de microfone ou câmera em uso, escolha da tela e backup dos ajustes",
+ "site.home.24ee687681": "Monte os widgets do Início, dê nome às abas, escolha o estilo de volume e brilho, indicadores de Caps Lock e microfone silenciado, botões rápidos e relógio",
+ "site.home.31cd813601": "Modo “No momento”: pílulas ao vivo, alvos grandes ao arrastar e o urgente primeiro"
 }

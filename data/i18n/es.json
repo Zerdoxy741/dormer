@@ -826,5 +826,13 @@
  "site.llms.bf893d36bc": "## Páginas principales",
  "site.llms.babe154a32": "## Descarga",
  "site.llms.e8f6a0c562": "## Aviso legal",
- "site.llms.a322da0339": "## Contacto"
+ "site.llms.a322da0339": "## Contacto",
+ "site.home.577e95efdc": "Muestra el volumen y el brillo en la notch con el permiso de Accesibilidad. El estilo Barra es gratuito; los otros cinco estilos y sus ajustes son <span class=\"pro\">Pro</span>.",
+ "site.home.7ed2d762d2": "El color de acento, el tamaño de la notch, la presentación de la notch abierta (Clásico, Pestañas o Lanzador), las pestañas visibles y su orden, los mosaicos del Lanzador, el fondo global de los widgets, la elección de pantalla (notch o píldora en pantallas sin muesca) y la copia de tus ajustes son gratuitos. Con <span class=\"pro\">Pro</span>: widgets de inicio, nombres de pestañas, fondo por widget, fuentes de reloj y efectos de cristal líquido.",
+ "site.home.e315bf7620": "Presentaciones de la notch abierta (Clásico, Pestañas o Lanzador), orden de los mosaicos y fondo global de los widgets",
+ "site.home.16926d4b47": "Color de acento, tamaño de la notch, pestañas visibles y su orden",
+ "site.home.e00c2fa965": "Volumen y brillo en la notch (estilo Barra) y actualizaciones integradas",
+ "site.home.d9bd146c70": "Color de la luz de la notch, punto de micrófono o cámara en uso, elección de pantalla y copia de ajustes",
+ "site.home.24ee687681": "Compón los widgets de inicio, nombra tus pestañas, elige el estilo de volumen y brillo, indicadores de bloqueo de mayúsculas y micrófono silenciado, botones rápidos y reloj",
+ "site.home.31cd813601": "Modo «En el momento»: píldoras en vivo, zonas grandes al arrastrar y lo urgente primero"
 }

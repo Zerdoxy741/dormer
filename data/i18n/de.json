@@ -826,5 +826,13 @@
  "site.llms.bf893d36bc": "## Hauptseiten",
  "site.llms.babe154a32": "## Download",
  "site.llms.e8f6a0c562": "## Rechtliches",
- "site.llms.a322da0339": "## Kontakt"
+ "site.llms.a322da0339": "## Kontakt",
+ "site.home.577e95efdc": "Zeige Lautstärke und Helligkeit in der Notch, mit der Bedienungshilfen-Berechtigung. Der Stil Balken ist kostenlos; die anderen fünf Stile und ihre Einstellungen sind <span class=\"pro\">Pro</span>.",
+ "site.home.7ed2d762d2": "Akzentfarbe, Notch-Größe, Darstellung der geöffneten Notch (Klassisch, Tabs oder Launcher), sichtbare Tabs und ihre Reihenfolge, Launcher-Kacheln, globaler Widget-Hintergrund, Bildschirmwahl (Notch oder Pille auf Bildschirmen ohne Notch) und Sicherung der Einstellungen sind kostenlos. Mit <span class=\"pro\">Pro</span>: Home-Widgets, Tab-Namen, Hintergrund pro Widget, Uhrenschriften und Liquid-Glass-Effekte.",
+ "site.home.e315bf7620": "Darstellungen der geöffneten Notch (Klassisch, Tabs oder Launcher), Kachelreihenfolge &amp; globaler Widget-Hintergrund",
+ "site.home.16926d4b47": "Akzentfarbe, Notch-Größe, sichtbare Tabs &amp; Tab-Reihenfolge",
+ "site.home.e00c2fa965": "Lautstärke &amp; Helligkeit in der Notch (Stil Balken) und integrierte Updates",
+ "site.home.d9bd146c70": "Farbe des Notch-Lichts, Punkt für Mikrofon- und Kameranutzung, Bildschirmwahl &amp; Sicherung der Einstellungen",
+ "site.home.24ee687681": "Home-Widgets zusammenstellen, Tabs benennen, Stil für Lautstärke &amp; Helligkeit wählen, Anzeigen für Feststelltaste &amp; stummes Mikrofon, Schnellbuttons &amp; Uhr",
+ "site.home.31cd813601": "Modus „Im Moment“: Live-Kapseln, große Ablageziele &amp; Dringendes zuerst"
 }
