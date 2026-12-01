@@ -1,0 +1,266 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mac のクリップボード履歴: コピーした内容を確認する方法 · Dormer</title>
+<meta name="description" content="履歴をオンにしない限り、Mac は直近にコピーしたものしか保持しません。過去のコピーを見る方法、パスワードを守る方法、履歴をノッチに置く方法を紹介します。">
+<meta name="theme-color" content="#1b2147">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon-96.png?v=2" type="image/png" sizes="96x96">
+<link rel="icon" href="/logo.svg?v=2" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=2">
+<link rel="canonical" href="https://dormernotch.com/ja/blog/copy-paste-history-mac/">
+<link rel="alternate" hreflang="en" href="https://dormernotch.com/blog/copy-paste-history-mac/">
+<link rel="alternate" hreflang="de" href="https://dormernotch.com/de/blog/copy-paste-history-mac/">
+<link rel="alternate" hreflang="es" href="https://dormernotch.com/es/blog/copy-paste-history-mac/">
+<link rel="alternate" hreflang="it" href="https://dormernotch.com/it/blog/copy-paste-history-mac/">
+<link rel="alternate" hreflang="pt-BR" href="https://dormernotch.com/pt-br/blog/copy-paste-history-mac/">
+<link rel="alternate" hreflang="ru" href="https://dormernotch.com/ru/blog/copy-paste-history-mac/">
+<link rel="alternate" hreflang="ja" href="https://dormernotch.com/ja/blog/copy-paste-history-mac/">
+<link rel="alternate" hreflang="zh-Hans" href="https://dormernotch.com/zh/blog/copy-paste-history-mac/">
+<link rel="alternate" hreflang="hi" href="https://dormernotch.com/hi/blog/copy-paste-history-mac/">
+<link rel="alternate" hreflang="ar" href="https://dormernotch.com/ar/blog/copy-paste-history-mac/">
+<link rel="alternate" hreflang="x-default" href="https://dormernotch.com/blog/copy-paste-history-mac/">
+<link rel="alternate" type="application/rss+xml" title="Dormer ブログ" href="https://dormernotch.com/blog/feed.xml">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Mac のクリップボード履歴: コピーした内容を確認する方法">
+<meta property="og:description" content="履歴をオンにしない限り、Mac は直近にコピーしたものしか保持しません。過去のコピーを見る方法、パスワードを守る方法、履歴をノッチに置く方法を紹介します。">
+<meta property="og:image" content="https://dormernotch.com/blog/copy-paste-history-mac/cover.jpg">
+<meta property="og:url" content="https://dormernotch.com/ja/blog/copy-paste-history-mac/">
+<meta property="og:site_name" content="Dormer">
+<meta property="article:published_time" content="2026-11-27">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Mac のクリップボード履歴: コピーした内容を確認する方法", "description": "履歴をオンにしない限り、Mac は直近にコピーしたものしか保持しません。過去のコピーを見る方法、パスワードを守る方法、履歴をノッチに置く方法を紹介します。", "image": "https://dormernotch.com/blog/copy-paste-history-mac/cover.jpg", "datePublished": "2026-11-27", "dateModified": "2026-11-27", "inLanguage": "ja", "mainEntityOfPage": "https://dormernotch.com/blog/copy-paste-history-mac/", "author": {"@type": "Organization", "name": "Dormer", "url": "https://dormernotch.com/ja/"}, "publisher": {"@type": "Organization", "name": "Dormer", "logo": {"@type": "ImageObject", "url": "https://dormernotch.com/icon.png"}}}]</script>
+<link rel="preload" href="/fonts/young-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/figtree-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/figtree-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<style>@font-face {font-family: 'Young Serif';font-style: normal;font-weight: 400;font-display: swap;src: url(/fonts/young-serif-latin-400-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}@font-face {font-family: 'Young Serif';font-style: normal;font-weight: 400;font-display: swap;src: url(/fonts/young-serif-latin-ext-400-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 400;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-400-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 400;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-ext-400-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 500;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-500-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 500;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-ext-500-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 600;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-600-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 600;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-ext-600-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 700;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-700-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 700;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-ext-700-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}</style>
+<style>
+:root{--sky:#1b2147;--sky2:#141936;--deep:#0f1330;--lamp:#ffcf70;--lamp-ink:#241c33;--ink:#f3ead8;--mist:#b3b8da;--faint:#8a91bb;--line:rgba(243,234,216,.13);--line2:rgba(243,234,216,.24);--serif:"Young Serif",Georgia,serif;--sans:"Figtree",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{overflow-x:clip;background:var(--deep);scrollbar-color:#6b4a5a var(--deep)}
+body{background:linear-gradient(180deg,var(--sky) 0,var(--sky) 900px,var(--sky2) 2200px,var(--deep) 100%);color:var(--ink);font:17px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
+::selection{background:var(--lamp);color:var(--lamp-ink)}
+:focus-visible{outline:2px solid var(--lamp);outline-offset:3px;border-radius:6px}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+.narrow{max-width:820px}
+nav{position:sticky;top:0;z-index:5;background:rgba(27,33,71,.94);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:16px;height:64px}
+.brand{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-size:21px}
+.brand img{width:30px;height:30px;border-radius:8px}
+.sp{margin-left:auto}
+.lang{display:inline-block;border:1px solid var(--line2);border-radius:8px;padding:4px 9px;font-size:13px;font-weight:600;color:var(--mist)}
+.lang:hover{color:var(--ink);border-color:var(--ink)}
+.navlink{font-size:15px;font-weight:600;color:var(--mist)}
+.navlink:hover,.navlink[aria-current]{color:var(--lamp)}
+.btn{display:inline-flex;align-items:center;gap:9px;border-radius:12px;padding:14px 22px;font-weight:600;font-size:16px;background:var(--lamp);color:var(--lamp-ink);transition:background .2s,box-shadow .2s}
+.btn:hover{background:#ffdb8f;box-shadow:0 10px 28px -8px rgba(255,207,112,.55)}
+.btn.sm{padding:9px 15px;font-size:14.5px;border-radius:10px}
+header{padding:84px 0 20px}
+h1,h2{font-family:var(--serif);font-weight:400;letter-spacing:-.012em;text-wrap:balance}
+h1{font-size:clamp(38px,5.8vw,68px);line-height:1.02;max-width:16ch}
+.lead{color:var(--mist);font-size:19px;margin-top:20px;max-width:62ch}
+section{padding:56px 0}
+h2{font-size:clamp(28px,3.4vw,38px);line-height:1.12;margin-bottom:22px}
+footer{border-top:1px solid var(--line);padding:30px 0 44px;font-size:14.5px;color:var(--faint)}
+footer .wrap{display:flex;gap:20px;flex-wrap:wrap}
+footer a:hover{color:var(--ink)}
+.doc h2{margin-top:44px}.doc h2:first-child{margin-top:0}.doc h3{font-size:18px;font-weight:600;margin-top:22px}
+.doc p,.doc li{color:var(--mist);max-width:68ch}.doc p+p{margin-top:12px}.doc ul{margin:10px 0 0 22px}.doc li{margin-top:6px}
+.doc strong{color:var(--ink);font-weight:600}.doc a{text-decoration:underline;text-underline-offset:3px}.doc a:hover{color:var(--ink)}
+.doc code{font-size:14px;background:rgba(243,234,216,.08);border-radius:6px;padding:2px 6px;word-break:break-all}
+.doc pre{background:rgba(243,234,216,.06);border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-top:10px;overflow-x:auto;font-size:14px;color:var(--ink)}
+.updated{color:var(--faint);font-size:14px;margin-top:14px}
+.rel{border-top:1px solid var(--line);padding-top:22px;margin-top:26px}.rel:first-of-type{border-top:0;margin-top:0;padding-top:0}
+.rel h3{margin-top:0;font-family:var(--serif);font-weight:400;font-size:24px}.rel .when{color:var(--faint);font-size:14px;margin-top:2px}
+.rel h4{margin:18px 0 6px;font-size:16px;font-weight:600;color:var(--lamp)}
+.rel .sum{color:var(--faint);font-size:13.5px;margin-top:10px}
+@media (max-width:640px){header{padding-top:56px}.wrap{padding:0 18px}.brand span{display:none}nav .wrap{gap:12px}}
+.doc h2{scroll-margin-top:80px}.doc ol{margin:10px 0 0 22px}.doc ol li{padding-left:4px}
+.doc figure{margin:28px 0 0}.doc figure img,.cover img{display:block;width:100%;height:auto;border-radius:14px;border:1px solid var(--line)}
+.cover{margin:26px 0 8px}.byline{color:var(--faint);font-size:14px;margin-top:14px}
+.cta{margin-top:44px;padding:22px 24px;border:1px solid var(--line);border-radius:14px;background:rgba(243,234,216,.04)}
+.cta p{margin:0}.cta a.btn{display:inline-block;margin-top:14px;background:var(--lamp,#ffcf70);color:#1b2147;font-weight:600;
+text-decoration:none;padding:10px 18px;border-radius:10px}.cta a.btn:hover{color:#1b2147;filter:brightness(1.05)}
+.posts{list-style:none;margin:0!important;padding:0}.posts li{border-top:1px solid var(--line);padding:22px 0;margin:0!important;max-width:none}
+.posts li:first-child{border-top:0;padding-top:0}.posts a{text-decoration:none!important;color:var(--ink);font-family:var(--serif);font-size:24px;line-height:1.25}
+.doc table{width:100%;border-collapse:collapse;margin-top:18px;font-size:15px}.doc th,.doc td{text-align:left;vertical-align:top;padding:10px 12px;border-bottom:1px solid var(--line)}
+.doc th{color:var(--ink);font-weight:600;border-bottom-color:var(--line2)}.doc .tbl{overflow-x:auto}
+.posts a:hover{text-decoration:underline!important}.posts p{margin-top:6px}.posts .when{color:var(--faint);font-size:14px;margin-top:6px}
+</style>
+<style id="lm-css">
+.lm{position:relative;font-size:13px;font-family:inherit}
+.lm summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:7px;border:1px solid var(--line2,rgba(243,234,216,.24));border-radius:8px;padding:4px 9px;font-weight:600;color:var(--mist,#b3b8da);user-select:none}
+.lm summary::-webkit-details-marker{display:none}
+.lm summary::after{content:"";width:5px;height:5px;border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(45deg) translateY(-2px)}
+.lm summary:hover,.lm[open] summary{color:var(--ink,#f3ead8);border-color:var(--ink,#f3ead8)}
+.lm ul{position:absolute;inset-inline-end:0;top:calc(100% + 8px);z-index:80;list-style:none;margin:0;padding:6px;min-width:200px;max-height:75vh;overflow:auto;background:#141936;border:1px solid var(--line2,rgba(243,234,216,.24));border-radius:12px;box-shadow:0 14px 34px rgba(0,0,0,.45)}
+.lm li{margin:0;padding:0}
+.lm li a{display:block;padding:9px 12px;border-radius:8px;color:var(--ink,#f3ead8);white-space:nowrap;text-decoration:none;font-size:15px}
+.lm li a:hover,.lm li a:focus-visible{background:rgba(243,234,216,.12)}
+.lm li a[aria-current]{color:var(--lamp,#ffcf70);font-weight:600}
+.mt{max-width:1120px;margin:0 auto;padding:12px 24px}
+.mt p{margin:0;padding:10px 14px;border:1px solid var(--line2,rgba(243,234,216,.24));border-inline-start:4px solid var(--lamp,#ffcf70);border-radius:10px;background:rgba(255,207,112,.1);color:var(--ink,#f3ead8);font-size:15px;line-height:1.5}
+.mt a{text-decoration:underline;text-underline-offset:3px}
+</style>
+<script>document.addEventListener('keydown',function(e){if(e.key==='Escape'){var m=document.querySelector('.lm[open]');if(m){m.open=false;m.querySelector('summary').focus()}}});
+document.addEventListener('click',function(e){var m=document.querySelector('.lm[open]');if(m&&!m.contains(e.target))m.open=false});</script>
+<style id="lx">html:lang(ja){--serif:"Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif;--sans:-apple-system,"Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic",Meiryo,"Noto Sans JP",sans-serif}html:lang(ja) :is(h1,h2,h3,p,li){word-break:auto-phrase}html:lang(de) body,html:lang(ru) body,html:lang(hi) body{overflow-wrap:break-word;hyphens:auto}html:lang(de) :is(h1,h2,h3,h4,.btn,.card,li,td,th),html:lang(ru) :is(h1,h2,h3,h4,.btn,.card,li,td,th),html:lang(hi) :is(h1,h2,h3,h4,.btn,.card,li,td,th){overflow-wrap:break-word;hyphens:auto;min-width:0}html:lang(de) h1,html:lang(ru) h1,html:lang(de) h2,html:lang(ru) h2{font-size-adjust:none}</style>
+</head>
+<body>
+<nav><div class="wrap">
+  <a class="brand" href="/ja/" aria-label="Dormer"><img src="/icon-64.png?v=2" alt="Dormer logo" width="32" height="32"><span>Dormer</span></a> <span class="sp"></span> <a class="navlink" href="/ja/blog/">ブログ</a> <a class="navlink" href="/ja/">ホーム</a>
+</div></nav>
+<header><div class="wrap narrow">
+  <h1>Mac のクリップボード履歴: コピーした内容を確認する方法</h1>
+  <p class="byline">Dormer チーム · <time datetime="2026-11-27">2026年11月27日</time></p>
+  <figure class="cover"><img src="/blog/copy-paste-history-mac/cover.jpg" alt="取り出せるクリップボード履歴を思わせるアイソメトリックなカード" width="1260" height="720" fetchpriority="high"></figure>
+</div></header>
+<main class="wrap narrow doc">
+<section>
+<p>Mac は初期設定ではコピーした項目を一つしか覚えていません。次の Command-C が前のものを置き換えます。本物のコピー＆ペースト履歴がほしいなら、新しい macOS に含まれる Spotlight のクリップボード履歴をオンにするか、すでに見ている場所にあるクリップボードマネージャを使います。私たちは、ノッチのある MacBook 向けの Mac アプリ Dormer を、すでにそこで使っている音楽、カレンダー、ファイルシェルフの隣にクリップボード履歴を置くために作りました。このガイドでは、両方の方法を手順を追って説明し、多くのガイドが省くプライバシーの面にも触れます。</p>
+
+<h2 id="tldr">要点</h2>
+<ul>
+<li>初期設定では、macOS が保持するのは直近にコピーしたものだけです。スクロールできる履歴には、Spotlight のクリップボード検索かクリップボードマネージャが必要です。</li>
+<li>Spotlight の履歴（<a href="https://support.apple.com/guide/mac-help/search-your-clipboard-history-mchl40d5b86b/mac">Apple の手順によれば</a>）は Command-スペース、続いて Command-4 で開きます。新しい macOS が必要で、検索から到達します。</li>
+<li>コピーしたものには、パスワードやワンタイムコードが含まれることがあります。保持時間を短く設定し、機密性の高い作業のあとは履歴を消去しましょう。</li>
+<li>無料アプリの Dormer（Pro は 10.99 ユーロの買い切りライセンス）は、確認コードのコピー、ファイルシェルフなどとともに、クリップボード履歴を MacBook のノッチに持ってきます。</li>
+</ul>
+<h2 id="table-of-contents">目次</h2>
+<ul>
+<li><a href="#does-a-mac-keep-a-history-of-everything-you-copy">Mac はコピーしたものすべての履歴を残していますか？</a></li>
+<li><a href="#a-clipboard-history-that-lives-in-the-notch">ノッチの中にあるクリップボード履歴</a></li>
+<li><a href="#how-to-see-your-clipboard-history-with-spotlight">Spotlight でクリップボード履歴を見る方法</a></li>
+<li><a href="#what-a-clipboard-manager-adds">クリップボードマネージャが加えるもの</a></li>
+<li><a href="#why-clipboard-history-helps-students-and-professionals">クリップボード履歴が学生や社会人に役立つ理由</a></li>
+<li><a href="#protect-passwords-and-codes-in-your-history">履歴の中のパスワードとコードを守る</a></li>
+<li><a href="#getting-started-with-dormer">Dormer を使い始める</a></li>
+<li><a href="#faq">よくある質問</a></li>
+<li><a href="#sources">出典</a></li>
+</ul>
+<h2 id="does-a-mac-keep-a-history-of-everything-you-copy">Mac はコピーしたものすべての履歴を残していますか？</h2>
+<p>いいえ。クリップボードは、Mac のどの App も読み書きできる、共有された一つの置き場所です。<a href="https://dev.to/alokt/macos-clipboard-history-what-gets-logged-what-leaks-and-how-to-audit-it-4knj">ある開発者による 2026 年の macOS の扱いの解説</a>によると、macOS は標準では直近の項目しか保持せず、スクロールできる履歴を内蔵していません。リンクをコピーして、次に文章をコピーすると、リンクは消えます。</p>
+<p>これがおなじみのいらだちの理由です。配送先の住所をコピーし、表計算に切り替えて数字をコピーすると、住所のためにまた戻らなければなりません。調べものをしたり、レポートを書いたり、フォームに入力したり、大量のメッセージに返信したりする人は、このループを一日に何十回も繰り返します。</p>
+<p>抜け道は二つあります。</p>
+<ol>
+<li><strong>クリップボードマネージャ。</strong>コピーのたびに記録し、リストから選べる小さな App です。</li>
+<li><strong>Spotlight のクリップボード履歴。</strong>Apple が macOS 26 Tahoe で追加しました。最近のコピーを検索で見つけるリストです。</li>
+</ol>
+<p>次のセクションでは、作業中も視界に残るほうから順に、両方を説明します。</p>
+<h2 id="a-clipboard-history-that-lives-in-the-notch">ノッチの中にあるクリップボード履歴</h2>
+<p>MacBook のノッチは、ほとんどの時間は使われていない空間です。Dormer はそれを作業スペースに変えます。同期歌詞つきの音楽、AirDrop 送信を備えた無料のファイルシェルフ、カレンダー、天気、タイマーのウィジェット、App ごとの音量、Shazam、メッセージへの返信、Claude と ChatGPT へのアクセス、通知、通話。クリップボード履歴はその機能の一つなので、最近のコピーが、一日を通して手を伸ばすほかのものと同じ場所に並びます。</p>
+<p>実用上の違いは、古いコピーまでに何ステップあるかです。検索ベースの履歴では、検索フィールドを開き、入力し、項目を選んで、貼り付けます。ノッチのクリップボード履歴は、作業中の App からひと目とワンクリックの距離で、切り替えるウィンドウも、覚えるキー配置もありません。</p>
+<p>Dormer は確認コードも扱います。メッセージでコードが届いたら、Dormer がノッチから直接コピーしてくれるので、メッセージを探して 6 桁を選び、手でコピーする必要がありません。一日に何度もサービスにログインする人にとって、小さな繰り返しの中断がなくなります。</p>
+<p>Dormer は無料でダウンロードでき、アカウントを作らずに使えます。ダウンロードには期間限定の Pro 試用が含まれ、Dormer Pro は Mac 1 台につき買い切りのライセンスで、<a href="https://dormernotch.com">Dormer のサイト</a>に 10.99 ユーロと掲載されています。</p>
+<figure><img src="/blog/copy-paste-history-mac/a-clipboard-history-that-lives-in-the-notch.jpg" alt="ノッチの中にあるクリップボード履歴" width="1280" height="720" loading="lazy" decoding="async"></figure>
+<h2 id="how-to-see-your-clipboard-history-with-spotlight">Spotlight でクリップボード履歴を見る方法</h2>
+<p>Mac が macOS 26 Tahoe なら、何もインストールせずに最近のコピーを検索できます。手順は Apple の<a href="https://support.apple.com/guide/mac-help/search-your-clipboard-history-mchl40d5b86b/mac">Spotlight クリップボード履歴のガイド</a>に記載されています。</p>
+<ol>
+<li>Command-スペースを押して Spotlight を開きます。</li>
+<li>Command-4 を押すか、検索フィールドの右側をクリックして、クリップボードの結果に切り替えます。</li>
+<li>Mac に尋ねられたら、クリップボードの結果を許可します。</li>
+<li>ほしい項目を検索して選びます。</li>
+<li>Command-C を押してもう一度コピーし、必要な場所で Command-V で貼り付けます。</li>
+</ol>
+<p>同じ画面に履歴を消去するオプションもあり、こちらも検索フィールドの右側にあります。</p>
+<h3 id="how-long-spotlight-keeps-your-copies">Spotlight がコピーを保持する期間</h3>
+<p>Cult of Mac は、Spotlight の履歴が初期設定で項目を 8 時間保持すると<a href="https://www.cultofmac.com/how-to/mac-clipboard-history">報じています</a>。macOS 26.1 以降は「システム設定」の Spotlight で変更できます。7 日に延ばす、30 分に短縮する、履歴を消去する、「クリップボードからの結果」を完全にオフにする、のいずれかです。<a href="https://www.macworld.com/article/2962021/this-macos-tahoe-26-1-setting-will-eliminate-embarrassing-clipboard-mishaps.html">Macworld は 26.1 の同じスイッチ</a>と同じ 3 つの有効期限の選択肢を説明しています。</p>
+<figure><img src="/blog/copy-paste-history-mac/spotlight-clipboard-history-retention-choices-an.jpg" alt="Spotlight のクリップボード履歴の保持期間の選択肢と設定" width="1280" height="720" loading="lazy" decoding="async"></figure>
+<p>履歴を使うなら、それでも一日の仕事をカバーできる最も短い期間を選びましょう。8 時間は通常の勤務日に相当します。7 日にすると、月曜にコピーしたコードやパスワードが金曜にも検索できてしまいます。</p>
+<h3 id="which-macs-can-use-it">使える Mac</h3>
+<p>Spotlight のクリップボード履歴は macOS 26 Tahoe の機能で、<a href="https://www.cultofmac.com/how-to/mac-clipboard-history">Cult of Mac によれば</a>、Tahoe には 2020 年以降の MacBook Air、2019 年以降の MacBook Pro などが必要です。ノッチは 2021 年の MacBook Pro で登場したため、ノッチのある Mac なら十分新しいです。Tahoe を実行できないモデルは、サードパーティのクリップボードマネージャに頼ることになります。</p>
+<h3 id="the-hidden-second-clipboard">隠れた二つ目のクリップボード</h3>
+<p>macOS には、テキスト用のあまり知られていない二つ目のクリップボードがあります。<a href="https://www.makeuseof.com/view-clipboard-history-mac/">MakeUseOf によると</a>、Control-K でテキストをそこへカットし、Control-Y で貼り戻せます。Command-C とは独立した二つ目の置き場所です。保持できるのは 1 項目だけなので、メインのクリップボードに別の内容を残したまま一節を移動するための小技であり、履歴ではありません。</p>
+<h2 id="what-a-clipboard-manager-adds">クリップボードマネージャが加えるもの</h2>
+<p>クリップボードマネージャは、コピーをすべて記録し、いつでも開けるリストとして見せます。注目すべきは、あなたの働き方に合う機能です。</p>
+<div class="tbl"><table>
+<thead>
+<tr>
+<th>必要なこと</th>
+<th>重要な理由</th>
+<th>見るポイント</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>すばやいアクセス</td>
+<td>探し回らなければならない履歴は、使わなくなる履歴です</td>
+<td>メニューバー、ノッチ、または一つのショートカットで見える</td>
+</tr>
+<tr>
+<td>テキストだけでなく画像とファイル</td>
+<td>スクリーンショットや書類もコピーされます</td>
+<td>各項目のプレビュー</td>
+</tr>
+<tr>
+<td>機密項目の扱い</td>
+<td>パスワードやコードは残るべきではありません</td>
+<td>短い保持時間、簡単な消去、機密項目を除外する方法</td>
+</tr>
+<tr>
+<td>複数項目の貼り付け</td>
+<td>調べものやフォームでは多くの断片を一度に使います</td>
+<td>複数の項目を貼り付けられる対応</td>
+</tr>
+<tr>
+<td>アカウント不要</td>
+<td>データの行き着く先が少なくなります</td>
+<td>サインアップ不要</td>
+</tr>
+</tbody>
+</table></div>
+<p>複数項目の貼り付けは、内蔵の履歴に欠けているものの好例です。<a href="https://appleinsider.com/articles/25/06/13/five-ways-macos-tahoe-makes-you-radically-more-productive">AppleInsider が指摘した</a>ように、Spotlight の履歴はコピーした項目のグループを一度に貼り付けられませんが、一部のサードパーティのマネージャはできます。AppleInsider の例は、論文の URL、タイトル、アブストラクト、著者をコピーして、5 つをまとめて貼り付ける研究者です。</p>
+<p>Dormer は、いくつもの機能をコンパクトな一か所にまとめることを軸に作られています。すでに音楽やファイルシェルフにノッチを使っているなら、そこにクリップボード履歴を加えることは、作業ごとに別のメニューバー App を使う代わりに、一つのツールで済むということです。</p>
+<h2 id="why-clipboard-history-helps-students-and-professionals">クリップボード履歴が学生や社会人に役立つ理由</h2>
+<p>得られるのは、一回の貼り付けの速さではありません。思考の流れを途切れさせなくなることです。</p>
+<p><strong>学生</strong>は、多くの資料から引用、リンク、数字を集めます。履歴があれば、5 つのタブから 5 つの箇所を続けてコピーし、あとでノートにまとめて貼り付けられます。コピーのたびに行き来する必要がありません。</p>
+<p><strong>社会人</strong>は、ブラウザ、表計算、チャットの間で、注文番号、メールの断片、会議のリンク、住所をコピーします。履歴があれば、「あの参照番号は何だっけ？」が、元の場所へ戻る手間ではなく、ちょっと見るだけで済みます。</p>
+<p><strong>ログインの多い人</strong>は、テキストメッセージからコードをコピーします。確認コードが役に立つのは 1 分ほどで、だからこそ残しておくべきではなく、ノッチから直接コピーして先に進めるのが便利なのです。</p>
+<p>うまくいく簡単な習慣: 資料を集めながらコピーし、一度にまとめて貼り付けます。履歴は、今の作業のための短期バッファとして使い、一日のアーカイブにはしないでください。</p>
+<h2 id="protect-passwords-and-codes-in-your-history">履歴の中のパスワードとコードを守る</h2>
+<p>どんな履歴も、コピーしたものを保存します。保存してほしくなかったものも含めてです。Apple 自身も、Spotlight のクリップボード検索を有効にすると機密情報がクリップボードに現れることがあると<a href="https://support.apple.com/guide/mac-help/search-your-clipboard-history-mchl40d5b86b/mac">警告しています</a>。これはどのクリップボードマネージャにも当てはまります。短いチェックリストです。</p>
+<ul>
+<li><strong>保持時間を短くする。</strong>機密性の高い資料を扱うなら、「システム設定」の Spotlight で 7 日ではなく 30 分か 8 時間を選びます。</li>
+<li><strong>機密性の高い作業のあとに消去する。</strong>パスワード、銀行の情報、リカバリーコードをコピーしたら、Spotlight のクリップボード表示から履歴を消去します。</li>
+<li><strong>パスワードマネージャ自身の自動入力を使う</strong>。できる限り、秘密情報がクリップボードをまったく通らないようにします。</li>
+<li><strong>共有 Mac や画面共有中は注意する。</strong>履歴の一覧は、通話やプレゼンテーション中に画面に内容を表示してしまうことがあります。先に消去しましょう。</li>
+<li><strong>何が同期されるかを知る。</strong>Apple の<a href="https://support.apple.com/en-us/102430">ユニバーサルクリップボード</a>は、同じ Apple アカウントでサインインし、Bluetooth、Wi-Fi、Handoff をオンにした近くの Apple デバイスの間で内容をコピーします。内容を保持するのは短時間だけですが、一台でコピーしたものが、もう一台に現れることがあります。</li>
+</ul>
+<p>クリップボードマネージャが独自の Mac 間同期を提供している場合は、オンにする前に、何をどこへ同期するのか、アカウントが必要かを確認しましょう。Dormer の近くでの音楽共有はサーバもアカウントもなしで Mac 間で直接動き、アプリ自体もアカウントを作らずに使えます。</p>
+<h2 id="getting-started-with-dormer">Dormer を使い始める</h2>
+<p>Dormer は、Apple シリコン搭載でノッチがあり、macOS 14.2 以降が動く MacBook で動作します。クリップボード履歴は無料です。Dormer Pro は Mac 1 台につき 10.99 ユーロの買い切りライセンスで、14 日間の無料試用は Dormer を初めて開いたときに始まります。クリップボード履歴のほかに、ノッチでは同期歌詞つきの音楽、ほかの Mac との近くでの同期リスニング、AirDrop 送信を備えた無料のファイルシェルフ、カレンダー、天気、タイマーのウィジェット、Shazam、メッセージへの返信、App ごとの音量、画面コンテキストを任意で使える Claude と ChatGPT、カスタマイズできるピクセルのペットが使えます。</p>
+<figure><img src="/blog/copy-paste-history-mac/dormernotch.jpg" alt="Dormernotch" width="1600" height="900" loading="lazy" decoding="async"></figure>
+<p>毎回検索ウィンドウを開かずにクリップボード履歴を使いたいなら、<a href="https://dormernotch.com">Dormer をダウンロード</a>して、試用から始めましょう。バージョンの詳細とチェックサムは <a href="https://dormernotch.com/changelog">Dormer の変更履歴</a>にあります。</p>
+<h2 id="faq">よくある質問</h2>
+<h3 id="how-do-i-see-what-i-copied-earlier-on-my-mac">Mac で以前コピーしたものを確認するには？</h3>
+<p>macOS 26 Tahoe では、Command-スペース、続いて Command-4 を押して、クリップボードの結果を検索します。Apple シリコン搭載でノッチがあり、macOS 14.2 以降が動く MacBook では、Dormer がクリップボード履歴をノッチに保持します。どちらもなければ、Mac が保持するのは最後の項目だけです。</p>
+<h3 id="how-long-does-mac-clipboard-history-last">Mac のクリップボード履歴はどのくらい残りますか？</h3>
+<p>Cult of Mac によると、Spotlight は初期設定で項目を 8 時間保持します。macOS 26.1 以降は「システム設定」の Spotlight で 30 分または 7 日に変更でき、いつでも消去できます。</p>
+<h3 id="can-i-turn-clipboard-history-off">クリップボード履歴をオフにできますか？</h3>
+<p>はい。macOS 26.1 以降では、Macworld が説明しているとおり、Spotlight の設定で「クリップボードからの結果」をオフにします。保存された項目は、Spotlight のクリップボード表示からいつでも消去することもできます。</p>
+<h3 id="does-copy-and-paste-sync-between-my-mac-and-iphone">Mac と iPhone の間でコピー＆ペーストは同期されますか？</h3>
+<p>Apple のユニバーサルクリップボードは、同じ Apple アカウントでサインインし、Bluetooth、Wi-Fi、Handoff をオンにした近くのデバイスに対してそれを行います。直近のコピーを短時間だけ受け渡します。完全な履歴ではありません。</p>
+<h3 id="is-it-safe-to-copy-passwords-on-a-mac">Mac でパスワードをコピーしても安全ですか？</h3>
+<p>機能はしますが、コピーしたものはクリップボード履歴に現れることがあります。保持時間を短くし、機密性の高いものをコピーしたら履歴を消去し、可能ならパスワードマネージャの自動入力を優先してください。</p>
+<h2 id="sources">出典</h2>
+<ul>
+<li><a href="https://support.apple.com/guide/mac-help/search-your-clipboard-history-mchl40d5b86b/mac">Search your Clipboard history in Spotlight on Mac, Apple Support</a></li>
+<li><a href="https://www.cultofmac.com/how-to/mac-clipboard-history">Mac clipboard history: How to find and use it in macOS 26, Cult of Mac</a></li>
+<li><a href="https://www.macworld.com/article/2962021/this-macos-tahoe-26-1-setting-will-eliminate-embarrassing-clipboard-mishaps.html">This macOS Tahoe 26.1 setting will eliminate embarrassing clipboard mishaps, Macworld</a></li>
+<li><a href="https://www.makeuseof.com/view-clipboard-history-mac/">How to View the Clipboard History on a Mac, MakeUseOf</a></li>
+<li><a href="https://appleinsider.com/articles/25/06/13/five-ways-macos-tahoe-makes-you-radically-more-productive">Five ways macOS Tahoe makes you radically more productive, AppleInsider</a></li>
+<li><a href="https://support.apple.com/en-us/102430">Use Universal Clipboard to copy and paste between your Apple devices, Apple Support</a></li>
+<li><a href="https://dev.to/alokt/macos-clipboard-history-what-gets-logged-what-leaks-and-how-to-audit-it-4knj">macOS Clipboard History: What Gets Logged, What Leaks, and How to Audit It, DEV Community</a></li>
+</ul>
+
+<div class="cta"><p><strong>Dormer を無料で試す。</strong>Apple シリコン搭載でノッチがあり、macOS 14.2 以降の MacBook 向け。14 日間の Dormer Pro 試用は、Dormer を初めて開いたときに始まります。アカウントもカードも不要です。</p><a class="btn" href="/ja/">Dormer を入手</a></div>
+</section>
+</main>
+<footer><div class="wrap">
+  <span>© 2026 Dormer</span> <a href="/ja/">Dormer に戻る</a> <a href="/ja/blog/">ブログ</a> <a href="/ja/compare/">ノッチ App を比較</a> <a href="/ja/changelog/">バージョン</a> <a href="/ja/privacy/">プライバシー</a> <a href="https://github.com/Zerdoxy741/dormer">GitHub</a>
+</div></footer>
+</body>
+</html>

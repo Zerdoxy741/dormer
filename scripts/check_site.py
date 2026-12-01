@@ -1,0 +1,52 @@
+#!/usr/bin/env python3
+"""Local checks of the generated site: hreflang (self-reference, reciprocity, x-default), canonical, <html lang>, sitemap, internal links."""
+import re
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent / "docs"
+SITE = "https://dormernotch.com"
+errors = []
+
+
+def url_of(f: Path) -> str:
+    rel = f.relative_to(ROOT).as_posix()
+    return SITE + "/" + rel.removesuffix("index.html")
+
+
+pages = {url_of(f): f for f in ROOT.rglob("index.html")}
+alts = {}
+for u, f in pages.items():
+    s = f.read_text()
+    canon = re.search(r'<link rel="canonical" href="([^"]+)"', s)
+    if not canon or canon.group(1) != u:
+        errors.append(f"{u}: canonical {canon and canon.group(1)}")
+    a = dict(re.findall(r'<link rel="alternate" hreflang="([^"]+)" href="([^"]+)"', s))
+    alts[u] = a
+    lang = re.search(r'<html lang="([^"]+)"', s).group(1)
+    if a.get(lang) != u:
+        errors.append(f"{u}: no self hreflang for {lang}")
+    if "x-default" not in a:
+        errors.append(f"{u}: no x-default")
+    for l, h in a.items():
+        if h not in pages:
+            errors.append(f"{u}: hreflang {l} -> {h} does not exist")
+for u, a in alts.items():
+    for l, h in a.items():
+        if l != "x-default" and h in alts and alts[h] != a:
+            errors.append(f"{u}: alternates differ from {h}")
+sm = Path(ROOT / "sitemap.xml").read_text()
+locs = set(re.findall(r"<loc>([^<]+)</loc>", sm))
+for u in pages:
+    if u not in locs:
+        errors.append(f"{u}: missing from sitemap")
+for u in locs - set(pages):
+    errors.append(f"sitemap: {u} has no file")
+for u, f in pages.items():
+    for h in re.findall(r'href="(/[^"#?]*)', f.read_text()):
+        p = ROOT / h.lstrip("/")
+        if h != "/download" and not (p.exists() or (p / "index.html").exists()):
+            errors.append(f"{u}: broken link {h}")
+print(f"{len(pages)} pages, {len(locs)} sitemap URLs")
+print("\n".join(sorted(set(errors))) or "OK")
+sys.exit(1 if errors else 0)

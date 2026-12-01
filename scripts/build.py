@@ -13,6 +13,9 @@ It rewrites:
   - docs/compare/ and docs/fr/compare/ (old URLs redirected in docs/_redirects)
   - docs/privacy/, docs/legal/, docs/changelog/ and their French pages (scripts/pages.py,
     the changelog from data/releases.json, written by release.sh)
+  - docs/<lang>/… for de, es, zh, it, hi, ar, pt-br, ru, ja: one page per language and per page, made from the
+    English pages with the translations in data/i18n/ (scripts/i18n.py; `python3 scripts/check_site.py` checks them)
+  - docs/404.html (11 languages in one file), docs/llms.txt (language list)
   - docs/sitemap.xml
   - the Dormer Pro price (<!--pro-price--> … <!--/pro-price-->) and the comparison table prices,
     from data/prices.json (kept up to date by scripts/sync_prices.py)
@@ -67,6 +70,7 @@ def set_pro_price(page: str) -> str:
     return re.sub(r"<!--pro-price-->.*?<!--/pro-price-->", lambda _: pro_price_block(), page, flags=re.S)
 
 
+import i18n  # les 9 langues ajoutées
 import pages  # Confidentialité, Mentions légales, Versions
 import blog  # docs/blog/ (English only)
 
@@ -115,35 +119,32 @@ def strip(fragment: str) -> str:
 def faq_items(page: str, lang: str):
     items = []
     for d in re.findall(r"<details>(.*?)</details>", page, re.S):
-        q = re.search(rf'<summary>.*?<span lang="{lang}">(.*?)</span>', d, re.S)
-        a = re.search(rf'<p>.*?<span lang="{lang}">(.*?)</span>', d, re.S)
+        if lang in ("en", "fr"):
+            q = re.search(rf'<summary>.*?<span lang="{lang}">(.*?)</span>', d, re.S)
+            a = re.search(rf'<p>.*?<span lang="{lang}">(.*?)</span>', d, re.S)
+        else:  # translated page: no language spans left
+            q = re.search(r"<summary>(.*?)</summary>", d, re.S)
+            a = re.search(r"<p>(.*?)</p>", d, re.S)
         if q and a:
             items.append({"@type": "Question", "name": strip(q.group(1)),
                           "acceptedAnswer": {"@type": "Answer", "text": strip(a.group(1))}})
     return items
 
 
+def i18n_key(key: str) -> str:
+    return "compare" if key == "alt" else key
+
+
 def alternates(key: str) -> str:
-    p = PAGES[key]
-    return "\n".join([
-        f'<link rel="alternate" hreflang="en" href="{SITE}{p["en"]}">',
-        f'<link rel="alternate" hreflang="fr" href="{SITE}{p["fr"]}">',
-        f'<link rel="alternate" hreflang="x-default" href="{SITE}{p["en"]}">',
-    ])
+    return i18n.alternates(i18n_key(key))
 
 
-# Sends a visitor to the language they chose (or their browser's language on a
-# first visit to the English page). Crawlers have no saved choice and an English
-# browser, so they always get the page they asked for.
-REDIRECT = """<script>(function(){var P=document.documentElement.lang,p=null;try{p=localStorage.getItem('lang')}catch(e){}
-if(!p&&P==='en'&&/^fr/i.test(navigator.language||''))p='fr';
-if(p&&p!==P&&location.protocol!=='file:'){var u={en:'/',fr:'/fr/'};var here=location.pathname;
-if(here===u[P])location.replace(u[p]+location.hash);}})();</script>"""
+REDIRECT = i18n.redirect_script()  # only to the language the visitor chose earlier, never from the browser's language
 
 
 def seo_block(page: str, lang: str) -> str:
-    t = TEXT[lang]
-    url = SITE + PAGES["home"][lang]
+    t = TEXT.get(lang) or i18n.small("jsonld.json")[lang]
+    url = SITE + i18n.path("home", lang)
     graph = [
         {"@type": "SoftwareApplication", "name": "Dormer", "url": url, "image": f"{SITE}/icon.png",
          "operatingSystem": "macOS 14.2+ (Apple silicon)", "applicationCategory": "UtilitiesApplication",
@@ -158,6 +159,10 @@ def seo_block(page: str, lang: str) -> str:
     ]
     ld = json.dumps({"@context": "https://schema.org", "@graph": graph}, ensure_ascii=False)
     return f"<!--seo-->\n{alternates('home')}\n{REDIRECT}\n<script type=\"application/ld+json\">\n{ld}\n</script>\n<!--/seo-->"
+
+
+def set_menu(page: str, key: str, lang: str) -> str:
+    return re.sub(r"<!--langmenu-->.*?<!--/langmenu-->", lambda _: i18n.menu(key, lang), page, flags=re.S)
 
 
 def set_seo(page: str, lang: str) -> str:
@@ -181,8 +186,6 @@ def french(page: str) -> str:
     s = meta(s, "property", "og:url", f"{SITE}/fr/")
     s = s.replace(f'<link rel="canonical" href="{SITE}/">', f'<link rel="canonical" href="{SITE}/fr/">', 1)
     s = s.replace('<meta property="og:locale" content="en_US">', '<meta property="og:locale" content="fr_FR">', 1)
-    s = s.replace('<a class="lang" id="lang" href="/fr/" hreflang="fr" aria-label="Version française">FR</a>',
-                  '<a class="lang" id="lang" href="/" hreflang="en" aria-label="English version">EN</a>', 1)
     # the French page sits one folder down: make asset paths absolute
     for a, b in [('href="favicon.png?v=2"', 'href="/favicon.png?v=2"'), ('src="icon-64.png?v=2"', 'src="/icon-64.png?v=2"'),
                  ('poster="film/poster-768.jpg"', 'poster="/film/poster-768.jpg"'), ('src="film/dormer.mp4"', 'src="/film/dormer.mp4"')]:
@@ -190,7 +193,7 @@ def french(page: str) -> str:
     s = s.replace('href="/compare/"', 'href="/fr/compare/"')
     for key, p in pages.PATHS.items():
         s = s.replace(f'href="{p["en"]}"', f'href="{p["fr"]}"')
-    return set_seo(s, "fr")
+    return set_menu(set_seo(s, "fr"), "home", "fr")
 
 
 # ───────────────────────── comparison page ("Comparatif") ─────────────────────────
@@ -506,7 +509,7 @@ def alt_page(lang: str) -> str:
 <nav><div class="wrap">
   <a class="brand" href="{home}" aria-label="Dormer"><img src="/icon-64.png?v=2" alt="" width="32" height="32"><span>Dormer</span></a>
   <span class="sp"></span>
-  <a class="lang" href="{PAGES['alt'][other]}" hreflang="{other}" aria-label="{t['lang_aria']}" onclick="try{{localStorage.setItem('lang','{other}')}}catch(e){{}}">{t['lang_label']}</a>
+  {i18n.menu('compare', lang)}
   <a class="navlink" href="{home}">{e(t['nav_home'])}</a>
   <a class="btn sm" href="{DOWNLOAD}">{e(t['download'])}</a>
 </div></nav>
@@ -541,27 +544,54 @@ def alt_page(lang: str) -> str:
 def sitemap() -> str:
     out = ['<?xml version="1.0" encoding="UTF-8"?>',
            '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">']
-    for p in PAGES.values():
-        for lang in ("en", "fr"):
-            out.append(f"  <url><loc>{SITE}{p[lang]}</loc><lastmod>{LASTMOD}</lastmod>")
-            for l2 in ("en", "fr"):
-                out.append(f'    <xhtml:link rel="alternate" hreflang="{l2}" href="{SITE}{p[l2]}"/>')
-            out.append(f'    <xhtml:link rel="alternate" hreflang="x-default" href="{SITE}{p["en"]}"/>')
+    blog_dates = {"blog": blog.urls()[0][1] if blog.urls() else LASTMOD, **{f"blog:{p['slug']}": p["date"] for p in blog.POSTS}}
+    for key in ["home", "compare", *pages.PATHS, "blog", *(f"blog:{p['slug']}" for p in blog.POSTS)]:
+        for lang in i18n.langs_of(key):
+            out.append(f"  <url><loc>{SITE}{i18n.path(key, lang)}</loc><lastmod>{blog_dates.get(key, LASTMOD)}</lastmod>")
+            for l2 in i18n.langs_of(key):
+                out.append(f'    <xhtml:link rel="alternate" hreflang="{i18n.LANGS[l2][1]}" href="{SITE}{i18n.path(key, l2)}"/>')
+            out.append(f'    <xhtml:link rel="alternate" hreflang="x-default" href="{SITE}{i18n.en_path(key)}"/>')
             out.append("  </url>")
-    for path, lastmod in blog.urls():
-        out.append(f"  <url><loc>{SITE}{path}</loc><lastmod>{lastmod}</lastmod></url>")
     out.append("</urlset>")
     return "\n".join(out) + "\n"
 
 
+GENERATED: dict = {}
+
+
 def write(rel: str, content: str):
+    if "<!--langmenu-->" in content and 'id="lm-css"' not in content:
+        content = content.replace("</head>", i18n.MENU_CSS + "\n</head>", 1)
+    GENERATED[rel] = content
     path = ROOT / rel
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(content)
     print("wrote", path.relative_to(ROOT.parent))
 
 
+def build_languages():
+    """One page per language and per page, made from the English pages (see i18n.py)."""
+    keys = {"index.html": "home", "compare/index.html": "compare",
+            **{p["en"].strip("/") + "/index.html": k for k, p in pages.PATHS.items()},
+            "blog/index.html": "blog", **{f"blog/{p['slug']}/index.html": f"blog:{p['slug']}" for p in blog.POSTS}}
+    for lang in i18n.NEW:
+        for rel, key in keys.items():
+            page = GENERATED[rel]
+            en_rels = pages._releases("en") if key == "changelog" else None
+            if en_rels:
+                assert en_rels in page
+                page = page.replace(en_rels, "<!--RELS-->")
+            out, mapping = i18n.localize(page, key, lang)
+            if key == "home":
+                out = set_seo(out, lang)
+            if en_rels:
+                out = out.replace("<!--RELS-->", pages._releases(lang, i18n.release_hooks(lang, mapping)))
+            write(i18n.path(key, lang).strip("/") + "/index.html", out)
+    write("404.html", i18n.page_404())
+
+
 def main():
+    i18n.BLOG_POSTS[:] = [p["slug"] for p in blog.POSTS]
     src = (ROOT / "index.html").read_text()
     assert "<!--seo-->" in src, "docs/index.html needs a <!--seo--><!--/seo--> block in <head>"
     if '<meta property="og:locale"' not in src:
@@ -569,14 +599,17 @@ def main():
                           '<meta property="og:site_name" content="Dormer">\n<meta property="og:locale" content="en_US">', 1)
     src = set_fonts(set_pro_price(src))
     write("index.html", src)  # keep the source in sync with the price
-    en = set_seo(src, "en")
+    en = set_menu(set_seo(src, "en"), "home", "en")
     write("index.html", en)
     write("fr/index.html", french(en))
     write("compare/index.html", alt_page("en"))
     write("fr/compare/index.html", alt_page("fr"))
     pages.build(write)
     blog.build(write)
+    build_languages()
+    write("llms.txt", i18n.llms(ROOT / "llms.txt"))
     write("sitemap.xml", sitemap())
+    i18n.report()
 
 
 if __name__ == "__main__":

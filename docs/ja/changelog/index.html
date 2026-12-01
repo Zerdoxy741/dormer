@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>バージョンとチェックサム · Dormer</title>
+<meta name="description" content="Dormer の各バージョンの変更点と、ダウンロードの検証用 SHA-256。">
+<meta name="theme-color" content="#1b2147">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon-96.png?v=2" type="image/png" sizes="96x96">
+<link rel="icon" href="/logo.svg?v=2" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=2">
+<link rel="canonical" href="https://dormernotch.com/ja/changelog/">
+<link rel="alternate" hreflang="en" href="https://dormernotch.com/changelog/">
+<link rel="alternate" hreflang="fr" href="https://dormernotch.com/fr/versions/">
+<link rel="alternate" hreflang="de" href="https://dormernotch.com/de/changelog/">
+<link rel="alternate" hreflang="es" href="https://dormernotch.com/es/changelog/">
+<link rel="alternate" hreflang="it" href="https://dormernotch.com/it/changelog/">
+<link rel="alternate" hreflang="pt-BR" href="https://dormernotch.com/pt-br/changelog/">
+<link rel="alternate" hreflang="ru" href="https://dormernotch.com/ru/changelog/">
+<link rel="alternate" hreflang="ja" href="https://dormernotch.com/ja/changelog/">
+<link rel="alternate" hreflang="zh-Hans" href="https://dormernotch.com/zh/changelog/">
+<link rel="alternate" hreflang="hi" href="https://dormernotch.com/hi/changelog/">
+<link rel="alternate" hreflang="ar" href="https://dormernotch.com/ar/changelog/">
+<link rel="alternate" hreflang="x-default" href="https://dormernotch.com/changelog/">
+<link rel="preload" href="/fonts/young-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/figtree-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/figtree-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<style>@font-face {font-family: 'Young Serif';font-style: normal;font-weight: 400;font-display: swap;src: url(/fonts/young-serif-latin-400-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}@font-face {font-family: 'Young Serif';font-style: normal;font-weight: 400;font-display: swap;src: url(/fonts/young-serif-latin-ext-400-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 400;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-400-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 400;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-ext-400-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 500;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-500-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 500;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-ext-500-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 600;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-600-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 600;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-ext-600-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 700;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-700-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 700;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-ext-700-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}</style>
+<style>
+:root{--sky:#1b2147;--sky2:#141936;--deep:#0f1330;--lamp:#ffcf70;--lamp-ink:#241c33;--ink:#f3ead8;--mist:#b3b8da;--faint:#8a91bb;--line:rgba(243,234,216,.13);--line2:rgba(243,234,216,.24);--serif:"Young Serif",Georgia,serif;--sans:"Figtree",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{overflow-x:clip;background:var(--deep);scrollbar-color:#6b4a5a var(--deep)}
+body{background:linear-gradient(180deg,var(--sky) 0,var(--sky) 900px,var(--sky2) 2200px,var(--deep) 100%);color:var(--ink);font:17px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
+::selection{background:var(--lamp);color:var(--lamp-ink)}
+:focus-visible{outline:2px solid var(--lamp);outline-offset:3px;border-radius:6px}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+.narrow{max-width:820px}
+nav{position:sticky;top:0;z-index:5;background:rgba(27,33,71,.94);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:16px;height:64px}
+.brand{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-size:21px}
+.brand img{width:30px;height:30px;border-radius:8px}
+.sp{margin-left:auto}
+.lang{display:inline-block;border:1px solid var(--line2);border-radius:8px;padding:4px 9px;font-size:13px;font-weight:600;color:var(--mist)}
+.lang:hover{color:var(--ink);border-color:var(--ink)}
+.navlink{font-size:15px;font-weight:600;color:var(--mist)}
+.navlink:hover,.navlink[aria-current]{color:var(--lamp)}
+.btn{display:inline-flex;align-items:center;gap:9px;border-radius:12px;padding:14px 22px;font-weight:600;font-size:16px;background:var(--lamp);color:var(--lamp-ink);transition:background .2s,box-shadow .2s}
+.btn:hover{background:#ffdb8f;box-shadow:0 10px 28px -8px rgba(255,207,112,.55)}
+.btn.sm{padding:9px 15px;font-size:14.5px;border-radius:10px}
+header{padding:84px 0 20px}
+h1,h2{font-family:var(--serif);font-weight:400;letter-spacing:-.012em;text-wrap:balance}
+h1{font-size:clamp(38px,5.8vw,68px);line-height:1.02;max-width:16ch}
+.lead{color:var(--mist);font-size:19px;margin-top:20px;max-width:62ch}
+section{padding:56px 0}
+h2{font-size:clamp(28px,3.4vw,38px);line-height:1.12;margin-bottom:22px}
+footer{border-top:1px solid var(--line);padding:30px 0 44px;font-size:14.5px;color:var(--faint)}
+footer .wrap{display:flex;gap:20px;flex-wrap:wrap}
+footer a:hover{color:var(--ink)}
+.doc h2{margin-top:44px}.doc h2:first-child{margin-top:0}.doc h3{font-size:18px;font-weight:600;margin-top:22px}
+.doc p,.doc li{color:var(--mist);max-width:68ch}.doc p+p{margin-top:12px}.doc ul{margin:10px 0 0 22px}.doc li{margin-top:6px}
+.doc strong{color:var(--ink);font-weight:600}.doc a{text-decoration:underline;text-underline-offset:3px}.doc a:hover{color:var(--ink)}
+.doc code{font-size:14px;background:rgba(243,234,216,.08);border-radius:6px;padding:2px 6px;word-break:break-all}
+.doc pre{background:rgba(243,234,216,.06);border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-top:10px;overflow-x:auto;font-size:14px;color:var(--ink)}
+.updated{color:var(--faint);font-size:14px;margin-top:14px}
+.rel{border-top:1px solid var(--line);padding-top:22px;margin-top:26px}.rel:first-of-type{border-top:0;margin-top:0;padding-top:0}
+.rel h3{margin-top:0;font-family:var(--serif);font-weight:400;font-size:24px}.rel .when{color:var(--faint);font-size:14px;margin-top:2px}
+.rel h4{margin:18px 0 6px;font-size:16px;font-weight:600;color:var(--lamp)}
+.rel .sum{color:var(--faint);font-size:13.5px;margin-top:10px}
+@media (max-width:640px){header{padding-top:56px}.wrap{padding:0 18px}.brand span{display:none}nav .wrap{gap:12px}}
+</style>
+<style id="lm-css">
+.lm{position:relative;font-size:13px;font-family:inherit}
+.lm summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:7px;border:1px solid var(--line2,rgba(243,234,216,.24));border-radius:8px;padding:4px 9px;font-weight:600;color:var(--mist,#b3b8da);user-select:none}
+.lm summary::-webkit-details-marker{display:none}
+.lm summary::after{content:"";width:5px;height:5px;border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(45deg) translateY(-2px)}
+.lm summary:hover,.lm[open] summary{color:var(--ink,#f3ead8);border-color:var(--ink,#f3ead8)}
+.lm ul{position:absolute;inset-inline-end:0;top:calc(100% + 8px);z-index:80;list-style:none;margin:0;padding:6px;min-width:200px;max-height:75vh;overflow:auto;background:#141936;border:1px solid var(--line2,rgba(243,234,216,.24));border-radius:12px;box-shadow:0 14px 34px rgba(0,0,0,.45)}
+.lm li{margin:0;padding:0}
+.lm li a{display:block;padding:9px 12px;border-radius:8px;color:var(--ink,#f3ead8);white-space:nowrap;text-decoration:none;font-size:15px}
+.lm li a:hover,.lm li a:focus-visible{background:rgba(243,234,216,.12)}
+.lm li a[aria-current]{color:var(--lamp,#ffcf70);font-weight:600}
+.mt{max-width:1120px;margin:0 auto;padding:12px 24px}
+.mt p{margin:0;padding:10px 14px;border:1px solid var(--line2,rgba(243,234,216,.24));border-inline-start:4px solid var(--lamp,#ffcf70);border-radius:10px;background:rgba(255,207,112,.1);color:var(--ink,#f3ead8);font-size:15px;line-height:1.5}
+.mt a{text-decoration:underline;text-underline-offset:3px}
+</style>
+<script>document.addEventListener('keydown',function(e){if(e.key==='Escape'){var m=document.querySelector('.lm[open]');if(m){m.open=false;m.querySelector('summary').focus()}}});
+document.addEventListener('click',function(e){var m=document.querySelector('.lm[open]');if(m&&!m.contains(e.target))m.open=false});</script>
+<style id="lx">html:lang(ja){--serif:"Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif;--sans:-apple-system,"Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic",Meiryo,"Noto Sans JP",sans-serif}html:lang(ja) :is(h1,h2,h3,p,li){word-break:auto-phrase}html:lang(de) body,html:lang(ru) body,html:lang(hi) body{overflow-wrap:break-word;hyphens:auto}html:lang(de) :is(h1,h2,h3,h4,.btn,.card,li,td,th),html:lang(ru) :is(h1,h2,h3,h4,.btn,.card,li,td,th),html:lang(hi) :is(h1,h2,h3,h4,.btn,.card,li,td,th){overflow-wrap:break-word;hyphens:auto;min-width:0}html:lang(de) h1,html:lang(ru) h1,html:lang(de) h2,html:lang(ru) h2{font-size-adjust:none}</style>
+</head>
+<body>
+<nav><div class="wrap">
+  <a class="brand" href="/ja/" aria-label="Dormer"><img src="/icon-64.png?v=2" alt="" width="32" height="32"><span>Dormer</span></a> <span class="sp"></span> <!--langmenu--><details class="lm"><summary aria-label="言語: 日本語">JA</summary><ul><li><a href="/ja/changelog/" lang="en" hreflang="en" onclick="try{localStorage.setItem('lang','en')}catch(e){}">English</a></li><li><a href="/fr/versions/" lang="fr" hreflang="fr" onclick="try{localStorage.setItem('lang','fr')}catch(e){}">Français</a></li><li><a href="/de/changelog/" lang="de" hreflang="de" onclick="try{localStorage.setItem('lang','de')}catch(e){}">Deutsch</a></li><li><a href="/es/changelog/" lang="es" hreflang="es" onclick="try{localStorage.setItem('lang','es')}catch(e){}">Español</a></li><li><a href="/it/changelog/" lang="it" hreflang="it" onclick="try{localStorage.setItem('lang','it')}catch(e){}">Italiano</a></li><li><a href="/pt-br/changelog/" lang="pt-BR" hreflang="pt-BR" onclick="try{localStorage.setItem('lang','pt-BR')}catch(e){}">Português (Brasil)</a></li><li><a href="/ru/changelog/" lang="ru" hreflang="ru" onclick="try{localStorage.setItem('lang','ru')}catch(e){}">Русский</a></li><li><a href="/ja/changelog/" lang="ja" hreflang="ja" aria-current="true" onclick="try{localStorage.setItem('lang','ja')}catch(e){}">日本語</a></li><li><a href="/zh/changelog/" lang="zh-Hans" hreflang="zh-Hans" onclick="try{localStorage.setItem('lang','zh-Hans')}catch(e){}">简体中文</a></li><li><a href="/hi/changelog/" lang="hi" hreflang="hi" onclick="try{localStorage.setItem('lang','hi')}catch(e){}">हिन्दी</a></li><li><a href="/ar/changelog/" lang="ar" hreflang="ar" onclick="try{localStorage.setItem('lang','ar')}catch(e){}">العربية</a></li></ul></details><!--/langmenu--> <a class="navlink" href="/ja/">ホーム</a>
+</div></nav>
+<header><div class="wrap narrow">
+  <h1>バージョン</h1>
+  <p class="lead">各バージョンの変更点と、ダウンロードの確認方法。</p>
+  <p class="updated">2026年11月26日更新</p>
+</div></header>
+<main class="wrap narrow doc">
+<section>
+<h2>ダウンロードを確認する</h2>
+<p>Dormer は Apple による署名と公証を受けています。ファイルが作者のものであり、改変されていないことを確認する方法です。</p>
+<h3>1. ファイルのフィンガープリント</h3>
+<p>ターミナルで、ファイルがあるフォルダに移動して実行します。</p>
+<pre>shasum -a 256 Dormer.dmg</pre>
+<p>結果は、下に載っている自分のバージョンの SHA-256 と一致する必要があります。GitHub のリリースノートにも記載されています。</p>
+<h3>2. 署名と公証</h3>
+<p>Dormer は Apple の「Developer ID」証明書（チーム <strong>Y7327TVJK6</strong>）で署名され、公証されています。確認するには:</p>
+<pre>spctl --assess --type execute --verbose=2 /Applications/Dormer.app
+codesign -dv --verbose=2 /Applications/Dormer.app</pre>
+<p>最初のコマンドは「accepted」と「Notarized Developer ID」を返す必要があります。Dormer は、このチームまたはインストール済みアプリの証明書で署名されていないアップデートを拒否します。</p>
+<h3>Homebrew の場合</h3>
+<pre>brew install --cask zerdoxy741/dormer/dormer</pre>
+<p>Homebrew がファイルのフィンガープリントを代わりに確認してくれます。</p>
+<h2>すべてのバージョン</h2>
+<div class="rel"><h3>Dormer 0.9.3</h3><p class="when">2026年12月1日 · <a href="https://github.com/Zerdoxy741/dormer/releases/tag/v43">GitHub</a></p><h4>新機能</h4><ul><li>ノッチのウィンドウスイッチャー（Pro）: ⌥Tab（ショートカットは選べます）を押し続けると各ウィンドウが見え、離すと開きます。</li><li>スイッチャー（Pro）: 閉じる、最小化、隠す、終了、フルスクリーン、別の画面へ送る操作を、キーボードまたはホバーで。</li><li>スイッチャー（Pro）: 検索、App・画面・デスクトップでの絞り込み、グループ化、「開いたままにする」モード、除外する App。</li><li>スイッチャー（Pro）: ウィンドウのプレビュー（任意）、特定のウィンドウへのダイレクトショートカット、4 本指タップ。</li><li>ノッチのライト: ノッチの形に沿って、好きな色で光ります。</li><li>ライト（Pro）: ダウンロードとタイマーの進捗、Claude Code と Codex の状態、App やジャケットから取った色。</li><li>AI（Pro）: Claude、ChatGPT、または Claude Code・Codex のセッションにファイルやスクリーンショットを添付できます。Return を押すまで何も送信されません。</li><li>AI（Pro）: ノッチから Claude Code と Codex に書き込み、セッションを再開できます（コピーが開きます）。</li><li>AI（Pro）: Claude Code の質問やプラン、Codex の権限リクエストに、ノッチの中でキューつきで答えられます。</li><li>AI（Pro）: 使用上限、リセット、7 日間とプロジェクトごとの使用量を、通知とリングつきで表示します。</li><li>通知（Pro）: Mac 上の 7 日間の履歴、App ごとのフィルタ、返信と後で、検索と削除。</li><li>通知: メッセージは置き換わらず、順番を待ちます。</li><li>シェルフ: クイックルック、画像・ビデオ・PDF のサムネール、名前の変更、パスのコピー、「ここにペースト」。</li><li>シェルフ: 複数選択、複数ファイルのドラッグ、並べ替え、ピン留め、フォルダへの移動、グループ（Pro）。</li><li>ディスプレイ: ノッチを表示する画面を選べます。ノッチのない画面では、ノッチまたはピルとして表示されます。</li><li>プライバシー: マイクやカメラが使われているときはドットで知らせ、マイクの場合は App 名も表示します。</li><li>通話（Pro）: 通話中のプレビューに、時間、マイク、カメラ、終了を表示します。</li><li>天気: 今後数時間の雨、UV、大気質、調整できる 8 つの通知。</li><li>カレンダー: Zoom、Meet、Teams、Webex、Whereby、Jitsi 用の「参加」ボタン。</li><li>ミラー: カメラの選択（Mac、外付け、iPhone）。</li><li>タイマー: 終了バナーから「あと 5 分」、再開、スヌーズ。</li><li>ミュージック: 歌詞のずれを、オーディオ出力ごとに調整できます。</li><li>設定: バックアップと復元、健康リマインダーの静かな時間帯。</li><li>アニメーション: アクティビティが上へ去るか、フェードで消えるかを選べます。</li></ul><h4>修正</h4><ul><li>シェルフ: ドロップと AirDrop の信頼性が向上し、PDF や .apkg の重複がなくなり、AirDrop が「送信中」のまま止まらなくなりました。</li><li>シェルフ: 同じ名前の圧縮が二つあっても zip が壊れなくなり、コピーを取り除いてもそのフォルダの残りが消えなくなりました。</li><li>シェルフ: 見つからないファイル（ディスクが外れている）はグレーのまま残り、ディスクが戻ると復活します。</li><li>共有: 応答しないサービスが、後続の共有をブロックしなくなりました。</li><li>macOS 27 の着信 FaceTime 通話がノッチに表示され、応答と拒否ができます。</li><li>アクセシビリティの許可が取り消された場合: Dormer が知らせ、音量キーを解放し、固まった通話を表示しなくなりました。</li><li>ミュージック: ブラウザが許可されていないときに、わかりやすいメッセージを表示します。</li><li>ジャケット: 閉じるときの回り道や大きな表示への復帰がなくなり、空のピルを修正しました。</li><li>ノッチ上のピンチの信頼性が向上し、ほかの App が前面にあるときも動作します。</li><li>スコア: テニスの試合と ATP・WTA のお気に入りを修正し、期限切れのスポーツと天気の結果は無視します。</li><li>AI: 回答、スクリーンショット、キーボードが、操作ごとによりしっかり分離されます。</li><li>ミラー: 接続し直したカメラが再接続されます。</li></ul><h4>パフォーマンスとなめらかさ</h4><ul><li>ノッチの開閉がなめらかになり、引っかかりが減りました。</li><li>トランジションを作り直し、ジャケット、形状、バナーが飛ばなくなりました。</li><li>ゆっくり進むリングは進んだときだけ再描画され、シェルフ上のドラッグが軽くなりました。</li></ul><h4>無料になりました</h4><ul><li>AirDrop、Shazam、計算機、クイックメモ、カメラミラー、AirPods・バッテリー・アクセサリの通知、アクセントカラー、ノッチのサイズ、タブ、Claude Code と ChatGPT のアクティビティ。</li></ul><h4>インストール</h4><ul><li>Dormer は Apple の公証を受けており、ディスクイメージからインストールします。「アプリケーション」にドラッグしてください。macOS が権限をもう一度尋ねるのは一度だけです。</li></ul><p class="sum">SHA-256: <code>c5c8e93fbb23b593e4a180d17a71ee6818628c2f0743db2e94c25d3601301cd7</code></p><p class="sum"><a href="https://www.virustotal.com/gui/file/c5c8e93fbb23b593e4a180d17a71ee6818628c2f0743db2e94c25d3601301cd7">Antivirus scan (VirusTotal)</a></p></div>
+<div class="rel"><h3>Dormer 0.9.3</h3><p class="when">2026年12月1日</p><ul><li>Apple の公証を受けたバージョンへの一歩: 次のアップデートを受け入れてください。</li></ul><p class="sum">SHA-256: <code>dd9a3f3432a80f2bded01016400b4b423ed30425567653040e3040fb0a9ba639</code></p></div>
+<div class="rel"><h3>Dormer 0.9.2</h3><p class="when">2026年11月27日</p><ul><li>14 日間の無料試用の信頼性が向上: 期限が切れると Pro 機能が正しくロックされます。Pro の設定は保持され、ライセンスの有効化後に復元されます。</li></ul><p class="sum">SHA-256: <code>d476de09d9f8e9050cdf777273320d580e7bc0ec5251af4a22d505c7fb3793fa</code></p></div>
+<div class="rel"><h3>Dormer 0.9.1</h3><p class="when">2026年11月27日</p><ul><li>AI: 送信する前に、ノッチの中でスクリーンショットをトリミングする新しい設定を追加しました（設定 › AI）。</li><li>AI: 画像ボタンが Mac 上のクリックをブロックしなくなり、画像を添付したあともフィールドが表示されたままになります。</li><li>ペット: 画面の端にぶつからなくなり、画面から半分はみ出さなくなり、一番下で動けなくなることもなくなり、ウィンドウを突き抜けて登ることもなくなりました。</li><li>ペット: タイマーとミラーでじゃまにならなくなりました。</li><li>タイマー: 何も切れなくなり、文字がモードの色になり、統計は集中・休憩・カウントダウンで別々になりました。</li></ul><p class="sum">SHA-256: <code>228cd257577ac3d0682415ffff4330fb033b2bb55385ed28f48827ed8b54efbf</code></p></div>
+<div class="rel"><h3>Dormer 0.9</h3><p class="when">2026年11月27日</p><ul><li>タイマーを全面的に作り直し: ドラムで時間と分を設定、山小屋や惑星で本を読んだり、働いたり、コーヒーを飲んだりするペット、今週の統計、進行中のタスク、環境音、セッションの流れ。新機能: カメラミラー、リマインダーへのメモ、関数電卓、スポイトで色を拾う機能、健康休憩、ライブスコア、ピンチジェスチャー。ペットはノッチの中を歩き回り、ボタンの上に座り、壁や天井を伝ってボールやレーザーへの道を見つけます。識別子のない匿名の統計で、設定でオフにできます。</li></ul><p class="sum">SHA-256: <code>624f680cf10bcc342dafd004ae7b7b272ae775961b08e2607c39bd28c585da2b</code></p></div>
+<div class="rel"><h3>Dormer 0.8.1</h3><p class="when">2026年11月26日</p><ul><li>設定を作り直し: システム設定のようなサイドバー、整理された 17 ページ、検索、戻る／進む、重複する設定はなくなりました</li><li>独立したペットのページ、カレンダーと天気のページ、音量のページ（キー + MixVol）</li><li>ペットがあなたを覚えます: 質問をし、あなたの答えや好きなものを覚えます（設定 › あなたについて知っていること）</li><li>ローカルの頭脳: Ollama や LM Studio を使うと、Mac 上で自分のセリフを書き、フランス語がより上手になります</li><li>Dormer テーマ: 開いたノッチとバナーに星が浮かぶ、黒から夜の青へのグラデーション。青とグラデーションの形を調整できます</li><li>セリフがより明確になり、あなたの行動に合うようになりました</li><li>話しているときと「Jacques a dit」の間は、じっとしています</li><li>バナーの青は開くのと同時に現れ、二度目の波はなくなりました</li><li>曲が変わるときの小さなバナーは黒のままです</li><li>ペットの感情が再び表示されます</li><li>「秒を表示」が、設定の時計のプレビューに反映されます</li></ul><p class="sum">SHA-256: <code>91886072574f8a3570fb58df904d356b56f65c80975efb080a5868a9f25b1ab4</code></p></div>
+<div class="rel"><h3>Dormer 0.8</h3><p class="when">2026年11月26日</p><ul><li>Dormer の新しい見た目: ランプ色のテーマ、ノッチの下の温かな光、サイトの色の設定、Young Serif の見出し</li><li>開いたノッチの中でランダムに点いたり消えたりする星（設定）と、夜モード</li><li>ペットが案内する新しいウェルカムアシスタント</li><li>ペットに感情が生まれました: ショック、感心、悲しみ、心配、ふてくされ……それぞれに表情があり、遊んであげないと悲しみます</li><li>より頻繁に話し、Apple Intelligence が考えた思いつきを口にして、音楽、通話、タイマー、Claude に反応します</li><li>何も再生していないときは、ノッチの端から端まで横切ります</li><li>3 つの新しいゲーム: 星をつかまえろ、「Jacques a dit」、木の上のネコ。走らせるほど速くなります</li><li>画面の横や上にいるときでも、いっしょに遊べます</li><li>タブを切り替える矢印と、カスタマイズできるキーボードショートカット</li><li>閉じたノッチをクリックすると、すぐに開きます</li></ul><p class="sum">SHA-256: <code>cc79ea4bf22d8bce2f13914659f3b1f87af036315ff7433e68326169d40d44b7</code></p></div>
+<div class="rel"><h3>Dormer 0.7</h3><p class="when">2026年11月25日</p><ul><li>閉じたノッチで複数のアクティビティを同時に表示: 音楽を大きく、ほかのアクティビティ（タイマー、AI など）をジャケットの角にピルで、イコライザーの周りには進捗リングを表示</li><li>通話中は通話が大きな場所を占め、その時間が右側に表示されます</li><li>着信の FaceTime 通話をより正確に検出</li><li>診断: 個人的な情報は一切送信されなくなり（ファイル名、パス、メール、Bluetooth アドレス、画像の内容も含みません）、何も保存しないサーバを経由します</li><li>クリップボード: パスワードマネージャ（キーチェーン、1Password、Bitwarden など）からのコピーは常に無視されます</li><li>新しいユーザでは、「画面を見る」は初期設定でオフです</li></ul><p class="sum">SHA-256: <code>4ba6aa4aba4f0b1655258c47c40bc3ff5542a7aa5c7c41d18698b4f13126bf2d</code></p></div>
+<div class="rel"><h3>Dormer 0.6.1</h3><p class="when">2026年11月25日</p><ul><li>新しいアイコン: 瓦屋根に灯りのともった屋根窓と、ノッチに座るピクセルのネコ。</li><li>前のバージョンと同じ内容で、番号がようやく 0.6 に続きます。</li></ul><p class="sum">SHA-256: <code>938cf99d8b895428e0213bcb1bb1ad4b7109599c96c856d6aa5c16f1ed5e9fac</code></p></div>
+<div class="rel"><h3>Dormer 0.5.9</h3><p class="when">2026年11月25日</p><ul><li>かくれんぼを見直し: ピクセルアートの劇場のカーテンが画面に閉じ、ペットはどこにでも隠れ（重力なし）、スタート時にトラックパッドが 3 回振動し、マウスが近づくと振動で「あつい／さむい」を知らせます</li><li>新しいパフォーマンスのピル（Anki の左）: 針が CPU に追従するカウンタ。ホバーすると、CPU、GPU、メモリ、ディスク、ネットワーク、負荷の大きい App、温度のウィンドウが開きます</li><li>バッテリー: ホバーすると、Bluetooth デバイス（AirPods、マウス、キーボードなど）の電池残量が見えます</li><li>ピルとプレーヤーのすべてのボタン（小・大）に、マウスに追従するリキッドグラスの効果</li><li>ピルへのホバーの信頼性が向上</li><li>大きなバナーでの時刻 ↔ プレーヤーのアニメーションがすっきり</li><li>大きなジャケットが、ホームタブ以外や通知のあとに現れなくなりました</li><li>ペットがバブルの中にいるときにノッチを開いても、よりうまく溶け込みます</li></ul></div>
+<div class="rel"><h3>Dormer 0.6</h3><p class="when">2026年11月25日</p><ul><li>デバイスのバッテリー: カーソルをバッテリーに置くと、小さなウィンドウがなめらかに開き、Mac と Bluetooth アクセサリが表示されます。</li><li>Mac のパフォーマンス: 針のカウンタ（Anki の左）がプロセッサに追従します。ホバーすると、ウィンドウに CPU、GPU、メモリ、ディスク、ネットワーク、負荷の大きい App が詳しく表示されます。設定 › カスタマイズでオン／オフできます。</li><li>リキッドグラスの効果: バーのピル（バッテリー、パフォーマンス、Anki）は、ホバーするとウィンドウを開く前にガラスで満たされ、ホバーの信頼性も上がりました。</li><li>プレーヤーのすべてのボタンに拡大鏡の効果。大きなバナーでも音楽プレビューでも、ガラスのしずくがアイコンを拡大し、マウスを少し追いかけます。</li><li>大きなバナーをスクロールするときの、時刻とプレーヤーの間の切り替えがなめらかになりました。</li><li>消費電力を削減: 時計は表示されているときだけ動き、アニメーションの反射は 30 フレーム/秒に制限され、フルスクリーンの検出はより省エネになり、App のウェイクアップはまとめられます。</li><li>修正: ホームタブにいないとき、大きなジャケットが現れなくなりました。</li></ul></div>
+<div class="rel"><h3>Dormer 0.5.8</h3><p class="when">2026年11月25日</p><ul><li>ジャケットが旅をします: ウィングから音楽プレビューへ、ノッチから開いたときの大きなプレーヤーまで滑らかに移動し、閉じるときには戻ります。</li><li>よりやわらかなアニメーション: パネルとタブは右からスライドせずフェードで現れ、開いたノッチの中身は上から入ってきます。</li><li>ライブアクティビティのピル（Claude、タイマーなど）は、ジャケットの手前にとどまります。</li><li>ペットがバブルの中にいるときにノッチを開いたりホバーしたりしても、きれいにノッチへ入ります。</li><li>修正: 閉じるときや通知のあとに大きなジャケットが現れなくなり、一時停止中にジャケットのサイズが跳ねなくなりました。</li></ul></div>
+<div class="rel"><h3>Dormer 0.5.7</h3><p class="when">2026年11月25日</p><ul><li>Dormer はバッテリーとプロセッサの消費がぐっと減りました。ペットは落ち着いているときの再描画が減り、閉じたノッチは軽くなって画面がスリープ中は一時停止し、ミキサーは出力と音量の変化に直接反応し、設定ウィンドウはむだに再描画されなくなりました。</li></ul></div>
+</section>
+</main>
+<footer><div class="wrap">
+  <span>© 2026 Dormer</span> <a href="/ja/">Dormer に戻る</a> <a href="/ja/privacy/">プライバシー</a> <a href="/ja/legal/">法的表示</a> <a href="/ja/terms/">利用規約</a> <a href="https://github.com/Zerdoxy741/dormer">GitHub</a>
+</div></footer>
+</body>
+</html>

@@ -1,0 +1,5 @@
+[dir=rtl] :is(nav .links,footer .r){margin-left:0;margin-inline-start:auto}
+[dir=rtl] :is(.bdg,.rest .pro){margin-left:0;margin-inline-start:6px}
+[dir=rtl] :is(.stagewrap,.stage,.macscreen){direction:ltr}
+[dir=rtl] :is(.stagewrap,.stage,.macscreen) :is(p,b,span,small,em,strong,button,label,li,h4,div){unicode-bidi:plaintext}
+[dir=rtl] .plan li:before{transform:translateY(-3px) rotate(-45deg)}

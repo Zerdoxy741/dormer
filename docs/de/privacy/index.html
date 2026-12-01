@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Datenschutz · Dormer</title>
+<meta name="description" content="Was Dormer sendet, was auf deinem Mac bleibt, seine Berechtigungen und Diagnosen.">
+<meta name="theme-color" content="#1b2147">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon-96.png?v=2" type="image/png" sizes="96x96">
+<link rel="icon" href="/logo.svg?v=2" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=2">
+<link rel="canonical" href="https://dormernotch.com/de/privacy/">
+<link rel="alternate" hreflang="en" href="https://dormernotch.com/privacy/">
+<link rel="alternate" hreflang="fr" href="https://dormernotch.com/fr/confidentialite/">
+<link rel="alternate" hreflang="de" href="https://dormernotch.com/de/privacy/">
+<link rel="alternate" hreflang="es" href="https://dormernotch.com/es/privacy/">
+<link rel="alternate" hreflang="it" href="https://dormernotch.com/it/privacy/">
+<link rel="alternate" hreflang="pt-BR" href="https://dormernotch.com/pt-br/privacy/">
+<link rel="alternate" hreflang="ru" href="https://dormernotch.com/ru/privacy/">
+<link rel="alternate" hreflang="ja" href="https://dormernotch.com/ja/privacy/">
+<link rel="alternate" hreflang="zh-Hans" href="https://dormernotch.com/zh/privacy/">
+<link rel="alternate" hreflang="hi" href="https://dormernotch.com/hi/privacy/">
+<link rel="alternate" hreflang="ar" href="https://dormernotch.com/ar/privacy/">
+<link rel="alternate" hreflang="x-default" href="https://dormernotch.com/privacy/">
+<link rel="preload" href="/fonts/young-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/figtree-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/figtree-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<style>@font-face {font-family: 'Young Serif';font-style: normal;font-weight: 400;font-display: swap;src: url(/fonts/young-serif-latin-400-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}@font-face {font-family: 'Young Serif';font-style: normal;font-weight: 400;font-display: swap;src: url(/fonts/young-serif-latin-ext-400-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 400;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-400-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 400;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-ext-400-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 500;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-500-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 500;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-ext-500-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 600;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-600-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 600;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-ext-600-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 700;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-700-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 700;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-ext-700-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}</style>
+<style>
+:root{--sky:#1b2147;--sky2:#141936;--deep:#0f1330;--lamp:#ffcf70;--lamp-ink:#241c33;--ink:#f3ead8;--mist:#b3b8da;--faint:#8a91bb;--line:rgba(243,234,216,.13);--line2:rgba(243,234,216,.24);--serif:"Young Serif",Georgia,serif;--sans:"Figtree",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{overflow-x:clip;background:var(--deep);scrollbar-color:#6b4a5a var(--deep)}
+body{background:linear-gradient(180deg,var(--sky) 0,var(--sky) 900px,var(--sky2) 2200px,var(--deep) 100%);color:var(--ink);font:17px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
+::selection{background:var(--lamp);color:var(--lamp-ink)}
+:focus-visible{outline:2px solid var(--lamp);outline-offset:3px;border-radius:6px}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+.narrow{max-width:820px}
+nav{position:sticky;top:0;z-index:5;background:rgba(27,33,71,.94);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:16px;height:64px}
+.brand{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-size:21px}
+.brand img{width:30px;height:30px;border-radius:8px}
+.sp{margin-left:auto}
+.lang{display:inline-block;border:1px solid var(--line2);border-radius:8px;padding:4px 9px;font-size:13px;font-weight:600;color:var(--mist)}
+.lang:hover{color:var(--ink);border-color:var(--ink)}
+.navlink{font-size:15px;font-weight:600;color:var(--mist)}
+.navlink:hover,.navlink[aria-current]{color:var(--lamp)}
+.btn{display:inline-flex;align-items:center;gap:9px;border-radius:12px;padding:14px 22px;font-weight:600;font-size:16px;background:var(--lamp);color:var(--lamp-ink);transition:background .2s,box-shadow .2s}
+.btn:hover{background:#ffdb8f;box-shadow:0 10px 28px -8px rgba(255,207,112,.55)}
+.btn.sm{padding:9px 15px;font-size:14.5px;border-radius:10px}
+header{padding:84px 0 20px}
+h1,h2{font-family:var(--serif);font-weight:400;letter-spacing:-.012em;text-wrap:balance}
+h1{font-size:clamp(38px,5.8vw,68px);line-height:1.02;max-width:16ch}
+.lead{color:var(--mist);font-size:19px;margin-top:20px;max-width:62ch}
+section{padding:56px 0}
+h2{font-size:clamp(28px,3.4vw,38px);line-height:1.12;margin-bottom:22px}
+footer{border-top:1px solid var(--line);padding:30px 0 44px;font-size:14.5px;color:var(--faint)}
+footer .wrap{display:flex;gap:20px;flex-wrap:wrap}
+footer a:hover{color:var(--ink)}
+.doc h2{margin-top:44px}.doc h2:first-child{margin-top:0}.doc h3{font-size:18px;font-weight:600;margin-top:22px}
+.doc p,.doc li{color:var(--mist);max-width:68ch}.doc p+p{margin-top:12px}.doc ul{margin:10px 0 0 22px}.doc li{margin-top:6px}
+.doc strong{color:var(--ink);font-weight:600}.doc a{text-decoration:underline;text-underline-offset:3px}.doc a:hover{color:var(--ink)}
+.doc code{font-size:14px;background:rgba(243,234,216,.08);border-radius:6px;padding:2px 6px;word-break:break-all}
+.doc pre{background:rgba(243,234,216,.06);border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-top:10px;overflow-x:auto;font-size:14px;color:var(--ink)}
+.updated{color:var(--faint);font-size:14px;margin-top:14px}
+.rel{border-top:1px solid var(--line);padding-top:22px;margin-top:26px}.rel:first-of-type{border-top:0;margin-top:0;padding-top:0}
+.rel h3{margin-top:0;font-family:var(--serif);font-weight:400;font-size:24px}.rel .when{color:var(--faint);font-size:14px;margin-top:2px}
+.rel h4{margin:18px 0 6px;font-size:16px;font-weight:600;color:var(--lamp)}
+.rel .sum{color:var(--faint);font-size:13.5px;margin-top:10px}
+@media (max-width:640px){header{padding-top:56px}.wrap{padding:0 18px}.brand span{display:none}nav .wrap{gap:12px}}
+</style>
+<style id="lm-css">
+.lm{position:relative;font-size:13px;font-family:inherit}
+.lm summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:7px;border:1px solid var(--line2,rgba(243,234,216,.24));border-radius:8px;padding:4px 9px;font-weight:600;color:var(--mist,#b3b8da);user-select:none}
+.lm summary::-webkit-details-marker{display:none}
+.lm summary::after{content:"";width:5px;height:5px;border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(45deg) translateY(-2px)}
+.lm summary:hover,.lm[open] summary{color:var(--ink,#f3ead8);border-color:var(--ink,#f3ead8)}
+.lm ul{position:absolute;inset-inline-end:0;top:calc(100% + 8px);z-index:80;list-style:none;margin:0;padding:6px;min-width:200px;max-height:75vh;overflow:auto;background:#141936;border:1px solid var(--line2,rgba(243,234,216,.24));border-radius:12px;box-shadow:0 14px 34px rgba(0,0,0,.45)}
+.lm li{margin:0;padding:0}
+.lm li a{display:block;padding:9px 12px;border-radius:8px;color:var(--ink,#f3ead8);white-space:nowrap;text-decoration:none;font-size:15px}
+.lm li a:hover,.lm li a:focus-visible{background:rgba(243,234,216,.12)}
+.lm li a[aria-current]{color:var(--lamp,#ffcf70);font-weight:600}
+.mt{max-width:1120px;margin:0 auto;padding:12px 24px}
+.mt p{margin:0;padding:10px 14px;border:1px solid var(--line2,rgba(243,234,216,.24));border-inline-start:4px solid var(--lamp,#ffcf70);border-radius:10px;background:rgba(255,207,112,.1);color:var(--ink,#f3ead8);font-size:15px;line-height:1.5}
+.mt a{text-decoration:underline;text-underline-offset:3px}
+</style>
+<script>document.addEventListener('keydown',function(e){if(e.key==='Escape'){var m=document.querySelector('.lm[open]');if(m){m.open=false;m.querySelector('summary').focus()}}});
+document.addEventListener('click',function(e){var m=document.querySelector('.lm[open]');if(m&&!m.contains(e.target))m.open=false});</script>
+<style id="lx">html:lang(de) body,html:lang(ru) body,html:lang(hi) body{overflow-wrap:break-word;hyphens:auto}html:lang(de) :is(h1,h2,h3,h4,.btn,.card,li,td,th),html:lang(ru) :is(h1,h2,h3,h4,.btn,.card,li,td,th),html:lang(hi) :is(h1,h2,h3,h4,.btn,.card,li,td,th){overflow-wrap:break-word;hyphens:auto;min-width:0}html:lang(de) h1,html:lang(ru) h1,html:lang(de) h2,html:lang(ru) h2{font-size-adjust:none}</style>
+</head>
+<body>
+<nav><div class="wrap">
+  <a class="brand" href="/de/" aria-label="Dormer"><img src="/icon-64.png?v=2" alt="" width="32" height="32"><span>Dormer</span></a> <span class="sp"></span> <!--langmenu--><details class="lm"><summary aria-label="Sprache: Deutsch">DE</summary><ul><li><a href="/de/privacy/" lang="en" hreflang="en" onclick="try{localStorage.setItem('lang','en')}catch(e){}">English</a></li><li><a href="/fr/confidentialite/" lang="fr" hreflang="fr" onclick="try{localStorage.setItem('lang','fr')}catch(e){}">Français</a></li><li><a href="/de/privacy/" lang="de" hreflang="de" aria-current="true" onclick="try{localStorage.setItem('lang','de')}catch(e){}">Deutsch</a></li><li><a href="/es/privacy/" lang="es" hreflang="es" onclick="try{localStorage.setItem('lang','es')}catch(e){}">Español</a></li><li><a href="/it/privacy/" lang="it" hreflang="it" onclick="try{localStorage.setItem('lang','it')}catch(e){}">Italiano</a></li><li><a href="/pt-br/privacy/" lang="pt-BR" hreflang="pt-BR" onclick="try{localStorage.setItem('lang','pt-BR')}catch(e){}">Português (Brasil)</a></li><li><a href="/ru/privacy/" lang="ru" hreflang="ru" onclick="try{localStorage.setItem('lang','ru')}catch(e){}">Русский</a></li><li><a href="/ja/privacy/" lang="ja" hreflang="ja" onclick="try{localStorage.setItem('lang','ja')}catch(e){}">日本語</a></li><li><a href="/zh/privacy/" lang="zh-Hans" hreflang="zh-Hans" onclick="try{localStorage.setItem('lang','zh-Hans')}catch(e){}">简体中文</a></li><li><a href="/hi/privacy/" lang="hi" hreflang="hi" onclick="try{localStorage.setItem('lang','hi')}catch(e){}">हिन्दी</a></li><li><a href="/ar/privacy/" lang="ar" hreflang="ar" onclick="try{localStorage.setItem('lang','ar')}catch(e){}">العربية</a></li></ul></details><!--/langmenu--> <a class="navlink" href="/de/">Start</a>
+</div></nav>
+<div class="mt" role="note" lang="de"><p>Maschinelle Übersetzung. Maßgeblich ist die <a href="/privacy/">englische Fassung</a>.</p></div>
+<header><div class="wrap narrow">
+  <h1>Datenschutz</h1>
+  <p class="lead">Dormer behält fast alles auf deinem Mac. Hier steht genau, was ihn verlässt und wann.</p>
+  <p class="updated">Stand: 26. November 2026</p>
+</div></header>
+<main class="wrap narrow doc">
+<section>
+<h2>Das Wichtigste in Kürze</h2>
+<p>Fragen zu deinen Daten: <a href="mailto:info@dormernotch.com">info@dormernotch.com</a>.</p>
+<p>Dormer hat kein Konto und keine Werbung. Es verfolgt dich nicht: Das Einzige, was es von sich aus sendet, sind <a href="#statistics">anonyme Zähler</a> („eine Installation mehr“, „ein Update mehr“, „ein Mac hat Dormer heute genutzt“), ohne Kennung, und du kannst sie ausschalten. Fast alles bleibt auf deinem Mac. Braucht eine Funktion das Internet, sendet sie nur das Nötige, und nur, wenn du sie eingeschaltet hast.</p>
+
+<h2>Berechtigungen</h2>
+<p>macOS fragt nach jeder Berechtigung, wenn eine Funktion sie braucht. Du kannst Nein sagen: Dann funktionieren nur die Funktionen nicht, die sie brauchen.</p>
+<ul>
+<li><strong>Bedienungshilfen:</strong> um Lautstärke und Helligkeit in der Notch statt in den eigenen Einblendungen von macOS anzuzeigen, um Anrufe und ChatGPT zu verfolgen und um den Fensterwechsler zu betreiben. Dormer zeichnet nicht auf, was du tippst; der Fensterwechsler liest Tasten nur, solange er auf dem Bildschirm ist.</li>
+<li><strong>Ton des Mac:</strong> um den Equalizer mit der Musik zu bewegen. Der Ton wird live analysiert; nichts wird aufgenommen.</li>
+<li><strong>Musik und Spotify:</strong> um den aktuellen Titel anzuzeigen und zu steuern.</li>
+<li><strong>Kalender und Erinnerungen:</strong> für deine nächsten Termine und um eine Erinnerung aus der Notch zu verschieben. Nichts verlässt deinen Mac.</li>
+<li><strong>Mikrofon (optional):</strong> nur für Shazam, für einige Sekunden, wenn du es verlangst.</li>
+<li><strong>Standort (optional):</strong> für das Wetter, auf etwa 1 km gerundet.</li>
+<li><strong>Bluetooth und lokales Netzwerk:</strong> für die AirPods-Animation und um Macs in der Nähe zu finden, auf denen Dormer läuft (Zusammen hören).</li>
+<li><strong>Bildschirmaufnahme (optional):</strong> nur um einer Frage ein Bildschirmfoto anzuhängen, für die Vorschauen des Fensterwechslers (im Speicher gehalten) oder mit „Er schaut auf deinen Bildschirm“ für den Begleiter. Im letzten Fall beschreibt die KI von Apple auf dem Gerät das Bild auf deinem Mac und vergisst es dann: Es wird nichts gesendet. Vorschauen und der Bildschirmblick des Begleiters sind standardmäßig aus.</li>
+</ul>
+
+<h2>Zwischenablage</h2>
+<p>Der Zwischenablage-Verlauf bleibt im Speicher: Er wird nie auf die Festplatte geschrieben, nie gesendet und ist weg, wenn du Dormer beendest. Passwörter werden übersprungen: Kopien, die Passwortmanager als verborgen markieren, und alles, was aus Schlüsselbundverwaltung, der App Passwörter, 1Password, Bitwarden, KeePassXC, Dashlane, LastPass, Proton Pass und einigen anderen kopiert wird. Du kannst ihn in den Einstellungen ausschalten.</p>
+
+<h2>Mitteilungen, Fenster und an KI angehängte Dateien</h2>
+<ul>
+<li><strong>Mitteilungsverlauf (Dormer Pro, standardmäßig an):</strong> In der Notch angezeigte Mitteilungen werden 7 Tage auf deinem Mac gespeichert, nur von deinem Konto lesbar, aus Time-Machine-Backups ausgenommen und nie gesendet. Anrufe, abgewählte Apps und Bestätigungscodes werden nicht aufgezeichnet; ohne „Inhalt anzeigen“ auch kein Nachrichtentext. Du kannst einen Eintrag löschen, alles leeren oder den Verlauf ausschalten.</li>
+<li><strong>Fensterwechsler (standardmäßig aus):</strong> Fenstertitel und Vorschauen bleiben im Speicher. Ein direkter Kurzbefehl zu einem Fenster merkt sich auf deinem Mac seine App, seinen Titel und das geöffnete Dokument.</li>
+<li><strong>An KI angehängte Dateien:</strong> Sie gehen nur an den Dienst, den du gewählt hast, wenn du bestätigst. Muss Dormer etwas kopieren, das du abgelegt hast, löscht es die Kopie nach dem Senden oder Entfernen, außer ein Coding-Agent muss sie öffnen: Dann bleibt sie auf deinem Mac.</li>
+<li><strong>KI-Nutzung:</strong> Dormer liest Nutzungszahlen aus den Dateien, die Claude Code und Codex auf deinem Mac führen, ohne deine Gespräche zu zeigen oder deine Zugangsdaten zu lesen. Für die Limits von Claude kann es eine Statuszeile in die Einstellungen von Claude Code eintragen, nur wenn du auf „Installieren“ klickst.</li>
+</ul>
+
+<h2>Diagnose</h2>
+<p>Wenn du auf <strong>Einstellungen › Allgemein › Problem melden…</strong> und dann auf <strong>Senden</strong> klickst, sendet Dormer eine Diagnose an seinen Entwickler. Ohne diesen Klick verlässt nichts deinen Mac, und du kannst alles lesen, bevor es gesendet wird.</p>
+<p><strong>Was gesendet wird:</strong></p>
+<ul>
+<li>was du schreibst, und dein Vorname, wenn du ihn angibst (optional);</li>
+<li>Versionen von Dormer und macOS, Mac-Modell, Sprache;</li>
+<li>Berechtigungen, die Dormer erteilt wurden (Bedienungshilfen, Kalender);</li>
+<li>Einstellungen von Dormer: nur Zahlen, Schalter und kurze Schlüsselwörter;</li>
+<li>die letzten Protokolle von Dormer und eine Zusammenfassung des letzten Absturzes, falls vorhanden.</li>
+</ul>
+<p><strong>Vor dem Senden entfernt:</strong> Dateinamen, Pfade, dein Benutzername und vollständiger Name, E-Mail-Adressen, Links, Bluetooth- und IP-Adressen, Vornamen in Gerätenamen („Annas AirPods“), der Inhalt deiner Bilder und von Text auf dem Bildschirm, Zwischenablage-Inhalte und Freitext in den Einstellungen (Stadt, Song, Name des Begleiters…). <a href="https://github.com/Zerdoxy741/dormer/tree/main/source">Der Code, der diese Bereinigung durchführt, ist öffentlich.</a></p>
+<p><strong>Die Signatur:</strong> Jede Diagnose trägt eine Signatur wie <code>D-7F3A-91C2</code>. Sie wird auf deinem Mac zufällig gezogen und fasst nur deine Diagnosen zusammen. Sie hat keinen Bezug zu deinem Mac oder zu dir.</p>
+<p><strong>Wohin sie geht:</strong> Die Diagnose läuft über <code>diag.dormernotch.com</code>, einen kleinen, von Cloudflare gehosteten Dienst, der nichts speichert und den Inhalt nicht protokolliert. Danach wird sie in einem privaten GitHub-Repository (GitHub, Inc., USA) abgelegt, das nur der Entwickler von Dormer lesen kann. Deine IP-Adresse dient nur dazu, Sendungen pro Minute gegen Spam zu begrenzen. Sie wird nicht mit der Diagnose gespeichert.</p>
+<p><strong>Wie lange:</strong> Jede Diagnose wird ein Jahr nach dem Senden automatisch gelöscht, auf Wunsch auch früher.</p>
+<p><strong>Wozu:</strong> um das gemeldete Problem zu verstehen und zu beheben. Das ist ihre einzige Verwendung, mit der Einwilligung, die du durch Klick auf Senden gibst.</p>
+
+<h2 id="statistics">Anonyme Statistiken</h2>
+<p>Um zu wissen, wie viele Menschen Dormer nutzen, sendet die App an <code>diag.dormernotch.com</code>:</p>
+<ul>
+<li>beim allerersten Start: „installiert“, mit den Versionen von Dormer und macOS;</li>
+<li>beim ersten Start nach einem Update: „aktualisiert“, mit der neuen Version;</li>
+<li>höchstens einmal pro Tag, an dem du Dormer nutzt: „heute aktiv“, mit denselben Versionen;</li>
+<li>wenn du die Frage „Funktioniert alles?“ beantwortest, die einmal nach deinem ersten Tag gestellt wird: 👍 oder 👎, mit der Dormer-Version.</li>
+</ul>
+<p><strong>Sonst nichts:</strong> keine Kennung, keine Seriennummer, kein Name, keine Einstellungen. Der Dienst zählt nur einen Zähler für den Tag um 1 hoch (zum Beispiel „26. November: 12 aktive Macs“). Deine IP-Adresse dient nur dazu, Sendungen gegen Spam zu begrenzen, und wird nicht gespeichert. Es lässt sich also nicht erkennen, wer was gesendet hat, oder zwei Tage miteinander verknüpfen. <a href="https://github.com/Zerdoxy741/dormer/tree/main/source">Der Code ist öffentlich.</a></p>
+<p><strong>Zum Ausschalten:</strong> <strong>Einstellungen › Über › Hilfe › Anonyme Statistiken senden</strong>.</p>
+
+<h2>Die Website dormernotch.com</h2>
+<p>Die Website nutzt Cloudflare Web Analytics, um Besuche zu zählen: Seitenaufrufe, Land, Browser, verweisende Seite. Es gibt keine Cookies und kein Tracking über Seiten oder Websites hinweg, und keine Daten dienen dazu, dich wiederzuerkennen oder für Werbung. Sichtbar sind nur Summen.</p>
+
+<h2>Funktionen, die das Internet nutzen</h2>
+<ul>
+<li><strong>Updates:</strong> Dormer fragt GitHub, ob es eine neue Version gibt, und installiert ein Update nur, wenn es mit demselben Zertifikat wie die installierte App oder mit dem „Developer ID“-Zertifikat von Dormer bei Apple signiert ist.</li>
+<li><strong>Pro-Lizenz:</strong> Dein Lizenzschlüssel wird bei Polar geprüft, das die Käufe abwickelt.</li>
+<li><strong>Wetter:</strong> Der ungefähre Standort des Mac (auf etwa 1 km) oder der Stadtname wird an Open-Meteo gesendet.</li>
+<li><strong>Live-Ergebnisse (ESPN):</strong> Wenn du diese Funktion aktivierst, fragt Dormer Ergebnisse, Teamlisten und Tennis-Ranglisten direkt bei <code>site.api.espn.com</code> ab. Die Anfragen nennen Sportart und Liga. Dormer filtert die Ergebnisse auf deinem Mac nach deinen Favoriten und lädt Logos oder Flaggen, die mit den Ergebnissen geliefert werden. Du brauchst kein ESPN-Konto. ESPN sieht die öffentliche IP-Adresse, mit der die Verbindung hergestellt wird. Du kannst die Funktion unter <strong>Einstellungen › Sport › Meinen Teams folgen</strong> ausschalten. <a href="https://support.espn.com/hc/en-us/articles/360035445411-Privacy-Policy">Datenschutzerklärung von ESPN</a>.</li>
+<li><strong>Songtexte und Cover:</strong> Songtitel und Künstler werden an lrclib.net und die iTunes-Suche von Apple gesendet.</li>
+<li><strong>Shazam:</strong> Ein Klangfingerabdruck, nicht die Aufnahme, wird an Shazam (Apple) gesendet, um den Song zu erkennen.</li>
+<li><strong>Claude oder ChatGPT fragen:</strong> Die Frage läuft über das auf deinem Mac installierte Werkzeug von Claude Code oder ChatGPT, mit deinem eigenen Konto. Dormer hat dazwischen keinen Server. Ein Bildschirmfoto oder eine Datei wird nur angehängt, wenn du es hinzufügst oder „den Bildschirm sehen“ eingeschaltet hast.</li>
+<li><strong>Zusammen hören:</strong> Die Macs sprechen direkt miteinander, verschlüsselt, über das lokale Netzwerk oder Bluetooth. Es wird kein Server genutzt.</li>
+</ul>
+
+<h2>Deine Rechte</h2>
+<p>Du kannst jederzeit verlangen, deine Diagnosen einzusehen, zu berichtigen oder zu löschen. Schreib an <a href="mailto:info@dormernotch.com">info@dormernotch.com</a> mit deiner Signatur (im Diagnosefenster angezeigt). Für eine neue Signatur setz die Einstellungen von Dormer zurück. Du kannst dich auch bei deiner Datenschutzbehörde beschweren.</p>
+<p>Verantwortlich für diese Daten ist der Herausgeber von Dormer: siehe das <a href="/de/legal/">Impressum</a>.</p>
+</section>
+</main>
+<footer><div class="wrap">
+  <span>© 2026 Dormer</span> <a href="/de/">Zurück zu Dormer</a> <a href="/de/legal/">Impressum</a> <a href="/de/terms/">Nutzungsbedingungen</a> <a href="/de/changelog/">Versionen</a> <a href="https://github.com/Zerdoxy741/dormer">GitHub</a>
+</div></footer>
+</body>
+</html>

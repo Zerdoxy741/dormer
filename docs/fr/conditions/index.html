@@ -13,6 +13,15 @@
 <link rel="canonical" href="https://dormernotch.com/fr/conditions/">
 <link rel="alternate" hreflang="en" href="https://dormernotch.com/terms/">
 <link rel="alternate" hreflang="fr" href="https://dormernotch.com/fr/conditions/">
+<link rel="alternate" hreflang="de" href="https://dormernotch.com/de/terms/">
+<link rel="alternate" hreflang="es" href="https://dormernotch.com/es/terms/">
+<link rel="alternate" hreflang="it" href="https://dormernotch.com/it/terms/">
+<link rel="alternate" hreflang="pt-BR" href="https://dormernotch.com/pt-br/terms/">
+<link rel="alternate" hreflang="ru" href="https://dormernotch.com/ru/terms/">
+<link rel="alternate" hreflang="ja" href="https://dormernotch.com/ja/terms/">
+<link rel="alternate" hreflang="zh-Hans" href="https://dormernotch.com/zh/terms/">
+<link rel="alternate" hreflang="hi" href="https://dormernotch.com/hi/terms/">
+<link rel="alternate" hreflang="ar" href="https://dormernotch.com/ar/terms/">
 <link rel="alternate" hreflang="x-default" href="https://dormernotch.com/terms/">
 <link rel="preload" href="/fonts/young-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/figtree-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
@@ -61,12 +70,29 @@ footer a:hover{color:var(--ink)}
 .rel .sum{color:var(--faint);font-size:13.5px;margin-top:10px}
 @media (max-width:640px){header{padding-top:56px}.wrap{padding:0 18px}.brand span{display:none}nav .wrap{gap:12px}}
 </style>
+<style id="lm-css">
+.lm{position:relative;font-size:13px;font-family:inherit}
+.lm summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:7px;border:1px solid var(--line2,rgba(243,234,216,.24));border-radius:8px;padding:4px 9px;font-weight:600;color:var(--mist,#b3b8da);user-select:none}
+.lm summary::-webkit-details-marker{display:none}
+.lm summary::after{content:"";width:5px;height:5px;border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(45deg) translateY(-2px)}
+.lm summary:hover,.lm[open] summary{color:var(--ink,#f3ead8);border-color:var(--ink,#f3ead8)}
+.lm ul{position:absolute;inset-inline-end:0;top:calc(100% + 8px);z-index:80;list-style:none;margin:0;padding:6px;min-width:200px;max-height:75vh;overflow:auto;background:#141936;border:1px solid var(--line2,rgba(243,234,216,.24));border-radius:12px;box-shadow:0 14px 34px rgba(0,0,0,.45)}
+.lm li{margin:0;padding:0}
+.lm li a{display:block;padding:9px 12px;border-radius:8px;color:var(--ink,#f3ead8);white-space:nowrap;text-decoration:none;font-size:15px}
+.lm li a:hover,.lm li a:focus-visible{background:rgba(243,234,216,.12)}
+.lm li a[aria-current]{color:var(--lamp,#ffcf70);font-weight:600}
+.mt{max-width:1120px;margin:0 auto;padding:12px 24px}
+.mt p{margin:0;padding:10px 14px;border:1px solid var(--line2,rgba(243,234,216,.24));border-inline-start:4px solid var(--lamp,#ffcf70);border-radius:10px;background:rgba(255,207,112,.1);color:var(--ink,#f3ead8);font-size:15px;line-height:1.5}
+.mt a{text-decoration:underline;text-underline-offset:3px}
+</style>
+<script>document.addEventListener('keydown',function(e){if(e.key==='Escape'){var m=document.querySelector('.lm[open]');if(m){m.open=false;m.querySelector('summary').focus()}}});
+document.addEventListener('click',function(e){var m=document.querySelector('.lm[open]');if(m&&!m.contains(e.target))m.open=false});</script>
 </head>
 <body>
 <nav><div class="wrap">
   <a class="brand" href="/fr/" aria-label="Dormer"><img src="/icon-64.png?v=2" alt="" width="32" height="32"><span>Dormer</span></a>
   <span class="sp"></span>
-  <a class="lang" href="/terms/" hreflang="en" onclick="try{localStorage.setItem('lang','en')}catch(e){}">EN</a>
+  <!--langmenu--><details class="lm"><summary aria-label="Langue : Français">FR</summary><ul><li><a href="/terms/" lang="en" hreflang="en" onclick="try{localStorage.setItem('lang','en')}catch(e){}">English</a></li><li><a href="/fr/conditions/" lang="fr" hreflang="fr" aria-current="true" onclick="try{localStorage.setItem('lang','fr')}catch(e){}">Français</a></li><li><a href="/de/terms/" lang="de" hreflang="de" onclick="try{localStorage.setItem('lang','de')}catch(e){}">Deutsch</a></li><li><a href="/es/terms/" lang="es" hreflang="es" onclick="try{localStorage.setItem('lang','es')}catch(e){}">Español</a></li><li><a href="/it/terms/" lang="it" hreflang="it" onclick="try{localStorage.setItem('lang','it')}catch(e){}">Italiano</a></li><li><a href="/pt-br/terms/" lang="pt-BR" hreflang="pt-BR" onclick="try{localStorage.setItem('lang','pt-BR')}catch(e){}">Português (Brasil)</a></li><li><a href="/ru/terms/" lang="ru" hreflang="ru" onclick="try{localStorage.setItem('lang','ru')}catch(e){}">Русский</a></li><li><a href="/ja/terms/" lang="ja" hreflang="ja" onclick="try{localStorage.setItem('lang','ja')}catch(e){}">日本語</a></li><li><a href="/zh/terms/" lang="zh-Hans" hreflang="zh-Hans" onclick="try{localStorage.setItem('lang','zh-Hans')}catch(e){}">简体中文</a></li><li><a href="/hi/terms/" lang="hi" hreflang="hi" onclick="try{localStorage.setItem('lang','hi')}catch(e){}">हिन्दी</a></li><li><a href="/ar/terms/" lang="ar" hreflang="ar" onclick="try{localStorage.setItem('lang','ar')}catch(e){}">العربية</a></li></ul></details><!--/langmenu-->
   <a class="navlink" href="/fr/">Accueil</a>
 </div></nav>
 <header><div class="wrap narrow">

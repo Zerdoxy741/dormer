@@ -1,0 +1,68 @@
+{
+ "en": {
+  "title": "Page not found · Dormer",
+  "h1": "This page doesn't exist",
+  "home": "Dormer home",
+  "versions": "Versions"
+ },
+ "fr": {
+  "title": "Page introuvable · Dormer",
+  "h1": "Cette page n'existe pas.",
+  "home": "Accueil Dormer",
+  "versions": "Versions"
+ },
+ "de": {
+  "title": "Seite nicht gefunden · Dormer",
+  "h1": "Diese Seite gibt es nicht",
+  "home": "Dormer-Startseite",
+  "versions": "Versionen"
+ },
+ "es": {
+  "title": "Página no encontrada · Dormer",
+  "h1": "Esta página no existe",
+  "home": "Inicio de Dormer",
+  "versions": "Versiones"
+ },
+ "it": {
+  "title": "Pagina non trovata · Dormer",
+  "h1": "Questa pagina non esiste",
+  "home": "Home di Dormer",
+  "versions": "Versioni"
+ },
+ "pt-BR": {
+  "title": "Página não encontrada · Dormer",
+  "h1": "Esta página não existe",
+  "home": "Início do Dormer",
+  "versions": "Versões"
+ },
+ "ru": {
+  "title": "Страница не найдена · Dormer",
+  "h1": "Такой страницы нет",
+  "home": "Главная Dormer",
+  "versions": "Версии"
+ },
+ "ja": {
+  "title": "ページが見つかりません · Dormer",
+  "h1": "このページは存在しません",
+  "home": "Dormer のホーム",
+  "versions": "バージョン"
+ },
+ "zh-Hans": {
+  "title": "页面未找到 · Dormer",
+  "h1": "这个页面不存在",
+  "home": "Dormer 首页",
+  "versions": "版本"
+ },
+ "hi": {
+  "title": "पेज नहीं मिला · Dormer",
+  "h1": "यह पेज मौजूद नहीं है",
+  "home": "Dormer का होम",
+  "versions": "संस्करण"
+ },
+ "ar": {
+  "title": "الصفحة غير موجودة · Dormer",
+  "h1": "هذه الصفحة غير موجودة",
+  "home": "الصفحة الرئيسية لـ Dormer",
+  "versions": "الإصدارات"
+ }
+}

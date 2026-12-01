@@ -27,3 +27,19 @@ Dormer needs a Mac with Apple silicon running macOS 14.2 or later. It is designe
 ## Contact
 
 - [info@dormernotch.com](mailto:info@dormernotch.com)
+
+## Languages
+
+Every page is available in 11 languages (the blog in 10: no French version). The English pages are the reference; the privacy, terms and legal pages in other languages are machine translations.
+
+- [English](https://dormernotch.com/): Dormer home page (en)
+- [Français](https://dormernotch.com/fr/): Dormer home page (fr)
+- [Deutsch](https://dormernotch.com/de/): Dormer home page (de)
+- [Español](https://dormernotch.com/es/): Dormer home page (es)
+- [Italiano](https://dormernotch.com/it/): Dormer home page (it)
+- [Português (Brasil)](https://dormernotch.com/pt-br/): Dormer home page (pt-BR)
+- [Русский](https://dormernotch.com/ru/): Dormer home page (ru)
+- [日本語](https://dormernotch.com/ja/): Dormer home page (ja)
+- [简体中文](https://dormernotch.com/zh/): Dormer home page (zh-Hans)
+- [हिन्दी](https://dormernotch.com/hi/): Dormer home page (hi)
+- [العربية](https://dormernotch.com/ar/): Dormer home page (ar)

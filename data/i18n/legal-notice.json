@@ -1,0 +1,13 @@
+{
+  "_comment": "Bandeau à afficher en haut des pages juridiques traduites (confidentialité, conditions d'utilisation, mentions légales). Traduction automatique, l'anglais fait foi, à faire relire par un humain avant publication. « {en} » = lien vers la version anglaise de la même page.",
+  "pages": ["privacy", "terms", "legal"],
+  "de": "Maschinelle Übersetzung. Maßgeblich ist die <a href=\"{en}\">englische Fassung</a>.",
+  "es": "Traducción automática. Prevalece la <a href=\"{en}\">versión en inglés</a>.",
+  "zh-Hans": "本页为机器翻译，以<a href=\"{en}\">英文版</a>为准。",
+  "it": "Traduzione automatica. Fa fede la <a href=\"{en}\">versione inglese</a>.",
+  "hi": "यह मशीनी अनुवाद है। विवाद की स्थिति में <a href=\"{en}\">अंग्रेज़ी संस्करण</a> मान्य है।",
+  "ar": "هذه ترجمة آلية. تُعتمد <a href=\"{en}\">النسخة الإنجليزية</a> عند الاختلاف.",
+  "pt-BR": "Tradução automática. Prevalece a <a href=\"{en}\">versão em inglês</a>.",
+  "ru": "Машинный перевод. В случае расхождений приоритет имеет <a href=\"{en}\">английская версия</a>.",
+  "ja": "この翻訳は機械翻訳です。内容に相違がある場合は<a href=\"{en}\">英語版</a>が優先されます。"
+}
