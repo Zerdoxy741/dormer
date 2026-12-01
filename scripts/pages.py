@@ -5,6 +5,7 @@ Le journal des versions vient de data/releases.json (mis à jour par release.sh 
 """
 import html
 import json
+import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent / "docs"
@@ -50,6 +51,7 @@ def _css() -> str:
 .updated{color:var(--faint);font-size:14px;margin-top:14px}
 .rel{border-top:1px solid var(--line);padding-top:22px;margin-top:26px}.rel:first-of-type{border-top:0;margin-top:0;padding-top:0}
 .rel h3{margin-top:0;font-family:var(--serif);font-weight:400;font-size:24px}.rel .when{color:var(--faint);font-size:14px;margin-top:2px}
+.rel h4{margin:18px 0 6px;font-size:16px;font-weight:600;color:var(--lamp)}
 .rel .sum{color:var(--faint);font-size:13.5px;margin-top:10px}
 @media (max-width:640px){header{padding-top:56px}.wrap{padding:0 18px}.brand span{display:none}nav .wrap{gap:12px}}
 """
@@ -433,10 +435,19 @@ def _releases(lang: str) -> str:
     out = []
     for index, r in enumerate(rels):
         lines = [l.strip() for l in r["notes"].splitlines() if l.strip()]
-        bullets = [l.lstrip("•-* ").replace("**", "") for l in lines if l[:1] in "•-*"]
+        bullets = [l for l in lines if l[:1] in "•-*"]
         intro = [l for l in lines if l[:1] not in "•-*" and not l.lower().startswith(("nouveautés", "what's new"))]
-        items = bullets or intro
-        body = "<ul>" + "".join(f"<li>{html.escape(i)}</li>" for i in items) + "</ul>" if items else ""
+        body, items = "", []
+        for l in (bullets or intro) + [None]:
+            # Une puce entièrement en gras (« - **Corrections** ») ouvre une rubrique
+            title = re.fullmatch(r"[•\-*]\s*\*\*(.+?)\*\*", l) if l else None
+            if (l is None or title) and items:
+                body += "<ul>" + "".join(f"<li>{html.escape(i)}</li>" for i in items) + "</ul>"
+                items = []
+            if title:
+                body += f"<h4>{html.escape(title.group(1))}</h4>"
+            elif l is not None:
+                items.append(l.lstrip("•-* ").replace("**", "") if bullets else l)
         sha = (f'<p class="sum">SHA-256 : <code>{r["sha256"]}</code></p>' if lang == "fr"
                else f'<p class="sum">SHA-256: <code>{r["sha256"]}</code></p>') if r.get("sha256") else ""
         vt = (f'<p class="sum"><a href="{r["virustotal"]}">{"Analyse antivirus (VirusTotal)" if lang == "fr" else "Antivirus scan (VirusTotal)"}</a></p>'
