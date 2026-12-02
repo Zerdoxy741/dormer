@@ -43,6 +43,17 @@ enum Stats {
 		defaults.object(forKey: enabledKey) as? Bool ?? true
 	}
 
+	/// Version de développement (lancée depuis Xcode, ou sans numéro de version) : on n'envoie rien,
+	/// pour que les tests du développeur ne gonflent pas les chiffres (ils sortaient en « v0 »).
+	/// Pour tester les statistiques depuis Xcode : variable d'environnement `DORMER_STATS_TEST=1`.
+	private static var isDevelopmentBuild: Bool {
+		if ProcessInfo.processInfo.environment["DORMER_STATS_TEST"] == "1" { return false }
+		let hasVersion = Bundle.main.infoDictionary?["CFBundleShortVersionString"] is String
+		return !hasVersion || Bundle.main.bundlePath.contains("/DerivedData/")
+	}
+
+	private static var canSend: Bool { isEnabled && !isDevelopmentBuild }
+
 	/// À appeler une fois, au lancement. Dormer reste ouvert des jours entiers : on revérifie
 	/// toutes les heures et à chaque réveil du Mac pour compter chaque jour d'utilisation.
 	/// À appeler en tout premier (avant que l'app n'écrive ses réglages) : note si Dormer était déjà là.
@@ -63,7 +74,7 @@ enum Stats {
 	}
 
 	private static func tick() {
-		guard isEnabled else { return }
+		guard canSend else { return }
 		let version = appVersion
 		let last = defaults.string(forKey: lastVersionKey)
 		if !defaults.bool(forKey: installSentKey) {
@@ -122,7 +133,7 @@ enum Stats {
 	}
 
 	static func sendFeedback(ok: Bool) {
-		guard isEnabled else { return }
+		guard canSend else { return }
 		post("/feedback", ["ok": ok, "version": appVersion]) { _ in }
 	}
 
