@@ -14,8 +14,10 @@
 <link rel="alternate" hreflang="en" href="https://dormernotch.com/privacy/">
 <link rel="alternate" hreflang="fr" href="https://dormernotch.com/fr/confidentialite/">
 <link rel="alternate" hreflang="x-default" href="https://dormernotch.com/privacy/">
-<link rel="preconnect" href="https://fonts.bunny.net">
-<link rel="stylesheet" href="https://fonts.bunny.net/css?family=young-serif:400|figtree:400,500,600,700&display=swap">
+<link rel="preload" href="/fonts/young-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/figtree-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/figtree-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<style>@font-face {font-family: 'Young Serif';font-style: normal;font-weight: 400;font-display: swap;src: url(/fonts/young-serif-latin-400-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}@font-face {font-family: 'Young Serif';font-style: normal;font-weight: 400;font-display: swap;src: url(/fonts/young-serif-latin-ext-400-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 400;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-400-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 400;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-ext-400-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 500;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-500-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 500;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-ext-500-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 600;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-600-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 600;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-ext-600-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 700;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-700-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 700;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-ext-700-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}</style>
 <style>
 :root{--sky:#1b2147;--sky2:#141936;--deep:#0f1330;--lamp:#ffcf70;--lamp-ink:#241c33;--ink:#f3ead8;--mist:#b3b8da;--faint:#8a91bb;--line:rgba(243,234,216,.13);--line2:rgba(243,234,216,.24);--serif:"Young Serif",Georgia,serif;--sans:"Figtree",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
 *{box-sizing:border-box;margin:0;padding:0}
@@ -55,13 +57,14 @@ footer a:hover{color:var(--ink)}
 .updated{color:var(--faint);font-size:14px;margin-top:14px}
 .rel{border-top:1px solid var(--line);padding-top:22px;margin-top:26px}.rel:first-of-type{border-top:0;margin-top:0;padding-top:0}
 .rel h3{margin-top:0;font-family:var(--serif);font-weight:400;font-size:24px}.rel .when{color:var(--faint);font-size:14px;margin-top:2px}
+.rel h4{margin:18px 0 6px;font-size:16px;font-weight:600;color:var(--lamp)}
 .rel .sum{color:var(--faint);font-size:13.5px;margin-top:10px}
 @media (max-width:640px){header{padding-top:56px}.wrap{padding:0 18px}.brand span{display:none}nav .wrap{gap:12px}}
 </style>
 </head>
 <body>
 <nav><div class="wrap">
-  <a class="brand" href="/"><img src="/icon.png?v=2" alt=""><span>Dormer</span></a>
+  <a class="brand" href="/" aria-label="Dormer"><img src="/icon-64.png?v=2" alt="" width="32" height="32"><span>Dormer</span></a>
   <span class="sp"></span>
   <a class="lang" href="/fr/confidentialite/" hreflang="fr" onclick="try{localStorage.setItem('lang','fr')}catch(e){}">FR</a>
   <a class="navlink" href="/">Home</a>
@@ -80,18 +83,26 @@ footer a:hover{color:var(--ink)}
 <h2>Permissions</h2>
 <p>macOS asks for each permission when a feature needs it. You can say no: only the features that need it won't work.</p>
 <ul>
-<li><strong>Accessibility:</strong> to show volume and brightness in the notch instead of macOS's own overlays, and to follow calls and ChatGPT. Dormer doesn't read what you type.</li>
+<li><strong>Accessibility:</strong> to show volume and brightness in the notch instead of macOS's own overlays, to follow calls and ChatGPT, and to run the window switcher. Dormer doesn't record what you type; the switcher only reads keys while it is on screen.</li>
 <li><strong>Mac's sound:</strong> to move the equalizer with the music. The sound is analyzed live; nothing is recorded.</li>
 <li><strong>Music and Spotify:</strong> to show and control the current song.</li>
 <li><strong>Calendar and Reminders:</strong> for your next events and to snooze a reminder from the notch. Nothing leaves your Mac.</li>
 <li><strong>Microphone (optional):</strong> only for Shazam, for a few seconds, when you ask.</li>
 <li><strong>Location (optional):</strong> for the weather, rounded to about 1 km.</li>
 <li><strong>Bluetooth and local network:</strong> for the AirPods animation and to find nearby Macs running Dormer (Listen together).</li>
-<li><strong>Screen recording (optional):</strong> only if you turn on "see the screen" when asking Claude or ChatGPT, or "It looks at your screen" for the companion. In that second case, Apple's on-device AI describes the image on your Mac, then forgets it: nothing is sent. Both options are off by default.</li>
+<li><strong>Screen recording (optional):</strong> only to attach a screenshot to a question, for window switcher previews (kept in memory), or with "It looks at your screen" for the companion. In that last case, Apple's on-device AI describes the image on your Mac, then forgets it: nothing is sent. Previews and the companion's screen view are off by default.</li>
 </ul>
 
 <h2>Clipboard</h2>
 <p>Clipboard history stays in memory: it's never written to disk, never sent, and it's gone when you quit Dormer. It skips passwords: copies that password managers mark as concealed, and anything copied from Keychain Access, the Passwords app, 1Password, Bitwarden, KeePassXC, Dashlane, LastPass, Proton Pass and a few others. You can turn it off in settings.</p>
+
+<h2>Notifications, windows and files attached to AI</h2>
+<ul>
+<li><strong>Notification history (Dormer Pro, on by default):</strong> notifications shown in the notch are kept for 7 days on your Mac, readable by your account only, left out of Time Machine backups and never sent. Calls, unchecked apps and verification codes aren't recorded; without "Show content", message text isn't either. You can delete one entry, clear everything or turn the history off.</li>
+<li><strong>Window switcher (off by default):</strong> window titles and previews stay in memory. A direct shortcut to a window remembers its app, its title and the open document on your Mac.</li>
+<li><strong>Files attached to AI:</strong> they only go to the service you chose when you confirm. If Dormer has to copy something you dropped, it deletes the copy after sending or removing it, unless a coding agent has to open it: it then stays on your Mac.</li>
+<li><strong>AI usage:</strong> Dormer reads usage figures from the files Claude Code and Codex keep on your Mac, without showing your conversations or reading your credentials. For Claude's limits, it can add a status line to Claude Code's settings, only if you click "Install".</li>
+</ul>
 
 <h2>Diagnostics</h2>
 <p>When you click <strong>Settings › General › Report a problem…</strong> and then <strong>Send</strong>, Dormer sends a diagnostic to its creator. Nothing leaves without that click, and you can read everything before it's sent.</p>
@@ -118,19 +129,20 @@ footer a:hover{color:var(--ink)}
 <li>if you answer the "Is everything working?" question, asked once after your first day: 👍 or 👎, with the Dormer version.</li>
 </ul>
 <p><strong>Nothing else:</strong> no identifier, no serial number, no name, no settings. The service only adds 1 to a counter for the day (for example "November 26: 12 active Macs"). Your IP address is only used to limit sends against spam and isn't stored. So there is no way to know who sent what, or to link two days together. <a href="https://github.com/Zerdoxy741/dormer/tree/main/source">The code is public.</a></p>
-<p><strong>To turn it off:</strong> <strong>Settings › General › Send anonymous statistics</strong>.</p>
+<p><strong>To turn it off:</strong> <strong>Settings › About › Help › Send anonymous statistics</strong>.</p>
 
 <h2>The dormernotch.com website</h2>
 <p>The website uses Cloudflare Web Analytics to count visits: page views, country, browser, referring site. There are no cookies and no tracking across pages or sites, and no data is used to recognize you or for ads. Only totals are visible.</p>
 
 <h2>Features that use the internet</h2>
 <ul>
-<li><strong>Updates:</strong> Dormer asks GitHub whether a new version exists, and only installs an update signed with the same certificate as the installed app.</li>
+<li><strong>Updates:</strong> Dormer asks GitHub whether a new version exists, and only installs an update signed with the same certificate as the installed app or with Dormer's Apple "Developer ID" certificate.</li>
 <li><strong>Pro license:</strong> your license key is checked with Polar, which handles purchases.</li>
 <li><strong>Weather:</strong> the Mac's approximate location (to about 1 km) or the city name is sent to Open-Meteo.</li>
+<li><strong>Live scores (ESPN):</strong> when you enable this feature, Dormer requests scores, team lists and tennis rankings directly from <code>site.api.espn.com</code>. The requests specify the sport and league. Dormer filters results by your favorites on your Mac and loads logos or flags provided with the results. You do not need an ESPN account. ESPN sees the public IP address used to connect. You can turn off the feature in <strong>Settings › Sports › Follow my teams</strong>. <a href="https://support.espn.com/hc/en-us/articles/360035445411-Privacy-Policy">ESPN privacy policy</a>.</li>
 <li><strong>Lyrics and artwork:</strong> the song title and artist are sent to lrclib.net and Apple's iTunes search.</li>
 <li><strong>Shazam:</strong> a sound fingerprint, not the recording, is sent to Shazam (Apple) to recognize the song.</li>
-<li><strong>Asking Claude or ChatGPT:</strong> the question goes through the Claude Code or ChatGPT tool installed on your Mac, with your own account. Dormer has no server in between. A screenshot is attached only if you turned on "see the screen".</li>
+<li><strong>Asking Claude or ChatGPT:</strong> the question goes through the Claude Code or ChatGPT tool installed on your Mac, with your own account. Dormer has no server in between. A screenshot or a file is attached only if you add it or turned on "see the screen".</li>
 <li><strong>Listen together:</strong> Macs talk directly, encrypted, over the local network or Bluetooth. No server is used.</li>
 </ul>
 

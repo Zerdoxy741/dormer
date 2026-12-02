@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Zerdoxy741/dormer/releases/latest"><img src="https://img.shields.io/github/v/release/Zerdoxy741/dormer?label=Download&style=for-the-badge&color=8b5cff" alt="Download"></a>
+  <a href="https://dormernotch.com/download"><img src="https://img.shields.io/github/v/release/Zerdoxy741/dormer?label=Download&style=for-the-badge&color=8b5cff" alt="Download"></a>
   <a href="https://dormernotch.com/"><img src="https://img.shields.io/badge/Website-dormer-ff5fa2?style=for-the-badge" alt="Website"></a>
   <img src="https://img.shields.io/badge/macOS-14.2%2B-111?style=for-the-badge&logo=apple" alt="macOS 14.2+">
 </p>
@@ -38,31 +38,30 @@
 | | |
 |---|---|
 | 🎵 **Music player** | Artwork, controls, scrubbing, output device, synced lyrics |
-| 🔎 **Shazam** | Ask the notch what song is playing |
-| 📡 **Shelf & AirDrop** | Drop any file on the notch to keep it or AirDrop it |
+| 🔎 **Shazam** | Identify a song with the notch for free |
+| 📡 **Shelf & AirDrop** | Store and send files via AirDrop or the macOS Share menu for free. |
 | ✨ **ChatGPT & Claude** | See when an answer is being written, get pinged when it's ready |
 | 🎚️ **MixVol** | Per-app volume, from the notch or the menu bar |
-| 📋 **Clipboard history** | Your latest copies; images get a title written on-device |
-| 🔔 **Alerts & calls** | AirPods and case battery, low battery, calls, upcoming events |
-| 🎨 **Make it yours** | Notch style, size, colors, widgets, clock, HUDs |
+| 📋 **Clipboard history** | Free history of recent copies, with on-device image titles in Pro |
+| 🧮 **Calculator** | Free scientific calculator, unit and currency conversions, and time zones |
+| 💬 **Notifications** | Notifications, replies where supported, and one-click verification codes |
+| 🔔 **Alerts & calls** | AirPods, battery and accessory alerts for free; calls, performance and event alerts in Pro |
+| 🎨 **Make it yours** | Free accent color, notch size and tab order; notch style, widgets, clock and indicator styles in Pro |
 | 🔄 **Built-in updates** | One click, settings kept |
 
 ## Free & Pro
 
-Every download includes **14 days of Dormer Pro**, no account and no card. After that, the music player, shelf, AirDrop, calendar and weather stay free. **[Get Dormer Pro](https://buy.polar.sh/polar_cl_i0J4wAjf6ZKOnhGaEk4EFbYijV0jW689W7zpv001BK6)** to keep the companion, listen together, Shazam, AI, MixVol, clipboard, alerts and customization (one license per Mac).
+Your **14-day Dormer Pro trial** starts the first time you open Dormer. No account or card is needed. The music player, Shazam, shelf, AirDrop, macOS sharing, download tracking, calculator, quick notes, camera mirror, clipboard history, calendar, weather, notifications, AirPods and battery alerts, live Claude Code and ChatGPT activity, accent color, notch size, tab order and standard volume and brightness indicators stay free. **[Get Dormer Pro](https://buy.polar.sh/polar_cl_i0J4wAjf6ZKOnhGaEk4EFbYijV0jW689W7zpv001BK6)** for MixVol, live scores, AI questions and Claude Code approvals, advanced customization, the pixel companion, synchronized listening, Anki, copied-image titles, calls and advanced alerts (€10.99 once per Mac).
 
 ## Install
 
-1. **[Download the latest version](https://github.com/Zerdoxy741/dormer/releases/latest)** (`Dormer-….zip`), unzip it and drag **Dormer.app** into **Applications**.
-2. Open Dormer. It isn't on the App Store, so macOS blocks it the first time: go to **System Settings › Privacy & Security** and click **Open Anyway**. If the button isn't there, run this in Terminal, then open Dormer again:
-   ```bash
-   xattr -dr com.apple.quarantine /Applications/Dormer.app
-   ```
+1. **[Download Dormer](https://dormernotch.com/download)** (`Dormer.dmg`), open it and drag **Dormer** onto **Applications**.
+2. Open Dormer. It's notarized by Apple: if macOS asks to confirm, click **Open**.
 3. Accept permissions as they come (Accessibility, Calendar, Music, Bluetooth). Hover the notch, then click ⚙︎ for settings.
 
-Requires a MacBook with a notch and **macOS 14.2 or later**. To quit: right-click the notch › Quit Dormer.
+Requires a Mac with Apple silicon and **macOS 14.2 or later**. Made for the notch; screens without one show a notch or a pill. To quit: right-click the notch › Quit Dormer.
 
-**Privacy:** clipboard history stays in memory on your Mac and is never sent anywhere.
+**Privacy:** clipboard history stays in memory on your Mac. Files or screenshots you attach to an AI request are sent to the provider you choose. Anonymous usage statistics are on by default and can be turned off under Settings › About › Help.
 
 <br>
 
@@ -82,14 +81,11 @@ Requires a MacBook with a notch and **macOS 14.2 or later**. To quit: right-clic
 
 **Et aussi** : lecteur de musique et paroles, Shazam, étagère et AirDrop, ChatGPT et Claude, MixVol (volume par app), presse-papiers, alertes (AirPods, batterie, appels, événements), personnalisation, mises à jour intégrées.
 
-**Gratuit et Pro** : 14 jours de Dormer Pro offerts à chaque téléchargement. Ensuite, le lecteur, l'étagère, AirDrop, le calendrier et la météo restent gratuits. [Obtenir Dormer Pro](https://buy.polar.sh/polar_cl_i0J4wAjf6ZKOnhGaEk4EFbYijV0jW689W7zpv001BK6) (une licence par Mac).
+**Gratuit et Pro** : L’essai de 14 jours de Dormer Pro commence à la première ouverture, sans compte ni carte. Le lecteur, Shazam, l’étagère, l’envoi AirDrop, le partage macOS, le suivi des téléchargements, la calculatrice, les notes rapides, le miroir caméra, le presse-papiers, l’agenda, la météo, les notifications, les alertes AirPods et batterie, l’activité de Claude Code et ChatGPT en direct, la couleur d’accent, la taille de la notch, l’ordre des onglets et les indicateurs standard de volume et de luminosité restent gratuits. Pro ajoute notamment MixVol, les scores en direct, les questions à l’IA et les autorisations de Claude Code, la personnalisation avancée, le compagnon, Anki, les titres des images copiées, les appels et les alertes avancées. [Obtenir Dormer Pro](https://buy.polar.sh/polar_cl_i0J4wAjf6ZKOnhGaEk4EFbYijV0jW689W7zpv001BK6) (10,99 € en un paiement, une licence par Mac).
 
 **Installer**
-1. [Télécharge la dernière version](https://github.com/Zerdoxy741/dormer/releases/latest), décompresse et glisse **Dormer.app** dans **Applications**.
-2. Ouvre Dormer. macOS le bloque la première fois : **Réglages Système › Confidentialité et sécurité › Ouvrir quand même**. Sinon, colle ceci dans Terminal puis rouvre Dormer :
-   ```bash
-   xattr -dr com.apple.quarantine /Applications/Dormer.app
-   ```
+1. [Télécharge Dormer](https://dormernotch.com/download) (`Dormer.dmg`), ouvre l'image et glisse **Dormer** sur **Applications**.
+2. Ouvre Dormer. Il est notarisé par Apple : si macOS demande de confirmer, clique sur **Ouvrir**.
 3. Accepte les autorisations au fur et à mesure. Survole la notch, puis l'icône ⚙︎ pour les réglages.
 
-Il faut un MacBook avec une encoche et **macOS 14.2 ou plus récent**. Pour quitter : clic droit sur la notch › Quitter Dormer.
+Il faut un MacBook à puce Apple avec encoche et **macOS 14.2 ou plus récent**. Pour quitter : clic droit sur la notch › Quitter Dormer.
