@@ -1,21 +1,69 @@
-MIT License
+Dormer — Copyright (c) 2026 Yanis Ziani. All rights reserved.
+Dormer — Copyright (c) 2026 Yanis Ziani. Tous droits réservés.
 
-Copyright (c) 2026 Yanis Ziani
+-------------------------------------------------------------------------------
+ENGLISH
+-------------------------------------------------------------------------------
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+Dormer is commercial software, written and sold by its author. This repository
+is NOT an open source project. Its files (the website, and the diagnostics
+code in `source/`) are published so that anyone can read them and check what
+Dormer does with their data. Publishing them is not a grant of any right to
+reuse them.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+You MAY:
+  - read and study the code and the content of this repository;
+  - run the official Dormer builds distributed by the author, under the terms
+    published at https://dormernotch.com.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+You MAY NOT, without the author's prior written permission:
+  - copy, reproduce, modify, translate, adapt or create derivative works from
+    this code or this content, in whole or in part;
+  - distribute, publish, sublicense, sell, rent, lend or host this code, this
+    content, or any build or product made from them;
+  - include them in another software, product or service, free or paid;
+  - remove or alter copyright or licence notices.
+
+The name "Dormer", its logos, its icon, its pixel-art companion and all
+artwork are the author's property and are not licensed. Third-party
+components and fonts keep their own licences (see the files next to them, for
+example docs/fonts/LICENSE.txt).
+
+THE CONTENT OF THIS REPOSITORY IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY
+KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO
+EVENT SHALL THE AUTHOR BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR
+IN CONNECTION WITH IT OR ITS USE.
+
+Contact for permissions: https://dormernotch.com
+
+-------------------------------------------------------------------------------
+FRANÇAIS
+-------------------------------------------------------------------------------
+
+Dormer est un logiciel commercial, écrit et vendu par son auteur. Ce dépôt
+n'est PAS un projet open source. Ses fichiers (le site, et le code du
+diagnostic dans `source/`) sont publiés pour que chacun puisse les lire et
+vérifier ce que Dormer fait de ses données. Les publier n'accorde aucun droit
+de les réutiliser.
+
+Tu PEUX :
+  - lire et étudier le code et le contenu de ce dépôt ;
+  - utiliser les versions officielles de Dormer distribuées par l'auteur, selon
+    les conditions publiées sur https://dormernotch.com.
+
+Tu NE PEUX PAS, sans l'accord écrit préalable de l'auteur :
+  - copier, reproduire, modifier, traduire, adapter ou créer des œuvres
+    dérivées de ce code ou de ce contenu, en tout ou en partie ;
+  - distribuer, publier, sous-licencier, vendre, louer, prêter ou héberger ce
+    code, ce contenu, ou tout programme ou produit qui en est tiré ;
+  - les intégrer dans un autre logiciel, produit ou service, gratuit ou payant ;
+  - retirer ou modifier les mentions de droits d'auteur ou de licence.
+
+Le nom « Dormer », ses logos, son icône, son compagnon en pixel art et toutes
+les illustrations appartiennent à l'auteur et ne sont pas concédés. Les
+composants et polices tiers gardent leur propre licence (voir les fichiers à
+côté d'eux, par exemple docs/fonts/LICENSE.txt).
+
+Contact pour une autorisation : https://dormernotch.com
