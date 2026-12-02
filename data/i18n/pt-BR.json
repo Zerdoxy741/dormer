@@ -365,7 +365,6 @@
  "site.terms.3d8398eda8": "Para passar para um Mac novo, clique em “Remover deste Mac” nos ajustes do Dormer e depois ative a chave no novo.",
  "site.terms.25a8280db3": "Uma chave obtida de forma fraudulenta, ou reembolsada, pode ser desativada.",
  "site.terms.53db279123": "O que você pode fazer com o Dormer",
- "site.terms.e4e50249cd": "Você pode usar o Dormer nos seus Macs, para uso pessoal ou profissional. Você não pode burlar o sistema de licenças nem revender ou redistribuir um app modificado apresentado como Dormer. O código publicado na <a href=\"https://github.com/Zerdoxy741/dormer/tree/main/source\">pasta de código-fonte</a> continua sob licença MIT, que tem suas próprias regras.",
  "site.terms.71c3639ad3": "Serviços de outras empresas",
  "site.terms.5754c57b93": "Alguns recursos dependem de serviços de terceiros que você decide usar: Spotify e Apple Music, Shazam, previsão do tempo, ChatGPT e Claude (com a sua própria conta) e Polar para as compras. Esses serviços têm seus próprios termos, e o Dormer não é afiliado a nenhum deles. Os recursos de IA do mascote usam a IA da Apple no seu Mac: nada é enviado. Os detalhes dos dados estão na página de <a href=\"/privacy/\">Privacidade</a>.",
  "site.terms.a44b69d76a": "Garantia e responsabilidade",
@@ -393,7 +392,6 @@
  "site.legal.11a8a4869c": "Dados pessoais",
  "site.legal.0e980bf7c4": "Veja a página de <a href=\"/privacy/\">Privacidade</a>.",
  "site.legal.581912039b": "Propriedade intelectual",
- "site.legal.995f452087": "O nome Dormer, seu ícone, o app e o conteúdo deste site pertencem a Yanis Ziani, salvo indicação em contrário. O código publicado na <a href=\"https://github.com/Zerdoxy741/dormer/tree/main/source\">pasta de código-fonte</a> é licenciado sob MIT.",
  "site.legal.288b5d0f46": "<span>© 2026 Dormer</span> <a href=\"/\">Voltar ao Dormer</a> <a href=\"/privacy/\">Privacidade</a> <a href=\"/terms/\">Termos de uso</a> <a href=\"/changelog/\">Versões</a> <a href=\"https://github.com/Zerdoxy741/dormer\">GitHub</a>",
  "site.changelog.7197fdbd89": "Versões e checksums · Dormer",
  "site.changelog.9de1fa81d0": "O que mudou em cada versão do Dormer, com o SHA-256 para conferir seu download.",
@@ -834,5 +832,9 @@
  "site.home.e00c2fa965": "Volume e brilho no notch (estilo Barra) e atualizações integradas",
  "site.home.d9bd146c70": "Cor da luz do notch, ponto de microfone ou câmera em uso, escolha da tela e backup dos ajustes",
  "site.home.24ee687681": "Monte os widgets do Início, dê nome às abas, escolha o estilo de volume e brilho, indicadores de Caps Lock e microfone silenciado, botões rápidos e relógio",
- "site.home.31cd813601": "Modo “No momento”: pílulas ao vivo, alvos grandes ao arrastar e o urgente primeiro"
+ "site.home.31cd813601": "Modo “No momento”: pílulas ao vivo, alvos grandes ao arrastar e o urgente primeiro",
+ "site.legal.56dae37c15": "O nome Dormer, seu ícone, o app e o conteúdo deste site pertencem a Yanis Ziani, salvo indicação em contrário. O código publicado na <a href=\"https://github.com/Zerdoxy741/dormer/tree/main/source\">pasta de código-fonte</a> é publicado para ser lido e verificado, não para ser reutilizado: todos os direitos reservados, veja a <a href=\"https://github.com/Zerdoxy741/dormer/blob/main/LICENSE\">licença</a>. Mencionar, citar e linkar o Dormer é permitido.",
+ "site.terms.033b3d93c9": "Você pode usar o Dormer nos seus Macs, para uso pessoal ou profissional. Você não pode burlar o sistema de licenças nem revender ou redistribuir um app modificado apresentado como Dormer. O código publicado na <a href=\"https://github.com/Zerdoxy741/dormer/tree/main/source\">pasta de código-fonte</a> é publicado para ser lido e verificado: continua sob a <a href=\"https://github.com/Zerdoxy741/dormer/blob/main/LICENSE\">licença</a> do repositório (todos os direitos reservados).",
+ "site.compare.f1ea883b13": "Com base no site oficial de cada app, verificado em 27 de novembro de 2026 (novos recursos do Dormer: 1º de dezembro de 2026). Um traço significa que o recurso não é mencionado lá, não que não possa existir. Viu um erro? Conte no GitHub. Preços normais, sem promoções. Os preços do Dormer, NotchNook e DynamicLake são verificados automaticamente todo dia (confirmados em 2 de dezembro de 2026); os outros foram verificados à mão em 25 de novembro de 2026.",
+ "site.compare.0869681f64": "<span class=\"txt\">from $12.90</span>"
 }

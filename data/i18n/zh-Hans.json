@@ -365,7 +365,6 @@
  "site.terms.3d8398eda8": "要换到新 Mac，请在 Dormer 的设置中点按“从这台 Mac 移除”，然后在新 Mac 上激活密钥。",
  "site.terms.25a8280db3": "通过欺诈获得或已退款的密钥可能被停用。",
  "site.terms.53db279123": "你可以用 Dormer 做什么",
- "site.terms.e4e50249cd": "你可以在自己的 Mac 上个人或工作使用 Dormer。你不得绕过许可证系统，也不得转售或再分发冒充 Dormer 的修改版应用。发布在<a href=\"https://github.com/Zerdoxy741/dormer/tree/main/source\">源代码文件夹</a>中的代码仍采用 MIT 许可证，该许可证有其自身的规则。",
  "site.terms.71c3639ad3": "其他公司的服务",
  "site.terms.5754c57b93": "部分功能依赖你选择使用的第三方服务：Spotify 和 Apple Music、Shazam、天气、ChatGPT 和 Claude（使用你自己的账户），以及用于购买的 Polar。这些服务有各自的条款，Dormer 与它们均无关联。桌宠的 AI 功能使用你 Mac 上 Apple 的设备端 AI：不会发送任何内容。数据详情见<a href=\"/privacy/\">隐私</a>页面。",
  "site.terms.a44b69d76a": "保修与责任",
@@ -393,7 +392,6 @@
  "site.legal.11a8a4869c": "个人数据",
  "site.legal.0e980bf7c4": "见<a href=\"/privacy/\">隐私</a>页面。",
  "site.legal.581912039b": "知识产权",
- "site.legal.995f452087": "除非另有说明，Dormer 的名称、图标、应用以及本网站的内容归 Yanis Ziani 所有。发布在<a href=\"https://github.com/Zerdoxy741/dormer/tree/main/source\">源代码文件夹</a>中的代码采用 MIT 许可证。",
  "site.legal.288b5d0f46": "<span>© 2026 Dormer</span> <a href=\"/\">返回 Dormer</a> <a href=\"/privacy/\">隐私</a> <a href=\"/terms/\">使用条款</a> <a href=\"/changelog/\">版本</a> <a href=\"https://github.com/Zerdoxy741/dormer\">GitHub</a>",
  "site.changelog.7197fdbd89": "版本与校验和 · Dormer",
  "site.changelog.9de1fa81d0": "Dormer 每个版本的更新内容，以及用于检查下载的 SHA-256。",
@@ -834,5 +832,9 @@
  "site.home.e00c2fa965": "刘海中的音量和亮度（横条样式）以及内置更新",
  "site.home.d9bd146c70": "刘海灯光颜色、使用中的麦克风和摄像头指示点、屏幕选择和设置备份",
  "site.home.24ee687681": "组合主页小组件、命名标签页、选择音量和亮度样式、大写锁定和麦克风静音指示、快捷按钮和时钟",
- "site.home.31cd813601": "“此刻”模式：实时胶囊、拖动时的大目标区、紧急事项优先"
+ "site.home.31cd813601": "“此刻”模式：实时胶囊、拖动时的大目标区、紧急事项优先",
+ "site.legal.56dae37c15": "除非另有说明，Dormer 的名称、图标、应用以及本网站的内容归 Yanis Ziani 所有。发布在<a href=\"https://github.com/Zerdoxy741/dormer/tree/main/source\">源代码文件夹</a>中的代码供阅读和核查，而非供再次使用：保留所有权利，详见<a href=\"https://github.com/Zerdoxy741/dormer/blob/main/LICENSE\">许可证</a>。可以提及、引用和链接 Dormer。",
+ "site.terms.033b3d93c9": "你可以在自己的 Mac 上个人或工作使用 Dormer。你不得绕过许可证系统，也不得转售或再分发冒充 Dormer 的修改版应用。发布在<a href=\"https://github.com/Zerdoxy741/dormer/tree/main/source\">源代码文件夹</a>中的代码供阅读和核查：仍受代码库<a href=\"https://github.com/Zerdoxy741/dormer/blob/main/LICENSE\">许可证</a>的约束（保留所有权利）。",
+ "site.compare.f1ea883b13": "依据各应用的官方网站，核查日期为 2026 年 11 月 27 日（Dormer 的新功能：2026 年 12 月 1 日）。破折号表示那里没有提到该功能，并不代表它不可能存在。发现错误？请在 GitHub 上告诉我们。均为常规价格，不含促销。Dormer、NotchNook 和 DynamicLake 的价格每天自动核查（2026 年 12 月 2 日已确认）；其他应用的价格于 2026 年 11 月 25 日人工核查。",
+ "site.compare.0869681f64": "<span class=\"txt\">from $12.90</span>"
 }
