@@ -51,6 +51,8 @@ def price_text(name: str, lang: str) -> str:
     s = money(p["lifetime"], p["currency"], lang)
     if p.get("minimum"):
         s = ("from " if lang == "en" else "dès ") + s
+    if p.get("regular"):
+        s += (" launch offer (regular " if lang == "en" else " en offre de lancement (au lieu de ") + money(p["regular"], p["currency"], lang) + ")"
     if p.get("monthly"):
         s += (" or " if lang == "en" else " ou ") + money(p["monthly"], p["currency"], lang) + ("/mo" if lang == "en" else "/mois")
     return s
@@ -58,8 +60,25 @@ def price_text(name: str, lang: str) -> str:
 
 def pro_price_block() -> str:
     p = PRICES["Dormer"]
-    return (f'<!--pro-price--><span lang="en">{money(p["lifetime"], p["currency"], "en")}</span>'
-            f'<span lang="fr">{money(p["lifetime"], p["currency"], "fr")}</span><!--/pro-price-->')
+    now = (f'<span lang="en">{money(p["lifetime"], p["currency"], "en")}</span>'
+           f'<span lang="fr">{money(p["lifetime"], p["currency"], "fr")}</span>')
+    if not p.get("regular"):
+        return f"<!--pro-price-->{now}<!--/pro-price-->"
+    was = (f'<s class="was"><span lang="en">{money(p["regular"], p["currency"], "en")}</span>'
+           f'<span lang="fr">{money(p["regular"], p["currency"], "fr")}</span></s> ')
+    tag = '<span class="offer"><span lang="en">Launch offer</span><span lang="fr">Offre de lancement</span></span>'
+    return f"<!--pro-price-->{was}{now}{tag}<!--/pro-price-->"
+
+
+def pro_price_spec() -> dict:
+    """Normal price shown struck through next to the launch offer (schema.org StrikethroughPrice)."""
+    p = PRICES["Dormer"]
+    if not p.get("regular"):
+        return {}
+    return {"priceSpecification": [
+        {"@type": "UnitPriceSpecification", "price": f'{p["lifetime"]:.2f}', "priceCurrency": p["currency"]},
+        {"@type": "UnitPriceSpecification", "priceType": "https://schema.org/StrikethroughPrice",
+         "price": f'{p["regular"]:.2f}', "priceCurrency": p["currency"]}]}
 
 
 def set_fonts(page: str) -> str:
@@ -91,7 +110,7 @@ TEXT = {
         "og_desc": "A Dynamic Island for your MacBook notch, with a pixel cat that lives in it.",
         "locale": "en_US",
         "app_desc": "A Dynamic Island for your MacBook notch with a free music player, file shelf and clipboard history, plus optional Pro features.",
-        "offer": "Free version, plus a 14-day free trial of Dormer Pro",
+        "offer": "Free version, plus a 7-day free trial of Dormer Pro",
         "film_name": "Dormer — two minutes in the notch",
         "film_desc": "A 2-minute film showing Dormer on a MacBook: music, AI, widgets, messages and the pixel cat that lives in the notch.",
     },
@@ -105,7 +124,7 @@ TEXT = {
         "og_desc": "Une Dynamic Island pour l'encoche de ton MacBook, avec un chat en pixels qui vit dedans.",
         "locale": "fr_FR",
         "app_desc": "Une Dynamic Island pour l’encoche de ton MacBook avec lecteur, étagère et presse-papiers gratuits, et des fonctions Pro en option.",
-        "offer": "Version gratuite, plus 14 jours d'essai gratuit de Dormer Pro",
+        "offer": "Version gratuite, plus 7 jours d'essai gratuit de Dormer Pro",
         "film_name": "Dormer — deux minutes dans la notch",
         "film_desc": "Un film de 2 minutes qui montre Dormer sur un MacBook : musique, IA, widgets, messages et le chat en pixels qui vit dans l'encoche.",
     },
@@ -151,7 +170,7 @@ def seo_block(page: str, lang: str) -> str:
          "description": t["app_desc"], "downloadUrl": DOWNLOAD, "inLanguage": lang,
          "offers": [{"@type": "Offer", "price": "0", "priceCurrency": "EUR", "description": t["offer"]},
                     {"@type": "Offer", "name": "Dormer Pro", "price": f'{PRICES["Dormer"]["lifetime"]:.2f}',
-                     "priceCurrency": PRICES["Dormer"]["currency"], "url": BUY}]},
+                     "priceCurrency": PRICES["Dormer"]["currency"], "url": BUY, **pro_price_spec()}]},
         {"@type": "VideoObject", "name": t["film_name"], "description": t["film_desc"],
          "thumbnailUrl": f"{SITE}/film/poster.jpg", "uploadDate": FILM_DATE, "duration": "PT2M13S",
          "contentUrl": f"{SITE}/film/dormer.mp4", "embedUrl": f"{url}#film", "inLanguage": lang},
@@ -247,7 +266,7 @@ MATRIX = [
     ("price", [
         ("free",    [Y, N, N, N, N, Y, Y]),
         ("price",   ["$price"] * 7),
-        ("trial",   ["14 d", "48 h", "72 h", "yes", N, "—", "—"]),
+        ("trial",   ["7 d", "48 h", "72 h", "yes", N, "—", "—"]),
         ("macos",   ["14.2+", "14.6+", "15+", N, "14.6+", "14+", "14+"]),
     ]),
 ]
@@ -277,7 +296,7 @@ ALT = {
                  "shortcuts": "Apple Shortcuts & quick actions", "perf": "Mac performance (CPU, GPU, RAM)",
                  "calc": "Calculator & conversions", "picker": "Color picker",
                  "free": "Free version", "price": "Price of the full version", "trial": "Free trial of the paid version", "macos": "Works from macOS"},
-        "trial_words": {"14 d": "14 days", "yes": "Yes"},
+        "trial_words": {"7 d": "7 days", "yes": "Yes"},
         "tiers": {"switcher": "Pro", "attach": "Pro", "agents": "Pro", "claude": "Pro", "light": "Color: Free · Progress: Pro", "shelf": "Free shelf & AirDrop", "shazam": "Free", "calc": "Free",
                   "pinch": "Free", "clip": "History: Free · Image titles: Pro",
                   "hud": "Standard: Free · Custom styles: Pro"},
@@ -306,7 +325,7 @@ ALT = {
         "pick_h": "Which one should you pick?",
         "pick": ("If you want something free and open source with the basics, Boring Notch and Atoll are good picks. "
                  "If you want live sports and a pixel companion in your notch, try Dormer. "
-                 "The 14-day Pro trial starts when you first open the app. The free features remain available afterward."),
+                 "The 7-day Pro trial starts when you first open the app. The free features remain available afterward."),
         "cta": "Download Dormer for Mac", "home": "Back to Dormer", "meta": "For Macs with Apple silicon, on macOS 14.2 or later. Made for the notch.",
         "lang_label": "FR", "lang_aria": "Version française", "download": "Download",
     },
@@ -334,7 +353,7 @@ ALT = {
                  "shortcuts": "Raccourcis Apple et boutons rapides", "perf": "Performances du Mac (CPU, GPU, RAM)",
                  "calc": "Calculatrice et conversions", "picker": "Pipette à couleurs",
                  "free": "Version gratuite", "price": "Prix de la version complète", "trial": "Essai gratuit de la version payante", "macos": "Marche à partir de macOS"},
-        "trial_words": {"14 d": "14 jours", "yes": "Oui"},
+        "trial_words": {"7 d": "7 jours", "yes": "Oui"},
         "tiers": {"switcher": "Pro", "attach": "Pro", "agents": "Pro", "claude": "Pro", "light": "Couleur gratuite · Progression Pro", "shelf": "Étagère et AirDrop gratuits", "shazam": "Gratuit", "calc": "Gratuit",
                   "pinch": "Gratuit", "clip": "Historique gratuit · Titres d’images Pro",
                   "hud": "Indicateurs gratuits · Styles Pro"},
@@ -363,7 +382,7 @@ ALT = {
         "pick_h": "Lequel choisir ?",
         "pick": ("Si tu veux du gratuit et open source avec l'essentiel, Boring Notch et Atoll sont de bons choix. "
                  "Pour avoir les scores en direct et un compagnon en pixels dans ta notch, essaie Dormer. "
-                 "L’essai Pro de 14 jours commence à la première ouverture. Les fonctions gratuites restent disponibles ensuite."),
+                 "L’essai Pro de 7 jours commence à la première ouverture. Les fonctions gratuites restent disponibles ensuite."),
         "cta": "Télécharger Dormer pour Mac", "home": "Retour à Dormer", "meta": "Pour les Mac à puce Apple, sous macOS 14.2 ou plus récent, pensé pour l'encoche.",
         "lang_label": "EN", "lang_aria": "English version", "download": "Télécharger",
     },

@@ -24,7 +24,10 @@ BREW = "brew install --cask zerdoxy741/dormer/dormer"
 SOURCE = "https://github.com/Zerdoxy741/dormer/tree/main/source"
 LICENSE_URL = "https://github.com/Zerdoxy741/dormer/blob/main/LICENSE"
 _PRO = json.loads((ROOT.parent / "data" / "prices.json").read_text())["apps"]["Dormer"]
+REGULAR = {"en": f"€{_PRO['regular']:.2f}".replace(".00", ""), "fr": f"{_PRO['regular']:.2f}".replace(".00", "").replace(".", ",") + "\u00a0€"} if _PRO.get("regular") else None
 PRICE = {"en": f"€{_PRO['lifetime']:.2f}".replace(".00", ""), "fr": f"{_PRO['lifetime']:.2f}".replace(".00", "").replace(".", ",") + "\u00a0€"}
+PRICE_NOTE = ({"en": f" (launch offer, regular price {REGULAR['en']})", "fr": f" (offre de lancement, au lieu de {REGULAR['fr']})"}
+              if REGULAR else {"en": "", "fr": ""})
 
 PATHS = {
     "privacy": {"en": "/privacy/", "fr": "/fr/confidentialite/"},
@@ -311,8 +314,8 @@ TERMS = {
 <h2>Dormer gratuit et Dormer Pro</h2>
 <ul>
 <li><strong>Gratuit :</strong> la notch, la musique, le calendrier, la météo et les autres fonctions de base restent gratuites, sans limite de durée.</li>
-<li><strong>Essai :</strong> au premier lancement, l’essai des fonctions Pro démarre et dure 14 jours, sans carte bancaire. À la fin de l'essai, les fonctions Pro se mettent en pause ; tes réglages sont gardés.</li>
-<li><strong>Dormer Pro :</strong> {PRICE['fr']}, payé une seule fois, sans abonnement. Le prix affiché au moment de l'achat fait foi.</li>
+<li><strong>Essai :</strong> au premier lancement, l’essai des fonctions Pro démarre et dure 7 jours, sans carte bancaire. À la fin de l'essai, les fonctions Pro se mettent en pause ; tes réglages sont gardés.</li>
+<li><strong>Dormer Pro :</strong> {PRICE['fr']}{PRICE_NOTE['fr']}, payé une seule fois, sans abonnement. Le prix affiché au moment de l'achat fait foi.</li>
 <li><strong>Mises à jour :</strong> les versions publiées après ton achat restent incluses, sans nouveau paiement.</li>
 </ul>
 
@@ -351,8 +354,8 @@ TERMS = {
 <h2>Free Dormer and Dormer Pro</h2>
 <ul>
 <li><strong>Free:</strong> the notch, music, calendar, weather and the other core features stay free, with no time limit.</li>
-<li><strong>Trial:</strong> the 14-day Pro trial starts when you first open Dormer, no card needed. When the trial ends, Pro features pause; your settings are kept.</li>
-<li><strong>Dormer Pro:</strong> {PRICE['en']}, paid once, no subscription. The price shown at checkout is the one that applies.</li>
+<li><strong>Trial:</strong> the 7-day Pro trial starts when you first open Dormer, no card needed. When the trial ends, Pro features pause; your settings are kept.</li>
+<li><strong>Dormer Pro:</strong> {PRICE['en']}{PRICE_NOTE['en']}, paid once, no subscription. The price shown at checkout is the one that applies.</li>
 <li><strong>Updates:</strong> versions released after your purchase stay included, at no extra cost.</li>
 </ul>
 
