@@ -21,6 +21,7 @@ CERT_SHA256 = "01:19:CA:20:48:E5:6E:A9:2A:A3:A7:BF:A0:16:26:B9:9C:23:57:00:12:7B
 CERT_NAME = "Notchy Local Signing"
 BREW = "brew install --cask zerdoxy741/dormer/dormer"
 SOURCE = "https://github.com/Zerdoxy741/dormer/tree/main/source"
+LICENSE_URL = "https://github.com/Zerdoxy741/dormer/blob/main/LICENSE"
 _PRO = json.loads((ROOT.parent / "data" / "prices.json").read_text())["apps"]["Dormer"]
 PRICE = {"en": f"€{_PRO['lifetime']:.2f}".replace(".00", ""), "fr": f"{_PRO['lifetime']:.2f}".replace(".00", "").replace(".", ",") + "\u00a0€"}
 
@@ -279,7 +280,7 @@ LEGAL = {
 <p>Voir la page <a href="{PATHS['privacy']['fr']}">Confidentialité</a>.</p>
 
 <h2>Propriété intellectuelle</h2>
-<p>Le nom Dormer, son icône, l'application et le contenu de ce site appartiennent à Yanis Ziani, sauf mention contraire. Le code publié dans le <a href="{SOURCE}">dossier source</a> est sous licence MIT.</p>""",
+<p>Le nom Dormer, son icône, l'application et le contenu de ce site appartiennent à Yanis Ziani, sauf mention contraire. Le code publié dans le <a href="{SOURCE}">dossier source</a> est publié pour être lu et vérifié, pas pour être réutilisé : tous droits réservés, voir la <a href="{LICENSE_URL}">licence</a>. Mentionner, citer et faire un lien vers Dormer reste permis.</p>""",
 
 "en": f"""<h2>Publisher</h2>
 <p><strong>Yanis Ziani</strong>, individual, France.<br>Contact: {CONTACT}</p>
@@ -296,7 +297,7 @@ LEGAL = {
 <p>See the <a href="{PATHS['privacy']['en']}">Privacy</a> page.</p>
 
 <h2>Intellectual property</h2>
-<p>The Dormer name, its icon, the app and this site's content belong to Yanis Ziani unless stated otherwise. The code published in the <a href="{SOURCE}">source folder</a> is MIT-licensed.</p>""",
+<p>The Dormer name, its icon, the app and this site's content belong to Yanis Ziani unless stated otherwise. The code published in the <a href="{SOURCE}">source folder</a> is published to be read and checked, not to be reused: all rights reserved, see the <a href="{LICENSE_URL}">license</a>. Mentioning, quoting and linking to Dormer is allowed.</p>""",
 }
 
 # ---------------------------------------------------------------- Conditions d'utilisation
@@ -328,7 +329,7 @@ TERMS = {
 </ul>
 
 <h2>Ce que tu peux faire avec Dormer</h2>
-<p>Tu peux utiliser Dormer sur tes Mac, pour un usage personnel ou professionnel. Tu ne peux pas contourner le système de licence, ni revendre ou redistribuer l'app modifiée en la présentant comme Dormer. Le code publié dans le <a href="{SOURCE}">dossier source</a> reste sous licence MIT, qui a ses propres règles.</p>
+<p>Tu peux utiliser Dormer sur tes Mac, pour un usage personnel ou professionnel. Tu ne peux pas contourner le système de licence, ni revendre ou redistribuer l'app modifiée en la présentant comme Dormer. Le code publié dans le <a href="{SOURCE}">dossier source</a> est publié pour être lu et vérifié : il reste sous la <a href="{LICENSE_URL}">licence</a> du dépôt (tous droits réservés).</p>
 
 <h2>Les services d'autres sociétés</h2>
 <p>Certaines fonctions s'appuient sur des services tiers que tu choisis d'utiliser : Spotify et Musique d'Apple, Shazam, la météo, ChatGPT et Claude (avec ton propre compte), Polar pour les achats. Ces services ont leurs propres conditions, et Dormer n'est affilié à aucun d'eux. Les fonctions d'IA du compagnon utilisent l'IA d'Apple directement sur ton Mac : rien n'est envoyé. Le détail des données est sur la page <a href="{PATHS['privacy']['fr']}">Confidentialité</a>.</p>
@@ -368,7 +369,7 @@ TERMS = {
 </ul>
 
 <h2>What you can do with Dormer</h2>
-<p>You can use Dormer on your Macs, for personal or work use. You can't bypass the license system, or resell or redistribute a modified app presented as Dormer. The code published in the <a href="{SOURCE}">source folder</a> stays under the MIT license, which has its own rules.</p>
+<p>You can use Dormer on your Macs, for personal or work use. You can't bypass the license system, or resell or redistribute a modified app presented as Dormer. The code published in the <a href="{SOURCE}">source folder</a> is published to be read and checked: it stays under the repository's <a href="{LICENSE_URL}">license</a> (all rights reserved).</p>
 
 <h2>Other companies' services</h2>
 <p>Some features rely on third-party services you choose to use: Spotify and Apple Music, Shazam, weather, ChatGPT and Claude (with your own account), and Polar for purchases. These services have their own terms, and Dormer isn't affiliated with any of them. The companion's AI features use Apple's on-device AI on your Mac: nothing is sent. Data details are on the <a href="{PATHS['privacy']['en']}">Privacy</a> page.</p>
