@@ -14,7 +14,12 @@ reuse them.
 You MAY:
   - read and study the code and the content of this repository;
   - run the official Dormer builds distributed by the author, under the terms
-    published at https://dormernotch.com.
+    published at https://dormernotch.com;
+  - mention, review, compare and link to Dormer on your own site, blog, video
+    or publication, quote short excerpts with a link to the source, and publish
+    screenshots of the app for presentation, review or comparison purposes,
+    provided you do not suggest that your site or product is Dormer or is
+    endorsed by its author.
 
 You MAY NOT, without the author's prior written permission:
   - copy, reproduce, modify, translate, adapt or create derivative works from
@@ -25,7 +30,9 @@ You MAY NOT, without the author's prior written permission:
   - remove or alter copyright or licence notices.
 
 The name "Dormer", its logos, its icon, its pixel-art companion and all
-artwork are the author's property and are not licensed. Third-party
+artwork are the author's property. Using them to refer to the product, as
+allowed above, is fine; using them as the name or branding of another product
+or service is not. Third-party
 components and fonts keep their own licences (see the files next to them, for
 example docs/fonts/LICENSE.txt).
 
@@ -51,7 +58,12 @@ de les réutiliser.
 Tu PEUX :
   - lire et étudier le code et le contenu de ce dépôt ;
   - utiliser les versions officielles de Dormer distribuées par l'auteur, selon
-    les conditions publiées sur https://dormernotch.com.
+    les conditions publiées sur https://dormernotch.com ;
+  - mentionner, tester, comparer et faire un lien vers Dormer sur ton site, ton
+    blog, ta vidéo ou ta publication, en citer de courts extraits avec un lien
+    vers la source, et publier des captures d'écran de l'app pour la présenter,
+    la critiquer ou la comparer, à condition de ne pas laisser croire que ton
+    site ou ton produit est Dormer ou est approuvé par son auteur.
 
 Tu NE PEUX PAS, sans l'accord écrit préalable de l'auteur :
   - copier, reproduire, modifier, traduire, adapter ou créer des œuvres
@@ -62,7 +74,9 @@ Tu NE PEUX PAS, sans l'accord écrit préalable de l'auteur :
   - retirer ou modifier les mentions de droits d'auteur ou de licence.
 
 Le nom « Dormer », ses logos, son icône, son compagnon en pixel art et toutes
-les illustrations appartiennent à l'auteur et ne sont pas concédés. Les
+les illustrations appartiennent à l'auteur. Les utiliser pour désigner le
+produit, comme autorisé ci-dessus, est permis ; les utiliser comme nom ou
+image de marque d'un autre produit ou service ne l'est pas. Les
 composants et polices tiers gardent leur propre licence (voir les fichiers à
 côté d'eux, par exemple docs/fonts/LICENSE.txt).
 
