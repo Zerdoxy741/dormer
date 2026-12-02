@@ -7,7 +7,7 @@
       "free": true,
       "lifetime": 10.99,
       "currency": "EUR",
-      "checked": "2026-11-25",
+      "checked": "2026-12-02",
       "source": "https://buy.polar.sh/polar_cl_i0J4wAjf6ZKOnhGaEk4EFbYijV0jW689W7zpv001BK6"
     },
     "NotchNook": {
@@ -15,7 +15,7 @@
       "lifetime": 19.0,
       "monthly": 3.0,
       "currency": "USD",
-      "checked": "2026-11-25",
+      "checked": "2026-12-02",
       "source": "https://lo.cafe/notchnook/"
     },
     "Alcove": {
@@ -27,10 +27,10 @@
     },
     "DynamicLake": {
       "sync": "gumroad",
-      "lifetime": 13.9,
+      "lifetime": 12.9,
       "minimum": true,
       "currency": "USD",
-      "checked": "2026-11-25",
+      "checked": "2026-12-02",
       "source": "https://avirok1.gumroad.com/l/nyyfw"
     },
     "DynamicHorizon": {

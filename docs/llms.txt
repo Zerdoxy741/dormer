@@ -16,7 +16,7 @@ Dormer needs a Mac with Apple silicon running macOS 14.2 or later. It is designe
 ## Download
 
 - [Download Dormer](https://dormernotch.com/download): Dormer.dmg, signed and notarized by Apple
-- [Source code](https://github.com/Zerdoxy741/dormer/tree/main/source): MIT-licensed parts of the code
+- [Source code](https://github.com/Zerdoxy741/dormer/tree/main/source): parts of the code published to be read and checked (all rights reserved, see LICENSE)
 
 ## Legal
 
