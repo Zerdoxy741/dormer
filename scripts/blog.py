@@ -107,7 +107,7 @@ def _post(p: dict) -> str:
               f'  <figure class="cover"><img src="/blog/{p["slug"]}/{p["cover"]}" alt="{html.escape(p["cover_alt"])}" '
               f'width="{w}" height="{h}" fetchpriority="high"></figure>')
     cta = ('<div class="cta"><p><strong>Try Dormer free.</strong> For MacBooks with Apple silicon and a notch, on macOS 14.2 or later. '
-           'The 14-day Dormer Pro trial starts when you first open Dormer. No account, no card.</p>'
+           'The 7-day Dormer Pro trial starts when you first open Dormer. No account, no card.</p>'
            '<a class="btn" href="/">Get Dormer</a></div>')
     return _shell(path, f"{p['title']} · Dormer", p["desc"], head, header, body + "\n\n" + cta)
 
