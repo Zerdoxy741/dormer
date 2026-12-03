@@ -97,7 +97,7 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
 <header><div class="wrap narrow">
   <h1>隐私</h1>
   <p class="lead">Dormer 把几乎所有内容都留在你的 Mac 上。下面准确说明哪些内容会离开，以及何时离开。</p>
-  <p class="updated">更新于 2026 年 11 月 26 日</p>
+  <p class="updated">更新于 2026 年 12 月 3 日</p>
 </div></header>
 <main class="wrap narrow doc">
 <section>
@@ -108,14 +108,16 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
 <h2>权限</h2>
 <p>当某项功能需要权限时，macOS 才会请求。你可以拒绝：只有需要该权限的功能无法使用。</p>
 <ul>
-<li><strong>辅助功能：</strong>用于在刘海中显示音量和亮度（而不是 macOS 自带的浮层）、跟踪通话和 ChatGPT，以及运行窗口切换器。Dormer 不会记录你输入的内容；切换器只在显示于屏幕上时读取按键。</li>
-<li><strong>Mac 的声音：</strong>用于让均衡器随音乐跳动。声音是实时分析的，不会被录制。</li>
+<li><strong>辅助功能：</strong>用于在刘海中显示音量和亮度（而不是 macOS 自带的浮层）、跟踪通话和 ChatGPT，以及运行窗口切换器。Dormer 不会记录你输入的内容；切换器只在显示于屏幕上时读取按键。它也让 Dormer 能看到 Gemini 或 Perplexity 何时在你的浏览器中作答：只读取标签页的地址（或窗口标题）和按钮的文字，不读取页面内容。</li>
+<li><strong>Mac 的声音：</strong>用于让均衡器随音乐跳动。声音是实时分析的，不会被录制。你自己开始的会议记录（Dormer Pro）期间除外。</li>
 <li><strong>音乐和 Spotify：</strong>用于显示和控制当前歌曲。</li>
 <li><strong>日历和提醒事项：</strong>用于显示你即将到来的日程，以及在刘海中推迟提醒。任何内容都不会离开你的 Mac。</li>
-<li><strong>麦克风（可选）：</strong>仅用于 Shazam，只在你要求时听几秒钟。</li>
+<li><strong>麦克风（可选）：</strong>用于 Shazam，在你要求时听几秒；也用于录音期间的听写和会议记录（Dormer Pro）。语音在你的 Mac 上转写，不会发送任何内容。</li>
+<li><strong>语音识别（可选）：</strong>用于听写和会议记录，在你的 Mac 上完成。</li>
+<li><strong>自动化（可选）：</strong>用于在“信息”中发送回复，以及读取和控制浏览器中播放的音乐。</li>
 <li><strong>位置（可选）：</strong>用于天气，精度约 1 公里。</li>
 <li><strong>蓝牙和本地网络：</strong>用于 AirPods 动画，以及查找附近运行 Dormer 的 Mac（一起听）。</li>
-<li><strong>屏幕录制（可选）：</strong>仅用于给提问附上截屏、窗口切换器预览（保存在内存中），或在“它会看你的屏幕”开启时供桌宠使用。最后这种情况下，由 Apple 的设备端 AI 在你的 Mac 上描述图像，然后忘掉它：不会发送任何内容。预览和桌宠看屏幕默认关闭。</li>
+<li><strong>屏幕录制（可选）：</strong>仅用于给提问附上截屏、窗口切换器和程序坞中的窗口预览（保存在内存中）、录制屏幕（视频保存在你的 Mac 上），或在“它会看你的屏幕”开启时供桌宠使用。最后这种情况下，由 Apple 的设备端 AI 在你的 Mac 上描述图像，然后忘掉它：不会发送任何内容。预览和桌宠看屏幕默认关闭。</li>
 </ul>
 
 <h2>剪贴板</h2>
@@ -124,9 +126,17 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
 <h2>通知、窗口以及附给 AI 的文件</h2>
 <ul>
 <li><strong>通知历史（Dormer Pro，默认开启）：</strong>刘海中显示的通知会在你的 Mac 上保存 7 天，仅你的账户可读，不包含在“时间机器”备份中，也绝不发送。来电、未勾选的应用和验证码不会被记录；关闭“显示内容”时，消息文字也不会记录。你可以删除某一条、清空全部或关闭历史。</li>
-<li><strong>窗口切换器（默认关闭）：</strong>窗口标题和预览保存在内存中。窗口的直达快捷键会在你的 Mac 上记住它的应用、标题和打开的文档。</li>
+<li><strong>窗口切换器（默认关闭）：</strong>窗口标题和预览保存在内存中。窗口的直达快捷键会在你的 Mac 上记住它的应用、标题和打开的文档。程序坞预览（Dormer Pro）同样只保存在内存中。</li>
 <li><strong>附给 AI 的文件：</strong>只有在你确认时，才会发送给你选择的服务。如果 Dormer 需要拷贝你拖入的内容，会在发送或移除后删除该副本，除非有编程代理需要打开它：此时它会保留在你的 Mac 上。</li>
 <li><strong>AI 用量：</strong>Dormer 从 Claude Code 和 Codex 保存在你 Mac 上的文件中读取用量数字，不会显示你的对话，也不会读取你的凭据。对于 Claude 的限额，它可以向 Claude Code 的设置添加一个状态行，仅在你点按“安装”时才会这样做。</li>
+</ul>
+
+<h2>验证码、密钥和录制内容</h2>
+<ul>
+<li><strong>2FA 验证码（Dormer Pro）：</strong>保存在你的 Mac 上，用一把在其 Secure Enclave 中生成、无法离开那里的密钥加密：复制的文件或备份在另一台 Mac 上打不开。它们从不发送，也不包含在设置备份中。你共享屏幕时它们会被隐藏；显示时，Dormer 会请 macOS 不让刘海出现在截屏和录屏中（有些截屏工具会忽略这个请求）。复制的验证码会在 30 秒后从剪贴板清除。</li>
+<li><strong>服务密钥：</strong>你的 GitLab、Vercel、Todoist、Twelve Data 和 Finnhub 密钥保存在这台 Mac 的钥匙串中。Dormer 从不同步它们，从不放进设置备份，从不写进网址或日志，只会发送给各自的服务。</li>
+<li><strong>会议记录和听写（Dormer Pro）：</strong>在你的 Mac 上转写；如果 Apple 的设备端模型可用，会议摘要也由它在本机生成。不会发送任何内容。会议音频在转写后删除，除非你选择保留。录屏保存在你的 Mac 上。</li>
+<li><strong>设置备份和布局配置：</strong>它们是你自己选择存放位置的文件。配置只包含刘海的布局。备份从不包含你的 2FA 账户、密钥、股市投资组合或会议录音。</li>
 </ul>
 
 <h2>诊断</h2>
@@ -163,7 +173,12 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
 <ul>
 <li><strong>更新：</strong>Dormer 向 GitHub 查询是否有新版本，并且只安装使用与已安装应用相同证书、或 Dormer 的 Apple“Developer ID”证书签名的更新。</li>
 <li><strong>Pro 许可证：</strong>你的许可证密钥通过负责购买事务的 Polar 校验。</li>
-<li><strong>天气：</strong>Mac 的大致位置（约 1 公里）或城市名会发送给 Open-Meteo。</li>
+<li><strong>天气：</strong>Mac 的大致位置（约 1 公里）或城市名会发送给 Open-Meteo。用于天气预报和空气质量。你在设置中输入的城市也会通过 Open-Meteo 查找。</li>
+<li><strong>股市（Dormer Pro）：</strong>你关注的加密货币向 CoinGecko 查询，无需账户。股票和指数向 Twelve Data 查询，新闻向 Finnhub 查询，都使用你自己的密钥，且只在你添加了密钥时才会查询。汇率来自 Frankfurter（欧洲中央银行汇率）。只发送你关注的代码，而且只在小组件显示在屏幕上或设置了提醒时才发送。你的投资组合留在你的 Mac 上。</li>
+<li><strong>计算器：</strong>进行货币换算时，Dormer 向 Frankfurter 查询当天的汇率，不发送其他任何内容。</li>
+<li><strong>GitHub、GitLab、Vercel 和任务小组件：</strong>GitHub 通过官方工具 gh 读取，使用你登录的账户。GitLab（gitlab.com 或你自己的服务器）、Vercel 和 Todoist 用你的密钥直接查询。只查询小组件显示的内容。提醒事项留在你的 Mac 上。</li>
+<li><strong>桌宠（Dormer Pro）：</strong>使用 Apple Intelligence 时，一切都在你的 Mac 上完成。使用 Ollama 或 LM Studio 时，Dormer 只与你自己 Mac 上的模型通信（127.0.0.1）。</li>
+<li><strong>安装 Codex：</strong>如果你让 Dormer 为 ChatGPT 安装 Codex，它会从 GitHub 下载 OpenAI 的官方工具。</li>
 <li><strong>实时比分（ESPN）：</strong>开启此功能后，Dormer 会直接向 <code>site.api.espn.com</code> 请求比分、球队列表和网球排名。请求会指明运动项目和联赛。Dormer 在你的 Mac 上按你的关注筛选结果，并加载随结果提供的徽标或旗帜。你不需要 ESPN 账户。ESPN 能看到用于连接的公网 IP 地址。你可以在<strong>设置 › 体育 › 关注我的球队</strong>中关闭此功能。<a href="https://support.espn.com/hc/en-us/articles/360035445411-Privacy-Policy">ESPN 隐私政策</a>。</li>
 <li><strong>歌词和封面：</strong>歌名和歌手会发送给 lrclib.net 和 Apple 的 iTunes 搜索。</li>
 <li><strong>Shazam：</strong>发送给 Shazam（Apple）用于识别歌曲的是声音指纹，而不是录音。</li>

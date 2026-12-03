@@ -209,6 +209,9 @@ def apply(src: str, key: str, lang: str, extra: dict | None = None):
             continue
         mapping[x.text] = t
         if x.kind == "text":
+            if "<svg/>" in t:   # icônes en ligne : la traduction garde « <svg/> », on remet le SVG d'origine, dans l'ordre
+                svgs = iter(re.findall(r"<svg\b.*?</svg>", src[x.start:x.end], flags=re.S))
+                t = re.sub(r"<svg/>", lambda m: next(svgs, m.group(0)), t)
             edits.append((x.start, x.end, t))
         elif x.kind == "title":
             edits.append((x.start, x.end, html.escape(t, quote=False)))
