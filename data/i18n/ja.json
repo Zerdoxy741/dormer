@@ -828,5 +828,10 @@
  "site.legal.56dae37c15": "Dormer の名称、アイコン、アプリ、およびこのサイトのコンテンツは、特に記載がない限り Yanis Ziani に帰属します。<a href=\"https://github.com/Zerdoxy741/dormer/tree/main/source\">ソースコードのフォルダ</a>で公開されているコードは、読んで確認するためのもので、再利用のためのものではありません。無断転載・転用を禁じます（<a href=\"https://github.com/Zerdoxy741/dormer/blob/main/LICENSE\">ライセンス</a>を参照）。Dormer への言及、引用、リンクは自由です。",
  "site.terms.033b3d93c9": "Dormer は、個人利用でも仕事でも、ご自身の Mac で使えます。ライセンスの仕組みを回避したり、Dormer を名乗る改変版アプリを転売・再配布したりはできません。<a href=\"https://github.com/Zerdoxy741/dormer/tree/main/source\">ソースコードのフォルダ</a>で公開されているコードは、読んで確認するためのものです。リポジトリの<a href=\"https://github.com/Zerdoxy741/dormer/blob/main/LICENSE\">ライセンス</a>（無断転載・転用禁止）が適用されます。",
  "site.compare.f1ea883b13": "各アプリの公式サイトに基づき、2026年11月27日に確認（Dormerの新機能：2026年12月1日）。ダッシュは、そこに記載がないことを示すだけで、機能が存在しないという意味ではありません。間違いを見つけたらGitHubで教えてください。セールなしの通常価格です。Dormer、NotchNook、DynamicLakeの価格は毎日自動で確認しています（2026年12月2日に確認済み）。ほかは2026年11月25日に手作業で確認しました。",
- "site.compare.0869681f64": "<span class=\"txt\">from $12.90</span>"
+ "site.compare.0869681f64": "<span class=\"txt\">from $12.90</span>",
+ "site.home.14a0d3b37c": "€10.99<span class=\"vat\">税込</span>",
+ "site.terms.7dc06a33e5": "2026年12月4日更新",
+ "site.terms.221189d177": "<strong>Dormer Pro：</strong>10.99 ユーロ（税込）、一度だけの支払いでサブスクリプションなし。購入時に表示される価格が適用されます。",
+ "site.terms.7b5647fa28": "撤回権",
+ "site.terms.348b7cd2e8": "Dormer Pro はすぐに提供されるデジタルコンテンツです。ライセンスキーは支払いの直後にメールで届きます。購入することで、この即時提供を求め、キーが送信された時点で 14 日間の撤回権を失うことに同意したものとします（EU 指令 2011/83/EU 第 16 条 (m)）。14 日間の無料トライアルは、購入前に Dormer Pro を試すためにあります。法律上の適合性保証はいつでも有効です。Dormer Pro が説明どおりに動かない場合は <a href=\"mailto:info@dormernotch.com\">info@dormernotch.com</a> までご連絡ください。"
 }

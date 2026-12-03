@@ -12,6 +12,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent / "docs"
 SITE = "https://dormernotch.com"
 UPDATED = {"en": "Updated November 26, 2026", "fr": "Mis à jour le 26 novembre 2026"}
+UPDATED_TERMS = {"en": "Updated December 4, 2026", "fr": "Mis à jour le 4 décembre 2026"}
 CONTACT = '<a href="mailto:info@dormernotch.com">info@dormernotch.com</a>'
 # Polices hébergées sur le site (docs/fonts/), déclarées en ligne : rien ne bloque l'affichage.
 FONT_HEAD = ('<link rel="preload" href="/fonts/young-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>\n'
@@ -92,7 +93,7 @@ def _page(key: str, lang: str, title: str, desc: str, h1: str, lead: str, body: 
 <header><div class="wrap narrow">
   <h1>{h1}</h1>
   <p class="lead">{lead}</p>
-  <p class="updated">{UPDATED[lang]}</p>
+  <p class="updated">{(UPDATED_TERMS if key == "terms" else UPDATED)[lang]}</p>
 </div></header>
 <main class="wrap narrow doc">
 <section>
@@ -312,12 +313,15 @@ TERMS = {
 <ul>
 <li><strong>Gratuit :</strong> la notch, la musique, le calendrier, la météo et les autres fonctions de base restent gratuites, sans limite de durée.</li>
 <li><strong>Essai :</strong> au premier lancement, l’essai des fonctions Pro démarre et dure 14 jours, sans carte bancaire. À la fin de l'essai, les fonctions Pro se mettent en pause ; tes réglages sont gardés.</li>
-<li><strong>Dormer Pro :</strong> {PRICE['fr']}, payé une seule fois, sans abonnement. Le prix affiché au moment de l'achat fait foi.</li>
+<li><strong>Dormer Pro :</strong> {PRICE['fr']} TVA comprise, payé une seule fois, sans abonnement. Le prix affiché au moment de l'achat fait foi.</li>
 <li><strong>Mises à jour :</strong> les versions publiées après ton achat restent incluses, sans nouveau paiement.</li>
 </ul>
 
 <h2>L'achat</h2>
 <p>Les achats sont encaissés par <strong>Polar</strong> (polar.sh), qui agit comme revendeur officiel : Polar établit la facture, perçoit la TVA et traite les remboursements, selon ses propres conditions affichées au moment du paiement. Si tu as un problème avec un achat, écris aussi à {CONTACT} : je t'aiderai à le régler.</p>
+
+<h2>Droit de rétractation</h2>
+<p>Dormer Pro est un contenu numérique fourni tout de suite : la clé de licence t'est envoyée par e-mail juste après le paiement. En achetant, tu demandes cette fourniture immédiate et tu reconnais perdre ton droit de rétractation de 14 jours dès que la clé t'est envoyée (article L221-28 du Code de la consommation). L'essai gratuit de 14 jours sert justement à essayer Dormer Pro avant de l'acheter. Tu gardes dans tous les cas la garantie légale de conformité : si Dormer Pro ne marche pas comme décrit, écris à {CONTACT}.</p>
 
 <h2>Ta clé de licence</h2>
 <ul>
@@ -352,12 +356,15 @@ TERMS = {
 <ul>
 <li><strong>Free:</strong> the notch, music, calendar, weather and the other core features stay free, with no time limit.</li>
 <li><strong>Trial:</strong> the 14-day Pro trial starts when you first open Dormer, no card needed. When the trial ends, Pro features pause; your settings are kept.</li>
-<li><strong>Dormer Pro:</strong> {PRICE['en']}, paid once, no subscription. The price shown at checkout is the one that applies.</li>
+<li><strong>Dormer Pro:</strong> {PRICE['en']} VAT included, paid once, no subscription. The price shown at checkout is the one that applies.</li>
 <li><strong>Updates:</strong> versions released after your purchase stay included, at no extra cost.</li>
 </ul>
 
 <h2>Buying</h2>
 <p>Purchases are processed by <strong>Polar</strong> (polar.sh), acting as Merchant of Record: Polar issues the invoice, collects VAT and handles refunds, under its own terms shown at checkout. If you have a problem with a purchase, also write to {CONTACT} and I'll help sort it out.</p>
+
+<h2>Right of withdrawal</h2>
+<p>Dormer Pro is digital content supplied straight away: your license key is emailed right after payment. By buying, you ask for this immediate supply and acknowledge that you lose your 14-day right of withdrawal once the key is sent (EU Directive 2011/83/EU, article 16(m)). The free 14-day trial is there so you can try Dormer Pro before buying it. You always keep the legal guarantee of conformity: if Dormer Pro doesn't work as described, write to {CONTACT}.</p>
 
 <h2>Your license key</h2>
 <ul>

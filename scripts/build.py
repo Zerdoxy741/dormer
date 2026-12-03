@@ -59,7 +59,8 @@ def price_text(name: str, lang: str) -> str:
 def pro_price_block() -> str:
     p = PRICES["Dormer"]
     return (f'<!--pro-price--><span lang="en">{money(p["lifetime"], p["currency"], "en")}</span>'
-            f'<span lang="fr">{money(p["lifetime"], p["currency"], "fr")}</span><!--/pro-price-->')
+            f'<span lang="fr">{money(p["lifetime"], p["currency"], "fr")}</span>'
+            '<span class="vat"><span lang="en">VAT included</span><span lang="fr">TVA comprise</span></span><!--/pro-price-->')
 
 
 def set_fonts(page: str) -> str:
@@ -151,7 +152,9 @@ def seo_block(page: str, lang: str) -> str:
          "description": t["app_desc"], "downloadUrl": DOWNLOAD, "inLanguage": lang,
          "offers": [{"@type": "Offer", "price": "0", "priceCurrency": "EUR", "description": t["offer"]},
                     {"@type": "Offer", "name": "Dormer Pro", "price": f'{PRICES["Dormer"]["lifetime"]:.2f}',
-                     "priceCurrency": PRICES["Dormer"]["currency"], "url": BUY}]},
+                     "priceCurrency": PRICES["Dormer"]["currency"], "url": BUY,
+                     "priceSpecification": {"@type": "UnitPriceSpecification", "price": f'{PRICES["Dormer"]["lifetime"]:.2f}',
+                                            "priceCurrency": PRICES["Dormer"]["currency"], "valueAddedTaxIncluded": True}}]},
         {"@type": "VideoObject", "name": t["film_name"], "description": t["film_desc"],
          "thumbnailUrl": f"{SITE}/film/poster.jpg", "uploadDate": FILM_DATE, "duration": "PT2M13S",
          "contentUrl": f"{SITE}/film/dormer.mp4", "embedUrl": f"{url}#film", "inLanguage": lang},
