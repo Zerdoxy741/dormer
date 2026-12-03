@@ -840,7 +840,6 @@
  "site.home.d85ccb0372": "Deine 7-tägige Testphase von Dormer Pro beginnt, wenn du Dormer zum ersten Mal öffnest. Kein Konto, keine Karte.",
  "site.home.c560c0aeee": "Einmal bezahlt, für immer deins. Eine Lizenz pro Mac, mit 7 Tagen kostenloser Testphase.",
  "site.home.6637ad9251": "Die Pro-Funktionen sind 7 Tage lang aktiv, nachdem du Dormer zum ersten Mal geöffnet hast. Danach laufen die kostenlosen Funktionen weiter, und du kannst Pro mit einem Lizenzschlüssel freischalten.",
- "site.compare.d815984175": "<span class=\"txt\">10,99 € Einführungsangebot (regulär 19,99 €)</span>",
  "site.compare.f26e7dad31": "<span class=\"txt\">7 Tage</span>",
  "site.compare.bd1bb532be": "Wenn du etwas Kostenloses und Quelloffenes mit dem Wesentlichen willst, sind Boring Notch und Atoll gute Wahlen. Wenn du Live-Sport und einen Pixel-Begleiter in deiner Notch willst, probier Dormer. Die 7-tägige Pro-Testphase beginnt, wenn du die App zum ersten Mal öffnest. Die kostenlosen Funktionen bleiben danach verfügbar.",
  "site.terms.7d006f848b": "<strong>Testphase:</strong> Die 7-tägige Pro-Testphase beginnt, wenn du Dormer zum ersten Mal öffnest, ohne Karte. Wenn sie endet, pausieren die Pro-Funktionen; deine Einstellungen bleiben erhalten.",
@@ -853,7 +852,6 @@
  "site.blog-mac-volume-mixer.8f2a5cd9ba": "Nutze eine Lautstärkeregelung pro App. Mit Dormers MixVol stellst du jede App in der Notch deines MacBook ein, schaltest sie stumm oder verstärkst sie. MixVol gehört zu Dormer Pro, und die 7-tägige kostenlose Testphase beginnt beim ersten Öffnen von Dormer, ganz ohne Konto.",
  "site.blog-mac-volume-mixer.3061595b47": "Ja, Dormer ist kostenlos und seine kostenlosen Funktionen laufen weiter. Die Lautstärke pro App gehört zu Dormer Pro, einer einmaligen Lizenz von 10,99 € pro Mac, mit einer 7-tägigen kostenlosen Testphase ab dem ersten Öffnen von Dormer.",
  "site.blog-mac-volume-mixer.1b7361a346": "<strong>Teste Dormer kostenlos.</strong> Für MacBooks mit Apple-Chip und Notch mit macOS 14.2 oder neuer. Die 7-tägige Dormer-Pro-Testphase beginnt beim ersten Öffnen von Dormer. Kein Konto, keine Karte.",
- "site.home.4e89fba2e6": "<s class=\"was\">€19.99</s> €10.99<span class=\"offer\">Einführungsangebot</span>",
  "site.home.3a338e8b7e": "Die ganze Tour in einem Film: Musik, KI, Widgets, Nachrichten und eine Katze, die nicht stillsitzen kann. Mit Ton, 2 Min. 46 Sek.",
  "site.home.f915812e85": "<svg/><span>prod</span><kbd>⌃⌥Leertaste</kbd>",
  "site.home.fc810afc6e": "<svg/><span><b>prod-web</b><span class=\"mut\">SSH-Host</span></span>",
@@ -940,5 +938,11 @@
  "site.privacy.38eb66d4dd": "<strong>Ton des Mac:</strong> um den Equalizer mit der Musik zu bewegen. Der Ton wird live analysiert; nichts wird aufgenommen. Ausnahme: Meeting-Notizen, die du selbst startest (Dormer Pro).",
  "site.privacy.71bbd8912b": "<strong>Bildschirmaufnahme (optional):</strong> nur um einer Frage ein Bildschirmfoto anzuhängen, für Fenstervorschauen im Fensterwechsler und im Dock (im Speicher gehalten), um deinen Bildschirm aufzunehmen (das Video wird auf deinem Mac gespeichert) oder mit „Er schaut auf deinen Bildschirm“ für den Begleiter. Im letzten Fall beschreibt die KI von Apple auf dem Gerät das Bild auf deinem Mac und vergisst es dann: Es wird nichts gesendet. Vorschauen und der Bildschirmblick des Begleiters sind standardmäßig aus.",
  "site.privacy.30a663ab23": "<strong>Fensterwechsler (standardmäßig aus):</strong> Fenstertitel und Vorschauen bleiben im Speicher. Ein direkter Kurzbefehl zu einem Fenster merkt sich auf deinem Mac seine App, seinen Titel und das geöffnete Dokument. Auch die Dock-Vorschauen (Dormer Pro) bleiben im Speicher.",
- "site.privacy.9c61251dcb": "<strong>Wetter:</strong> Der ungefähre Standort des Mac (auf etwa 1 km) oder der Stadtname wird an Open-Meteo gesendet. Das dient der Vorhersage und der Luftqualität. Die Stadt, die du in den Einstellungen eingibst, wird ebenfalls bei Open-Meteo gesucht."
+ "site.privacy.9c61251dcb": "<strong>Wetter:</strong> Der ungefähre Standort des Mac (auf etwa 1 km) oder der Stadtname wird an Open-Meteo gesendet. Das dient der Vorhersage und der Luftqualität. Die Stadt, die du in den Einstellungen eingibst, wird ebenfalls bei Open-Meteo gesucht.",
+ "site.home.1cef0fead5": "10,99 €<span class=\"vat\">MwSt. inkl.</span><span class=\"offer\">Einführungspreis, danach 19,99 €</span>",
+ "site.compare.906430ed42": "<span class=\"txt\">10,99 € Einführungspreis (danach 19,99 €)</span>",
+ "site.terms.7dc06a33e5": "Stand: 4. Dezember 2026",
+ "site.terms.e713c88859": "<strong>Dormer Pro:</strong> 10,99 € inkl. MwSt. (Einführungspreis, danach 19,99 €), einmalig bezahlt, kein Abo. Es gilt der an der Kasse angezeigte Preis.",
+ "site.terms.7b5647fa28": "Widerrufsrecht",
+ "site.terms.15547c5912": "Dormer Pro ist ein digitaler Inhalt, der sofort bereitgestellt wird: Dein Lizenzschlüssel kommt direkt nach der Zahlung per E-Mail. Mit dem Kauf verlangst du diese sofortige Bereitstellung und bestätigst, dass du dein 14-tägiges Widerrufsrecht verlierst, sobald der Schlüssel verschickt ist (EU-Richtlinie 2011/83/EU, Artikel 16 Buchstabe m). Die kostenlose 7-Tage-Testphase ist genau dafür da, Dormer Pro vor dem Kauf auszuprobieren. Die gesetzliche Gewährleistung bleibt dir immer: Wenn Dormer Pro nicht wie beschrieben funktioniert, schreib an <a href=\"mailto:info@dormernotch.com\">info@dormernotch.com</a>."
 }

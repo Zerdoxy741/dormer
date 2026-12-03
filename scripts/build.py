@@ -52,7 +52,7 @@ def price_text(name: str, lang: str) -> str:
     if p.get("minimum"):
         s = ("from " if lang == "en" else "dès ") + s
     if p.get("regular"):
-        s += (" launch offer (regular " if lang == "en" else " en offre de lancement (au lieu de ") + money(p["regular"], p["currency"], lang) + ")"
+        s += (" launch price (then " if lang == "en" else " prix de lancement (puis ") + money(p["regular"], p["currency"], lang) + ")"
     if p.get("monthly"):
         s += (" or " if lang == "en" else " ou ") + money(p["monthly"], p["currency"], lang) + ("/mo" if lang == "en" else "/mois")
     return s
@@ -62,23 +62,22 @@ def pro_price_block() -> str:
     p = PRICES["Dormer"]
     now = (f'<span lang="en">{money(p["lifetime"], p["currency"], "en")}</span>'
            f'<span lang="fr">{money(p["lifetime"], p["currency"], "fr")}</span>')
+    vat = '<span class="vat"><span lang="en">VAT included</span><span lang="fr">TVA comprise</span></span>'
     if not p.get("regular"):
-        return f"<!--pro-price-->{now}<!--/pro-price-->"
-    was = (f'<s class="was"><span lang="en">{money(p["regular"], p["currency"], "en")}</span>'
-           f'<span lang="fr">{money(p["regular"], p["currency"], "fr")}</span></s> ')
-    tag = '<span class="offer"><span lang="en">Launch offer</span><span lang="fr">Offre de lancement</span></span>'
-    return f"<!--pro-price-->{was}{now}{tag}<!--/pro-price-->"
+        return f"<!--pro-price-->{now}{vat}<!--/pro-price-->"
+    # Pas de prix barré : un prix de référence barré doit avoir été pratiqué dans les 30 jours (directive Omnibus).
+    # On annonce le prix de lancement et le prix qui suivra.
+    tag = (f'<span class="offer"><span lang="en">Launch price, then {money(p["regular"], p["currency"], "en")}</span>'
+           f'<span lang="fr">Prix de lancement, puis {money(p["regular"], p["currency"], "fr")}</span></span>')
+    return f"<!--pro-price-->{now}{vat}{tag}<!--/pro-price-->"
 
 
 def pro_price_spec() -> dict:
-    """Normal price shown struck through next to the launch offer (schema.org StrikethroughPrice)."""
+    """Price as charged, VAT included. No StrikethroughPrice: the regular price hasn't been charged yet (Omnibus)."""
     p = PRICES["Dormer"]
-    if not p.get("regular"):
-        return {}
     return {"priceSpecification": [
-        {"@type": "UnitPriceSpecification", "price": f'{p["lifetime"]:.2f}', "priceCurrency": p["currency"]},
-        {"@type": "UnitPriceSpecification", "priceType": "https://schema.org/StrikethroughPrice",
-         "price": f'{p["regular"]:.2f}', "priceCurrency": p["currency"]}]}
+        {"@type": "UnitPriceSpecification", "price": f'{p["lifetime"]:.2f}', "priceCurrency": p["currency"],
+         "valueAddedTaxIncluded": True}]}
 
 
 def set_fonts(page: str) -> str:

@@ -840,7 +840,6 @@
  "site.home.d85ccb0372": "Dormer Pro 的 7 天试用从你首次打开 Dormer 时开始。无需账户，无需银行卡。",
  "site.home.c560c0aeee": "一次付费，永久拥有。每台 Mac 一个许可证，含 7 天免费试用。",
  "site.home.6637ad9251": "首次打开 Dormer 后的 7 天内，Pro 功能全部开启。之后免费功能继续可用，你可以用许可证密钥解锁 Pro。",
- "site.compare.d815984175": "<span class=\"txt\">10.99 欧元 首发优惠（原价 19.99 欧元）</span>",
  "site.compare.f26e7dad31": "<span class=\"txt\">7 天</span>",
  "site.compare.bd1bb532be": "如果你想要免费、开源、功能基础的应用，Boring Notch 和 Atoll 是不错的选择。如果你想在刘海里看实时体育赛事并养一只像素桌宠，试试 Dormer。7 天 Pro 试用从你首次打开应用时开始。之后免费功能仍然可用。",
  "site.terms.7d006f848b": "<strong>试用：</strong>7 天 Pro 试用从你首次打开 Dormer 时开始，无需银行卡。试用结束后，Pro 功能暂停；你的设置会保留。",
@@ -853,7 +852,6 @@
  "site.blog-mac-volume-mixer.8f2a5cd9ba": "使用按应用的音量控制。借助 Dormer 的 MixVol，你可以在 MacBook 的刘海里调节、静音或增益每个应用。MixVol 属于 Dormer Pro，7 天免费试用从你首次打开 Dormer 时开始，无需账户。",
  "site.blog-mac-volume-mixer.3061595b47": "是的，Dormer 可免费下载，其免费功能会一直可用。按应用音量属于 Dormer Pro，每台 Mac 一次性 10.99 欧元的许可证，7 天免费试用从你首次打开 Dormer 时开始。",
  "site.blog-mac-volume-mixer.1b7361a346": "<strong>免费试用 Dormer。</strong>适用于搭载 Apple 芯片、带刘海并运行 macOS 14.2 或更高版本的 MacBook。7 天 Dormer Pro 试用从你首次打开 Dormer 时开始。无需账户，无需银行卡。",
- "site.home.4e89fba2e6": "<s class=\"was\">€19.99</s> €10.99<span class=\"offer\">首发优惠</span>",
  "site.home.3a338e8b7e": "整个体验浓缩成一部影片：音乐、AI、小组件、消息，还有一只坐不住的猫。有声音，2 分 46 秒。",
  "site.home.f915812e85": "<svg/><span>prod</span><kbd>⌃⌥空格</kbd>",
  "site.home.fc810afc6e": "<svg/><span><b>prod-web</b><span class=\"mut\">SSH 主机</span></span>",
@@ -940,5 +938,11 @@
  "site.privacy.38eb66d4dd": "<strong>Mac 的声音：</strong>用于让均衡器随音乐跳动。声音是实时分析的，不会被录制。你自己开始的会议记录（Dormer Pro）期间除外。",
  "site.privacy.71bbd8912b": "<strong>屏幕录制（可选）：</strong>仅用于给提问附上截屏、窗口切换器和程序坞中的窗口预览（保存在内存中）、录制屏幕（视频保存在你的 Mac 上），或在“它会看你的屏幕”开启时供桌宠使用。最后这种情况下，由 Apple 的设备端 AI 在你的 Mac 上描述图像，然后忘掉它：不会发送任何内容。预览和桌宠看屏幕默认关闭。",
  "site.privacy.30a663ab23": "<strong>窗口切换器（默认关闭）：</strong>窗口标题和预览保存在内存中。窗口的直达快捷键会在你的 Mac 上记住它的应用、标题和打开的文档。程序坞预览（Dormer Pro）同样只保存在内存中。",
- "site.privacy.9c61251dcb": "<strong>天气：</strong>Mac 的大致位置（约 1 公里）或城市名会发送给 Open-Meteo。用于天气预报和空气质量。你在设置中输入的城市也会通过 Open-Meteo 查找。"
+ "site.privacy.9c61251dcb": "<strong>天气：</strong>Mac 的大致位置（约 1 公里）或城市名会发送给 Open-Meteo。用于天气预报和空气质量。你在设置中输入的城市也会通过 Open-Meteo 查找。",
+ "site.home.1cef0fead5": "€10.99<span class=\"vat\">含增值税</span><span class=\"offer\">首发价，之后 19.99 欧元</span>",
+ "site.compare.906430ed42": "<span class=\"txt\">10.99 欧元 首发价（之后 19.99 欧元）</span>",
+ "site.terms.7dc06a33e5": "更新于 2026 年 12 月 4 日",
+ "site.terms.e713c88859": "<strong>Dormer Pro：</strong>10.99 欧元，含增值税（首发价，之后 19.99 欧元），一次付费，无订阅。以结账时显示的价格为准。",
+ "site.terms.7b5647fa28": "撤销权",
+ "site.terms.15547c5912": "Dormer Pro 是立即提供的数字内容：付款后，许可证密钥会立刻通过电子邮件发送给你。购买即表示你要求立即提供，并确认密钥发出后即失去 14 天撤销权（欧盟第 2011/83/EU 号指令第 16 条 (m) 项）。7 天免费试用正是为了让你在购买前试用 Dormer Pro。你始终享有法定的符合性保证：如果 Dormer Pro 无法按描述正常工作，请写信至 <a href=\"mailto:info@dormernotch.com\">info@dormernotch.com</a>。"
 }

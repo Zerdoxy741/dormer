@@ -840,7 +840,6 @@
  "site.home.d85ccb0372": "Dormer Proの7日間体験は、初めてDormerを開いたときに始まります。アカウントもカードも不要です。",
  "site.home.c560c0aeee": "一度払えばずっとあなたのもの。Mac 1台につき1ライセンス、7日間の無料体験付き。",
  "site.home.6637ad9251": "初めてDormerを開いてから7日間、Pro機能がオンになります。その後も無料機能は使い続けられ、ライセンスキーでProを解放できます。",
- "site.compare.d815984175": "<span class=\"txt\">10.99 ユーロ（発売記念価格、通常 19.99 ユーロ）</span>",
  "site.compare.f26e7dad31": "<span class=\"txt\">7日間</span>",
  "site.compare.bd1bb532be": "基本機能だけの無料のオープンソースがよければ、Boring Notch や Atoll がおすすめです。ライブスポーツやノッチの中のピクセルのペットがほしいなら、Dormer をお試しください。7 日間の Pro 試用は、アプリを初めて開いたときに始まります。その後も無料機能は使えます。",
  "site.terms.7d006f848b": "<strong>試用:</strong> 7 日間の Pro 試用は、Dormer を初めて開いたときに始まり、カードは不要です。終了すると Pro 機能は一時停止しますが、設定は残ります。",
@@ -853,7 +852,6 @@
  "site.blog-mac-volume-mixer.8f2a5cd9ba": "App ごとの音量コントロールを使います。Dormer の MixVol なら、MacBook のノッチから各 App を調整、ミュート、ブーストできます。MixVol は Dormer Pro の一部で、7 日間の無料試用は Dormer を初めて開いたときに始まり、アカウントは不要です。",
  "site.blog-mac-volume-mixer.3061595b47": "はい、Dormer は無料でダウンロードでき、無料機能はずっと使えます。App ごとの音量は Dormer Pro の一部で、Mac 1 台につき 10.99 ユーロの買い切りライセンスです。7 日間の無料試用は Dormer を初めて開いたときに始まります。",
  "site.blog-mac-volume-mixer.1b7361a346": "<strong>Dormer を無料で試す。</strong>Apple シリコン搭載でノッチがあり、macOS 14.2 以降の MacBook 向け。7 日間の Dormer Pro 試用は、Dormer を初めて開いたときに始まります。アカウントもカードも不要です。",
- "site.home.4e89fba2e6": "<s class=\"was\">€19.99</s> €10.99<span class=\"offer\">発売記念価格</span>",
  "site.home.3a338e8b7e": "ツアーをまるごと1本のムービーに：音楽、AI、ウィジェット、メッセージ、そしてじっとしていないネコ。音声あり、2分46秒。",
  "site.home.f915812e85": "<svg/><span>prod</span><kbd>⌃⌥スペース</kbd>",
  "site.home.fc810afc6e": "<svg/><span><b>prod-web</b><span class=\"mut\">SSHホスト</span></span>",
@@ -940,5 +938,11 @@
  "site.privacy.38eb66d4dd": "<strong>Mac のサウンド:</strong> イコライザーを音楽に合わせて動かすために使います。音はリアルタイムで解析され、録音されません。ただし、ご自身で開始した会議メモ（Dormer Pro）の間は除きます。",
  "site.privacy.71bbd8912b": "<strong>画面収録（任意）:</strong> 質問にスクリーンショットを添付するとき、ウィンドウスイッチャーとDockのウィンドウプレビュー（メモリ上）、画面の収録（動画はMacに保存されます）、または「画面を見る」を有効にしたときのペットのために限って使います。最後の場合、Apple のオンデバイス AI が Mac 上で画像を説明し、そのあと忘れます。何も送信されません。プレビューとペットが画面を見る機能は、初期設定ではオフです。",
  "site.privacy.30a663ab23": "<strong>ウィンドウスイッチャー（初期設定でオフ）:</strong> ウィンドウのタイトルとプレビューはメモリ上に留まります。特定のウィンドウへの直接ショートカットは、その App、タイトル、開いている書類を Mac 上に記憶します。Dockのプレビュー（Dormer Pro）もメモリ上に置かれます。",
- "site.privacy.9c61251dcb": "<strong>天気:</strong> Mac のおおよその位置（約 1 km の精度）または都市名が Open-Meteo に送られます。予報と空気質のためです。設定で入力した都市もOpen-Meteoで検索されます。"
+ "site.privacy.9c61251dcb": "<strong>天気:</strong> Mac のおおよその位置（約 1 km の精度）または都市名が Open-Meteo に送られます。予報と空気質のためです。設定で入力した都市もOpen-Meteoで検索されます。",
+ "site.home.1cef0fead5": "€10.99<span class=\"vat\">税込</span><span class=\"offer\">発売記念価格、その後 19.99 ユーロ</span>",
+ "site.compare.906430ed42": "<span class=\"txt\">10.99 ユーロ（発売記念価格、その後 19.99 ユーロ）</span>",
+ "site.terms.7dc06a33e5": "2026年12月4日更新",
+ "site.terms.e713c88859": "<strong>Dormer Pro：</strong>10.99 ユーロ（税込、発売記念価格、その後 19.99 ユーロ）、一度だけの支払いでサブスクリプションなし。購入時に表示される価格が適用されます。",
+ "site.terms.7b5647fa28": "撤回権",
+ "site.terms.15547c5912": "Dormer Pro はすぐに提供されるデジタルコンテンツです。ライセンスキーは支払いの直後にメールで届きます。購入することで、この即時提供を求め、キーが送信された時点で 14 日間の撤回権を失うことに同意したものとします（EU 指令 2011/83/EU 第 16 条 (m)）。7 日間の無料トライアルは、購入前に Dormer Pro を試すためにあります。法律上の適合性保証はいつでも有効です。Dormer Pro が説明どおりに動かない場合は <a href=\"mailto:info@dormernotch.com\">info@dormernotch.com</a> までご連絡ください。"
 }

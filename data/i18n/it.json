@@ -840,7 +840,6 @@
  "site.home.d85ccb0372": "La tua prova di 7 giorni di Dormer Pro inizia quando apri Dormer per la prima volta. Nessun account, nessuna carta.",
  "site.home.c560c0aeee": "Si paga una volta, è tuo per sempre. Una licenza per Mac, con 7 giorni di prova gratuita.",
  "site.home.6637ad9251": "Le funzioni Pro sono attive per 7 giorni dalla prima apertura di Dormer. Dopo, le funzioni gratuite continuano a funzionare e puoi sbloccare Pro con una chiave di licenza.",
- "site.compare.d815984175": "<span class=\"txt\">10,99 € offerta di lancio (prezzo pieno 19,99 €)</span>",
  "site.compare.f26e7dad31": "<span class=\"txt\">7 giorni</span>",
  "site.compare.bd1bb532be": "Se vuoi qualcosa di gratuito e open source con le basi, Boring Notch e Atoll sono buone scelte. Se vuoi lo sport in diretta e un compagno di pixel nel notch, prova Dormer. La prova Pro di 7 giorni inizia alla prima apertura dell'app. Le funzioni gratuite restano disponibili dopo.",
  "site.terms.7d006f848b": "<strong>Prova:</strong> la prova Pro di 7 giorni inizia alla prima apertura di Dormer, senza carta. Quando finisce, le funzioni Pro si fermano; le tue impostazioni restano.",
@@ -853,7 +852,6 @@
  "site.blog-mac-volume-mixer.8f2a5cd9ba": "Usa un controllo del volume per app. Con MixVol di Dormer regoli, silenzi o amplifichi ogni app dal notch del tuo MacBook. MixVol fa parte di Dormer Pro, e la prova gratuita di 7 giorni inizia alla prima apertura di Dormer, senza bisogno di un account.",
  "site.blog-mac-volume-mixer.3061595b47": "Sì, Dormer si scarica gratis e le sue funzioni gratuite continuano a funzionare. Il volume per app fa parte di Dormer Pro, una licenza una tantum da 10,99 € per Mac, con una prova gratuita di 7 giorni che inizia alla prima apertura di Dormer.",
  "site.blog-mac-volume-mixer.1b7361a346": "<strong>Prova Dormer gratis.</strong> Per MacBook con chip Apple e notch, con macOS 14.2 o successivo. La prova di 7 giorni di Dormer Pro inizia alla prima apertura di Dormer. Nessun account, nessuna carta.",
- "site.home.4e89fba2e6": "<s class=\"was\">€19.99</s> €10.99<span class=\"offer\">Offerta di lancio</span>",
  "site.home.3a338e8b7e": "Tutto il tour in un film: musica, IA, widget, messaggi e un gatto che non sta fermo. Con l'audio, 2 min 46 s.",
  "site.home.f915812e85": "<svg/><span>prod</span><kbd>⌃⌥Spazio</kbd>",
  "site.home.fc810afc6e": "<svg/><span><b>prod-web</b><span class=\"mut\">Host SSH</span></span>",
@@ -940,5 +938,11 @@
  "site.privacy.38eb66d4dd": "<strong>Audio del Mac:</strong> per muovere l'equalizzatore a tempo con la musica. L'audio viene analizzato in tempo reale; nulla viene registrato. Tranne durante le note di riunione che avvii tu (Dormer Pro).",
  "site.privacy.71bbd8912b": "<strong>Registrazione schermo (facoltativa):</strong> solo per allegare un'istantanea a una domanda, per le anteprime delle finestre nel selettore e nel Dock (tenute in memoria), per registrare lo schermo (il video viene salvato sul tuo Mac) o, con “Guarda il tuo schermo”, per il compagno. In quest'ultimo caso l'IA di Apple sul dispositivo descrive l'immagine sul tuo Mac e poi la dimentica: nulla viene inviato. Le anteprime e lo sguardo del compagno sullo schermo sono disattivati per impostazione predefinita.",
  "site.privacy.30a663ab23": "<strong>Selettore finestre (disattivato per impostazione predefinita):</strong> titoli e anteprime delle finestre restano in memoria. Una scorciatoia diretta a una finestra ricorda sul tuo Mac la sua app, il suo titolo e il documento aperto. Anche le anteprime del Dock (Dormer Pro) restano in memoria.",
- "site.privacy.9c61251dcb": "<strong>Meteo:</strong> la posizione approssimativa del Mac (a circa 1 km) o il nome della città viene inviato a Open-Meteo. Serve per le previsioni e la qualità dell'aria. Anche la città che scrivi nelle impostazioni viene cercata su Open-Meteo."
+ "site.privacy.9c61251dcb": "<strong>Meteo:</strong> la posizione approssimativa del Mac (a circa 1 km) o il nome della città viene inviato a Open-Meteo. Serve per le previsioni e la qualità dell'aria. Anche la città che scrivi nelle impostazioni viene cercata su Open-Meteo.",
+ "site.home.1cef0fead5": "10,99 €<span class=\"vat\">IVA inclusa</span><span class=\"offer\">Prezzo di lancio, poi 19,99 €</span>",
+ "site.compare.906430ed42": "<span class=\"txt\">10,99 € prezzo di lancio (poi 19,99 €)</span>",
+ "site.terms.7dc06a33e5": "Aggiornato il 4 dicembre 2026",
+ "site.terms.e713c88859": "<strong>Dormer Pro:</strong> 10,99 € IVA inclusa (prezzo di lancio, poi 19,99 €), pagamento unico, nessun abbonamento. Vale il prezzo mostrato al momento del pagamento.",
+ "site.terms.7b5647fa28": "Diritto di recesso",
+ "site.terms.15547c5912": "Dormer Pro è un contenuto digitale fornito subito: la chiave di licenza ti arriva via email appena dopo il pagamento. Acquistando, chiedi questa fornitura immediata e riconosci di perdere il diritto di recesso di 14 giorni non appena la chiave viene inviata (Direttiva 2011/83/UE, articolo 16, lettera m). La prova gratuita di 7 giorni serve proprio a provare Dormer Pro prima di acquistarlo. Mantieni sempre la garanzia legale di conformità: se Dormer Pro non funziona come descritto, scrivi a <a href=\"mailto:info@dormernotch.com\">info@dormernotch.com</a>."
 }
