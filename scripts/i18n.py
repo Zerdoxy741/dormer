@@ -75,10 +75,14 @@ def alternates(key: str) -> str:
 
 
 def redirect_script() -> str:
-    """Renvoie vers la langue choisie plus tôt (jamais d'après la langue du navigateur), seulement depuis l'accueil."""
+    """Renvoie vers la langue choisie plus tôt, seulement depuis l'accueil. Sans choix enregistré, l'accueil anglais
+    renvoie vers la langue du navigateur quand le site la propose (comme le faisait le site en anglais / français)."""
     home = {LANGS[l][1]: path("home", l) for l in ORDER}
     return ("<script>(function(){var P=document.documentElement.lang,p=null;try{p=localStorage.getItem('lang')}catch(e){}\n"
             f"var u={json.dumps(home, separators=(',', ':'))};\n"
+            "if(!p&&P==='en'){var L=navigator.languages||[navigator.language||''];"
+            "for(var i=0;i<L.length&&!p;i++){var b=String(L[i]).toLowerCase().split('-')[0];"
+            "if(b==='en')break;p=b==='pt'?'pt-BR':b==='zh'?'zh-Hans':(u[b]?b:null);}}\n"
             "if(p&&p!==P&&u[p]&&location.protocol!=='file:'&&location.pathname===u[P])location.replace(u[p]+location.hash);})();</script>")
 
 
