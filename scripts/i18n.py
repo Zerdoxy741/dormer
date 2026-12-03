@@ -193,7 +193,7 @@ def apply(src: str, key: str, lang: str, extra: dict | None = None):
     src = re.sub(r"<!--langmenu-->.*?<!--/langmenu-->", lambda _: legacy_link(key), src, flags=re.S)
     p, ids = segments(src, key)
     tab = {**table(lang), **(small(f"demo-{lang}.json").get("seg", {}) if key == "home" else {}), **(extra or {})}
-    edits, done, mapping = [], [], {}
+    edits, done, mapping, attrs = [], [], {}, {}
     for x, i in zip(p.segs, ids):
         t = tab.get(i)
         dm = re.fullmatch(r"([A-Z][a-z]+) (\d{1,2}), (\d{4})", x.text) if x.kind == "text" else None
@@ -209,11 +209,13 @@ def apply(src: str, key: str, lang: str, extra: dict | None = None):
         elif x.kind == "title":
             edits.append((x.start, x.end, html.escape(t, quote=False)))
         else:
-            a, b = x.tag
-            tag = src[a:b]
-            new = re.sub(rf'(\s{re.escape(x.attr)}\s*=\s*")[^"]*(")',
+            attrs.setdefault(x.tag, []).append((x.attr, t))   # plusieurs attributs d'une même balise (title + aria-label)
+    for (a, b), items in attrs.items():
+        tag = src[a:b]
+        for attr, t in items:
+            tag = re.sub(rf'(\s{re.escape(attr)}\s*=\s*")[^"]*(")',
                          lambda m: m.group(1) + html.escape(t, quote=True) + m.group(2), tag, count=1)
-            edits.append((a, b, new))
+        edits.append((a, b, tag))
     edits += [(a, b, "") for a, b in p.cuts]
     edits.sort(key=lambda e: (e[0], -(e[1] - e[0])))
     out, pos = [], 0
