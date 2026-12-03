@@ -1,0 +1,270 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>سجل الحافظة في Mac: كيف ترى ما نسخته · Dormer</title>
+<meta name="description" content="يحتفظ جهاز Mac بآخر ما نسخته فقط ما لم تفعّل السجل. إليك كيف ترى النسخ السابقة وتحمي كلمات المرور وتبقي السجل في النوتش.">
+<meta name="theme-color" content="#1b2147">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon-96.png?v=2" type="image/png" sizes="96x96">
+<link rel="icon" href="/logo.svg?v=2" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=2">
+<link rel="canonical" href="https://dormernotch.com/ar/blog/copy-paste-history-mac/">
+<link rel="alternate" hreflang="en" href="https://dormernotch.com/blog/copy-paste-history-mac/">
+<link rel="alternate" hreflang="de" href="https://dormernotch.com/de/blog/copy-paste-history-mac/">
+<link rel="alternate" hreflang="es" href="https://dormernotch.com/es/blog/copy-paste-history-mac/">
+<link rel="alternate" hreflang="it" href="https://dormernotch.com/it/blog/copy-paste-history-mac/">
+<link rel="alternate" hreflang="pt-BR" href="https://dormernotch.com/pt-br/blog/copy-paste-history-mac/">
+<link rel="alternate" hreflang="ru" href="https://dormernotch.com/ru/blog/copy-paste-history-mac/">
+<link rel="alternate" hreflang="ja" href="https://dormernotch.com/ja/blog/copy-paste-history-mac/">
+<link rel="alternate" hreflang="zh-Hans" href="https://dormernotch.com/zh/blog/copy-paste-history-mac/">
+<link rel="alternate" hreflang="hi" href="https://dormernotch.com/hi/blog/copy-paste-history-mac/">
+<link rel="alternate" hreflang="ar" href="https://dormernotch.com/ar/blog/copy-paste-history-mac/">
+<link rel="alternate" hreflang="x-default" href="https://dormernotch.com/blog/copy-paste-history-mac/">
+<link rel="alternate" type="application/rss+xml" title="مدونة Dormer" href="https://dormernotch.com/blog/feed.xml">
+<meta property="og:type" content="article">
+<meta property="og:title" content="سجل الحافظة في Mac: كيف ترى ما نسخته">
+<meta property="og:description" content="يحتفظ جهاز Mac بآخر ما نسخته فقط ما لم تفعّل السجل. إليك كيف ترى النسخ السابقة وتحمي كلمات المرور وتبقي السجل في النوتش.">
+<meta property="og:image" content="https://dormernotch.com/blog/copy-paste-history-mac/cover.jpg">
+<meta property="og:url" content="https://dormernotch.com/ar/blog/copy-paste-history-mac/">
+<meta property="og:site_name" content="Dormer">
+<meta property="article:published_time" content="2026-11-27">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "سجل الحافظة في Mac: كيف ترى ما نسخته", "description": "يحتفظ جهاز Mac بآخر ما نسخته فقط ما لم تفعّل السجل. إليك كيف ترى النسخ السابقة وتحمي كلمات المرور وتبقي السجل في النوتش.", "image": "https://dormernotch.com/blog/copy-paste-history-mac/cover.jpg", "datePublished": "2026-11-27", "dateModified": "2026-11-27", "inLanguage": "ar", "mainEntityOfPage": "https://dormernotch.com/blog/copy-paste-history-mac/", "author": {"@type": "Organization", "name": "Dormer", "url": "https://dormernotch.com/ar/"}, "publisher": {"@type": "Organization", "name": "Dormer", "logo": {"@type": "ImageObject", "url": "https://dormernotch.com/icon.png"}}}]</script>
+<link rel="preload" href="/fonts/young-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/figtree-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/figtree-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<style>@font-face {font-family: 'Young Serif';font-style: normal;font-weight: 400;font-display: swap;src: url(/fonts/young-serif-latin-400-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}@font-face {font-family: 'Young Serif';font-style: normal;font-weight: 400;font-display: swap;src: url(/fonts/young-serif-latin-ext-400-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 400;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-400-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 400;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-ext-400-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 500;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-500-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 500;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-ext-500-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 600;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-600-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 600;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-ext-600-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 700;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-700-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 700;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-ext-700-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}</style>
+<style>
+:root{--sky:#1b2147;--sky2:#141936;--deep:#0f1330;--lamp:#ffcf70;--lamp-ink:#241c33;--ink:#f3ead8;--mist:#b3b8da;--faint:#8a91bb;--line:rgba(243,234,216,.13);--line2:rgba(243,234,216,.24);--serif:"Young Serif",Georgia,serif;--sans:"Figtree",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{overflow-x:clip;background:var(--deep);scrollbar-color:#6b4a5a var(--deep)}
+body{background:linear-gradient(180deg,var(--sky) 0,var(--sky) 900px,var(--sky2) 2200px,var(--deep) 100%);color:var(--ink);font:17px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
+::selection{background:var(--lamp);color:var(--lamp-ink)}
+:focus-visible{outline:2px solid var(--lamp);outline-offset:3px;border-radius:6px}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+.narrow{max-width:820px}
+nav{position:sticky;top:0;z-index:5;background:rgba(27,33,71,.94);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:16px;height:64px}
+.brand{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-size:21px}
+.brand img{width:30px;height:30px;border-radius:8px}
+.sp{margin-left:auto}
+.lang{display:inline-block;border:1px solid var(--line2);border-radius:8px;padding:4px 9px;font-size:13px;font-weight:600;color:var(--mist)}
+.lang:hover{color:var(--ink);border-color:var(--ink)}
+.navlink{font-size:15px;font-weight:600;color:var(--mist)}
+.navlink:hover,.navlink[aria-current]{color:var(--lamp)}
+.btn{display:inline-flex;align-items:center;gap:9px;border-radius:12px;padding:14px 22px;font-weight:600;font-size:16px;background:var(--lamp);color:var(--lamp-ink);transition:background .2s,box-shadow .2s}
+.btn:hover{background:#ffdb8f;box-shadow:0 10px 28px -8px rgba(255,207,112,.55)}
+.btn.sm{padding:9px 15px;font-size:14.5px;border-radius:10px}
+header{padding:84px 0 20px}
+h1,h2{font-family:var(--serif);font-weight:400;letter-spacing:-.012em;text-wrap:balance}
+h1{font-size:clamp(38px,5.8vw,68px);line-height:1.02;max-width:16ch}
+.lead{color:var(--mist);font-size:19px;margin-top:20px;max-width:62ch}
+section{padding:56px 0}
+h2{font-size:clamp(28px,3.4vw,38px);line-height:1.12;margin-bottom:22px}
+footer{border-top:1px solid var(--line);padding:30px 0 44px;font-size:14.5px;color:var(--faint)}
+footer .wrap{display:flex;gap:20px;flex-wrap:wrap}
+footer a:hover{color:var(--ink)}
+.doc h2{margin-top:44px}.doc h2:first-child{margin-top:0}.doc h3{font-size:18px;font-weight:600;margin-top:22px}
+.doc p,.doc li{color:var(--mist);max-width:68ch}.doc p+p{margin-top:12px}.doc ul{margin:10px 0 0 22px}.doc li{margin-top:6px}
+.doc strong{color:var(--ink);font-weight:600}.doc a{text-decoration:underline;text-underline-offset:3px}.doc a:hover{color:var(--ink)}
+.doc code{font-size:14px;background:rgba(243,234,216,.08);border-radius:6px;padding:2px 6px;word-break:break-all}
+.doc pre{background:rgba(243,234,216,.06);border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-top:10px;overflow-x:auto;font-size:14px;color:var(--ink)}
+.updated{color:var(--faint);font-size:14px;margin-top:14px}
+.rel{border-top:1px solid var(--line);padding-top:22px;margin-top:26px}.rel:first-of-type{border-top:0;margin-top:0;padding-top:0}
+.rel h3{margin-top:0;font-family:var(--serif);font-weight:400;font-size:24px}.rel .when{color:var(--faint);font-size:14px;margin-top:2px}
+.rel h4{margin:18px 0 6px;font-size:16px;font-weight:600;color:var(--lamp)}
+.rel .sum{color:var(--faint);font-size:13.5px;margin-top:10px}
+@media (max-width:640px){header{padding-top:56px}.wrap{padding:0 18px}.brand span{display:none}nav .wrap{gap:12px}}
+.doc h2{scroll-margin-top:80px}.doc ol{margin:10px 0 0 22px}.doc ol li{padding-left:4px}
+.doc figure{margin:28px 0 0}.doc figure img,.cover img{display:block;width:100%;height:auto;border-radius:14px;border:1px solid var(--line)}
+.cover{margin:26px 0 8px}.byline{color:var(--faint);font-size:14px;margin-top:14px}
+.cta{margin-top:44px;padding:22px 24px;border:1px solid var(--line);border-radius:14px;background:rgba(243,234,216,.04)}
+.cta p{margin:0}.cta a.btn{display:inline-block;margin-top:14px;background:var(--lamp,#ffcf70);color:#1b2147;font-weight:600;
+text-decoration:none;padding:10px 18px;border-radius:10px}.cta a.btn:hover{color:#1b2147;filter:brightness(1.05)}
+.posts{list-style:none;margin:0!important;padding:0}.posts li{border-top:1px solid var(--line);padding:22px 0;margin:0!important;max-width:none}
+.posts li:first-child{border-top:0;padding-top:0}.posts a{text-decoration:none!important;color:var(--ink);font-family:var(--serif);font-size:24px;line-height:1.25}
+.doc table{width:100%;border-collapse:collapse;margin-top:18px;font-size:15px}.doc th,.doc td{text-align:left;vertical-align:top;padding:10px 12px;border-bottom:1px solid var(--line)}
+.doc th{color:var(--ink);font-weight:600;border-bottom-color:var(--line2)}.doc .tbl{overflow-x:auto}
+.posts a:hover{text-decoration:underline!important}.posts p{margin-top:6px}.posts .when{color:var(--faint);font-size:14px;margin-top:6px}
+</style>
+<style id="lm-css">
+.lm{position:relative;font-size:13px;font-family:inherit}
+.lm summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:7px;border:1px solid var(--line2,rgba(243,234,216,.24));border-radius:8px;padding:4px 9px;font-weight:600;color:var(--mist,#b3b8da);user-select:none}
+.lm summary::-webkit-details-marker{display:none}
+.lm summary::after{content:"";width:5px;height:5px;border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(45deg) translateY(-2px)}
+.lm summary:hover,.lm[open] summary{color:var(--ink,#f3ead8);border-color:var(--ink,#f3ead8)}
+.lm ul{position:absolute;inset-inline-end:0;top:calc(100% + 8px);z-index:80;list-style:none;margin:0;padding:6px;min-width:200px;max-height:75vh;overflow:auto;background:#141936;border:1px solid var(--line2,rgba(243,234,216,.24));border-radius:12px;box-shadow:0 14px 34px rgba(0,0,0,.45)}
+.lm li{margin:0;padding:0}
+.lm li a{display:block;padding:9px 12px;border-radius:8px;color:var(--ink,#f3ead8);white-space:nowrap;text-decoration:none;font-size:15px}
+.lm li a:hover,.lm li a:focus-visible{background:rgba(243,234,216,.12)}
+.lm li a[aria-current]{color:var(--lamp,#ffcf70);font-weight:600}
+.mt{max-width:1120px;margin:0 auto;padding:12px 24px}
+.mt p{margin:0;padding:10px 14px;border:1px solid var(--line2,rgba(243,234,216,.24));border-inline-start:4px solid var(--lamp,#ffcf70);border-radius:10px;background:rgba(255,207,112,.1);color:var(--ink,#f3ead8);font-size:15px;line-height:1.5}
+.mt a{text-decoration:underline;text-underline-offset:3px}
+</style>
+<script>document.addEventListener('keydown',function(e){if(e.key==='Escape'){var m=document.querySelector('.lm[open]');if(m){m.open=false;m.querySelector('summary').focus()}}});
+document.addEventListener('click',function(e){var m=document.querySelector('.lm[open]');if(m&&!m.contains(e.target))m.open=false});</script>
+<style id="lx">html:lang(ar){--serif:"Geeza Pro","Noto Naskh Arabic","Segoe UI",Tahoma,serif;--sans:-apple-system,"Geeza Pro","Noto Sans Arabic","Segoe UI",Tahoma,sans-serif}html:lang(ar) body{line-height:1.75}html:lang(de) body,html:lang(ru) body,html:lang(hi) body{overflow-wrap:break-word;hyphens:auto}html:lang(de) :is(h1,h2,h3,h4,.btn,.card,li,td,th),html:lang(ru) :is(h1,h2,h3,h4,.btn,.card,li,td,th),html:lang(hi) :is(h1,h2,h3,h4,.btn,.card,li,td,th){overflow-wrap:break-word;hyphens:auto;min-width:0}html:lang(de) h1,html:lang(ru) h1,html:lang(de) h2,html:lang(ru) h2{font-size-adjust:none}html:lang(ar) *,html:lang(hi) *{letter-spacing:0!important}html:lang(ar) :is(code,pre,kbd,samp,.ltr){direction:ltr;unicode-bidi:isolate;text-align:left}[dir=rtl] :is(.arrow,.chev){transform:scaleX(-1)}[dir=rtl] :is(nav .links,footer .r){margin-left:0;margin-inline-start:auto}
+[dir=rtl] :is(.bdg,.rest .pro){margin-left:0;margin-inline-start:6px}
+[dir=rtl] :is(.stagewrap,.stage,.macscreen){direction:ltr}
+[dir=rtl] :is(.stagewrap,.stage,.macscreen) :is(p,b,span,small,em,strong,button,label,li,h4,div){unicode-bidi:plaintext}
+[dir=rtl] .plan li:before{transform:translateY(-3px) rotate(-45deg)}</style>
+</head>
+<body>
+<nav><div class="wrap">
+  <a class="brand" href="/ar/" aria-label="Dormer"><img src="/icon-64.png?v=2" alt="Dormer logo" width="32" height="32"><span>Dormer</span></a> <span class="sp"></span> <a class="navlink" href="/ar/blog/">المدونة</a> <a class="navlink" href="/ar/">الرئيسية</a>
+</div></nav>
+<header><div class="wrap narrow">
+  <h1>سجل الحافظة في Mac: كيف ترى ما نسخته</h1>
+  <p class="byline">بقلم فريق Dormer · <time datetime="2026-11-27">27 نوفمبر 2026</time></p>
+  <figure class="cover"><img src="/blog/copy-paste-history-mac/cover.jpg" alt="بطاقات إيزومترية توحي بسجل حافظة يمكن استرجاعه" width="1260" height="720" fetchpriority="high"></figure>
+</div></header>
+<main class="wrap narrow doc">
+<section>
+<p>يتذكّر Mac افتراضيًا عنصرًا واحدًا منسوخًا: فالضغط التالي على Command-C يستبدل السابق. وللحصول على سجل نسخ ولصق حقيقي، تفعّل سجل الحافظة في Spotlight الذي تتضمنه إصدارات macOS الأحدث، أو تستخدم مدير حافظة يعيش حيث تنظر أصلًا. بنينا Dormer، تطبيق Mac لأجهزة MacBook ذات النوتش، ليضع سجل الحافظة في النوتش، بجانب الموسيقى والتقويم ورفّ الملفات التي تستخدمها هناك أصلًا. يغطي هذا الدليل الطريقين خطوة بخطوة، إضافة إلى جانب الخصوصية الذي تتجاهله معظم الأدلة.</p>
+
+<h2 id="tldr">باختصار</h2>
+<ul>
+<li>افتراضيًا، يحتفظ macOS بآخر ما نسخته فقط. ويحتاج السجل القابل للتمرير إلى بحث الحافظة في Spotlight أو إلى مدير حافظة.</li>
+<li>يُفتح سجل Spotlight (<a href="https://support.apple.com/guide/mac-help/search-your-clipboard-history-mchl40d5b86b/mac">وفق تعليمات Apple</a>) بـ Command-مسافة ثم Command-4. ويحتاج إلى macOS حديث ويُوصَل إليه عبر البحث.</li>
+<li>قد يتضمن كل ما تنسخه كلمات مرور ورموزًا لمرة واحدة. اضبط مدة احتفاظ قصيرة، وامسح السجل بعد العمل على أمور حساسة.</li>
+<li>يجلب Dormer، وهو تطبيق مجاني مع ترخيص Pro لمرة واحدة بسعر 10.99 يورو، سجل الحافظة إلى نوتش MacBook، مع نسخ رموز التحقق ورفّ الملفات وغير ذلك.</li>
+</ul>
+<h2 id="table-of-contents">المحتويات</h2>
+<ul>
+<li><a href="#does-a-mac-keep-a-history-of-everything-you-copy">هل يحتفظ Mac بسجل لكل ما تنسخه؟</a></li>
+<li><a href="#a-clipboard-history-that-lives-in-the-notch">سجل حافظة يعيش في النوتش</a></li>
+<li><a href="#how-to-see-your-clipboard-history-with-spotlight">كيف ترى سجل الحافظة باستخدام Spotlight</a></li>
+<li><a href="#what-a-clipboard-manager-adds">ما الذي يضيفه مدير الحافظة</a></li>
+<li><a href="#why-clipboard-history-helps-students-and-professionals">لماذا يفيد سجل الحافظة الطلاب والمهنيين</a></li>
+<li><a href="#protect-passwords-and-codes-in-your-history">احمِ كلمات المرور والرموز في سجلك</a></li>
+<li><a href="#getting-started-with-dormer">البدء مع Dormer</a></li>
+<li><a href="#faq">الأسئلة الشائعة</a></li>
+<li><a href="#sources">المصادر</a></li>
+</ul>
+<h2 id="does-a-mac-keep-a-history-of-everything-you-copy">هل يحتفظ Mac بسجل لكل ما تنسخه؟</h2>
+<p>لا. الحافظة خانة مشتركة واحدة يستطيع كل تطبيق على Mac قراءتها وكتابتها. وبحسب <a href="https://dev.to/alokt/macos-clipboard-history-what-gets-logged-what-leaks-and-how-to-audit-it-4knj">تحليل لمطوّر عام 2026 لكيفية تعامل macOS معها</a>، لا يحتفظ macOS افتراضيًا إلا بأحدث عنصر وليس فيه سجل قابل للتمرير مدمج. تنسخ رابطًا ثم جملة، فيختفي الرابط.</p>
+<p>وهذا يفسّر الإحباط المألوف. تنسخ عنوان شحن، وتنتقل إلى جدول بيانات، وتنسخ رقمًا، والآن عليك العودة من أجل العنوان. ومن يبحثون أو يكتبون تقارير أو يملؤون نماذج أو يردّون على كثير من الرسائل يكررون هذه الحلقة عشرات المرات يوميًا.</p>
+<p>هناك مخرجان:</p>
+<ol>
+<li><strong>مدير حافظة.</strong> تطبيق صغير يسجّل كل نسخة ويتيح لك الاختيار من قائمة.</li>
+<li><strong>سجل الحافظة في Spotlight.</strong> أضافته Apple في macOS 26 Tahoe. وهو قائمة قائمة على البحث للنسخ الأخيرة.</li>
+</ol>
+<p>تغطي الأقسام التالية كليهما، بدءًا بما يبقى في مجال رؤيتك أثناء عملك.</p>
+<h2 id="a-clipboard-history-that-lives-in-the-notch">سجل حافظة يعيش في النوتش</h2>
+<p>نوتش MacBook مساحة ميتة معظم الوقت. يحوّله Dormer إلى منطقة عمل: موسيقى بكلمات متزامنة، ورفّ ملفات مجاني مع الإرسال عبر AirDrop، وأدوات التقويم والطقس والمؤقّت، وصوت لكل تطبيق، وShazam، وردود على الرسائل، ووصول إلى Claude وChatGPT، وتنبيهات ومكالمات. سجل الحافظة إحدى ميزاته، فتجلس نسخك الأخيرة في المكان نفسه الذي فيه كل ما تلجأ إليه خلال اليوم.</p>
+<p>الفرق العملي هو عدد الخطوات بينك وبين نسخة قديمة. يطلب منك السجل القائم على البحث فتح حقل بحث والكتابة واختيار عنصر ثم اللصق. أما سجل الحافظة في النوتش فهو على بعد نظرة ونقرة من التطبيق الذي تعمل فيه، دون نافذة تنتقل إليها ودون تخطيط مفاتيح تحفظه.</p>
+<p>يتولى Dormer رموز التحقق أيضًا. حين يصل رمز برسالة، يستطيع Dormer نسخه لك مباشرةً من النوتش، فلا تحتاج إلى البحث عن الرسالة وتحديد ستة أرقام ونسخها يدويًا. ولمن يسجّلون الدخول إلى عدة خدمات يوميًا، يزيل هذا مقاطعة صغيرة متكررة.</p>
+<p>تنزيل Dormer مجاني ويعمل دون إنشاء حساب. تتضمن التنزيلات تجربة Pro محدودة، وDormer Pro ترخيص لمرة واحدة لكل Mac، مُدرَج بسعر 10.99 يورو في <a href="https://dormernotch.com">موقع Dormer</a>.</p>
+<figure><img src="/blog/copy-paste-history-mac/a-clipboard-history-that-lives-in-the-notch.jpg" alt="سجل حافظة يعيش في النوتش" width="1280" height="720" loading="lazy" decoding="async"></figure>
+<h2 id="how-to-see-your-clipboard-history-with-spotlight">كيف ترى سجل الحافظة باستخدام Spotlight</h2>
+<p>إن كان Mac يعمل بنظام macOS 26 Tahoe، يمكنك البحث في النسخ الأخيرة دون تثبيت شيء. توثّق Apple الخطوات في <a href="https://support.apple.com/guide/mac-help/search-your-clipboard-history-mchl40d5b86b/mac">دليل سجل الحافظة في Spotlight</a>:</p>
+<ol>
+<li>اضغط Command-مسافة لفتح Spotlight.</li>
+<li>اضغط Command-4، أو انقر على يمين حقل البحث، للانتقال إلى نتائج الحافظة.</li>
+<li>اسمح بنتائج الحافظة إن سألك Mac.</li>
+<li>ابحث عن العنصر الذي تريده وحدّده.</li>
+<li>اضغط Command-C لنسخه مجددًا، ثم الصق بـ Command-V حيث تحتاج.</li>
+</ol>
+<p>في الشاشة نفسها خيار لمسح السجل، وهو أيضًا على يمين حقل البحث.</p>
+<h3 id="how-long-spotlight-keeps-your-copies">كم يحتفظ Spotlight بنسخك</h3>
+<p>يفيد Cult of Mac <a href="https://www.cultofmac.com/how-to/mac-clipboard-history">بأن</a> سجل Spotlight يحتفظ بالعناصر ثماني ساعات افتراضيًا. ومنذ macOS 26.1 يمكنك تغيير ذلك في إعدادات النظام، ضمن Spotlight: مدّه إلى سبعة أيام أو قصّره إلى 30 دقيقة أو امسح السجل أو أوقف «النتائج من الحافظة» بالكامل. <a href="https://www.macworld.com/article/2962021/this-macos-tahoe-26-1-setting-will-eliminate-embarrassing-clipboard-mishaps.html">يصف Macworld المفتاح نفسه في 26.1</a> وخيارات انتهاء الصلاحية الثلاثة نفسها.</p>
+<figure><img src="/blog/copy-paste-history-mac/spotlight-clipboard-history-retention-choices-an.jpg" alt="خيارات الاحتفاظ وإعداداتها لسجل الحافظة في Spotlight" width="1280" height="720" loading="lazy" decoding="async"></figure>
+<p>إن أردت سجلًّا أصلًا، فاختر أقصر نافذة تغطي يوم عملك. ثماني ساعات تناسب يوم عمل عاديًا؛ وسبعة أيام تعني أن رمزًا أو كلمة مرور نسختها يوم الاثنين لا يزال قابلًا للبحث يوم الجمعة.</p>
+<h3 id="which-macs-can-use-it">أيّ أجهزة Mac يمكنها استخدامه</h3>
+<p>سجل الحافظة في Spotlight ينتمي إلى macOS 26 Tahoe، ويحتاج Tahoe إلى MacBook Air من 2020 أو أحدث أو MacBook Pro من 2019 أو أحدث، ضمن طُرز أخرى، <a href="https://www.cultofmac.com/how-to/mac-clipboard-history">وفق Cult of Mac</a>. أي Mac بنوتش حديث بما يكفي، لأن النوتش ظهر مع MacBook Pro موديل 2021. والطُرز التي لا تستطيع تشغيل Tahoe تعتمد على مدير حافظة من جهة خارجية.</p>
+<h3 id="the-hidden-second-clipboard">الحافظة الثانية المخفية</h3>
+<p>لدى macOS حافظة ثانوية قليلة المعرفة للنصوص. <a href="https://www.makeuseof.com/view-clipboard-history-mac/">يشرح MakeUseOf</a> أن Control-K يقصّ النص إليها وControl-Y يلصقه منها، فتحصل على خانة ثانية مستقلة عن Command-C. وهي تحمل عنصرًا واحدًا، فهي حيلة لنقل مقطع مع إبقاء آخر في الحافظة الرئيسية، لا سجل.</p>
+<h2 id="what-a-clipboard-manager-adds">ما الذي يضيفه مدير الحافظة</h2>
+<p>يسجّل مدير الحافظة كل نسخة ويعرضها كقائمة يمكنك الوصول إليها في أي وقت. والميزات الجديرة بالبحث هي التي تناسب طريقة عملك:</p>
+<div class="tbl"><table>
+<thead>
+<tr>
+<th>ما تحتاج إليه</th>
+<th>لماذا يهم</th>
+<th>ما الذي تبحث عنه</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>وصول سريع</td>
+<td>السجل الذي عليك البحث عنه سجل تتوقف عن استخدامه</td>
+<td>ظاهر في شريط القائمة أو النوتش أو باختصار واحد</td>
+</tr>
+<tr>
+<td>الصور والملفات، لا النص فقط</td>
+<td>تُنسخ لقطات الشاشة والمستندات أيضًا</td>
+<td>معاينات لكل عنصر</td>
+</tr>
+<tr>
+<td>التعامل مع العناصر الحساسة</td>
+<td>لا ينبغي أن تبقى كلمات المرور والرموز</td>
+<td>احتفاظ قصير ومسح سهل وطرق لاستثناء العناصر الحساسة</td>
+</tr>
+<tr>
+<td>لصق عدة عناصر</td>
+<td>يحتاج البحث والنماذج إلى مقتطفات كثيرة دفعة واحدة</td>
+<td>دعم لصق أكثر من عنصر</td>
+</tr>
+<tr>
+<td>استخدام بلا حساب</td>
+<td>أماكن أقل قد تصل إليها بياناتك</td>
+<td>لا حاجة إلى تسجيل</td>
+</tr>
+</tbody>
+</table></div>
+<p>لصق عدة عناصر مثال جيد على ما ينقص السجل المدمج. <a href="https://appleinsider.com/articles/25/06/13/five-ways-macos-tahoe-makes-you-radically-more-productive">أشار AppleInsider</a> إلى أن سجل Spotlight لا يستطيع لصق مجموعة عناصر منسوخة دفعة واحدة، بينما تستطيع بعض مديري الأطراف الثالثة. ومثال AppleInsider باحثٌ ينسخ رابط ورقة بحثية وعنوانها وملخصها ومؤلفيها ويلصق الخمسة معًا.</p>
+<p>بُني Dormer حول جمع عدة وظائف في مكان مدمج واحد. فإن كنت تستخدم النوتش أصلًا للموسيقى أو رفّ الملفات، فإضافة سجل الحافظة هناك تعني أداة واحدة بدل تطبيق منفصل في شريط القائمة لكل مهمة.</p>
+<h2 id="why-clipboard-history-helps-students-and-professionals">لماذا يفيد سجل الحافظة الطلاب والمهنيين</h2>
+<p>المكسب ليس سرعة لصق واحد. بل أنك تتوقف عن قطع سلسلة أفكارك.</p>
+<p><strong>الطلاب</strong> يجمعون اقتباسات وروابط وأرقامًا من مصادر كثيرة. ومع السجل يمكنك نسخ خمسة مقاطع من خمس علامات تبويب متتالية ثم لصقها في ملاحظاتك لاحقًا، بدل التنقل ذهابًا وإيابًا بعد كل نسخة.</p>
+<p><strong>المهنيون</strong> ينسخون أرقام الطلبات ومقتطفات البريد وروابط الاجتماعات والعناوين بين المتصفح وجدول البيانات والدردشة. والسجل يحوّل «ما كان رقم المرجع ذاك؟» إلى نظرة سريعة بدل رحلة عودة إلى المصدر.</p>
+<p><strong>كل من يسجّل الدخول كثيرًا</strong> ينسخ رموزًا من الرسائل النصية. ورمز التحقق نافع نحو دقيقة، وهذا بالضبط سبب ألا يبقى، وسبب كون نسخه مباشرةً من النوتش ثم المضي في العمل أمرًا عمليًا.</p>
+<p>روتين بسيط ينجح: انسخ أثناء جمع المواد، ثم الصق دفعة واحدة. استخدم السجل مخزنًا مؤقتًا قصير الأمد للمهمة الحالية، لا أرشيفًا ليومك.</p>
+<h2 id="protect-passwords-and-codes-in-your-history">احمِ كلمات المرور والرموز في سجلك</h2>
+<p>يخزّن أي سجل ما نسخته، بما في ذلك أشياء تتمنى لو لم يخزّنها. تحذّر Apple نفسها <a href="https://support.apple.com/guide/mac-help/search-your-clipboard-history-mchl40d5b86b/mac">من</a> أن معلومات حساسة قد تظهر في الحافظة عند تفعيل بحث الحافظة في Spotlight. والأمر نفسه ينطبق على أي مدير حافظة. قائمة مراجعة قصيرة:</p>
+<ul>
+<li><strong>قصّر مدة الاحتفاظ.</strong> في إعدادات النظام، ضمن Spotlight، اختر 30 دقيقة أو ثماني ساعات بدل سبعة أيام إن كنت تتعامل مع مواد حساسة.</li>
+<li><strong>امسح بعد العمل الحساس.</strong> بعد نسخ كلمة مرور أو بيان مصرفي أو رمز استرداد، امسح السجل من عرض الحافظة في Spotlight.</li>
+<li><strong>استخدم الملء التلقائي لمدير كلمات المرور</strong> حيثما أمكن، لكي لا يمرّ السر عبر الحافظة أصلًا.</li>
+<li><strong>احذر على أجهزة Mac المشتركة أو مشاركة الشاشة.</strong> قد تعرض قائمة السجل أشياء على الشاشة في مكالمة أو عرض. امسحها أولًا.</li>
+<li><strong>اعرف ما الذي يُزامَن.</strong> تنسخ <a href="https://support.apple.com/en-us/102430">الحافظة العامة</a> من Apple المحتوى بين أجهزة Apple القريبة المسجَّلة بحساب Apple نفسه، مع تفعيل بلوتوث وWi-Fi وHandoff. وتحتفظ بالمحتوى لوقت قصير فقط، لكن ما تنسخه على جهاز قد يظهر على الآخر.</li>
+</ul>
+<p>إن قدّم مدير حافظة مزامنة خاصة به بين أجهزة Mac، فتحقق مما يزامنه وأين قبل تفعيلها، وهل يحتاج إلى حساب. أما مشاركة الموسيقى القريبة في Dormer فتعمل مباشرةً بين أجهزة Mac دون خادم أو حساب، ويمكن استخدام التطبيق نفسه دون إنشاء حساب.</p>
+<h2 id="getting-started-with-dormer">البدء مع Dormer</h2>
+<p>يعمل Dormer على أجهزة MacBook بشريحة Apple ونوتش، مع macOS 14.2 أو أحدث. سجل الحافظة مجاني. Dormer Pro ترخيص لمرة واحدة بسعر 10.99 يورو لكل Mac. وتبدأ تجربته المجانية لمدة 14 يومًا عند فتح Dormer أول مرة. وإلى جانب سجل الحافظة، يمنحك النوتش موسيقى بكلمات متزامنة، واستماعًا متزامنًا قريبًا مع أجهزة Mac أخرى، ورفّ ملفات مجانيًا مع الإرسال عبر AirDrop، وأدوات التقويم والطقس والمؤقّت، وShazam، وردودًا على الرسائل، وصوتًا لكل تطبيق، وClaude وChatGPT مع سياق شاشة اختياري، ورفيقًا من البكسلات قابلًا للتخصيص.</p>
+<figure><img src="/blog/copy-paste-history-mac/dormernotch.jpg" alt="Dormernotch" width="1600" height="900" loading="lazy" decoding="async"></figure>
+<p>إن أردت سجل الحافظة دون فتح نافذة بحث في كل مرة، <a href="https://dormernotch.com">نزّل Dormer</a> وابدأ بالتجربة. تفاصيل الإصدارات ومجاميع التحقق في <a href="https://dormernotch.com/changelog">سجل تغييرات Dormer</a>.</p>
+<h2 id="faq">الأسئلة الشائعة</h2>
+<h3 id="how-do-i-see-what-i-copied-earlier-on-my-mac">كيف أرى ما نسخته سابقًا على Mac؟</h3>
+<p>على macOS 26 Tahoe اضغط Command-مسافة ثم Command-4 وابحث في نتائج الحافظة. وعلى أجهزة MacBook بشريحة Apple ونوتش مع macOS 14.2 أو أحدث، يحتفظ Dormer بسجل الحافظة في النوتش. ومن دون أحدهما، لا يحتفظ Mac إلا بآخر عنصر.</p>
+<h3 id="how-long-does-mac-clipboard-history-last">كم يدوم سجل الحافظة في Mac؟</h3>
+<p>يفيد Cult of Mac بأن Spotlight يحتفظ بالعناصر ثماني ساعات افتراضيًا. ومنذ macOS 26.1 يمكنك تغييرها إلى 30 دقيقة أو سبعة أيام في إعدادات النظام ضمن Spotlight، أو مسحها في أي وقت.</p>
+<h3 id="can-i-turn-clipboard-history-off">هل يمكنني إيقاف سجل الحافظة؟</h3>
+<p>نعم. في macOS 26.1 وما بعده، أوقف «النتائج من الحافظة» في إعدادات Spotlight كما يصف Macworld. ويمكنك أيضًا مسح العناصر المخزّنة في أي وقت من عرض الحافظة في Spotlight.</p>
+<h3 id="does-copy-and-paste-sync-between-my-mac-and-iphone">هل يتزامن النسخ واللصق بين Mac وiPhone؟</h3>
+<p>تفعل الحافظة العامة من Apple ذلك للأجهزة القريبة المسجَّلة بحساب Apple نفسه مع تفعيل بلوتوث وWi-Fi وHandoff. وهي تمرّر أحدث نسخة لوقت قصير. وليست سجلًّا كاملًا.</p>
+<h3 id="is-it-safe-to-copy-passwords-on-a-mac">هل من الآمن نسخ كلمات المرور على Mac؟</h3>
+<p>يعمل ذلك، لكن كل ما تنسخه قد يظهر في سجل الحافظة. استخدم مدة احتفاظ قصيرة، وامسح السجل بعد نسخ أي شيء حساس، وفضّل الملء التلقائي لمدير كلمات المرور حيثما أمكن.</p>
+<h2 id="sources">المصادر</h2>
+<ul>
+<li><a href="https://support.apple.com/guide/mac-help/search-your-clipboard-history-mchl40d5b86b/mac">Search your Clipboard history in Spotlight on Mac, Apple Support</a></li>
+<li><a href="https://www.cultofmac.com/how-to/mac-clipboard-history">Mac clipboard history: How to find and use it in macOS 26, Cult of Mac</a></li>
+<li><a href="https://www.macworld.com/article/2962021/this-macos-tahoe-26-1-setting-will-eliminate-embarrassing-clipboard-mishaps.html">This macOS Tahoe 26.1 setting will eliminate embarrassing clipboard mishaps, Macworld</a></li>
+<li><a href="https://www.makeuseof.com/view-clipboard-history-mac/">How to View the Clipboard History on a Mac, MakeUseOf</a></li>
+<li><a href="https://appleinsider.com/articles/25/06/13/five-ways-macos-tahoe-makes-you-radically-more-productive">Five ways macOS Tahoe makes you radically more productive, AppleInsider</a></li>
+<li><a href="https://support.apple.com/en-us/102430">Use Universal Clipboard to copy and paste between your Apple devices, Apple Support</a></li>
+<li><a href="https://dev.to/alokt/macos-clipboard-history-what-gets-logged-what-leaks-and-how-to-audit-it-4knj">macOS Clipboard History: What Gets Logged, What Leaks, and How to Audit It, DEV Community</a></li>
+</ul>
+
+<div class="cta"><p><strong>جرّب Dormer مجانًا.</strong> لأجهزة MacBook بشريحة Apple ونوتش، مع macOS 14.2 أو أحدث. تبدأ تجربة Dormer Pro لمدة 14 يومًا عند فتح Dormer أول مرة. بلا حساب وبلا بطاقة.</p><a class="btn" href="/ar/">احصل على Dormer</a></div>
+</section>
+</main>
+<footer><div class="wrap">
+  <span>© 2026 Dormer</span> <a href="/ar/">العودة إلى Dormer</a> <a href="/ar/blog/">المدونة</a> <a href="/ar/compare/">قارن تطبيقات النوتش</a> <a href="/ar/changelog/">الإصدارات</a> <a href="/ar/privacy/">الخصوصية</a> <a href="https://github.com/Zerdoxy741/dormer">GitHub</a>
+</div></footer>
+</body>
+</html>

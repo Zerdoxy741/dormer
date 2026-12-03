@@ -10,6 +10,7 @@ import html
 import json
 from pathlib import Path
 
+import i18n
 import pages
 
 HERE = Path(__file__).resolve().parent
@@ -38,7 +39,7 @@ def _day(iso: str) -> str:
     return d.strftime("%B ") + str(d.day) + d.strftime(", %Y")
 
 
-def _shell(path: str, title: str, desc: str, head_extra: str, header: str, body: str) -> str:
+def _shell(key: str, path: str, title: str, desc: str, head_extra: str, header: str, body: str) -> str:
     return f"""<!doctype html>
 <html lang="en">
 <head>
@@ -52,6 +53,7 @@ def _shell(path: str, title: str, desc: str, head_extra: str, header: str, body:
 <link rel="icon" href="/logo.svg?v=2" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=2">
 <link rel="canonical" href="{SITE}{path}">
+{i18n.alternates(key)}
 <link rel="alternate" type="application/rss+xml" title="Dormer blog" href="{SITE}/blog/feed.xml">
 {head_extra}{pages.FONT_HEAD}
 <style>
@@ -61,6 +63,7 @@ def _shell(path: str, title: str, desc: str, head_extra: str, header: str, body:
 <nav><div class="wrap">
   <a class="brand" href="/" aria-label="Dormer"><img src="/icon-64.png?v=2" alt="Dormer logo" width="32" height="32"><span>Dormer</span></a>
   <span class="sp"></span>
+  {i18n.menu(key, "en")}
   <a class="navlink" href="/blog/">Blog</a>
   <a class="navlink" href="/">Home</a>
 </div></nav>
@@ -109,7 +112,7 @@ def _post(p: dict) -> str:
     cta = ('<div class="cta"><p><strong>Try Dormer free.</strong> For MacBooks with Apple silicon and a notch, on macOS 14.2 or later. '
            'The 14-day Dormer Pro trial starts when you first open Dormer. No account, no card.</p>'
            '<a class="btn" href="/">Get Dormer</a></div>')
-    return _shell(path, f"{p['title']} · Dormer", p["desc"], head, header, body + "\n\n" + cta)
+    return _shell(f"blog:{p['slug']}", path, f"{p['title']} · Dormer", p["desc"], head, header, body + "\n\n" + cta)
 
 
 def _index() -> str:
@@ -117,7 +120,7 @@ def _index() -> str:
         f'<li><a href="/blog/{p["slug"]}/">{html.escape(p["title"], quote=False)}</a>'
         f'<p>{html.escape(p["desc"], quote=False)}</p><p class="when">{_day(p["date"])}</p></li>' for p in POSTS)
     header = ('  <h1>Blog</h1>\n  <p class="lead">Guides for getting more out of your Mac and its notch.</p>')
-    return _shell("/blog/", "Blog · Dormer", "Guides for getting more out of your Mac and its notch, from the makers of Dormer.",
+    return _shell("blog", "/blog/", "Blog · Dormer", "Guides for getting more out of your Mac and its notch, from the makers of Dormer.",
                   "", header, f'<ul class="posts">\n{items}\n</ul>')
 
 

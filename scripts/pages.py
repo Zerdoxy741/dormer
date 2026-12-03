@@ -5,6 +5,7 @@ Le journal des versions vient de data/releases.json (mis à jour par release.sh 
 """
 import html
 import json
+import i18n
 import re
 from pathlib import Path
 
@@ -76,9 +77,7 @@ def _page(key: str, lang: str, title: str, desc: str, h1: str, lead: str, body: 
 <link rel="icon" href="/logo.svg?v=2" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=2">
 <link rel="canonical" href="{SITE}{p[lang]}">
-<link rel="alternate" hreflang="en" href="{SITE}{p['en']}">
-<link rel="alternate" hreflang="fr" href="{SITE}{p['fr']}">
-<link rel="alternate" hreflang="x-default" href="{SITE}{p['en']}">
+{i18n.alternates(key)}
 {FONT_HEAD}
 <style>
 {_css()}</style>
@@ -87,7 +86,7 @@ def _page(key: str, lang: str, title: str, desc: str, h1: str, lead: str, body: 
 <nav><div class="wrap">
   <a class="brand" href="{home}" aria-label="Dormer"><img src="/icon-64.png?v=2" alt="" width="32" height="32"><span>Dormer</span></a>
   <span class="sp"></span>
-  <a class="lang" href="{p[other]}" hreflang="{other}" onclick="try{{localStorage.setItem('lang','{other}')}}catch(e){{}}">{other.upper()}</a>
+  {i18n.menu(key, lang)}
   <a class="navlink" href="{home}">{"Home" if lang == "en" else "Accueil"}</a>
 </div></nav>
 <header><div class="wrap narrow">
@@ -430,12 +429,20 @@ def _day(iso: str, lang: str) -> str:
     return f"{m} {d.day}, {d.year}" if lang == "en" else f"{d.day} {m} {d.year}"
 
 
-def _releases(lang: str) -> str:
+def _releases(lang: str, hooks: dict | None = None) -> str:
+    """hooks (languages added by i18n.py): note(version, line) -> translation, day(iso), vt (link text)."""
+    hooks = hooks or {}
     path = ROOT.parent / "data" / "releases.json"
     rels = json.loads(path.read_text()) if path.exists() else []
     out = []
     for index, r in enumerate(rels):
         lines = [l.strip() for l in r["notes"].splitlines() if l.strip()]
+        if "note" in hooks:
+            def trl(l, v=r["version"]):
+                bare = re.sub(r"^[-*]\s+", "", l)
+                t = hooks["note"](v, bare)
+                return l[:len(l) - len(bare)] + t if t else l
+            lines = [trl(l) for l in lines]
         bullets = [l for l in lines if l[:1] in "•-*"]
         intro = [l for l in lines if l[:1] not in "•-*" and not l.lower().startswith(("nouveautés", "what's new"))]
         body, items = "", []
@@ -451,14 +458,14 @@ def _releases(lang: str) -> str:
                 items.append(l.lstrip("•-* ").replace("**", "") if bullets else l)
         sha = (f'<p class="sum">SHA-256 : <code>{r["sha256"]}</code></p>' if lang == "fr"
                else f'<p class="sum">SHA-256: <code>{r["sha256"]}</code></p>') if r.get("sha256") else ""
-        vt = (f'<p class="sum"><a href="{r["virustotal"]}">{"Analyse antivirus (VirusTotal)" if lang == "fr" else "Antivirus scan (VirusTotal)"}</a></p>'
+        vt = (f'<p class="sum"><a href="{r["virustotal"]}">{hooks.get("vt") or ("Analyse antivirus (VirusTotal)" if lang == "fr" else "Antivirus scan (VirusTotal)")}</a></p>'
               if index == 0 and r.get("virustotal") else "")
         github = f' · <a href="{r["url"]}">GitHub</a>' if index == 0 else ""
         out.append(f'<div class="rel"><h3>Dormer {html.escape(r["version"])}</h3>'
-                   f'<p class="when">{_day(r["date"], lang)}{github}</p>{body}{sha}{vt}</div>')
+                   f'<p class="when">{hooks["day"](r["date"]) if "day" in hooks else _day(r["date"], lang)}{github}</p>{body}{sha}{vt}</div>')
     if not out:
         out.append("<p>—</p>")
-    note = ("<p>Les notes des versions sont écrites en français.</p>" if lang == "en" else "")
+    note = ("<p>Les notes des versions sont écrites en français.</p>" if lang == "en" and not hooks else "")
     return note + "\n".join(out)
 
 

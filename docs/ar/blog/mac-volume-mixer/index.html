@@ -1,0 +1,294 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>مازج الصوت في Mac: تحكّم في مستوى صوت كل تطبيق من النوتش · Dormer</title>
+<meta name="description" content="ليس في macOS مازج صوت لكل تطبيق. إليك ما تفعله إعدادات الصوت من Apple، وكيف توازن الصوت تطبيقًا تلو آخر، وكيف يضع Dormer منزلقات في نوتش MacBook.">
+<meta name="theme-color" content="#1b2147">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon-96.png?v=2" type="image/png" sizes="96x96">
+<link rel="icon" href="/logo.svg?v=2" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=2">
+<link rel="canonical" href="https://dormernotch.com/ar/blog/mac-volume-mixer/">
+<link rel="alternate" hreflang="en" href="https://dormernotch.com/blog/mac-volume-mixer/">
+<link rel="alternate" hreflang="de" href="https://dormernotch.com/de/blog/mac-volume-mixer/">
+<link rel="alternate" hreflang="es" href="https://dormernotch.com/es/blog/mac-volume-mixer/">
+<link rel="alternate" hreflang="it" href="https://dormernotch.com/it/blog/mac-volume-mixer/">
+<link rel="alternate" hreflang="pt-BR" href="https://dormernotch.com/pt-br/blog/mac-volume-mixer/">
+<link rel="alternate" hreflang="ru" href="https://dormernotch.com/ru/blog/mac-volume-mixer/">
+<link rel="alternate" hreflang="ja" href="https://dormernotch.com/ja/blog/mac-volume-mixer/">
+<link rel="alternate" hreflang="zh-Hans" href="https://dormernotch.com/zh/blog/mac-volume-mixer/">
+<link rel="alternate" hreflang="hi" href="https://dormernotch.com/hi/blog/mac-volume-mixer/">
+<link rel="alternate" hreflang="ar" href="https://dormernotch.com/ar/blog/mac-volume-mixer/">
+<link rel="alternate" hreflang="x-default" href="https://dormernotch.com/blog/mac-volume-mixer/">
+<link rel="alternate" type="application/rss+xml" title="مدونة Dormer" href="https://dormernotch.com/blog/feed.xml">
+<meta property="og:type" content="article">
+<meta property="og:title" content="مازج الصوت في Mac: تحكّم في مستوى صوت كل تطبيق من النوتش">
+<meta property="og:description" content="ليس في macOS مازج صوت لكل تطبيق. إليك ما تفعله إعدادات الصوت من Apple، وكيف توازن الصوت تطبيقًا تلو آخر، وكيف يضع Dormer منزلقات في نوتش MacBook.">
+<meta property="og:image" content="https://dormernotch.com/blog/mac-volume-mixer/cover.jpg">
+<meta property="og:url" content="https://dormernotch.com/ar/blog/mac-volume-mixer/">
+<meta property="og:site_name" content="Dormer">
+<meta property="article:published_time" content="2026-11-27">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "مازج الصوت في Mac: تحكّم في مستوى صوت كل تطبيق من النوتش", "description": "ليس في macOS مازج صوت لكل تطبيق. إليك ما تفعله إعدادات الصوت من Apple، وكيف توازن الصوت تطبيقًا تلو آخر، وكيف يضع Dormer منزلقات في نوتش MacBook.", "image": "https://dormernotch.com/blog/mac-volume-mixer/cover.jpg", "datePublished": "2026-11-27", "dateModified": "2026-11-27", "inLanguage": "ar", "mainEntityOfPage": "https://dormernotch.com/blog/mac-volume-mixer/", "author": {"@type": "Organization", "name": "Dormer", "url": "https://dormernotch.com/ar/"}, "publisher": {"@type": "Organization", "name": "Dormer", "logo": {"@type": "ImageObject", "url": "https://dormernotch.com/icon.png"}}}]</script>
+<link rel="preload" href="/fonts/young-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/figtree-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/figtree-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<style>@font-face {font-family: 'Young Serif';font-style: normal;font-weight: 400;font-display: swap;src: url(/fonts/young-serif-latin-400-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}@font-face {font-family: 'Young Serif';font-style: normal;font-weight: 400;font-display: swap;src: url(/fonts/young-serif-latin-ext-400-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 400;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-400-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 400;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-ext-400-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 500;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-500-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 500;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-ext-500-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 600;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-600-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 600;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-ext-600-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 700;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-700-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 700;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-ext-700-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}</style>
+<style>
+:root{--sky:#1b2147;--sky2:#141936;--deep:#0f1330;--lamp:#ffcf70;--lamp-ink:#241c33;--ink:#f3ead8;--mist:#b3b8da;--faint:#8a91bb;--line:rgba(243,234,216,.13);--line2:rgba(243,234,216,.24);--serif:"Young Serif",Georgia,serif;--sans:"Figtree",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{overflow-x:clip;background:var(--deep);scrollbar-color:#6b4a5a var(--deep)}
+body{background:linear-gradient(180deg,var(--sky) 0,var(--sky) 900px,var(--sky2) 2200px,var(--deep) 100%);color:var(--ink);font:17px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
+::selection{background:var(--lamp);color:var(--lamp-ink)}
+:focus-visible{outline:2px solid var(--lamp);outline-offset:3px;border-radius:6px}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+.narrow{max-width:820px}
+nav{position:sticky;top:0;z-index:5;background:rgba(27,33,71,.94);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:16px;height:64px}
+.brand{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-size:21px}
+.brand img{width:30px;height:30px;border-radius:8px}
+.sp{margin-left:auto}
+.lang{display:inline-block;border:1px solid var(--line2);border-radius:8px;padding:4px 9px;font-size:13px;font-weight:600;color:var(--mist)}
+.lang:hover{color:var(--ink);border-color:var(--ink)}
+.navlink{font-size:15px;font-weight:600;color:var(--mist)}
+.navlink:hover,.navlink[aria-current]{color:var(--lamp)}
+.btn{display:inline-flex;align-items:center;gap:9px;border-radius:12px;padding:14px 22px;font-weight:600;font-size:16px;background:var(--lamp);color:var(--lamp-ink);transition:background .2s,box-shadow .2s}
+.btn:hover{background:#ffdb8f;box-shadow:0 10px 28px -8px rgba(255,207,112,.55)}
+.btn.sm{padding:9px 15px;font-size:14.5px;border-radius:10px}
+header{padding:84px 0 20px}
+h1,h2{font-family:var(--serif);font-weight:400;letter-spacing:-.012em;text-wrap:balance}
+h1{font-size:clamp(38px,5.8vw,68px);line-height:1.02;max-width:16ch}
+.lead{color:var(--mist);font-size:19px;margin-top:20px;max-width:62ch}
+section{padding:56px 0}
+h2{font-size:clamp(28px,3.4vw,38px);line-height:1.12;margin-bottom:22px}
+footer{border-top:1px solid var(--line);padding:30px 0 44px;font-size:14.5px;color:var(--faint)}
+footer .wrap{display:flex;gap:20px;flex-wrap:wrap}
+footer a:hover{color:var(--ink)}
+.doc h2{margin-top:44px}.doc h2:first-child{margin-top:0}.doc h3{font-size:18px;font-weight:600;margin-top:22px}
+.doc p,.doc li{color:var(--mist);max-width:68ch}.doc p+p{margin-top:12px}.doc ul{margin:10px 0 0 22px}.doc li{margin-top:6px}
+.doc strong{color:var(--ink);font-weight:600}.doc a{text-decoration:underline;text-underline-offset:3px}.doc a:hover{color:var(--ink)}
+.doc code{font-size:14px;background:rgba(243,234,216,.08);border-radius:6px;padding:2px 6px;word-break:break-all}
+.doc pre{background:rgba(243,234,216,.06);border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-top:10px;overflow-x:auto;font-size:14px;color:var(--ink)}
+.updated{color:var(--faint);font-size:14px;margin-top:14px}
+.rel{border-top:1px solid var(--line);padding-top:22px;margin-top:26px}.rel:first-of-type{border-top:0;margin-top:0;padding-top:0}
+.rel h3{margin-top:0;font-family:var(--serif);font-weight:400;font-size:24px}.rel .when{color:var(--faint);font-size:14px;margin-top:2px}
+.rel h4{margin:18px 0 6px;font-size:16px;font-weight:600;color:var(--lamp)}
+.rel .sum{color:var(--faint);font-size:13.5px;margin-top:10px}
+@media (max-width:640px){header{padding-top:56px}.wrap{padding:0 18px}.brand span{display:none}nav .wrap{gap:12px}}
+.doc h2{scroll-margin-top:80px}.doc ol{margin:10px 0 0 22px}.doc ol li{padding-left:4px}
+.doc figure{margin:28px 0 0}.doc figure img,.cover img{display:block;width:100%;height:auto;border-radius:14px;border:1px solid var(--line)}
+.cover{margin:26px 0 8px}.byline{color:var(--faint);font-size:14px;margin-top:14px}
+.cta{margin-top:44px;padding:22px 24px;border:1px solid var(--line);border-radius:14px;background:rgba(243,234,216,.04)}
+.cta p{margin:0}.cta a.btn{display:inline-block;margin-top:14px;background:var(--lamp,#ffcf70);color:#1b2147;font-weight:600;
+text-decoration:none;padding:10px 18px;border-radius:10px}.cta a.btn:hover{color:#1b2147;filter:brightness(1.05)}
+.posts{list-style:none;margin:0!important;padding:0}.posts li{border-top:1px solid var(--line);padding:22px 0;margin:0!important;max-width:none}
+.posts li:first-child{border-top:0;padding-top:0}.posts a{text-decoration:none!important;color:var(--ink);font-family:var(--serif);font-size:24px;line-height:1.25}
+.doc table{width:100%;border-collapse:collapse;margin-top:18px;font-size:15px}.doc th,.doc td{text-align:left;vertical-align:top;padding:10px 12px;border-bottom:1px solid var(--line)}
+.doc th{color:var(--ink);font-weight:600;border-bottom-color:var(--line2)}.doc .tbl{overflow-x:auto}
+.posts a:hover{text-decoration:underline!important}.posts p{margin-top:6px}.posts .when{color:var(--faint);font-size:14px;margin-top:6px}
+</style>
+<style id="lm-css">
+.lm{position:relative;font-size:13px;font-family:inherit}
+.lm summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:7px;border:1px solid var(--line2,rgba(243,234,216,.24));border-radius:8px;padding:4px 9px;font-weight:600;color:var(--mist,#b3b8da);user-select:none}
+.lm summary::-webkit-details-marker{display:none}
+.lm summary::after{content:"";width:5px;height:5px;border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(45deg) translateY(-2px)}
+.lm summary:hover,.lm[open] summary{color:var(--ink,#f3ead8);border-color:var(--ink,#f3ead8)}
+.lm ul{position:absolute;inset-inline-end:0;top:calc(100% + 8px);z-index:80;list-style:none;margin:0;padding:6px;min-width:200px;max-height:75vh;overflow:auto;background:#141936;border:1px solid var(--line2,rgba(243,234,216,.24));border-radius:12px;box-shadow:0 14px 34px rgba(0,0,0,.45)}
+.lm li{margin:0;padding:0}
+.lm li a{display:block;padding:9px 12px;border-radius:8px;color:var(--ink,#f3ead8);white-space:nowrap;text-decoration:none;font-size:15px}
+.lm li a:hover,.lm li a:focus-visible{background:rgba(243,234,216,.12)}
+.lm li a[aria-current]{color:var(--lamp,#ffcf70);font-weight:600}
+.mt{max-width:1120px;margin:0 auto;padding:12px 24px}
+.mt p{margin:0;padding:10px 14px;border:1px solid var(--line2,rgba(243,234,216,.24));border-inline-start:4px solid var(--lamp,#ffcf70);border-radius:10px;background:rgba(255,207,112,.1);color:var(--ink,#f3ead8);font-size:15px;line-height:1.5}
+.mt a{text-decoration:underline;text-underline-offset:3px}
+</style>
+<script>document.addEventListener('keydown',function(e){if(e.key==='Escape'){var m=document.querySelector('.lm[open]');if(m){m.open=false;m.querySelector('summary').focus()}}});
+document.addEventListener('click',function(e){var m=document.querySelector('.lm[open]');if(m&&!m.contains(e.target))m.open=false});</script>
+<style id="lx">html:lang(ar){--serif:"Geeza Pro","Noto Naskh Arabic","Segoe UI",Tahoma,serif;--sans:-apple-system,"Geeza Pro","Noto Sans Arabic","Segoe UI",Tahoma,sans-serif}html:lang(ar) body{line-height:1.75}html:lang(de) body,html:lang(ru) body,html:lang(hi) body{overflow-wrap:break-word;hyphens:auto}html:lang(de) :is(h1,h2,h3,h4,.btn,.card,li,td,th),html:lang(ru) :is(h1,h2,h3,h4,.btn,.card,li,td,th),html:lang(hi) :is(h1,h2,h3,h4,.btn,.card,li,td,th){overflow-wrap:break-word;hyphens:auto;min-width:0}html:lang(de) h1,html:lang(ru) h1,html:lang(de) h2,html:lang(ru) h2{font-size-adjust:none}html:lang(ar) *,html:lang(hi) *{letter-spacing:0!important}html:lang(ar) :is(code,pre,kbd,samp,.ltr){direction:ltr;unicode-bidi:isolate;text-align:left}[dir=rtl] :is(.arrow,.chev){transform:scaleX(-1)}[dir=rtl] :is(nav .links,footer .r){margin-left:0;margin-inline-start:auto}
+[dir=rtl] :is(.bdg,.rest .pro){margin-left:0;margin-inline-start:6px}
+[dir=rtl] :is(.stagewrap,.stage,.macscreen){direction:ltr}
+[dir=rtl] :is(.stagewrap,.stage,.macscreen) :is(p,b,span,small,em,strong,button,label,li,h4,div){unicode-bidi:plaintext}
+[dir=rtl] .plan li:before{transform:translateY(-3px) rotate(-45deg)}</style>
+</head>
+<body>
+<nav><div class="wrap">
+  <a class="brand" href="/ar/" aria-label="Dormer"><img src="/icon-64.png?v=2" alt="Dormer logo" width="32" height="32"><span>Dormer</span></a> <span class="sp"></span> <a class="navlink" href="/ar/blog/">المدونة</a> <a class="navlink" href="/ar/">الرئيسية</a>
+</div></nav>
+<header><div class="wrap narrow">
+  <h1>مازج الصوت في Mac: تحكّم في مستوى صوت كل تطبيق من النوتش</h1>
+  <p class="byline">بقلم فريق Dormer · <time datetime="2026-11-27">27 نوفمبر 2026</time></p>
+  <figure class="cover"><img src="/blog/mac-volume-mixer/cover.jpg" alt="منزلقات صوت مجرّدة مرتبة حول نوتش MacBook" width="1260" height="720" fetchpriority="high"></figure>
+</div></header>
+<main class="wrap narrow doc">
+<section>
+<p>ليس في Mac مازج صوت مدمج. تضبط عناصر التحكم من Apple مستوى واحدًا للجهاز كله، فقد تُغطّي مكالمة فيديو عالية على موسيقاك، وقد تختفي علامة تبويب هادئة في المتصفح تحت لعبة. وللحصول على منزلقات لكل تطبيق كما في Windows تحتاج إلى أداة صغيرة. إن كان في MacBook نوتش، فإن Dormer يضع التحكم في الصوت لكل تطبيق هناك، بجانب الموسيقى والتقويم وسجل الحافظة وبقية الأدوات التي تلجأ إليها أثناء العمل.</p>
+<p>يغطي هذا الدليل ما يمنحه macOS جاهزًا، وأين يتوقف، وكيف توازن الصوت بين التطبيقات، وما تفحصه حين لا يستجيب تطبيق.</p>
+
+<h2 id="tl-dr">باختصار</h2>
+<ul>
+<li>يتحكم macOS في مستوى الإخراج العام، <a href="https://support.apple.com/guide/mac-help/change-the-sound-output-settings-mchlp2256/mac">ولا يمكن لعناصر التحكم على مستوى التطبيق أن تتجاوز مستوى الإخراج هذا</a>. ليست هناك قائمة تطبيقات بمنزلقات منفصلة.</li>
+<li>أدوات Apple المدمجة هي مفاتيح الصوت وعنصر الصوت في مركز التحكم ولوحة إعدادات الصوت. وكلها تحرّك المستوى العام.</li>
+<li>يسدّ المازج لكل تطبيق هذه الفجوة. مازج Dormer، MixVol، يعيش في النوتش: منزلق لكل تطبيق، وكتم لكل تطبيق، وتعزيز حتى 200% للتطبيقات الخافتة، وجهاز إخراج مختلف لكل تطبيق إن أردت.</li>
+<li>تنزيل Dormer مجاني ولا يحتاج إلى حساب. MixVol جزء من Dormer Pro، وهو ترخيص لمرة واحدة بسعر 10.99 يورو لكل Mac، وتبدأ تجربة Pro المجانية لمدة 14 يومًا عند فتح Dormer أول مرة.</li>
+</ul>
+
+<h2 id="table-of-contents">المحتويات</h2>
+<ul>
+<li><a href="#what-macos-gives-you-for-volume">ما يمنحه macOS للصوت</a></li>
+<li><a href="#why-there-is-no-real-mixer-on-a-mac">لماذا لا يوجد مازج حقيقي في Mac</a></li>
+<li><a href="#what-a-good-mac-volume-mixer-should-do">ما ينبغي أن يفعله مازج صوت جيد لـ Mac</a></li>
+<li><a href="#per-app-volume-in-the-notch-with-dormer">الصوت لكل تطبيق في النوتش مع Dormer</a></li>
+<li><a href="#how-to-set-up-per-app-volume-control">كيف تضبط التحكم في الصوت لكل تطبيق</a></li>
+<li><a href="#how-to-get-louder-sound-and-a-better-balance">كيف تحصل على صوت أعلى وتوازن أفضل</a></li>
+<li><a href="#when-an-app-is-missing-or-will-not-change">حين يغيب تطبيق أو لا يتغير</a></li>
+<li><a href="#dormer-pro-and-what-it-costs">Dormer Pro وكم يكلّف</a></li>
+<li><a href="#making-the-notch-work-for-different-routines">جعل النوتش يخدم روتينات مختلفة</a></li>
+<li><a href="#faq">الأسئلة الشائعة</a></li>
+<li><a href="#sources">المصادر</a></li>
+</ul>
+
+<h2 id="what-macos-gives-you-for-volume">ما يمنحه macOS للصوت</h2>
+<p>قبل إضافة أي شيء، من المفيد أن تعرف بالضبط ما يفعله النظام أصلًا، لأن عددًا من عناصر تحكمه يسهل أن تفوتك.</p>
+<p>تسرد مساعدة Mac من Apple <a href="https://support.apple.com/guide/mac-help/adjust-the-volume-mchl1f98810b/mac">ثلاث طرق مدمجة لتغيير مستوى الصوت</a>: مفاتيح الصوت أو Control Strip، ومنزلق الصوت في شريط القائمة أو مركز التحكم، وعناصر التحكم في الصوت داخل بعض التطبيقات مثل تطبيق Apple TV.</p>
+<p>بعض التفاصيل التي تستحق المعرفة:</p>
+<ul>
+<li><strong>خطوات صغيرة.</strong> كل ضغطة على مفتاح الصوت تحرّك خطوة واحدة. تذكر <a href="https://support.apple.com/en-us/102650">صفحة اختصارات لوحة المفاتيح</a> من Apple الضغط على Option–Shift–رفع الصوت أو خفضه لزيادات أصغر، وهو مفيد حين تكون خطوة عالية جدًا والتي تليها منخفضة جدًا.</li>
+<li><strong>قفزة سريعة إلى الإعدادات.</strong> الضغط على Option أثناء ضغط مفتاح الصوت <a href="https://support.apple.com/guide/mac-help/adjust-brightness-and-volume-mchlgtd_bright01/mac">يفتح إعدادات الصوت</a>.</li>
+<li><strong>ثبّت المنزلق.</strong> يقول <a href="https://support.apple.com/guide/mac-help/quickly-change-settings-with-control-center-mchlc9d0e1f2/mac">دليل مركز التحكم</a> من Apple إن عنصر الصوت يضبط مستوى الصوت ويبدّل مكبّر الصوت أو الجهاز الذي يستخدمه Mac للإخراج. يمكنك النقر عليه مع الضغط على Control واختيار «إضافة إلى شريط القائمة» ليبقى ظاهرًا.</li>
+<li><strong>مستوى صوت التنبيهات.</strong> في إعدادات الصوت، <a href="https://support.apple.com/guide/mac-help/change-sound-settings-on-mac-mchl9777ee30/mac">يكون مستوى صوت التنبيهات نسبيًا إلى مستوى إخراج Mac</a>، لذا فخفض المستوى العام يُخفت أصوات التنبيهات أيضًا.</li>
+</ul>
+<p>في إعدادات النظام &gt; الصوت &gt; الإخراج تختار الجهاز ثم تستخدم مستوى الإخراج أو كتم الصوت أو التوازن. وللإدخال مستوى صوت خاص به ومقياس مستوى للميكروفون.</p>
+
+<h2 id="why-there-is-no-real-mixer-on-a-mac">لماذا لا يوجد مازج حقيقي في Mac</h2>
+<p>يعرض Windows منذ زمن طويل قائمة بالتطبيقات الجارية لكل منها منزلق. أما في Mac فتصف وثائق Apple نفسها مستوى إخراج واحدًا، وعناصر تحكم التطبيقات <a href="https://support.apple.com/guide/mac-help/change-the-sound-output-settings-mchlp2256/mac">لا يمكنها تجاوزه</a>. وأشارت تقارير صحفية في 2026 إلى أن <a href="https://www.forbes.com/sites/barrycollins/2026/05/06/apple-still-hasnt-built-a-mac-volume-mixer-these-apps-fill-the-gap/">Apple ما زالت لم تبنِ مازج صوت لـ Mac</a>، ولهذا توجد فئة كاملة من أدوات الأطراف الثالثة.</p>
+<p>الأثر العملي سهل التعرّف عليه:</p>
+<ul>
+<li>تستمع إلى قائمة تشغيل بينما يعمل تطبيق الاجتماعات بأعلى صوته.</li>
+<li>صوت إشعار تطبيق دردشة أعلى بكثير من الفيديو الذي تشاهده.</li>
+<li>تريد بودكاست أعلى من الموسيقى الخلفية، لكنهما يتشاركان منزلقًا واحدًا.</li>
+</ul>
+<p>الحل الذي يلجأ إليه معظم الناس هو خفض المستوى العام ثم العبث بعناصر التحكم داخل كل تطبيق، حين يكون فيه عنصر كهذا. وهذا ينفع مع قليل من التطبيقات. وينهار مع علامات تبويب المتصفح وتطبيقات الدردشة وكل ما لا منزلق خاص به.</p>
+
+<h2 id="what-a-good-mac-volume-mixer-should-do">ما ينبغي أن يفعله مازج صوت جيد لـ Mac</h2>
+<p>سواء كنت طالبًا يوازن بين تسجيلات المحاضرات وموسيقى المذاكرة، أو موظفًا في مكالمات طوال اليوم، فالأمور القليلة نفسها هي المهمة:</p>
+<ol>
+<li><strong>منزلق واحد لكل تطبيق يُصدر صوتًا.</strong> يجب أن ترى ما يعمل فقط، لا قائمة طويلة من التطبيقات الخاملة.</li>
+<li><strong>وصول سريع.</strong> إن كان المازج على بعد ثلاث نقرات داخل نافذة إعدادات فلن تستخدمه في منتصف مكالمة. يجب أن يكون حيث تصل إليه فورًا.</li>
+<li><strong>بلا حساب وبلا متاعب.</strong> لا ينبغي لأداة الصوت أن تطلب منك التسجيل.</li>
+<li><strong>يلائم بقية روتينك.</strong> تستخدم التحكم في الصوت لثوانٍ في كل مرة. وهو يعمل أفضل بجانب ما تتفقده باستمرار: ما الذي يُشغَّل، وما في التقويم، وما نسخته للتو.</li>
+</ol>
+<p>يناسب النوتش النقطتين الثانية والرابعة جيدًا. فهو دائمًا على الشاشة، في الأعلى، وهو خلاف ذلك مساحة ميتة.</p>
+
+<h2 id="per-app-volume-in-the-notch-with-dormer">الصوت لكل تطبيق في النوتش مع Dormer</h2>
+<p>صُمّم Dormer لأجهزة MacBook ذات النوتش. فهو يحوّل ذلك القطع إلى سطح تحكم صغير، ومازجه لكل تطبيق، MixVol، أحد أدواته. وبدلًا من فتح إعدادات النظام أو التفتيش في القوائم، تضبط مستوى كل تطبيق من النوتش.</p>
+<p>ما يفعله MixVol:</p>
+<ul>
+<li><strong>منزلق واحد لكل تطبيق يُشغّل صوتًا.</strong> لا تظهر إلا التطبيقات التي تُصدر صوتًا فعلًا، مع مقياس مستوى مباشر. ويمكنك اختيار عرض كل التطبيقات بدلًا من ذلك.</li>
+<li><strong>عزّز التطبيقات الخافتة.</strong> ارفع تطبيقًا فوق 100%، حتى 200%، حين يكون صوته نفسه خافتًا جدًا. يتحول المنزلق إلى البرتقالي عند التعزيز، ويمنع محدِّد ناعم الذرى العالية من التشويه.</li>
+<li><strong>اكتم تطبيقًا واحدًا.</strong> أسكِت تطبيق دردشة دون المساس بموسيقاك.</li>
+<li><strong>إخراج مختلف لكل تطبيق.</strong> أبقِ مكالمة في AirPods بينما تعمل الموسيقى على مكبّرات الصوت.</li>
+<li><strong>ملفات تعريف.</strong> احفظ إعدادًا مثل «اجتماع» أو «تركيز» وعُد إليه بنقرة واحدة.</li>
+<li><strong>وصول من شريط القائمة.</strong> إن شئت، يمكن للمازج أن يوجد أيضًا في شريط القائمة.</li>
+</ul>
+<p>المغزى ليس في المنزلق نفسه بقدر ما هو في ما يحيط به. في المكان نفسه، يمنحك Dormer:</p>
+<ul>
+<li>تشغيل الموسيقى بالغلاف وعناصر التحكم والكلمات المتزامنة لـ Spotify وApple Music، إضافة إلى التعرّف المجاني على الأغاني بـ Shazam.</li>
+<li>الاستماع معًا مع أجهزة Mac القريبة (Pro). يرى الأصدقاء أغنيتك في نوتشهم ويستمعون بتزامن، مباشرةً من Mac إلى Mac، دون خادم أو حساب.</li>
+<li>رفّ ملفات مجاني مع الإرسال عبر AirDrop وقائمة المشاركة في macOS وتتبّع التنزيلات، إضافة إلى أدوات التقويم والطقس والمؤقّت.</li>
+<li>الرد على الرسائل ونسخ رموز التحقق من الرسائل النصية والبريد بنقرة واحدة.</li>
+<li>سجل حافظة مجاني، مع عناوين الصور على الجهاز في Pro.</li>
+<li>Claude وChatGPT من النوتش (Pro)، باشتراكك الخاص. يمكن أن ترافق لقطة شاشة سؤالك ليعرف المساعد ما تنظر إليه، وبنقرة واحدة توقف ذلك.</li>
+<li>تنبيهات مجانية لـ AirPods والبطارية، وتنبيهات للمكالمات والأحداث القادمة (Pro)، ورفيق من البكسلات (قط أو كلب أو أرنب أو روبوت أو شبح) يعيش في النوتش (Pro).</li>
+</ul>
+<p>وبالنسبة إلى الصوت تحديدًا، يعني هذا المزيج أنك تستطيع خفض مستوى مكالمة فيديو ورفع الموسيقى ونسخ الرمز من رسالة نصية والرد على رسالة، دون مغادرة التطبيق الذي أنت فيه.</p>
+
+<h3>مثال تطبيقي</h3>
+<p>لنفترض أنك تكتب بحثًا مع قائمة تشغيل للمذاكرة بمستوى مريح، وفيديو محاضرة مفتوح في علامة تبويب بالمتصفح.</p>
+<ol>
+<li>اضبط مستوى الصوت العام لجهاز Mac على مستوى كلي مريح، بمفاتيح الصوت أو منزلق الصوت.</li>
+<li>افتح النوتش واخفض فيديو المحاضرة إن كان طاغيًا.</li>
+<li>ارفع قائمة التشغيل أو اخفضها بشكل مستقل. وإن كانت المحاضرة مسجَّلة بصوت خافت جدًا، عزّزها فوق 100% بدلًا من رفع كل شيء.</li>
+<li>حين تصلك مكالمة، اضبط تطبيق المكالمة وحده، أو أرسله إلى سماعتيك، واترك الموسيقى كما هي.</li>
+</ol>
+
+<h2 id="how-to-set-up-per-app-volume-control">كيف تضبط التحكم في الصوت لكل تطبيق</h2>
+<ol>
+<li><strong>افحص جهاز Mac.</strong> صُمّم Dormer لأجهزة MacBook بشريحة Apple وبنوتش تعمل بنظام macOS 14.2 (Sonoma) أو أحدث.</li>
+<li><strong>نزّل Dormer</strong> من <a href="https://dormernotch.com/">dormernotch.com</a>. لا تحتاج إلى إنشاء حساب، ويشمل التنزيل 14 يومًا من Dormer Pro، وهو يغطي MixVol.</li>
+<li><strong>افتحه أول مرة.</strong> Dormer موثَّق من Apple. اسحب Dormer إلى «التطبيقات» وافتحه؛ وإن طلب macOS التأكيد فانقر «فتح». اقبل الأذونات التي يطلبها Dormer حين تظهر.</li>
+<li><strong>اعثر على المازج.</strong> مرّر المؤشر فوق النوتش لفتحه وانتقل إلى المازج. شغّل شيئًا في تطبيقين لكي يظهرا معًا.</li>
+<li><strong>اضبط الصوت العام أولًا.</strong> استخدم مفاتيح الصوت أو منزلق مركز التحكم ليصبح المستوى الكلي مريحًا.</li>
+<li><strong>وازِن كل تطبيق.</strong> اخفض العالي أولًا بدلًا من رفع الخافت. استخدم التعزيز فقط للتطبيقات التي تبقى خافتة جدًا.</li>
+</ol>
+<p>ملاحظات الإصدارات ومجاميع التحقق لكل إصدار موجودة في <a href="https://dormernotch.com/changelog">سجل تغييرات Dormer</a>.</p>
+
+<h2 id="how-to-get-louder-sound-and-a-better-balance">كيف تحصل على صوت أعلى وتوازن أفضل</h2>
+<p>«كيف أجعل الصوت أعلى؟» سؤال متابعة شائع. في macOS لا تستطيع عناصر التحكم على مستوى التطبيق تجاوز إعداد إخراج جهاز Mac، لذا كثيرًا ما يكون التطبيق الخافت مقيَّدًا بالمستوى العام لا بنفسه. اتبع هذا الترتيب:</p>
+<ol>
+<li><strong>ارفع الصوت العام.</strong> استخدم مفاتيح الصوت، أو Option–Shift–رفع الصوت لخطوات أدق.</li>
+<li><strong>افحص جهاز الإخراج.</strong> في إعدادات النظام &gt; الصوت &gt; الإخراج، تأكد أنك تستخدم مكبّر الصوت أو السماعات المتوقعة. تشير Apple إلى أن عنصر الصوت في مركز التحكم يتيح أيضًا تبديل الأجهزة.</li>
+<li><strong>افحص التوازن.</strong> في لوحة الإخراج منزلق توازن. إن كان أحد الجانبين أخفض فقد يكون مزاحًا ببساطة.</li>
+<li><strong>افحص مستوى صوت التطبيق نفسه.</strong> بعض التطبيقات، مثل Apple TV، فيها منزلق داخلي يتراكب فوق مستوى النظام.</li>
+<li><strong>عزّز التطبيق الذي تحتاجه فقط.</strong> مع MixVol ارفع تطبيقًا خافتًا فوق 100% واخفض العالي حتى يتطابقا، بدلًا من رفع صوت Mac كله.</li>
+</ol>
+<p>إن كان المصدر الخافت فيديو أو مكالمة، فمطابقة المستويات بين التطبيقات تكفي عادةً، وهي تحمي أذنيك من القفزات المفاجئة عند تبديل المصدر.</p>
+
+<h2 id="when-an-app-is-missing-or-will-not-change">حين يغيب تطبيق أو لا يتغير</h2>
+<p>يسرد المازج التطبيقات التي تُصدر صوتًا في تلك اللحظة. إن غاب شيء:</p>
+<ul>
+<li><strong>ابدأ التشغيل.</strong> لن يظهر تطبيق متوقف مؤقتًا أو صامت حتى يشغّل صوتًا، إلا إذا فعّلت خيار عرض كل التطبيقات.</li>
+<li><strong>افحص المستوى العام والكتم.</strong> إن كان الكتم مفعّلًا في إعدادات الصوت أو كان مستوى الإخراج منخفضًا جدًا، فسيبدو كل تطبيق خافتًا أينما كان منزلقه.</li>
+<li><strong>تأكد من جهاز الإخراج.</strong> قد يذهب الصوت إلى مكبّر صوت أو سماعات غير التي تستمع إليها، بما في ذلك إخراج اخترته لذلك التطبيق في المازج.</li>
+<li><strong>ابحث عن عنصر تحكم داخل التطبيق.</strong> لبعض المشغّلات منزلق صوت خاص بها يتراكب فوق مستوى النظام.</li>
+<li><strong>أعد تشغيل التطبيق الذي يعمل.</strong> إعادة فتحه تجعله يسجّل صوته من جديد.</li>
+<li><strong>حدّث إلى أحدث إصدار.</strong> يسرد سجل تغييرات Dormer كل إصدار، وتُثبَّت التحديثات من إعدادات Dormer.</li>
+</ul>
+
+<h2 id="dormer-pro-and-what-it-costs">Dormer Pro وكم يكلّف</h2>
+<p>تنزيل Dormer مجاني، والنسخة المجانية تبقى تعمل إلى الأبد: مشغّل الموسيقى والكلمات، وShazam، ورفّ الملفات مع AirDrop ومشاركة macOS، وتتبّع التنزيلات، والآلة الحاسبة والتحويلات، وسجل الحافظة، والتقويم، والطقس، والمؤقّت، ومؤشرات الصوت والسطوع القياسية، والتحديثات المدمجة.</p>
+<p>Dormer Pro ترخيص لمرة واحدة بسعر 10.99 يورو لكل Mac، بلا اشتراك. يضيف الصوت لكل تطبيق عبر MixVol، والنتائج المباشرة، وChatGPT وClaude، والتخصيص، والاستماع المتزامن، وعناوين الصور المنسوخة، والمكالمات والتنبيهات المتقدمة، ورفيق البكسلات. تبدأ تجربة الـ 14 يومًا أول مرة تفتح فيها Dormer ولا تحتاج إلى حساب أو بطاقة. بعد التجربة تبقى الميزات المجانية تعمل ويمكنك فتح Pro بمفتاح ترخيص.</p>
+<figure><img src="/blog/mac-volume-mixer/dormer-home.jpg" alt="الصفحة الرئيسية لـ Dormer: نوتش MacBook مرسوم كنافذة سقف، وبداخله قط من البكسلات" width="1600" height="900" loading="lazy" decoding="async"></figure>
+<p>يمكنك الحصول على التطبيق المجاني وDormer Pro من <a href="https://dormernotch.com/">dormernotch.com</a>.</p>
+
+<h2 id="making-the-notch-work-for-different-routines">جعل النوتش يخدم روتينات مختلفة</h2>
+<p><strong>الطلاب.</strong> أبقِ صوت المحاضرات وموسيقى المذاكرة على مستويين مختلفين، وانسخ رموز التحقق لتسجيلات دخول الحرم الجامعي، واسأل مساعد الذكاء الاصطناعي عمّا على شاشتك دون تبديل النوافذ.</p>
+<p><strong>المهنيون.</strong> اخفض صوت تطبيق المكالمة حين تحتاج إلى الاستماع إلى تسجيل، وأرسل المكالمة إلى سماعتيك، ورد على رسالة من النوتش، وأبقِ المؤقّت والتقويم ظاهرين للاجتماع التالي.</p>
+<p><strong>محبو الموسيقى.</strong> طابِق مستوى قائمة التشغيل مع كل ما يعمل غيرها، وتابع الكلمات المتزامنة، واستمع مع Mac قريب عبر المشاركة المباشرة في Dormer.</p>
+<p><strong>كل من لديه نوتش.</strong> اعتبر النوتش الجزء الذي تلقي عليه نظرة من الشاشة، لا الذي تعمل فيه. التعديلات الصغيرة هناك توفّر عليك الذهاب المتكرر إلى إعدادات النظام.</p>
+
+<figure><img src="/blog/mac-volume-mixer/routines.jpg" alt="Dormer لروتينات مختلفة: الطلاب والمهنيون ومحبو الموسيقى ومستخدمو النوتش" width="1280" height="720" loading="lazy" decoding="async"></figure>
+
+<h2 id="faq">الأسئلة الشائعة</h2>
+<h3>هل في macOS مازج صوت؟</h3>
+<p>لا. في macOS مستوى إخراج واحد ومفتاح كتم ومنزلق توازن في إعدادات الصوت. لا تستطيع عناصر التحكم على مستوى التطبيق تجاوز مستوى الإخراج ذاك. تأتي منزلقات كل تطبيق من أداة مثل Dormer.</p>
+<h3>كيف أصل إلى عناصر التحكم في الصوت على Mac؟</h3>
+<p>استخدم مفاتيح الصوت، أو عنصر الصوت في شريط القائمة أو مركز التحكم، أو إعدادات النظام &gt; الصوت. الضغط على Option أثناء ضغط مفتاح الصوت ينقلك إلى إعدادات الصوت، وOption–Shift–رفع الصوت أو خفضه يضبط بخطوات أصغر.</p>
+<h3>كيف أغيّر مستوى صوت تطبيق واحد على Mac؟</h3>
+<p>استخدم تحكمًا في الصوت لكل تطبيق. مع MixVol من Dormer تضبط كل تطبيق أو تكتمه أو تعزّزه من نوتش MacBook. MixVol جزء من Dormer Pro، وتبدأ التجربة المجانية لمدة 14 يومًا عند فتح Dormer أول مرة، دون حاجة إلى حساب.</p>
+<h3>لماذا يبقى Mac خافتًا رغم أن منزلق التطبيق في أقصاه؟</h3>
+<p>في macOS لا يستطيع التطبيق تجاوز مستوى إخراج Mac. ارفع المستوى العام، وتأكد من إيقاف الكتم، وافحص التوازن، وتحقق من اختيار جهاز الإخراج الصحيح في إعدادات النظام &gt; الصوت &gt; الإخراج. ومع Dormer يمكنك أيضًا تعزيز ذلك التطبيق وحده حتى 200%.</p>
+<h3>هل Dormer مجاني؟</h3>
+<p>نعم، تنزيل Dormer مجاني وتبقى ميزاته المجانية تعمل. الصوت لكل تطبيق جزء من Dormer Pro، وهو ترخيص لمرة واحدة بسعر 10.99 يورو لكل Mac، مع تجربة مجانية لمدة 14 يومًا تبدأ عند فتح Dormer أول مرة.</p>
+
+<h2 id="sources">المصادر</h2>
+<ul>
+<li><a href="https://support.apple.com/guide/mac-help/change-the-sound-output-settings-mchlp2256/mac">Change the sound output settings on Mac - Apple Support</a></li>
+<li><a href="https://support.apple.com/guide/mac-help/adjust-the-volume-mchl1f98810b/mac">Turn your Mac volume up or down - Apple Support</a></li>
+<li><a href="https://support.apple.com/en-us/102650">Mac keyboard shortcuts - Apple Support</a></li>
+<li><a href="https://support.apple.com/guide/mac-help/adjust-brightness-and-volume-mchlgtd_bright01/mac">Adjust brightness and volume on your Mac - Apple Support</a></li>
+<li><a href="https://support.apple.com/guide/mac-help/change-sound-settings-on-mac-mchl9777ee30/mac">Change Sound settings on Mac - Apple Support</a></li>
+<li><a href="https://support.apple.com/guide/mac-help/quickly-change-settings-with-control-center-mchlc9d0e1f2/mac">Quickly change settings with Control Center on Mac - Apple Support</a></li>
+<li><a href="https://www.forbes.com/sites/barrycollins/2026/05/06/apple-still-hasnt-built-a-mac-volume-mixer-these-apps-fill-the-gap/">Apple still hasn't built a Mac volume mixer - Forbes</a></li>
+</ul>
+
+<div class="cta"><p><strong>جرّب Dormer مجانًا.</strong> لأجهزة MacBook بشريحة Apple ونوتش، مع macOS 14.2 أو أحدث. تبدأ تجربة Dormer Pro لمدة 14 يومًا عند فتح Dormer أول مرة. بلا حساب وبلا بطاقة.</p><a class="btn" href="/ar/">احصل على Dormer</a></div>
+</section>
+</main>
+<footer><div class="wrap">
+  <span>© 2026 Dormer</span> <a href="/ar/">العودة إلى Dormer</a> <a href="/ar/blog/">المدونة</a> <a href="/ar/compare/">قارن تطبيقات النوتش</a> <a href="/ar/changelog/">الإصدارات</a> <a href="/ar/privacy/">الخصوصية</a> <a href="https://github.com/Zerdoxy741/dormer">GitHub</a>
+</div></footer>
+</body>
+</html>

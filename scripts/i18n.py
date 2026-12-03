@@ -1,0 +1,376 @@
+"""Les 9 langues ajoutées au site, en plus de l'anglais et du français.
+
+Les pages anglaises sont générées comme avant (build.py, pages.py, blog.py) ; ce module en tire une page par langue :
+chaque segment de texte (paragraphe, titre, cellule, attribut…) est remplacé par sa traduction, cherchée par identifiant
+dans data/i18n/<langue>.json (identifiants : scripts/i18n_seg.py, les mêmes que ceux de l'extraction).
+Un segment sans traduction reste en anglais ; `python3 scripts/i18n.py` liste ce qui manque.
+
+URL : /<slug>/ + le chemin anglais (/de/privacy/, /zh/compare/…), comme /fr/ pour le français.
+"""
+import html
+import json
+import re
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import i18n_seg as seg  # noqa: E402
+
+DATA = Path(__file__).resolve().parent.parent / "data" / "i18n"
+SITE = "https://dormernotch.com"
+
+# code (clé des fichiers), dossier d'URL, hreflang / <html lang>, og:locale, sens, nom dans sa langue, libellé « Langue », court
+LANGS = {
+    "en":      ("", "en", "en_US", "ltr", "English", "Language", "EN"),
+    "fr":      ("fr", "fr", "fr_FR", "ltr", "Français", "Langue", "FR"),
+    "de":      ("de", "de", "de_DE", "ltr", "Deutsch", "Sprache", "DE"),
+    "es":      ("es", "es", "es_ES", "ltr", "Español", "Idioma", "ES"),
+    "it":      ("it", "it", "it_IT", "ltr", "Italiano", "Lingua", "IT"),
+    "pt-BR":   ("pt-br", "pt-BR", "pt_BR", "ltr", "Português (Brasil)", "Idioma", "PT"),
+    "ru":      ("ru", "ru", "ru_RU", "ltr", "Русский", "Язык", "RU"),
+    "ja":      ("ja", "ja", "ja_JP", "ltr", "日本語", "言語", "JA"),
+    "zh-Hans": ("zh", "zh-Hans", "zh_CN", "ltr", "简体中文", "语言", "ZH"),
+    "hi":      ("hi", "hi", "hi_IN", "ltr", "हिन्दी", "भाषा", "HI"),
+    "ar":      ("ar", "ar", "ar_AR", "rtl", "العربية", "اللغة", "AR"),
+}
+NEW = [l for l in LANGS if l not in ("en", "fr")]
+ORDER = list(LANGS)
+
+EN_PATHS = {"home": "/", "compare": "/compare/", "privacy": "/privacy/", "legal": "/legal/", "terms": "/terms/",
+            "changelog": "/changelog/", "blog": "/blog/"}
+FR_PATHS = {"home": "/fr/", "compare": "/fr/compare/", "privacy": "/fr/confidentialite/", "legal": "/fr/mentions-legales/",
+            "terms": "/fr/conditions/", "changelog": "/fr/versions/"}
+BLOG_POSTS: list = []          # rempli par build.py : slugs des articles (pas de version française)
+LEGAL = ("privacy", "terms", "legal")
+
+
+def en_path(key: str) -> str:
+    return EN_PATHS[key] if key in EN_PATHS else f"/blog/{key.split(':', 1)[1]}/"
+
+
+def path(key: str, lang: str):
+    """Chemin de la page `key` dans la langue `lang`, ou None si elle n'existe pas."""
+    if lang == "en":
+        return en_path(key)
+    if lang == "fr":
+        return FR_PATHS.get(key)
+    return "/" + LANGS[lang][0] + en_path(key)
+
+
+def langs_of(key: str):
+    return [l for l in ORDER if path(key, l)]
+
+
+def key_of(en: str):
+    for k in [*EN_PATHS, *(f"blog:{s}" for s in BLOG_POSTS)]:
+        if en_path(k) == en:
+            return k
+    return None
+
+
+def alternates(key: str) -> str:
+    out = [f'<link rel="alternate" hreflang="{LANGS[l][1]}" href="{SITE}{path(key, l)}">' for l in langs_of(key)]
+    out.append(f'<link rel="alternate" hreflang="x-default" href="{SITE}{en_path(key)}">')
+    return "\n".join(out)
+
+
+def redirect_script() -> str:
+    """Renvoie vers la langue choisie plus tôt (jamais d'après la langue du navigateur), seulement depuis l'accueil."""
+    home = {LANGS[l][1]: path("home", l) for l in ORDER}
+    return ("<script>(function(){var P=document.documentElement.lang,p=null;try{p=localStorage.getItem('lang')}catch(e){}\n"
+            f"var u={json.dumps(home, separators=(',', ':'))};\n"
+            "if(p&&p!==P&&u[p]&&location.protocol!=='file:'&&location.pathname===u[P])location.replace(u[p]+location.hash);})();</script>")
+
+
+def menu(key: str, lang: str) -> str:
+    items = "".join(
+        f'<li><a href="{path(key, l)}" lang="{LANGS[l][1]}" hreflang="{LANGS[l][1]}"'
+        f'{" aria-current=\"true\"" if l == lang else ""} onclick="try{{localStorage.setItem(\'lang\',\'{LANGS[l][1]}\')}}catch(e){{}}">'
+        f'{LANGS[l][4]}</a></li>' for l in langs_of(key))
+    label = f"{LANGS[lang][5]} : {LANGS[lang][4]}" if lang == "fr" else f"{LANGS[lang][5]}: {LANGS[lang][4]}"
+    return (f'<!--langmenu--><details class="lm"><summary aria-label="{html.escape(label)}">{LANGS[lang][6]}</summary>'
+            f'<ul>{items}</ul></details><!--/langmenu-->')
+
+
+MENU_CSS = """<style id="lm-css">
+.lm{position:relative;font-size:13px;font-family:inherit}
+.lm summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:7px;border:1px solid var(--line2,rgba(243,234,216,.24));border-radius:8px;padding:4px 9px;font-weight:600;color:var(--mist,#b3b8da);user-select:none}
+.lm summary::-webkit-details-marker{display:none}
+.lm summary::after{content:"";width:5px;height:5px;border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(45deg) translateY(-2px)}
+.lm summary:hover,.lm[open] summary{color:var(--ink,#f3ead8);border-color:var(--ink,#f3ead8)}
+.lm ul{position:absolute;inset-inline-end:0;top:calc(100% + 8px);z-index:80;list-style:none;margin:0;padding:6px;min-width:200px;max-height:75vh;overflow:auto;background:#141936;border:1px solid var(--line2,rgba(243,234,216,.24));border-radius:12px;box-shadow:0 14px 34px rgba(0,0,0,.45)}
+.lm li{margin:0;padding:0}
+.lm li a{display:block;padding:9px 12px;border-radius:8px;color:var(--ink,#f3ead8);white-space:nowrap;text-decoration:none;font-size:15px}
+.lm li a:hover,.lm li a:focus-visible{background:rgba(243,234,216,.12)}
+.lm li a[aria-current]{color:var(--lamp,#ffcf70);font-weight:600}
+.mt{max-width:1120px;margin:0 auto;padding:12px 24px}
+.mt p{margin:0;padding:10px 14px;border:1px solid var(--line2,rgba(243,234,216,.24));border-inline-start:4px solid var(--lamp,#ffcf70);border-radius:10px;background:rgba(255,207,112,.1);color:var(--ink,#f3ead8);font-size:15px;line-height:1.5}
+.mt a{text-decoration:underline;text-underline-offset:3px}
+</style>
+<script>document.addEventListener('keydown',function(e){if(e.key==='Escape'){var m=document.querySelector('.lm[open]');if(m){m.open=false;m.querySelector('summary').focus()}}});
+document.addEventListener('click',function(e){var m=document.querySelector('.lm[open]');if(m&&!m.contains(e.target))m.open=false});</script>"""
+
+# Polices : uniquement celles du système (aucune requête externe). Young Serif et Figtree n'ont que le latin.
+LANG_CSS = {
+    "ru": 'html:lang(ru){--serif:Georgia,"Times New Roman",serif;--sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}',
+    "ja": 'html:lang(ja){--serif:"Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif;--sans:-apple-system,"Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic",Meiryo,"Noto Sans JP",sans-serif}html:lang(ja) :is(h1,h2,h3,p,li){word-break:auto-phrase}',
+    "zh-Hans": 'html:lang(zh-Hans){--serif:"Songti SC","Noto Serif SC","SimSun",serif;--sans:-apple-system,"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",sans-serif}',
+    "hi": 'html:lang(hi){--serif:"Kohinoor Devanagari","Devanagari Sangam MN","Noto Serif Devanagari","Nirmala UI",serif;--sans:-apple-system,"Kohinoor Devanagari","Devanagari Sangam MN","Noto Sans Devanagari","Nirmala UI",sans-serif}'
+          'html:lang(hi) body{line-height:1.75}',
+    "ar": 'html:lang(ar){--serif:"Geeza Pro","Noto Naskh Arabic","Segoe UI",Tahoma,serif;--sans:-apple-system,"Geeza Pro","Noto Sans Arabic","Segoe UI",Tahoma,sans-serif}'
+          'html:lang(ar) body{line-height:1.75}',
+}
+# Mots longs (allemand, russe, hindi) : césure et retour à la ligne plutôt que débordement.
+WRAP_CSS = ('html:lang(de) body,html:lang(ru) body,html:lang(hi) body{overflow-wrap:break-word;hyphens:auto}'
+            'html:lang(de) :is(h1,h2,h3,h4,.btn,.card,li,td,th),html:lang(ru) :is(h1,h2,h3,h4,.btn,.card,li,td,th),'
+            'html:lang(hi) :is(h1,h2,h3,h4,.btn,.card,li,td,th){overflow-wrap:break-word;hyphens:auto;min-width:0}'
+            'html:lang(de) h1,html:lang(ru) h1,html:lang(de) h2,html:lang(ru) h2{font-size-adjust:none}')
+# Arabe et hindi : l'espacement des lettres casse les liaisons.
+SCRIPT_CSS = ('html:lang(ar) *,html:lang(hi) *{letter-spacing:0!important}'
+              'html:lang(ar) :is(code,pre,kbd,samp,.ltr){direction:ltr;unicode-bidi:isolate;text-align:left}')
+RTL_CSS = ("[dir=rtl] :is(.arrow,.chev){transform:scaleX(-1)}")
+
+
+def lang_style(lang: str) -> str:
+    css = LANG_CSS.get(lang, "") + WRAP_CSS
+    if lang in ("ar", "hi"):
+        css += SCRIPT_CSS
+    if LANGS[lang][3] == "rtl":
+        css += RTL_CSS + rtl_overrides()
+    return f'<style id="lx">{css}</style>'
+
+
+def rtl_overrides() -> str:
+    path_ = DATA / "rtl.css"
+    return path_.read_text().strip() if path_.exists() else ""
+
+
+_cache: dict = {}
+
+
+def table(lang: str) -> dict:
+    if lang not in _cache:
+        p = DATA / f"{lang}.json"
+        _cache[lang] = json.loads(p.read_text(encoding="utf-8")) if p.exists() else {}
+    return _cache[lang]
+
+
+def small(name: str) -> dict:
+    p = DATA / name
+    return json.loads(p.read_text(encoding="utf-8")) if p.exists() else {}
+
+
+# ───────────────────────── remplacement des segments ─────────────────────────
+ASSETS = [('href="favicon.png?v=2"', 'href="/favicon.png?v=2"'), ('src="icon-64.png?v=2"', 'src="/icon-64.png?v=2"'),
+          ('poster="film/poster-768.jpg"', 'poster="/film/poster-768.jpg"'), ('src="film/dormer.mp4"', 'src="/film/dormer.mp4"')]
+MISSING: dict = {}
+EN_MONTHS = "January February March April May June July August September October November December".split()
+
+
+def page_id(key: str) -> str:
+    return "home" if key == "home" else "compare" if key == "compare" else \
+        "blog" if key == "blog" else key.replace("blog:", "blog-") if key.startswith("blog:") else key
+
+
+def segments(src: str, key: str):
+    s = seg.segment(src, "en" if key == "home" else None, ())
+    return s, [seg.seg_id(page_id(key), x.kind, x.ctx, x.text) for x in s.segs]
+
+
+def legacy_link(key: str) -> str:
+    """Le lien FR/EN d'avant le menu : la segmentation l'a dans ses textes, les traductions aussi (identifiants inchangés)."""
+    if key == "home":
+        return '<a class="lang" id="lang" href="/fr/" hreflang="fr" aria-label="Version française">FR</a>'
+    if key.startswith("blog"):
+        return "<!--langmenu--><!--/langmenu-->"
+    aria = ' aria-label="Version française"' if key == "compare" else ""
+    return (f'<a class="lang" href="{FR_PATHS[key]}" hreflang="fr"{aria} '
+            "onclick=\"try{localStorage.setItem('lang','fr')}catch(e){}\">FR</a>")
+
+
+def apply(src: str, key: str, lang: str, extra: dict | None = None):
+    """Page anglaise → texte traduit (sans les en-têtes : voir localize)."""
+    src = re.sub(r"<!--langmenu-->.*?<!--/langmenu-->", lambda _: legacy_link(key), src, flags=re.S)
+    p, ids = segments(src, key)
+    tab = {**table(lang), **(small(f"demo-{lang}.json").get("seg", {}) if key == "home" else {}), **(extra or {})}
+    edits, done, mapping = [], [], {}
+    for x, i in zip(p.segs, ids):
+        t = tab.get(i)
+        dm = re.fullmatch(r"([A-Z][a-z]+) (\d{1,2}), (\d{4})", x.text) if x.kind == "text" else None
+        if dm and not t and dm.group(1) in EN_MONTHS:
+            t = fmt_date(f"{dm.group(3)}-{EN_MONTHS.index(dm.group(1)) + 1:02d}-{int(dm.group(2)):02d}", lang)
+        if not t or not x.translate:
+            if x.translate and x.kind != "text" or (x.translate and re.search(r"[A-Za-z]{3}", re.sub(r"<[^>]+>", "", x.text))):
+                MISSING.setdefault((lang, key), []).append(x.text[:70])
+            continue
+        mapping[x.text] = t
+        if x.kind == "text":
+            edits.append((x.start, x.end, t))
+        elif x.kind == "title":
+            edits.append((x.start, x.end, html.escape(t, quote=False)))
+        else:
+            a, b = x.tag
+            tag = src[a:b]
+            new = re.sub(rf'(\s{re.escape(x.attr)}\s*=\s*")[^"]*(")',
+                         lambda m: m.group(1) + html.escape(t, quote=True) + m.group(2), tag, count=1)
+            edits.append((a, b, new))
+    edits += [(a, b, "") for a, b in p.cuts]
+    edits.sort(key=lambda e: (e[0], -(e[1] - e[0])))
+    out, pos = [], 0
+    for a, b, r in edits:
+        if a < pos:
+            continue                      # contenu dans un remplacement plus large
+        out.append(src[pos:a]); out.append(r); pos = b
+    out.append(src[pos:])
+    res = re.sub(r'<a class="lang"[^>]*>[^<]*</a>', "<!--langmenu--><!--/langmenu-->", "".join(out))
+    return res, mapping
+
+
+# ───────────────────────── page complète ─────────────────────────
+def _links(s: str, lang: str) -> str:
+    def one(m):
+        k = key_of(m.group(2))
+        dest = path(k, lang) if k else None
+        return f'{m.group(1)}{dest or m.group(2)}{m.group(3)}'
+    return re.sub(r'(href=")(/[^"#?]*)([#?"])', one, s)
+
+
+def _ld(s: str, lang: str, mapping: dict) -> str:
+    """Titres et descriptions des données structurées d'une page (hors accueil, refait par build.py)."""
+    def fix(m):
+        try:
+            d = json.loads(m.group(2))
+        except ValueError:
+            return m.group(0)
+        def walk(o):
+            if isinstance(o, dict):
+                for k, v in o.items():
+                    if k == "inLanguage":
+                        o[k] = LANGS[lang][1]
+                    elif k in ("name", "headline", "description", "text") and isinstance(v, str):
+                        o[k] = mapping.get(v) or mapping.get(html.escape(v, quote=False)) or v
+                    elif k == "url" and isinstance(v, str) and v.startswith(SITE):
+                        k2 = key_of(v[len(SITE):]); o[k] = SITE + (path(k2, lang) or v[len(SITE):]) if k2 else v
+                    else:
+                        walk(v)
+            elif isinstance(o, list):
+                for v in o:
+                    walk(v)
+        walk(d)
+        return m.group(1) + json.dumps(d, ensure_ascii=False) + m.group(3)
+    return re.sub(r'(<script type="application/ld\+json">\s*)(.*?)(\s*</script>)', fix, s, flags=re.S)
+
+
+LOCALE = {"de": "de-DE", "es": "es-ES", "it": "it-IT", "pt-BR": "pt-BR", "ru": "ru-RU", "ja": "ja-JP", "zh-Hans": "zh-CN",
+          "hi": "hi-IN", "ar": "ar-u-nu-latn"}
+COMMA = ("de", "es", "it", "pt-BR", "ru")      # virgule décimale dans la calculatrice de la démo
+
+
+def demo_script(lang: str) -> str:
+    """Textes de la notch interactive : la démo cherche chaque phrase anglaise dans window.DT."""
+    t = small(f"demo-{lang}.json").get("t", {})
+    return ("<script>window.DT=" + json.dumps(t, ensure_ascii=False, separators=(",", ":")) + ";window.DL=" + json.dumps(LOCALE[lang])
+            + (";window.DCOMMA=true" if lang in COMMA else "") + ";</script>")
+
+
+def legal_banner(key: str, lang: str):
+    n = small("legal-notice.json")
+    if key not in LEGAL or lang not in n:
+        return ""
+    msg = n[lang].replace("{en}", en_path(key))
+    return f'<div class="mt" role="note" lang="{LANGS[lang][1]}"><p>{msg}</p></div>'
+
+
+def decorate(s: str, key: str, lang: str) -> str:
+    """En-têtes propres à la langue : <html>, canonique, og:*, menu des langues, polices."""
+    hl, dirn, loc = LANGS[lang][1], LANGS[lang][3], LANGS[lang][2]
+    url = SITE + path(key, lang)
+    s = re.sub(r'<html lang="[^"]*"[^>]*>', f'<html lang="{hl}"' + (' dir="rtl"' if dirn == "rtl" else "") + ">", s, count=1)
+    s = re.sub(r'(<link rel="canonical" href=")[^"]*(")', lambda m: m.group(1) + url + m.group(2), s, count=1)
+    s = re.sub(r'(<meta property="og:url" content=")[^"]*(")', lambda m: m.group(1) + url + m.group(2), s, count=1)
+    s = re.sub(r'(<meta property="og:locale" content=")[^"]*(")', lambda m: m.group(1) + loc + m.group(2), s, count=1)
+    s = re.sub(r"<!--langmenu-->.*?<!--/langmenu-->", lambda _: menu(key, lang), s, flags=re.S)
+    return s
+
+
+def localize(src: str, key: str, lang: str, extra: dict | None = None):
+    """Version `lang` d'une page anglaise générée. Retourne (html, mapping anglais → traduction)."""
+    s, mapping = apply(src, key, lang, extra)
+    s = decorate(s, key, lang)
+    if key == "home":
+        for a, b in ASSETS:
+            s = s.replace(a, b)
+    s = _links(s, lang)
+    s = _ld(s, lang, mapping)
+    s = s.replace("</head>", lang_style(lang) + ("\n" + demo_script(lang) if key == "home" else "") + "\n</head>", 1) if lang in NEW else s
+    ban = legal_banner(key, lang)
+    if ban:
+        s = s.replace("<header", ban + "\n<header", 1)
+    return s, mapping
+
+
+def report():
+    for (lang, key), items in sorted(MISSING.items()):
+        print(f"[{lang}] {key}: {len(items)} segment(s) non traduit(s), ex. {items[0]!r}")
+
+
+# ───────────────────────── dates, notes de version, 404, llms.txt ─────────────────────────
+MONTHS = {
+    "de": "Januar Februar März April Mai Juni Juli August September Oktober November Dezember",
+    "es": "enero febrero marzo abril mayo junio julio agosto septiembre octubre noviembre diciembre",
+    "it": "gennaio febbraio marzo aprile maggio giugno luglio agosto settembre ottobre novembre dicembre",
+    "pt-BR": "janeiro fevereiro março abril maio junho julho agosto setembro outubro novembro dezembro",
+    "ru": "января февраля марта апреля мая июня июля августа сентября октября ноября декабря",
+    "hi": "जनवरी फ़रवरी मार्च अप्रैल मई जून जुलाई अगस्त सितंबर अक्टूबर नवंबर दिसंबर",
+    "ar": "يناير فبراير مارس أبريل مايو يونيو يوليو أغسطس سبتمبر أكتوبر نوفمبر ديسمبر",
+}
+
+
+def fmt_date(iso: str, lang: str) -> str:
+    y, m, d = (int(x) for x in iso.split("-"))
+    if lang in ("ja", "zh-Hans"):
+        return f"{y}年{m}月{d}日"
+    mon = MONTHS[lang].split()[m - 1]
+    return {"de": f"{d}. {mon} {y}", "es": f"{d} de {mon} de {y}", "pt-BR": f"{d} de {mon} de {y}",
+            "ru": f"{d} {mon} {y} г."}.get(lang, f"{d} {mon} {y}")
+
+
+def release_hooks(lang: str, mapping: dict) -> dict:
+    tab = table(lang)
+    return {"note": lambda ver, line: tab.get(seg.seg_id("releases", "note", ver, line)),
+            "day": lambda iso: fmt_date(iso, lang),
+            "vt": mapping.get("Antivirus scan (VirusTotal)")}
+
+
+def page_404() -> str:
+    """Une seule page 404 (Cloudflare Pages n'en sert qu'une) : le bloc de la langue du chemin ou du choix enregistré s'affiche."""
+    ui = small("ui.json")
+    blocks = []
+    for l in ORDER:
+        u = ui[l]
+        rtl = ' dir="rtl"' if LANGS[l][3] == "rtl" else ""
+        blocks.append(f'<section lang="{LANGS[l][1]}"{rtl} data-title="{html.escape(u["title"])}"{"" if l == "en" else " hidden"}>\n'
+                      f'  <img src="/icon.png?v=2" alt="Dormer" width="72" height="72">\n  <h1>{html.escape(u["h1"], quote=False)}</h1>\n'
+                      f'  <div class="links"><a href="{path("home", l)}">{html.escape(u["home"], quote=False)}</a>'
+                      f'<a href="{path("changelog", l)}">{html.escape(u["versions"], quote=False)}</a></div>\n</section>')
+    codes = {LANGS[l][0]: LANGS[l][1] for l in ORDER if LANGS[l][0]}
+    js = ("<script>(function(){var m=" + json.dumps(codes, separators=(',', ':')) + ",p=null;try{p=localStorage.getItem('lang')}catch(e){}\n"
+          "var l=m[location.pathname.split('/')[1]]||p||'en',s=document.querySelector('section[lang=\"'+l+'\"]');if(!s){s=document.querySelector('section[lang=\"en\"]')}\n"
+          "document.querySelectorAll('main section').forEach(function(x){x.hidden=x!==s});document.documentElement.lang=s.lang;\n"
+          "if(s.dir)document.documentElement.dir=s.dir;document.title=s.dataset.title;})();</script>")
+    src = (Path(__file__).resolve().parent / "404.html").read_text()
+    main = re.search(r"<main>.*?</main>", src, re.S)
+    out = src.replace(main.group(0), "<main>\n" + "\n".join(blocks) + "\n</main>\n" + js)
+    css = ("html:lang(ru) body{font-family:-apple-system,system-ui,sans-serif}html:lang(ja) body{font-family:-apple-system,\"Hiragino Sans\",sans-serif}"
+           "html:lang(zh-Hans) body{font-family:-apple-system,\"PingFang SC\",sans-serif}html:lang(hi) body{font-family:-apple-system,\"Kohinoor Devanagari\",sans-serif;line-height:1.75}"
+           "html:lang(ar) body{font-family:-apple-system,\"Geeza Pro\",sans-serif;line-height:1.75}")
+    return out.replace("</style>", css + "\n</style>", 1)
+
+
+def llms(file: Path) -> str:
+    text = file.read_text().split("\n## Languages")[0].rstrip("\n")
+    lines = ["", "", "## Languages", "",
+             "Every page is available in 11 languages (the blog in 10: no French version). The English pages are the reference; "
+             "the privacy, terms and legal pages in other languages are machine translations.", ""]
+    lines += [f"- [{LANGS[l][4]}]({SITE}{path('home', l)}): Dormer home page ({LANGS[l][1]})" for l in ORDER]
+    return text + "\n".join(lines) + "\n"

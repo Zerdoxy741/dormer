@@ -1,0 +1,266 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mac 上的剪贴板历史：如何查看你复制过的内容 · Dormer</title>
+<meta name="description" content="除非开启历史，否则你的 Mac 只保留最近一次复制的内容。这里介绍如何查看以前的剪贴内容、保护密码，以及把历史放进刘海。">
+<meta name="theme-color" content="#1b2147">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon-96.png?v=2" type="image/png" sizes="96x96">
+<link rel="icon" href="/logo.svg?v=2" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=2">
+<link rel="canonical" href="https://dormernotch.com/zh/blog/copy-paste-history-mac/">
+<link rel="alternate" hreflang="en" href="https://dormernotch.com/blog/copy-paste-history-mac/">
+<link rel="alternate" hreflang="de" href="https://dormernotch.com/de/blog/copy-paste-history-mac/">
+<link rel="alternate" hreflang="es" href="https://dormernotch.com/es/blog/copy-paste-history-mac/">
+<link rel="alternate" hreflang="it" href="https://dormernotch.com/it/blog/copy-paste-history-mac/">
+<link rel="alternate" hreflang="pt-BR" href="https://dormernotch.com/pt-br/blog/copy-paste-history-mac/">
+<link rel="alternate" hreflang="ru" href="https://dormernotch.com/ru/blog/copy-paste-history-mac/">
+<link rel="alternate" hreflang="ja" href="https://dormernotch.com/ja/blog/copy-paste-history-mac/">
+<link rel="alternate" hreflang="zh-Hans" href="https://dormernotch.com/zh/blog/copy-paste-history-mac/">
+<link rel="alternate" hreflang="hi" href="https://dormernotch.com/hi/blog/copy-paste-history-mac/">
+<link rel="alternate" hreflang="ar" href="https://dormernotch.com/ar/blog/copy-paste-history-mac/">
+<link rel="alternate" hreflang="x-default" href="https://dormernotch.com/blog/copy-paste-history-mac/">
+<link rel="alternate" type="application/rss+xml" title="Dormer 博客" href="https://dormernotch.com/blog/feed.xml">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Mac 上的剪贴板历史：如何查看你复制过的内容">
+<meta property="og:description" content="除非开启历史，否则你的 Mac 只保留最近一次复制的内容。这里介绍如何查看以前的剪贴内容、保护密码，以及把历史放进刘海。">
+<meta property="og:image" content="https://dormernotch.com/blog/copy-paste-history-mac/cover.jpg">
+<meta property="og:url" content="https://dormernotch.com/zh/blog/copy-paste-history-mac/">
+<meta property="og:site_name" content="Dormer">
+<meta property="article:published_time" content="2026-11-27">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Mac 上的剪贴板历史：如何查看你复制过的内容", "description": "除非开启历史，否则你的 Mac 只保留最近一次复制的内容。这里介绍如何查看以前的剪贴内容、保护密码，以及把历史放进刘海。", "image": "https://dormernotch.com/blog/copy-paste-history-mac/cover.jpg", "datePublished": "2026-11-27", "dateModified": "2026-11-27", "inLanguage": "zh-Hans", "mainEntityOfPage": "https://dormernotch.com/blog/copy-paste-history-mac/", "author": {"@type": "Organization", "name": "Dormer", "url": "https://dormernotch.com/zh/"}, "publisher": {"@type": "Organization", "name": "Dormer", "logo": {"@type": "ImageObject", "url": "https://dormernotch.com/icon.png"}}}]</script>
+<link rel="preload" href="/fonts/young-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/figtree-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/figtree-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<style>@font-face {font-family: 'Young Serif';font-style: normal;font-weight: 400;font-display: swap;src: url(/fonts/young-serif-latin-400-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}@font-face {font-family: 'Young Serif';font-style: normal;font-weight: 400;font-display: swap;src: url(/fonts/young-serif-latin-ext-400-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 400;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-400-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 400;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-ext-400-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 500;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-500-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 500;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-ext-500-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 600;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-600-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 600;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-ext-600-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 700;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-700-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 700;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-ext-700-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}</style>
+<style>
+:root{--sky:#1b2147;--sky2:#141936;--deep:#0f1330;--lamp:#ffcf70;--lamp-ink:#241c33;--ink:#f3ead8;--mist:#b3b8da;--faint:#8a91bb;--line:rgba(243,234,216,.13);--line2:rgba(243,234,216,.24);--serif:"Young Serif",Georgia,serif;--sans:"Figtree",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{overflow-x:clip;background:var(--deep);scrollbar-color:#6b4a5a var(--deep)}
+body{background:linear-gradient(180deg,var(--sky) 0,var(--sky) 900px,var(--sky2) 2200px,var(--deep) 100%);color:var(--ink);font:17px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
+::selection{background:var(--lamp);color:var(--lamp-ink)}
+:focus-visible{outline:2px solid var(--lamp);outline-offset:3px;border-radius:6px}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+.narrow{max-width:820px}
+nav{position:sticky;top:0;z-index:5;background:rgba(27,33,71,.94);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:16px;height:64px}
+.brand{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-size:21px}
+.brand img{width:30px;height:30px;border-radius:8px}
+.sp{margin-left:auto}
+.lang{display:inline-block;border:1px solid var(--line2);border-radius:8px;padding:4px 9px;font-size:13px;font-weight:600;color:var(--mist)}
+.lang:hover{color:var(--ink);border-color:var(--ink)}
+.navlink{font-size:15px;font-weight:600;color:var(--mist)}
+.navlink:hover,.navlink[aria-current]{color:var(--lamp)}
+.btn{display:inline-flex;align-items:center;gap:9px;border-radius:12px;padding:14px 22px;font-weight:600;font-size:16px;background:var(--lamp);color:var(--lamp-ink);transition:background .2s,box-shadow .2s}
+.btn:hover{background:#ffdb8f;box-shadow:0 10px 28px -8px rgba(255,207,112,.55)}
+.btn.sm{padding:9px 15px;font-size:14.5px;border-radius:10px}
+header{padding:84px 0 20px}
+h1,h2{font-family:var(--serif);font-weight:400;letter-spacing:-.012em;text-wrap:balance}
+h1{font-size:clamp(38px,5.8vw,68px);line-height:1.02;max-width:16ch}
+.lead{color:var(--mist);font-size:19px;margin-top:20px;max-width:62ch}
+section{padding:56px 0}
+h2{font-size:clamp(28px,3.4vw,38px);line-height:1.12;margin-bottom:22px}
+footer{border-top:1px solid var(--line);padding:30px 0 44px;font-size:14.5px;color:var(--faint)}
+footer .wrap{display:flex;gap:20px;flex-wrap:wrap}
+footer a:hover{color:var(--ink)}
+.doc h2{margin-top:44px}.doc h2:first-child{margin-top:0}.doc h3{font-size:18px;font-weight:600;margin-top:22px}
+.doc p,.doc li{color:var(--mist);max-width:68ch}.doc p+p{margin-top:12px}.doc ul{margin:10px 0 0 22px}.doc li{margin-top:6px}
+.doc strong{color:var(--ink);font-weight:600}.doc a{text-decoration:underline;text-underline-offset:3px}.doc a:hover{color:var(--ink)}
+.doc code{font-size:14px;background:rgba(243,234,216,.08);border-radius:6px;padding:2px 6px;word-break:break-all}
+.doc pre{background:rgba(243,234,216,.06);border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-top:10px;overflow-x:auto;font-size:14px;color:var(--ink)}
+.updated{color:var(--faint);font-size:14px;margin-top:14px}
+.rel{border-top:1px solid var(--line);padding-top:22px;margin-top:26px}.rel:first-of-type{border-top:0;margin-top:0;padding-top:0}
+.rel h3{margin-top:0;font-family:var(--serif);font-weight:400;font-size:24px}.rel .when{color:var(--faint);font-size:14px;margin-top:2px}
+.rel h4{margin:18px 0 6px;font-size:16px;font-weight:600;color:var(--lamp)}
+.rel .sum{color:var(--faint);font-size:13.5px;margin-top:10px}
+@media (max-width:640px){header{padding-top:56px}.wrap{padding:0 18px}.brand span{display:none}nav .wrap{gap:12px}}
+.doc h2{scroll-margin-top:80px}.doc ol{margin:10px 0 0 22px}.doc ol li{padding-left:4px}
+.doc figure{margin:28px 0 0}.doc figure img,.cover img{display:block;width:100%;height:auto;border-radius:14px;border:1px solid var(--line)}
+.cover{margin:26px 0 8px}.byline{color:var(--faint);font-size:14px;margin-top:14px}
+.cta{margin-top:44px;padding:22px 24px;border:1px solid var(--line);border-radius:14px;background:rgba(243,234,216,.04)}
+.cta p{margin:0}.cta a.btn{display:inline-block;margin-top:14px;background:var(--lamp,#ffcf70);color:#1b2147;font-weight:600;
+text-decoration:none;padding:10px 18px;border-radius:10px}.cta a.btn:hover{color:#1b2147;filter:brightness(1.05)}
+.posts{list-style:none;margin:0!important;padding:0}.posts li{border-top:1px solid var(--line);padding:22px 0;margin:0!important;max-width:none}
+.posts li:first-child{border-top:0;padding-top:0}.posts a{text-decoration:none!important;color:var(--ink);font-family:var(--serif);font-size:24px;line-height:1.25}
+.doc table{width:100%;border-collapse:collapse;margin-top:18px;font-size:15px}.doc th,.doc td{text-align:left;vertical-align:top;padding:10px 12px;border-bottom:1px solid var(--line)}
+.doc th{color:var(--ink);font-weight:600;border-bottom-color:var(--line2)}.doc .tbl{overflow-x:auto}
+.posts a:hover{text-decoration:underline!important}.posts p{margin-top:6px}.posts .when{color:var(--faint);font-size:14px;margin-top:6px}
+</style>
+<style id="lm-css">
+.lm{position:relative;font-size:13px;font-family:inherit}
+.lm summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:7px;border:1px solid var(--line2,rgba(243,234,216,.24));border-radius:8px;padding:4px 9px;font-weight:600;color:var(--mist,#b3b8da);user-select:none}
+.lm summary::-webkit-details-marker{display:none}
+.lm summary::after{content:"";width:5px;height:5px;border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(45deg) translateY(-2px)}
+.lm summary:hover,.lm[open] summary{color:var(--ink,#f3ead8);border-color:var(--ink,#f3ead8)}
+.lm ul{position:absolute;inset-inline-end:0;top:calc(100% + 8px);z-index:80;list-style:none;margin:0;padding:6px;min-width:200px;max-height:75vh;overflow:auto;background:#141936;border:1px solid var(--line2,rgba(243,234,216,.24));border-radius:12px;box-shadow:0 14px 34px rgba(0,0,0,.45)}
+.lm li{margin:0;padding:0}
+.lm li a{display:block;padding:9px 12px;border-radius:8px;color:var(--ink,#f3ead8);white-space:nowrap;text-decoration:none;font-size:15px}
+.lm li a:hover,.lm li a:focus-visible{background:rgba(243,234,216,.12)}
+.lm li a[aria-current]{color:var(--lamp,#ffcf70);font-weight:600}
+.mt{max-width:1120px;margin:0 auto;padding:12px 24px}
+.mt p{margin:0;padding:10px 14px;border:1px solid var(--line2,rgba(243,234,216,.24));border-inline-start:4px solid var(--lamp,#ffcf70);border-radius:10px;background:rgba(255,207,112,.1);color:var(--ink,#f3ead8);font-size:15px;line-height:1.5}
+.mt a{text-decoration:underline;text-underline-offset:3px}
+</style>
+<script>document.addEventListener('keydown',function(e){if(e.key==='Escape'){var m=document.querySelector('.lm[open]');if(m){m.open=false;m.querySelector('summary').focus()}}});
+document.addEventListener('click',function(e){var m=document.querySelector('.lm[open]');if(m&&!m.contains(e.target))m.open=false});</script>
+<style id="lx">html:lang(zh-Hans){--serif:"Songti SC","Noto Serif SC","SimSun",serif;--sans:-apple-system,"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",sans-serif}html:lang(de) body,html:lang(ru) body,html:lang(hi) body{overflow-wrap:break-word;hyphens:auto}html:lang(de) :is(h1,h2,h3,h4,.btn,.card,li,td,th),html:lang(ru) :is(h1,h2,h3,h4,.btn,.card,li,td,th),html:lang(hi) :is(h1,h2,h3,h4,.btn,.card,li,td,th){overflow-wrap:break-word;hyphens:auto;min-width:0}html:lang(de) h1,html:lang(ru) h1,html:lang(de) h2,html:lang(ru) h2{font-size-adjust:none}</style>
+</head>
+<body>
+<nav><div class="wrap">
+  <a class="brand" href="/zh/" aria-label="Dormer"><img src="/icon-64.png?v=2" alt="Dormer logo" width="32" height="32"><span>Dormer</span></a> <span class="sp"></span> <a class="navlink" href="/zh/blog/">博客</a> <a class="navlink" href="/zh/">首页</a>
+</div></nav>
+<header><div class="wrap narrow">
+  <h1>Mac 上的剪贴板历史：如何查看你复制过的内容</h1>
+  <p class="byline">Dormer 团队 · <time datetime="2026-11-27">2026 年 11 月 27 日</time></p>
+  <figure class="cover"><img src="/blog/copy-paste-history-mac/cover.jpg" alt="等距卡片暗示可找回的剪贴板历史" width="1260" height="720" fetchpriority="high"></figure>
+</div></header>
+<main class="wrap narrow doc">
+<section>
+<p>Mac 默认只记住一个复制的项目：下一次 Command-C 会替换上一次。想要真正的复制粘贴历史，你可以开启较新 macOS 版本自带的聚焦剪贴板历史，或者使用一个放在你本来就会看的地方的剪贴板管理器。我们做了 Dormer，一款面向带刘海 MacBook 的 Mac 应用，把剪贴板历史放进刘海，紧挨着你已经在那里使用的音乐、日历和文件架。本指南逐步介绍这两种方式，以及大多数指南略过的隐私方面。</p>
+
+<h2 id="tldr">要点</h2>
+<ul>
+<li>默认情况下，macOS 只保留你最近复制的一项内容。想要可滚动的历史，需要聚焦的剪贴板搜索或一个剪贴板管理器。</li>
+<li>聚焦的历史（<a href="https://support.apple.com/guide/mac-help/search-your-clipboard-history-mchl40d5b86b/mac">按 Apple 的说明</a>）用 Command-空格打开，然后按 Command-4。它需要较新的 macOS，并通过搜索进入。</li>
+<li>你复制的任何内容都可能包含密码和一次性验证码。请设置较短的保留时间，并在处理敏感内容后清除历史。</li>
+<li>Dormer 是一款免费应用，Pro 许可证一次性 10.99 欧元，它把剪贴板历史带进 MacBook 的刘海，同时提供验证码复制、文件架等功能。</li>
+</ul>
+<h2 id="table-of-contents">目录</h2>
+<ul>
+<li><a href="#does-a-mac-keep-a-history-of-everything-you-copy">Mac 会保留你复制过的所有内容的历史吗？</a></li>
+<li><a href="#a-clipboard-history-that-lives-in-the-notch">放在刘海里的剪贴板历史</a></li>
+<li><a href="#how-to-see-your-clipboard-history-with-spotlight">如何用聚焦查看你的剪贴板历史</a></li>
+<li><a href="#what-a-clipboard-manager-adds">剪贴板管理器多了什么</a></li>
+<li><a href="#why-clipboard-history-helps-students-and-professionals">为什么剪贴板历史对学生和职场人有帮助</a></li>
+<li><a href="#protect-passwords-and-codes-in-your-history">保护历史中的密码和验证码</a></li>
+<li><a href="#getting-started-with-dormer">开始使用 Dormer</a></li>
+<li><a href="#faq">常见问题</a></li>
+<li><a href="#sources">来源</a></li>
+</ul>
+<h2 id="does-a-mac-keep-a-history-of-everything-you-copy">Mac 会保留你复制过的所有内容的历史吗？</h2>
+<p>不会。剪贴板是一个单一的共享位置，Mac 上的每个应用都可以读写。根据<a href="https://dev.to/alokt/macos-clipboard-history-what-gets-logged-what-leaks-and-how-to-audit-it-4knj">一位开发者 2026 年对 macOS 如何处理它的剖析</a>，macOS 默认只保留最近的一项，没有内置的可滚动历史。你复制了一个链接，再复制一句话，链接就没了。</p>
+<p>这解释了那种熟悉的烦恼。你复制了收货地址，切换到电子表格，复制一个数字，现在得回去再拿地址。做调研、写报告、填表格或回复大量消息的人，每天要重复这个循环几十次。</p>
+<p>有两条出路：</p>
+<ol>
+<li><strong>剪贴板管理器。</strong>一个记录每次复制、让你从列表中挑选的小应用。</li>
+<li><strong>聚焦的剪贴板历史。</strong>Apple 在 macOS 26 Tahoe 中加入了它。这是一个基于搜索的近期复制列表。</li>
+</ol>
+<p>接下来的部分介绍两者，先从工作时一直在视线里的那种开始。</p>
+<h2 id="a-clipboard-history-that-lives-in-the-notch">放在刘海里的剪贴板历史</h2>
+<p>MacBook 的刘海大部分时间是闲置空间。Dormer 把它变成工作区：带同步歌词的音乐、带 AirDrop 发送的免费文件架、日历、天气和计时器小组件、按应用音量、Shazam、消息回复、Claude 和 ChatGPT 入口、提醒和通话。剪贴板历史是其功能之一，所以你最近的复制内容和你一天中会用到的其他东西在同一个地方。</p>
+<p>实际的差别在于你与旧复制内容之间隔着多少步。基于搜索的历史要你打开搜索框、输入、选择一项再粘贴。刘海里的剪贴板历史离你正在使用的应用只有一瞥和一次点按，无需切换窗口，也无需记忆键盘组合。</p>
+<p>Dormer 也处理验证码。当验证码通过消息到来时，Dormer 可以直接在刘海里替你复制，你不必去找那条消息、选中六位数字再手动复制。对每天登录多个服务的人来说，这免去了一个小而反复的打断。</p>
+<p>Dormer 可免费下载，无需创建账户即可使用。下载内含限时的 Pro 试用，Dormer Pro 是每台 Mac 一次性的许可证，在 <a href="https://dormernotch.com">Dormer 网站</a>上标价 10.99 欧元。</p>
+<figure><img src="/blog/copy-paste-history-mac/a-clipboard-history-that-lives-in-the-notch.jpg" alt="放在刘海里的剪贴板历史" width="1280" height="720" loading="lazy" decoding="async"></figure>
+<h2 id="how-to-see-your-clipboard-history-with-spotlight">如何用聚焦查看你的剪贴板历史</h2>
+<p>如果你的 Mac 运行 macOS 26 Tahoe，无需安装任何东西就能搜索近期复制的内容。Apple 在其<a href="https://support.apple.com/guide/mac-help/search-your-clipboard-history-mchl40d5b86b/mac">聚焦剪贴板历史指南</a>中记录了步骤：</p>
+<ol>
+<li>按 Command-空格打开聚焦。</li>
+<li>按 Command-4，或点按搜索框右侧，切换到剪贴板结果。</li>
+<li>如果 Mac 询问，允许“剪贴板”结果。</li>
+<li>搜索你想要的项目并选中它。</li>
+<li>按 Command-C 再次复制，然后在需要的地方用 Command-V 粘贴。</li>
+</ol>
+<p>同一屏幕上也有清除历史的选项，同样在搜索框的右侧。</p>
+<h3 id="how-long-spotlight-keeps-your-copies">聚焦会保留你的复制内容多久</h3>
+<p>Cult of Mac <a href="https://www.cultofmac.com/how-to/mac-clipboard-history">报道</a>称，聚焦的历史默认保留项目八小时。从 macOS 26.1 起，你可以在“系统设置”的“聚焦”中更改：延长到七天、缩短到 30 分钟、清除历史，或完全关闭“来自剪贴板的结果”。<a href="https://www.macworld.com/article/2962021/this-macos-tahoe-26-1-setting-will-eliminate-embarrassing-clipboard-mishaps.html">Macworld 描述了 26.1 中同样的开关</a>和同样的三个到期选项。</p>
+<figure><img src="/blog/copy-paste-history-mac/spotlight-clipboard-history-retention-choices-an.jpg" alt="聚焦剪贴板历史的保留选项和设置" width="1280" height="720" loading="lazy" decoding="async"></figure>
+<p>如果你确实想要历史，请选择仍能覆盖你工作日的最短时间窗口。八小时对应正常的一个工作日；七天则意味着周一复制的验证码或密码到周五仍可被搜到。</p>
+<h3 id="which-macs-can-use-it">哪些 Mac 可以使用</h3>
+<p>聚焦剪贴板历史属于 macOS 26 Tahoe，而 <a href="https://www.cultofmac.com/how-to/mac-clipboard-history">据 Cult of Mac</a>，Tahoe 需要 2020 年或更新的 MacBook Air、2019 年或更新的 MacBook Pro 等机型。任何带刘海的 Mac 都够新，因为刘海随 2021 年的 MacBook Pro 出现。无法运行 Tahoe 的机型则依赖第三方剪贴板管理器。</p>
+<h3 id="the-hidden-second-clipboard">隐藏的第二个剪贴板</h3>
+<p>macOS 有一个鲜为人知的文本用次级剪贴板。<a href="https://www.makeuseof.com/view-clipboard-history-mac/">MakeUseOf 解释</a>说，Control-K 把文本剪切到其中，Control-Y 把它粘贴回来，这给了你一个独立于 Command-C 的第二个位置。它只存一项，所以这只是在主剪贴板保留另一段内容的同时移动一段文字的技巧，而不是历史。</p>
+<h2 id="what-a-clipboard-manager-adds">剪贴板管理器多了什么</h2>
+<p>剪贴板管理器记录每一次复制，并以随时可访问的列表呈现。值得寻找的功能，是那些契合你工作方式的：</p>
+<div class="tbl"><table>
+<thead>
+<tr>
+<th>你需要什么</th>
+<th>为什么重要</th>
+<th>看什么</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>快速访问</td>
+<td>需要费力去找的历史，你很快就不再使用</td>
+<td>在菜单栏、刘海中可见，或只需一个快捷键</td>
+</tr>
+<tr>
+<td>图片和文件，而不只是文字</td>
+<td>截屏和文档也会被复制</td>
+<td>每个项目的预览</td>
+</tr>
+<tr>
+<td>对敏感项目的处理</td>
+<td>密码和验证码不该留着</td>
+<td>保留时间短、易于清除、能排除敏感项目</td>
+</tr>
+<tr>
+<td>粘贴多个项目</td>
+<td>调研和表格需要一次用到很多片段</td>
+<td>支持一次粘贴多个项目</td>
+</tr>
+<tr>
+<td>无需账户即可使用</td>
+<td>你的数据可能流向的地方更少</td>
+<td>无需注册</td>
+</tr>
+</tbody>
+</table></div>
+<p>一次粘贴多个项目，是内置历史所缺少功能的好例子。<a href="https://appleinsider.com/articles/25/06/13/five-ways-macos-tahoe-makes-you-radically-more-productive">AppleInsider 指出</a>，聚焦的历史无法一次粘贴一组复制的项目，而一些第三方管理器可以。AppleInsider 的例子是一位研究者复制一篇论文的网址、标题、摘要和作者，然后把五项一起粘贴。</p>
+<p>Dormer 围绕把多种功能放在一个紧凑位置而构建。如果你已经把刘海用于音乐或文件架，把剪贴板历史也加到那里，就是用一个工具，而不是每项任务一个菜单栏应用。</p>
+<h2 id="why-clipboard-history-helps-students-and-professionals">为什么剪贴板历史对学生和职场人有帮助</h2>
+<p>收益不在于某一次粘贴的速度，而在于你不再打断自己的思路。</p>
+<p><strong>学生</strong>会从许多来源收集引文、链接和数据。有了历史，你可以连续从五个标签页复制五段内容，之后再粘贴到笔记里，而不必每次复制后来回切换。</p>
+<p><strong>职场人</strong>会在浏览器、电子表格和聊天之间复制订单号、邮件片段、会议链接和地址。历史把“那个参考号是什么来着？”变成一次快速查看，而不是回到来源的一趟折返。</p>
+<p><strong>经常登录的人</strong>会从短信中复制验证码。验证码大约只有一分钟有用，这恰恰是它不该留存的原因，也是直接从刘海复制并继续往下做很方便的原因。</p>
+<p>一个简单有效的做法：收集资料时复制，然后一次性粘贴。把历史当作当前任务的短期缓冲，而不是你一天的存档。</p>
+<h2 id="protect-passwords-and-codes-in-your-history">保护历史中的密码和验证码</h2>
+<p>任何历史都会保存你复制过的内容，包括你希望它没保存的东西。Apple 自己也<a href="https://support.apple.com/guide/mac-help/search-your-clipboard-history-mchl40d5b86b/mac">警告</a>说，开启聚焦剪贴板搜索时，敏感信息可能出现在剪贴板中。任何剪贴板管理器也是如此。一份简短的清单：</p>
+<ul>
+<li><strong>缩短保留时间。</strong>如果你处理敏感材料，请在“系统设置”的“聚焦”中选择 30 分钟或八小时，而不是七天。</li>
+<li><strong>处理敏感内容后清除。</strong>复制密码、银行信息或恢复码之后，在聚焦剪贴板视图中清除历史。</li>
+<li><strong>尽量使用密码管理器自己的自动填充</strong>，这样机密根本不会经过剪贴板。</li>
+<li><strong>在共享或共享屏幕的 Mac 上要小心。</strong>历史列表可能在通话或演示中把内容显示在屏幕上。请先清除。</li>
+<li><strong>了解什么会同步。</strong>Apple 的<a href="https://support.apple.com/en-us/102430">通用剪贴板</a>会在登录同一 Apple 账户、并开启蓝牙、Wi-Fi 和“接力”的附近 Apple 设备之间复制内容。它只短暂保存内容，但你在一台设备上复制的东西可能出现在另一台上。</li>
+</ul>
+<p>如果某个剪贴板管理器提供自己的跨 Mac 同步，请在开启前确认它同步什么、同步到哪里，以及是否需要账户。Dormer 的附近音乐共享在 Mac 之间直接进行，无需服务器或账户，应用本身也可以不创建账户就使用。</p>
+<h2 id="getting-started-with-dormer">开始使用 Dormer</h2>
+<p>Dormer 适用于搭载 Apple 芯片、带刘海并运行 macOS 14.2 或更高版本的 MacBook。剪贴板历史是免费的。Dormer Pro 是每台 Mac 一次性 10.99 欧元的许可证。14 天免费试用从你首次打开 Dormer 时开始。除了剪贴板历史，刘海还提供带同步歌词的音乐、与其他 Mac 的附近同步聆听、带 AirDrop 发送的免费文件架、日历、天气和计时器小组件、Shazam、消息回复、按应用音量、可选屏幕上下文的 Claude 和 ChatGPT，以及可定制的像素桌宠。</p>
+<figure><img src="/blog/copy-paste-history-mac/dormernotch.jpg" alt="Dormernotch" width="1600" height="900" loading="lazy" decoding="async"></figure>
+<p>如果你想要剪贴板历史，又不想每次都打开搜索窗口，<a href="https://dormernotch.com">下载 Dormer</a> 并从试用开始。版本详情和校验和在 <a href="https://dormernotch.com/changelog">Dormer 更新日志</a>中。</p>
+<h2 id="faq">常见问题</h2>
+<h3 id="how-do-i-see-what-i-copied-earlier-on-my-mac">如何查看我之前在 Mac 上复制过什么？</h3>
+<p>在 macOS 26 Tahoe 上，按 Command-空格，然后按 Command-4，在剪贴板结果中搜索。在搭载 Apple 芯片、带刘海并运行 macOS 14.2 或更高版本的 MacBook 上，Dormer 在刘海中保留剪贴板历史。没有这两者之一，Mac 只保留最后一项。</p>
+<h3 id="how-long-does-mac-clipboard-history-last">Mac 的剪贴板历史能保留多久？</h3>
+<p>Cult of Mac 报道称，聚焦默认保留项目八小时。从 macOS 26.1 起，你可以在“系统设置”的“聚焦”中把它改成 30 分钟或七天，或随时清除。</p>
+<h3 id="can-i-turn-clipboard-history-off">我可以关闭剪贴板历史吗？</h3>
+<p>可以。在 macOS 26.1 及更高版本中，如 Macworld 所述，在聚焦设置中关闭“来自剪贴板的结果”。你也可以随时在聚焦剪贴板视图中清除已存储的项目。</p>
+<h3 id="does-copy-and-paste-sync-between-my-mac-and-iphone">Mac 和 iPhone 之间的复制粘贴会同步吗？</h3>
+<p>Apple 的通用剪贴板可为登录同一 Apple 账户、并开启蓝牙、Wi-Fi 和“接力”的附近设备做到这一点。它会短暂传递最近一次复制的内容，但并不是完整的历史。</p>
+<h3 id="is-it-safe-to-copy-passwords-on-a-mac">在 Mac 上复制密码安全吗？</h3>
+<p>可行，但你复制的任何内容都可能出现在剪贴板历史中。请使用较短的保留时间，复制敏感内容后清除历史，并尽可能优先使用密码管理器的自动填充。</p>
+<h2 id="sources">来源</h2>
+<ul>
+<li><a href="https://support.apple.com/guide/mac-help/search-your-clipboard-history-mchl40d5b86b/mac">Search your Clipboard history in Spotlight on Mac, Apple Support</a></li>
+<li><a href="https://www.cultofmac.com/how-to/mac-clipboard-history">Mac clipboard history: How to find and use it in macOS 26, Cult of Mac</a></li>
+<li><a href="https://www.macworld.com/article/2962021/this-macos-tahoe-26-1-setting-will-eliminate-embarrassing-clipboard-mishaps.html">This macOS Tahoe 26.1 setting will eliminate embarrassing clipboard mishaps, Macworld</a></li>
+<li><a href="https://www.makeuseof.com/view-clipboard-history-mac/">How to View the Clipboard History on a Mac, MakeUseOf</a></li>
+<li><a href="https://appleinsider.com/articles/25/06/13/five-ways-macos-tahoe-makes-you-radically-more-productive">Five ways macOS Tahoe makes you radically more productive, AppleInsider</a></li>
+<li><a href="https://support.apple.com/en-us/102430">Use Universal Clipboard to copy and paste between your Apple devices, Apple Support</a></li>
+<li><a href="https://dev.to/alokt/macos-clipboard-history-what-gets-logged-what-leaks-and-how-to-audit-it-4knj">macOS Clipboard History: What Gets Logged, What Leaks, and How to Audit It, DEV Community</a></li>
+</ul>
+
+<div class="cta"><p><strong>免费试用 Dormer。</strong>适用于搭载 Apple 芯片、带刘海并运行 macOS 14.2 或更高版本的 MacBook。14 天 Dormer Pro 试用从你首次打开 Dormer 时开始。无需账户，无需银行卡。</p><a class="btn" href="/zh/">获取 Dormer</a></div>
+</section>
+</main>
+<footer><div class="wrap">
+  <span>© 2026 Dormer</span> <a href="/zh/">返回 Dormer</a> <a href="/zh/blog/">博客</a> <a href="/zh/compare/">对比刘海应用</a> <a href="/zh/changelog/">版本</a> <a href="/zh/privacy/">隐私</a> <a href="https://github.com/Zerdoxy741/dormer">GitHub</a>
+</div></footer>
+</body>
+</html>

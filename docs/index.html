@@ -23,11 +23,19 @@
 <!--seo-->
 <link rel="alternate" hreflang="en" href="https://dormernotch.com/">
 <link rel="alternate" hreflang="fr" href="https://dormernotch.com/fr/">
+<link rel="alternate" hreflang="de" href="https://dormernotch.com/de/">
+<link rel="alternate" hreflang="es" href="https://dormernotch.com/es/">
+<link rel="alternate" hreflang="it" href="https://dormernotch.com/it/">
+<link rel="alternate" hreflang="pt-BR" href="https://dormernotch.com/pt-br/">
+<link rel="alternate" hreflang="ru" href="https://dormernotch.com/ru/">
+<link rel="alternate" hreflang="ja" href="https://dormernotch.com/ja/">
+<link rel="alternate" hreflang="zh-Hans" href="https://dormernotch.com/zh/">
+<link rel="alternate" hreflang="hi" href="https://dormernotch.com/hi/">
+<link rel="alternate" hreflang="ar" href="https://dormernotch.com/ar/">
 <link rel="alternate" hreflang="x-default" href="https://dormernotch.com/">
 <script>(function(){var P=document.documentElement.lang,p=null;try{p=localStorage.getItem('lang')}catch(e){}
-if(!p&&P==='en'&&/^fr/i.test(navigator.language||''))p='fr';
-if(p&&p!==P&&location.protocol!=='file:'){var u={en:'/',fr:'/fr/'};var here=location.pathname;
-if(here===u[P])location.replace(u[p]+location.hash);}})();</script>
+var u={"en":"/","fr":"/fr/","de":"/de/","es":"/es/","it":"/it/","pt-BR":"/pt-br/","ru":"/ru/","ja":"/ja/","zh-Hans":"/zh/","hi":"/hi/","ar":"/ar/"};
+if(p&&p!==P&&u[p]&&location.protocol!=='file:'&&location.pathname===u[P])location.replace(u[p]+location.hash);})();</script>
 <script type="application/ld+json">
 {"@context": "https://schema.org", "@graph": [{"@type": "SoftwareApplication", "name": "Dormer", "url": "https://dormernotch.com/", "image": "https://dormernotch.com/icon.png", "operatingSystem": "macOS 14.2+ (Apple silicon)", "applicationCategory": "UtilitiesApplication", "description": "A Dynamic Island for your MacBook notch with a free music player, file shelf and clipboard history, plus optional Pro features.", "downloadUrl": "https://dormernotch.com/download", "inLanguage": "en", "offers": [{"@type": "Offer", "price": "0", "priceCurrency": "EUR", "description": "Free version, plus a 14-day free trial of Dormer Pro"}, {"@type": "Offer", "name": "Dormer Pro", "price": "10.99", "priceCurrency": "EUR", "url": "https://buy.polar.sh/polar_cl_i0J4wAjf6ZKOnhGaEk4EFbYijV0jW689W7zpv001BK6"}]}, {"@type": "VideoObject", "name": "Dormer — two minutes in the notch", "description": "A 2-minute film showing Dormer on a MacBook: music, AI, widgets, messages and the pixel cat that lives in the notch.", "thumbnailUrl": "https://dormernotch.com/film/poster.jpg", "uploadDate": "2026-11-26T20:00:00+01:00", "duration": "PT2M13S", "contentUrl": "https://dormernotch.com/film/dormer.mp4", "embedUrl": "https://dormernotch.com/#film", "inLanguage": "en"}, {"@type": "FAQPage", "inLanguage": "en", "mainEntity": [{"@type": "Question", "name": "Does it work on my Mac?", "acceptedAnswer": {"@type": "Answer", "text": "Dormer runs on Macs with Apple silicon and macOS 14.2 (Sonoma) or later. It is designed for the MacBook notch; on screens without one, it shows a notch or a pill."}}, {"@type": "Question", "name": "How does the free trial work?", "acceptedAnswer": {"@type": "Answer", "text": "Pro features are on for 14 days after you first open Dormer. After that, the free features keep working and you can unlock Pro with a license key."}}, {"@type": "Question", "name": "How many Macs can I use my license on?", "acceptedAnswer": {"@type": "Answer", "text": "One license activates one Mac. Moving to a new Mac? Deactivate it in Dormer's settings first, then activate it on the new one."}}, {"@type": "Question", "name": "Can I share a song with a friend's Mac?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, if their Mac also has Dormer (Pro or the free trial) and you're nearby, over Wi-Fi or Bluetooth. Turn on Settings › Music & Shazam › Share nearby on both Macs, then use the button next to the song title. Only the title, artist and song link are sent, with your first name."}}, {"@type": "Question", "name": "Can I turn off the companion?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Open Settings › Customize › Companion and switch off “Notch companion”. You can also keep it in the notch but stop it from walking on your windows."}}, {"@type": "Question", "name": "Do I need an API key or another subscription for the AI?", "acceptedAnswer": {"@type": "Answer", "text": "No API key. Dormer uses each service's official tool, signed in with your own account: Codex for ChatGPT (Dormer installs it for you; availability depends on your ChatGPT plan) and Claude Code for Claude, which requires an account with Claude Code access. You pay nothing extra to Dormer."}}, {"@type": "Question", "name": "Is my data private?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Clipboard history stays in memory on your Mac, and so do window previews. The Pro notification history is kept on your Mac for 7 days, without verification codes. Anything you choose to attach to an AI request is sent to that provider. Listen together talks directly between nearby Macs, without a server. Questions to ChatGPT or Claude go straight from your Mac to OpenAI or Anthropic, never through Dormer."}}, {"@type": "Question", "name": "How do I update?", "acceptedAnswer": {"@type": "Answer", "text": "Updates are built in: open Settings › About › Check for updates. Your settings are kept."}}, {"@type": "Question", "name": "How do I quit Dormer?", "acceptedAnswer": {"@type": "Answer", "text": "Right-click the notch › Quit Dormer."}}]}]}
 </script>
@@ -395,6 +403,23 @@ footer a:hover{color:var(--ink)}
 }
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
+<style id="lm-css">
+.lm{position:relative;font-size:13px;font-family:inherit}
+.lm summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:7px;border:1px solid var(--line2,rgba(243,234,216,.24));border-radius:8px;padding:4px 9px;font-weight:600;color:var(--mist,#b3b8da);user-select:none}
+.lm summary::-webkit-details-marker{display:none}
+.lm summary::after{content:"";width:5px;height:5px;border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(45deg) translateY(-2px)}
+.lm summary:hover,.lm[open] summary{color:var(--ink,#f3ead8);border-color:var(--ink,#f3ead8)}
+.lm ul{position:absolute;inset-inline-end:0;top:calc(100% + 8px);z-index:80;list-style:none;margin:0;padding:6px;min-width:200px;max-height:75vh;overflow:auto;background:#141936;border:1px solid var(--line2,rgba(243,234,216,.24));border-radius:12px;box-shadow:0 14px 34px rgba(0,0,0,.45)}
+.lm li{margin:0;padding:0}
+.lm li a{display:block;padding:9px 12px;border-radius:8px;color:var(--ink,#f3ead8);white-space:nowrap;text-decoration:none;font-size:15px}
+.lm li a:hover,.lm li a:focus-visible{background:rgba(243,234,216,.12)}
+.lm li a[aria-current]{color:var(--lamp,#ffcf70);font-weight:600}
+.mt{max-width:1120px;margin:0 auto;padding:12px 24px}
+.mt p{margin:0;padding:10px 14px;border:1px solid var(--line2,rgba(243,234,216,.24));border-inline-start:4px solid var(--lamp,#ffcf70);border-radius:10px;background:rgba(255,207,112,.1);color:var(--ink,#f3ead8);font-size:15px;line-height:1.5}
+.mt a{text-decoration:underline;text-underline-offset:3px}
+</style>
+<script>document.addEventListener('keydown',function(e){if(e.key==='Escape'){var m=document.querySelector('.lm[open]');if(m){m.open=false;m.querySelector('summary').focus()}}});
+document.addEventListener('click',function(e){var m=document.querySelector('.lm[open]');if(m&&!m.contains(e.target))m.open=false});</script>
 </head>
 <body>
 
@@ -408,7 +433,7 @@ footer a:hover{color:var(--ink)}
       <a href="#pricing"><span lang="en">Pricing</span><span lang="fr">Prix</span></a>
       <a href="#faq">FAQ</a>
     </div>
-    <a class="lang" id="lang" href="/fr/" hreflang="fr" aria-label="Version française">FR</a>
+    <!--langmenu--><details class="lm"><summary aria-label="Language: English">EN</summary><ul><li><a href="/" lang="en" hreflang="en" aria-current="true" onclick="try{localStorage.setItem('lang','en')}catch(e){}">English</a></li><li><a href="/fr/" lang="fr" hreflang="fr" onclick="try{localStorage.setItem('lang','fr')}catch(e){}">Français</a></li><li><a href="/de/" lang="de" hreflang="de" onclick="try{localStorage.setItem('lang','de')}catch(e){}">Deutsch</a></li><li><a href="/es/" lang="es" hreflang="es" onclick="try{localStorage.setItem('lang','es')}catch(e){}">Español</a></li><li><a href="/it/" lang="it" hreflang="it" onclick="try{localStorage.setItem('lang','it')}catch(e){}">Italiano</a></li><li><a href="/pt-br/" lang="pt-BR" hreflang="pt-BR" onclick="try{localStorage.setItem('lang','pt-BR')}catch(e){}">Português (Brasil)</a></li><li><a href="/ru/" lang="ru" hreflang="ru" onclick="try{localStorage.setItem('lang','ru')}catch(e){}">Русский</a></li><li><a href="/ja/" lang="ja" hreflang="ja" onclick="try{localStorage.setItem('lang','ja')}catch(e){}">日本語</a></li><li><a href="/zh/" lang="zh-Hans" hreflang="zh-Hans" onclick="try{localStorage.setItem('lang','zh-Hans')}catch(e){}">简体中文</a></li><li><a href="/hi/" lang="hi" hreflang="hi" onclick="try{localStorage.setItem('lang','hi')}catch(e){}">हिन्दी</a></li><li><a href="/ar/" lang="ar" hreflang="ar" onclick="try{localStorage.setItem('lang','ar')}catch(e){}">العربية</a></li></ul></details><!--/langmenu-->
     <a class="navlink" href="/compare/"><span lang="en">Compare</span><span lang="fr">Comparatif</span></a>
     <a class="btn pri sm" href="/download"><span lang="en">Download</span><span lang="fr">Télécharger</span></a>
   </div>
@@ -911,10 +936,8 @@ footer a:hover{color:var(--ink)}
 </footer>
 
 <script>
-// language: English lives at /, French at /fr/. Remember the visitor's choice.
+// nav shadow once the page scrolls (the language menu remembers the visitor's choice by itself)
 (function(){
-  const b = document.getElementById('lang'), P = document.documentElement.lang;
-  b.addEventListener('click', () => { try { localStorage.setItem('lang', P === 'en' ? 'fr' : 'en'); } catch(e) {} });
   const nav = document.getElementById('nav');
   const onScroll = () => nav.classList.toggle('scrolled', scrollY > 8);
   addEventListener('scroll', onScroll, { passive: true }); onScroll();
@@ -943,7 +966,8 @@ function drawCat(cv, eyes){ // eyes: 'open' | 'left' | 'right' | 'closed' | 'hap
 (function(){
   const $ = id => document.getElementById(id);
   const fr = () => document.documentElement.lang === 'fr';
-  const tr = (en, f) => fr() ? f : en;
+  const tr = (en, f) => fr() ? f : (window.DT && window.DT[en]) || en;
+  const loc = () => fr() ? 'fr-FR' : (window.DL || 'en-US');
   const sv = d => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">${d}</svg>`;
   const IC = {
     link: sv('<path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/>'),
@@ -977,7 +1001,7 @@ function drawCat(cv, eyes){ // eyes: 'open' | 'left' | 'right' | 'closed' | 'hap
   const TABS = ['home','lyrics','clipboard','shelf','claude','timer','mixer'];
   const tabsEl = $('tabs');
   const TAB_NAMES = {home:['Home','Accueil'],lyrics:['Lyrics','Paroles'],clipboard:['Clipboard','Presse-papiers'],shelf:['Shelf','Étagère'],claude:['AI','IA'],timer:['Timer','Minuteur'],mixer:['Volume per app','Volume par app']};
-  TABS.forEach(k => { const b = document.createElement('button'); b.className = 'tb'; b.dataset.t = k; b.innerHTML = I[k]; b.setAttribute('aria-label', TAB_NAMES[k][fr() ? 1 : 0]); b.title = TAB_NAMES[k][fr() ? 1 : 0]; b.onclick = e => { e.stopPropagation(); go(k); }; tabsEl.appendChild(b); });
+  TABS.forEach(k => { const b = document.createElement('button'); b.className = 'tb'; b.dataset.t = k; b.innerHTML = I[k]; b.setAttribute('aria-label', tr(...TAB_NAMES[k])); b.title = tr(...TAB_NAMES[k]); b.onclick = e => { e.stopPropagation(); go(k); }; tabsEl.appendChild(b); });
 
   // ── open / close
   let tab = 'home', open = false, hoverT;
@@ -1018,13 +1042,13 @@ function drawCat(cv, eyes){ // eyes: 'open' | 'left' | 'right' | 'closed' | 'hap
   $('share').onclick = e => { e.stopPropagation(); party = !party; paintParty(); };
   // calendar
   const now = new Date();
-  function paintCal(){ $('cday').textContent = now.toLocaleDateString(fr() ? 'fr-FR' : 'en-US', { weekday:'long' }); $('cnum').textContent = now.toLocaleDateString(fr() ? 'fr-FR' : 'en-US', { day:'numeric', month:'short' }); }
+  function paintCal(){ $('cday').textContent = now.toLocaleDateString(loc(), { weekday:'long' }); $('cnum').textContent = now.toLocaleDateString(loc(), { day:'numeric', month:'short' }); }
 
   // ── lyrics (fictional song)
   const LY = { en:['City lights are humming low','Every window, a radio','We were running on neon','Chasing echoes till the dawn','Hold the night a little longer','Fireflies over the corner','Turn it up and let it glow','Neon nocturne, take it slow'],
                fr:['Les néons murmurent tout bas','Chaque fenêtre, une radio','On courait sur la lumière','Jusqu\'à l\'aube, sans un mot','Garde la nuit encore un peu','Des lucioles au coin de la rue','Monte le son, laisse briller','Néon nocturne, doucement'] };
   let lyI = -1;
-  function paintLyrics(){ const L = LY[fr() ? 'fr' : 'en']; $('lyr').innerHTML = L.map(l => `<p>${l}</p>`).join(''); lyI = -1; }
+  function paintLyrics(){ const L = fr() ? LY.fr : LY.en.map(x => (window.DT && window.DT[x]) || x); $('lyr').innerHTML = L.map(l => `<p>${l}</p>`).join(''); lyI = -1; }
   function tickLyrics(){ const L = $('lyr').children, n = L.length, k = Math.min(n - 1, Math.floor(pos / (TR[ti].d / n)));
     if (k !== lyI) { lyI = k; [...L].forEach((p, j) => { p.classList.toggle('on', j === k); p.style.display = Math.abs(j - k) <= 2 ? '' : 'none'; }); } }
 
@@ -1211,7 +1235,7 @@ function drawCat(cv, eyes){ // eyes: 'open' | 'left' | 'right' | 'closed' | 'hap
     if (a === 'ball') throwBall(); });
 
   // ── clock + language refresh
-  const clk = $('clock'); const tick = () => { const d = new Date(); clk.textContent = d.toLocaleDateString(fr() ? 'fr-FR' : 'en-US', { weekday:'short' }) + ' ' + d.toLocaleTimeString(fr() ? 'fr-FR' : 'en-US', { hour:'numeric', minute:'2-digit' }); };
+  const clk = $('clock'); const tick = () => { const d = new Date(); clk.textContent = d.toLocaleDateString(loc(), { weekday:'short' }) + ' ' + d.toLocaleTimeString(loc(), { hour:'numeric', minute:'2-digit' }); };
   window.onLang = () => { paintTrack(); paintClip(); paintSugs(); paintMix(); paintCal(); paintShelf(); tick(); if (tab === 'shazam') shazam(); };
   setInterval(tick, 20000);
   window.onLang(); paintPlay(); go('home'); setOpen(false); requestAnimationFrame(loop);
@@ -1271,7 +1295,7 @@ function drawCat(cv, eyes){ // eyes: 'open' | 'left' | 'right' | 'closed' | 'hap
   c.addEventListener('click', () => {
     try { navigator.clipboard.writeText('482913'); } catch(e) {}
     const keep = c.innerHTML;
-    c.classList.add('ok'); c.textContent = fr() ? 'Copié' : 'Copied';
+    c.classList.add('ok'); c.textContent = fr() ? 'Copié' : (window.DT && window.DT['Copied']) || 'Copied';
     setTimeout(() => { c.classList.remove('ok'); c.innerHTML = keep; }, 1400);
   });
   document.querySelectorAll('#mvol input').forEach(r => r.addEventListener('input', () => {
@@ -1294,7 +1318,7 @@ function drawCat(cv, eyes){ // eyes: 'open' | 'left' | 'right' | 'closed' | 'hap
   }));
   document.querySelectorAll('#ccActs .mbtn').forEach(b => b.addEventListener('click', () => {
     const ok = b.dataset.cc === 'allow', keep = b.innerHTML;
-    b.textContent = ok ? (fr() ? 'Autorisé ✓' : 'Allowed ✓') : (fr() ? 'Refusé ×' : 'Denied ×');
+    b.textContent = ok ? (fr() ? 'Autorisé ✓' : (window.DT && window.DT['Allowed ✓']) || 'Allowed ✓') : (fr() ? 'Refusé ×' : (window.DT && window.DT['Denied ×']) || 'Denied ×');
     setTimeout(() => { b.innerHTML = keep; }, 1400);
   }));
   let noteMode = false;

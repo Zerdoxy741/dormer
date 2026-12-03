@@ -1,0 +1,290 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mac-Lautstärkemixer: Die Lautstärke jeder App aus der Notch steuern · Dormer</title>
+<meta name="description" content="macOS hat keinen Lautstärkemixer pro App. Hier steht, was Apples Toneinstellungen leisten, wie du den Ton App für App ausbalancierst und wie Dormer Regler in die Notch deines MacBook bringt.">
+<meta name="theme-color" content="#1b2147">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon-96.png?v=2" type="image/png" sizes="96x96">
+<link rel="icon" href="/logo.svg?v=2" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=2">
+<link rel="canonical" href="https://dormernotch.com/de/blog/mac-volume-mixer/">
+<link rel="alternate" hreflang="en" href="https://dormernotch.com/blog/mac-volume-mixer/">
+<link rel="alternate" hreflang="de" href="https://dormernotch.com/de/blog/mac-volume-mixer/">
+<link rel="alternate" hreflang="es" href="https://dormernotch.com/es/blog/mac-volume-mixer/">
+<link rel="alternate" hreflang="it" href="https://dormernotch.com/it/blog/mac-volume-mixer/">
+<link rel="alternate" hreflang="pt-BR" href="https://dormernotch.com/pt-br/blog/mac-volume-mixer/">
+<link rel="alternate" hreflang="ru" href="https://dormernotch.com/ru/blog/mac-volume-mixer/">
+<link rel="alternate" hreflang="ja" href="https://dormernotch.com/ja/blog/mac-volume-mixer/">
+<link rel="alternate" hreflang="zh-Hans" href="https://dormernotch.com/zh/blog/mac-volume-mixer/">
+<link rel="alternate" hreflang="hi" href="https://dormernotch.com/hi/blog/mac-volume-mixer/">
+<link rel="alternate" hreflang="ar" href="https://dormernotch.com/ar/blog/mac-volume-mixer/">
+<link rel="alternate" hreflang="x-default" href="https://dormernotch.com/blog/mac-volume-mixer/">
+<link rel="alternate" type="application/rss+xml" title="Dormer-Blog" href="https://dormernotch.com/blog/feed.xml">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Mac-Lautstärkemixer: Die Lautstärke jeder App aus der Notch steuern">
+<meta property="og:description" content="macOS hat keinen Lautstärkemixer pro App. Hier steht, was Apples Toneinstellungen leisten, wie du den Ton App für App ausbalancierst und wie Dormer Regler in die Notch deines MacBook bringt.">
+<meta property="og:image" content="https://dormernotch.com/blog/mac-volume-mixer/cover.jpg">
+<meta property="og:url" content="https://dormernotch.com/de/blog/mac-volume-mixer/">
+<meta property="og:site_name" content="Dormer">
+<meta property="article:published_time" content="2026-11-27">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Mac-Lautstärkemixer: Die Lautstärke jeder App aus der Notch steuern", "description": "macOS hat keinen Lautstärkemixer pro App. Hier steht, was Apples Toneinstellungen leisten, wie du den Ton App für App ausbalancierst und wie Dormer Regler in die Notch deines MacBook bringt.", "image": "https://dormernotch.com/blog/mac-volume-mixer/cover.jpg", "datePublished": "2026-11-27", "dateModified": "2026-11-27", "inLanguage": "de", "mainEntityOfPage": "https://dormernotch.com/blog/mac-volume-mixer/", "author": {"@type": "Organization", "name": "Dormer", "url": "https://dormernotch.com/de/"}, "publisher": {"@type": "Organization", "name": "Dormer", "logo": {"@type": "ImageObject", "url": "https://dormernotch.com/icon.png"}}}]</script>
+<link rel="preload" href="/fonts/young-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/figtree-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/figtree-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<style>@font-face {font-family: 'Young Serif';font-style: normal;font-weight: 400;font-display: swap;src: url(/fonts/young-serif-latin-400-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}@font-face {font-family: 'Young Serif';font-style: normal;font-weight: 400;font-display: swap;src: url(/fonts/young-serif-latin-ext-400-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 400;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-400-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 400;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-ext-400-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 500;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-500-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 500;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-ext-500-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 600;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-600-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 600;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-ext-600-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 700;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-700-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 700;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-ext-700-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}</style>
+<style>
+:root{--sky:#1b2147;--sky2:#141936;--deep:#0f1330;--lamp:#ffcf70;--lamp-ink:#241c33;--ink:#f3ead8;--mist:#b3b8da;--faint:#8a91bb;--line:rgba(243,234,216,.13);--line2:rgba(243,234,216,.24);--serif:"Young Serif",Georgia,serif;--sans:"Figtree",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{overflow-x:clip;background:var(--deep);scrollbar-color:#6b4a5a var(--deep)}
+body{background:linear-gradient(180deg,var(--sky) 0,var(--sky) 900px,var(--sky2) 2200px,var(--deep) 100%);color:var(--ink);font:17px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
+::selection{background:var(--lamp);color:var(--lamp-ink)}
+:focus-visible{outline:2px solid var(--lamp);outline-offset:3px;border-radius:6px}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+.narrow{max-width:820px}
+nav{position:sticky;top:0;z-index:5;background:rgba(27,33,71,.94);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:16px;height:64px}
+.brand{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-size:21px}
+.brand img{width:30px;height:30px;border-radius:8px}
+.sp{margin-left:auto}
+.lang{display:inline-block;border:1px solid var(--line2);border-radius:8px;padding:4px 9px;font-size:13px;font-weight:600;color:var(--mist)}
+.lang:hover{color:var(--ink);border-color:var(--ink)}
+.navlink{font-size:15px;font-weight:600;color:var(--mist)}
+.navlink:hover,.navlink[aria-current]{color:var(--lamp)}
+.btn{display:inline-flex;align-items:center;gap:9px;border-radius:12px;padding:14px 22px;font-weight:600;font-size:16px;background:var(--lamp);color:var(--lamp-ink);transition:background .2s,box-shadow .2s}
+.btn:hover{background:#ffdb8f;box-shadow:0 10px 28px -8px rgba(255,207,112,.55)}
+.btn.sm{padding:9px 15px;font-size:14.5px;border-radius:10px}
+header{padding:84px 0 20px}
+h1,h2{font-family:var(--serif);font-weight:400;letter-spacing:-.012em;text-wrap:balance}
+h1{font-size:clamp(38px,5.8vw,68px);line-height:1.02;max-width:16ch}
+.lead{color:var(--mist);font-size:19px;margin-top:20px;max-width:62ch}
+section{padding:56px 0}
+h2{font-size:clamp(28px,3.4vw,38px);line-height:1.12;margin-bottom:22px}
+footer{border-top:1px solid var(--line);padding:30px 0 44px;font-size:14.5px;color:var(--faint)}
+footer .wrap{display:flex;gap:20px;flex-wrap:wrap}
+footer a:hover{color:var(--ink)}
+.doc h2{margin-top:44px}.doc h2:first-child{margin-top:0}.doc h3{font-size:18px;font-weight:600;margin-top:22px}
+.doc p,.doc li{color:var(--mist);max-width:68ch}.doc p+p{margin-top:12px}.doc ul{margin:10px 0 0 22px}.doc li{margin-top:6px}
+.doc strong{color:var(--ink);font-weight:600}.doc a{text-decoration:underline;text-underline-offset:3px}.doc a:hover{color:var(--ink)}
+.doc code{font-size:14px;background:rgba(243,234,216,.08);border-radius:6px;padding:2px 6px;word-break:break-all}
+.doc pre{background:rgba(243,234,216,.06);border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-top:10px;overflow-x:auto;font-size:14px;color:var(--ink)}
+.updated{color:var(--faint);font-size:14px;margin-top:14px}
+.rel{border-top:1px solid var(--line);padding-top:22px;margin-top:26px}.rel:first-of-type{border-top:0;margin-top:0;padding-top:0}
+.rel h3{margin-top:0;font-family:var(--serif);font-weight:400;font-size:24px}.rel .when{color:var(--faint);font-size:14px;margin-top:2px}
+.rel h4{margin:18px 0 6px;font-size:16px;font-weight:600;color:var(--lamp)}
+.rel .sum{color:var(--faint);font-size:13.5px;margin-top:10px}
+@media (max-width:640px){header{padding-top:56px}.wrap{padding:0 18px}.brand span{display:none}nav .wrap{gap:12px}}
+.doc h2{scroll-margin-top:80px}.doc ol{margin:10px 0 0 22px}.doc ol li{padding-left:4px}
+.doc figure{margin:28px 0 0}.doc figure img,.cover img{display:block;width:100%;height:auto;border-radius:14px;border:1px solid var(--line)}
+.cover{margin:26px 0 8px}.byline{color:var(--faint);font-size:14px;margin-top:14px}
+.cta{margin-top:44px;padding:22px 24px;border:1px solid var(--line);border-radius:14px;background:rgba(243,234,216,.04)}
+.cta p{margin:0}.cta a.btn{display:inline-block;margin-top:14px;background:var(--lamp,#ffcf70);color:#1b2147;font-weight:600;
+text-decoration:none;padding:10px 18px;border-radius:10px}.cta a.btn:hover{color:#1b2147;filter:brightness(1.05)}
+.posts{list-style:none;margin:0!important;padding:0}.posts li{border-top:1px solid var(--line);padding:22px 0;margin:0!important;max-width:none}
+.posts li:first-child{border-top:0;padding-top:0}.posts a{text-decoration:none!important;color:var(--ink);font-family:var(--serif);font-size:24px;line-height:1.25}
+.doc table{width:100%;border-collapse:collapse;margin-top:18px;font-size:15px}.doc th,.doc td{text-align:left;vertical-align:top;padding:10px 12px;border-bottom:1px solid var(--line)}
+.doc th{color:var(--ink);font-weight:600;border-bottom-color:var(--line2)}.doc .tbl{overflow-x:auto}
+.posts a:hover{text-decoration:underline!important}.posts p{margin-top:6px}.posts .when{color:var(--faint);font-size:14px;margin-top:6px}
+</style>
+<style id="lm-css">
+.lm{position:relative;font-size:13px;font-family:inherit}
+.lm summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:7px;border:1px solid var(--line2,rgba(243,234,216,.24));border-radius:8px;padding:4px 9px;font-weight:600;color:var(--mist,#b3b8da);user-select:none}
+.lm summary::-webkit-details-marker{display:none}
+.lm summary::after{content:"";width:5px;height:5px;border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(45deg) translateY(-2px)}
+.lm summary:hover,.lm[open] summary{color:var(--ink,#f3ead8);border-color:var(--ink,#f3ead8)}
+.lm ul{position:absolute;inset-inline-end:0;top:calc(100% + 8px);z-index:80;list-style:none;margin:0;padding:6px;min-width:200px;max-height:75vh;overflow:auto;background:#141936;border:1px solid var(--line2,rgba(243,234,216,.24));border-radius:12px;box-shadow:0 14px 34px rgba(0,0,0,.45)}
+.lm li{margin:0;padding:0}
+.lm li a{display:block;padding:9px 12px;border-radius:8px;color:var(--ink,#f3ead8);white-space:nowrap;text-decoration:none;font-size:15px}
+.lm li a:hover,.lm li a:focus-visible{background:rgba(243,234,216,.12)}
+.lm li a[aria-current]{color:var(--lamp,#ffcf70);font-weight:600}
+.mt{max-width:1120px;margin:0 auto;padding:12px 24px}
+.mt p{margin:0;padding:10px 14px;border:1px solid var(--line2,rgba(243,234,216,.24));border-inline-start:4px solid var(--lamp,#ffcf70);border-radius:10px;background:rgba(255,207,112,.1);color:var(--ink,#f3ead8);font-size:15px;line-height:1.5}
+.mt a{text-decoration:underline;text-underline-offset:3px}
+</style>
+<script>document.addEventListener('keydown',function(e){if(e.key==='Escape'){var m=document.querySelector('.lm[open]');if(m){m.open=false;m.querySelector('summary').focus()}}});
+document.addEventListener('click',function(e){var m=document.querySelector('.lm[open]');if(m&&!m.contains(e.target))m.open=false});</script>
+<style id="lx">html:lang(de) body,html:lang(ru) body,html:lang(hi) body{overflow-wrap:break-word;hyphens:auto}html:lang(de) :is(h1,h2,h3,h4,.btn,.card,li,td,th),html:lang(ru) :is(h1,h2,h3,h4,.btn,.card,li,td,th),html:lang(hi) :is(h1,h2,h3,h4,.btn,.card,li,td,th){overflow-wrap:break-word;hyphens:auto;min-width:0}html:lang(de) h1,html:lang(ru) h1,html:lang(de) h2,html:lang(ru) h2{font-size-adjust:none}</style>
+</head>
+<body>
+<nav><div class="wrap">
+  <a class="brand" href="/de/" aria-label="Dormer"><img src="/icon-64.png?v=2" alt="Dormer logo" width="32" height="32"><span>Dormer</span></a> <span class="sp"></span> <a class="navlink" href="/de/blog/">Blog</a> <a class="navlink" href="/de/">Start</a>
+</div></nav>
+<header><div class="wrap narrow">
+  <h1>Mac-Lautstärkemixer: Die Lautstärke jeder App aus der Notch steuern</h1>
+  <p class="byline">Vom Dormer-Team · <time datetime="2026-11-27">27. November 2026</time></p>
+  <figure class="cover"><img src="/blog/mac-volume-mixer/cover.jpg" alt="Abstrakte Lautstärkeregler rund um die Notch eines MacBook" width="1260" height="720" fetchpriority="high"></figure>
+</div></header>
+<main class="wrap narrow doc">
+<section>
+<p>Ein Mac hat keinen eingebauten Lautstärkemixer. Apples Bedienelemente legen einen einzigen Pegel für das ganze Gerät fest, sodass ein lauter Videoanruf deine Musik übertönen kann und ein leiser Browser-Tab unter einem Spiel verschwindet. Für Regler pro App wie unter Windows brauchst du ein kleines Hilfsprogramm. Wenn dein MacBook eine Notch hat, bringt Dormer die Lautstärke pro App dorthin, neben Musik, Kalender, Zwischenablage-Verlauf und die übrigen Werkzeuge, nach denen du bei der Arbeit greifst.</p>
+<p>Diese Anleitung zeigt, was macOS von Haus aus bietet, wo es aufhört, wie du den Ton zwischen Apps ausbalancierst und was du prüfst, wenn eine App sich nicht fügt.</p>
+
+<h2 id="tl-dr">Kurz gesagt</h2>
+<ul>
+<li>macOS steuert die Gesamtlautstärke der Ausgabe, <a href="https://support.apple.com/guide/mac-help/change-the-sound-output-settings-mchlp2256/mac">und Regler auf App-Ebene können nur gleich oder niedriger als dieser Ausgabepegel sein</a>. Es gibt keine Liste von Apps mit eigenen Reglern.</li>
+<li>Apples eingebaute Werkzeuge sind die Lautstärketasten, die Tonsteuerung im Kontrollzentrum und der Bereich „Ton“ in den Einstellungen. Alle verändern den Gesamtpegel.</li>
+<li>Ein Mixer pro App schließt die Lücke. Dormers Mixer, MixVol, sitzt in der Notch: ein Regler pro App, Stummschaltung pro App, eine Verstärkung bis 200 % für leise Apps und, wenn du magst, ein anderes Ausgabegerät pro App.</li>
+<li>Dormer ist kostenlos und braucht kein Konto. MixVol gehört zu Dormer Pro, einer einmaligen Lizenz von 10,99 € pro Mac; die 14-tägige kostenlose Pro-Testphase beginnt, wenn du Dormer zum ersten Mal öffnest.</li>
+</ul>
+
+<h2 id="table-of-contents">Inhaltsverzeichnis</h2>
+<ul>
+<li><a href="#what-macos-gives-you-for-volume">Was macOS für die Lautstärke bietet</a></li>
+<li><a href="#why-there-is-no-real-mixer-on-a-mac">Warum es auf dem Mac keinen echten Mixer gibt</a></li>
+<li><a href="#what-a-good-mac-volume-mixer-should-do">Was ein guter Mac-Lautstärkemixer können sollte</a></li>
+<li><a href="#per-app-volume-in-the-notch-with-dormer">Lautstärke pro App in der Notch mit Dormer</a></li>
+<li><a href="#how-to-set-up-per-app-volume-control">So richtest du die Lautstärkeregelung pro App ein</a></li>
+<li><a href="#how-to-get-louder-sound-and-a-better-balance">So bekommst du mehr Lautstärke und eine bessere Balance</a></li>
+<li><a href="#when-an-app-is-missing-or-will-not-change">Wenn eine App fehlt oder sich nicht ändern lässt</a></li>
+<li><a href="#dormer-pro-and-what-it-costs">Dormer Pro und was es kostet</a></li>
+<li><a href="#making-the-notch-work-for-different-routines">Die Notch für verschiedene Routinen nutzen</a></li>
+<li><a href="#faq">FAQ</a></li>
+<li><a href="#sources">Quellen</a></li>
+</ul>
+
+<h2 id="what-macos-gives-you-for-volume">Was macOS für die Lautstärke bietet</h2>
+<p>Bevor du etwas hinzufügst, hilft es zu wissen, was das System schon kann, denn einige seiner Bedienelemente übersieht man leicht.</p>
+<p>Apples Mac-Hilfe nennt <a href="https://support.apple.com/guide/mac-help/adjust-the-volume-mchl1f98810b/mac">drei eingebaute Wege, die Lautstärke zu ändern</a>: die Lautstärketasten oder die Control Strip, den Tonregler in der Menüleiste oder im Kontrollzentrum und die Lautstärkeregler in bestimmten Apps, etwa der Apple-TV-App.</p>
+<p>Ein paar Details, die sich lohnen:</p>
+<ul>
+<li><strong>Kleine Schritte.</strong> Jeder Druck auf eine Lautstärketaste bewegt einen Schritt. Apples <a href="https://support.apple.com/en-us/102650">Seite mit Tastenkombinationen</a> beschreibt Option-Umschalt-Lauter oder -Leiser für kleinere Schritte, praktisch, wenn eine Stufe zu laut und die nächste zu leise ist.</li>
+<li><strong>Schnell zu den Einstellungen.</strong> Hältst du die Optionstaste beim Drücken einer Lautstärketaste, <a href="https://support.apple.com/guide/mac-help/adjust-brightness-and-volume-mchlgtd_bright01/mac">öffnen sich die Toneinstellungen</a>.</li>
+<li><strong>Regler anheften.</strong> Laut Apples <a href="https://support.apple.com/guide/mac-help/quickly-change-settings-with-control-center-mchlc9d0e1f2/mac">Anleitung zum Kontrollzentrum</a> regelt die Tonsteuerung die Lautstärke und wechselt das Lautsprecher- oder Ausgabegerät deines Mac. Mit Control-Klick und „Zur Menüleiste hinzufügen“ bleibt sie sichtbar.</li>
+<li><strong>Warnton-Lautstärke.</strong> In den Toneinstellungen ist die <a href="https://support.apple.com/guide/mac-help/change-sound-settings-on-mac-mchl9777ee30/mac">Warnton-Lautstärke relativ zur Ausgabelautstärke deines Mac</a>; senkst du den Gesamtpegel, werden auch Warntöne leiser.</li>
+</ul>
+<p>Unter Systemeinstellungen &gt; Ton &gt; Ausgabe wählst du das Gerät und nutzt dann Ausgabelautstärke, Stumm oder Balance. Die Eingabe hat eine eigene Lautstärke und eine Pegelanzeige für dein Mikrofon.</p>
+
+<h2 id="why-there-is-no-real-mixer-on-a-mac">Warum es auf dem Mac keinen echten Mixer gibt</h2>
+<p>Windows zeigt seit Langem eine Liste laufender Apps mit je einem Regler. Auf dem Mac beschreibt Apples eigene Dokumentation eine einzige Ausgabelautstärke, über die App-Regler <a href="https://support.apple.com/guide/mac-help/change-the-sound-output-settings-mchlp2256/mac">nicht hinausgehen können</a>. Presseberichte aus 2026 stellten fest, dass <a href="https://www.forbes.com/sites/barrycollins/2026/05/06/apple-still-hasnt-built-a-mac-volume-mixer-these-apps-fill-the-gap/">Apple noch immer keinen Mac-Lautstärkemixer gebaut hat</a>, weshalb es eine ganze Kategorie von Zusatzprogrammen gibt.</p>
+<p>Die praktische Folge erkennt man sofort:</p>
+<ul>
+<li>Du hörst eine Playlist, während eine Meeting-App mit voller Lautstärke spielt.</li>
+<li>Der Benachrichtigungston einer Chat-App ist viel lauter als das Video, das du schaust.</li>
+<li>Du willst einen Podcast lauter als die Hintergrundmusik, aber beide teilen sich einen Regler.</li>
+</ul>
+<p>Die meisten behelfen sich, indem sie die Gesamtlautstärke senken und dann an den Reglern in den einzelnen Apps herumdrehen, sofern die App einen hat. Das klappt bei ein paar Apps. Bei Browser-Tabs, Chat-Apps und allem ohne eigenen Regler versagt es.</p>
+
+<h2 id="what-a-good-mac-volume-mixer-should-do">Was ein guter Mac-Lautstärkemixer können sollte</h2>
+<p>Ob du Student bist und Vorlesungsaufnahmen mit Lernmusik jonglierst oder den ganzen Tag telefonierst: Dieselben wenigen Dinge zählen:</p>
+<ol>
+<li><strong>Ein Regler pro App, die Ton macht.</strong> Du solltest nur sehen, was gerade spielt, keine lange Liste untätiger Apps.</li>
+<li><strong>Schneller Zugriff.</strong> Liegt ein Mixer drei Klicks tief in einem Einstellungsfenster, nutzt du ihn mitten im Anruf nicht. Er sollte dort sein, wo du sofort hinkommst.</li>
+<li><strong>Kein Konto und kein Aufwand.</strong> Ein Lautstärkewerkzeug sollte dich nicht zur Anmeldung auffordern.</li>
+<li><strong>Passt zum Rest deiner Routine.</strong> Die Lautstärke regelst du nur sekundenlang. Am besten funktioniert das neben den anderen Dingen, die du ständig prüfst: was läuft, was im Kalender steht, was du gerade kopiert hast.</li>
+</ol>
+<p>Der zweite und der vierte Punkt passen gut zur Notch. Sie ist immer auf dem Bildschirm, ganz oben, und sonst toter Raum.</p>
+
+<h2 id="per-app-volume-in-the-notch-with-dormer">Lautstärke pro App in der Notch mit Dormer</h2>
+<p>Dormer ist für MacBooks mit Notch gebaut. Es macht aus dieser Aussparung eine kleine Bedienfläche, und der Mixer pro App, MixVol, ist eines seiner Werkzeuge. Statt die Systemeinstellungen zu öffnen oder durch Menüs zu suchen, stellst du den Pegel jeder App in der Notch ein.</p>
+<p>Was MixVol kann:</p>
+<ul>
+<li><strong>Ein Regler pro App, die Ton abspielt.</strong> Es erscheinen nur Apps, die wirklich Ton machen, mit Live-Pegelanzeige. Du kannst stattdessen alle Apps anzeigen lassen.</li>
+<li><strong>Leise Apps verstärken.</strong> Schiebe eine App über 100 % bis zu 200 %, wenn ihr eigener Ton zu leise ist. Der Regler wird beim Verstärken orange, und ein sanfter Limiter verhindert, dass laute Spitzen verzerren.</li>
+<li><strong>Eine App stummschalten.</strong> Schalte eine Chat-App stumm, ohne deine Musik anzutasten.</li>
+<li><strong>Ein anderes Ausgabegerät pro App.</strong> Lass einen Anruf in deinen AirPods, während die Musik über die Lautsprecher läuft.</li>
+<li><strong>Profile.</strong> Speichere eine Einstellung wie „Meeting“ oder „Fokus“ und wechsle mit einem Klick zurück.</li>
+<li><strong>Zugriff über die Menüleiste.</strong> Wenn du magst, kann der Mixer auch in der Menüleiste sitzen.</li>
+</ul>
+<p>Es geht weniger um den Regler selbst als um das, was ihn umgibt. Am selben Ort bietet dir Dormer:</p>
+<ul>
+<li>Musikwiedergabe mit Cover, Bedienung und synchronisierten Songtexten für Spotify und Apple Music, dazu kostenlose Songerkennung mit Shazam.</li>
+<li>Gemeinsam hören mit Macs in der Nähe (Pro). Freunde sehen deinen Song in ihrer Notch und hören synchron mit, direkt von Mac zu Mac, ohne Server oder Konto.</li>
+<li>Eine kostenlose Dateiablage mit AirDrop-Versand, dem macOS-Teilen-Menü und Download-Verfolgung, dazu Kalender-, Wetter- und Timer-Widgets.</li>
+<li>Nachrichten beantworten und Bestätigungscodes aus SMS und E-Mails mit einem Klick kopieren.</li>
+<li>Kostenloser Zwischenablage-Verlauf, mit Bildtiteln auf dem Gerät in Pro.</li>
+<li>Claude und ChatGPT aus der Notch (Pro), mit deinem eigenen Abo. Ein Screenshot kann deine Frage begleiten, damit der Assistent weiß, was du siehst, und mit einem Klick schaltest du das ab.</li>
+<li>Kostenlose AirPods- und Akku-Hinweise, Hinweise zu Anrufen und anstehenden Terminen (Pro) und ein Pixel-Begleiter (Katze, Hund, Hase, Roboter oder Geist), der in der Notch lebt (Pro).</li>
+</ul>
+<p>Bei der Lautstärke heißt diese Kombination: Du kannst den Pegel eines Videoanrufs senken, die Musik anheben, den Code aus einer SMS kopieren und eine Nachricht beantworten, ohne die App zu verlassen, in der du bist.</p>
+
+<h3>Ein durchgespieltes Beispiel</h3>
+<p>Angenommen, du schreibst eine Arbeit, mit einer Lern-Playlist in angenehmer Lautstärke und einem Vorlesungsvideo in einem Browser-Tab.</p>
+<ol>
+<li>Stelle die Gesamtlautstärke deines Mac auf einen angenehmen Pegel, mit den Lautstärketasten oder dem Tonregler.</li>
+<li>Öffne die Notch und senke das Vorlesungsvideo, wenn es zu dominant ist.</li>
+<li>Hebe oder senke die Playlist unabhängig davon. Ist die Vorlesung zu leise aufgenommen, verstärke sie über 100 %, statt alles lauter zu stellen.</li>
+<li>Kommt ein Anruf, passe die Anruf-App einzeln an oder schicke sie an deine Kopfhörer und lass die Musik, wie sie ist.</li>
+</ol>
+
+<h2 id="how-to-set-up-per-app-volume-control">So richtest du die Lautstärkeregelung pro App ein</h2>
+<ol>
+<li><strong>Prüfe deinen Mac.</strong> Dormer ist für MacBooks mit Apple-Chip und Notch gemacht, die macOS 14.2 (Sonoma) oder neuer nutzen.</li>
+<li><strong>Lade Dormer</strong> von <a href="https://dormernotch.com/">dormernotch.com</a> herunter. Du musst kein Konto anlegen, und der Download enthält 14 Tage Dormer Pro, das MixVol einschließt.</li>
+<li><strong>Öffne es zum ersten Mal.</strong> Dormer ist von Apple notarisiert. Ziehe Dormer in „Programme“ und öffne es; fragt macOS nach einer Bestätigung, klicke auf „Öffnen“. Erteile die Berechtigungen, die Dormer nach und nach anfragt.</li>
+<li><strong>Finde den Mixer.</strong> Fahre mit der Maus über die Notch, um sie zu öffnen, und wechsle zum Mixer. Spiele in zwei Apps etwas ab, damit beide erscheinen.</li>
+<li><strong>Stelle zuerst die Gesamtlautstärke ein.</strong> Nutze die Lautstärketasten oder den Regler im Kontrollzentrum, damit der Gesamtpegel angenehm ist.</li>
+<li><strong>Gleiche jede App an.</strong> Senke zuerst die laute, statt die leise anzuheben. Nutze die Verstärkung nur für Apps, die zu leise bleiben.</li>
+</ol>
+<p>Versionshinweise und Prüfsummen zu jeder Version stehen im <a href="https://dormernotch.com/changelog">Dormer-Changelog</a>.</p>
+
+<h2 id="how-to-get-louder-sound-and-a-better-balance">So bekommst du mehr Lautstärke und eine bessere Balance</h2>
+<p>„Wie mache ich die Lautstärke lauter?“ ist eine häufige Folgefrage. In macOS können Regler auf App-Ebene die Ausgabeeinstellung deines Mac nicht überschreiten, also wird eine leise App oft vom Gesamtpegel begrenzt, nicht von sich selbst. Gehe in dieser Reihenfolge vor:</p>
+<ol>
+<li><strong>Erhöhe die Gesamtlautstärke.</strong> Nutze die Lautstärketasten oder Option-Umschalt-Lauter für feinere Schritte.</li>
+<li><strong>Prüfe das Ausgabegerät.</strong> Vergewissere dich unter Systemeinstellungen &gt; Ton &gt; Ausgabe, dass du den erwarteten Lautsprecher oder Kopfhörer nutzt. Laut Apple lässt sich in der Tonsteuerung im Kontrollzentrum auch das Gerät wechseln.</li>
+<li><strong>Prüfe die Balance.</strong> Im Bereich „Ausgabe“ gibt es einen Balance-Regler. Ist eine Seite leiser, ist er vielleicht einfach verschoben.</li>
+<li><strong>Prüfe die Lautstärke der App selbst.</strong> Manche Apps, etwa Apple TV, haben einen Regler in der App, der auf dem Systempegel aufsetzt.</li>
+<li><strong>Verstärke nur die App, die du brauchst.</strong> Mit MixVol hebst du eine leise App über 100 % und dämpfst die laute, bis sie zueinander passen, statt den ganzen Mac lauter zu drehen.</li>
+</ol>
+<p>Ist die leise Quelle ein Video oder ein Anruf, reicht meist der Pegelabgleich zwischen den Apps, und er schützt deine Ohren vor plötzlichen Sprüngen beim Wechsel der Quelle.</p>
+
+<h2 id="when-an-app-is-missing-or-will-not-change">Wenn eine App fehlt oder sich nicht ändern lässt</h2>
+<p>Ein Mixer listet Apps, die im Moment Ton erzeugen. Wenn etwas fehlt:</p>
+<ul>
+<li><strong>Starte die Wiedergabe.</strong> Eine pausierte oder stille App erscheint erst, wenn sie Audio abspielt, außer du aktivierst die Option, alle Apps anzuzeigen.</li>
+<li><strong>Prüfe Gesamtpegel und Stummschaltung.</strong> Ist „Stumm“ in den Toneinstellungen aktiv oder die Ausgabelautstärke sehr niedrig, klingt jede App leise, egal wo ihr Regler steht.</li>
+<li><strong>Prüfe das Ausgabegerät.</strong> Der Ton läuft vielleicht über einen anderen Lautsprecher oder Kopfhörer als den, den du hörst, auch über eine Ausgabe, die du im Mixer für diese App gewählt hast.</li>
+<li><strong>Suche nach einem Regler in der App.</strong> Manche Player haben einen eigenen Lautstärkeregler, der sich auf den Systempegel aufsetzt.</li>
+<li><strong>Starte die wiedergebende App neu.</strong> Beim erneuten Öffnen meldet sie ihr Audio wieder an.</li>
+<li><strong>Aktualisiere auf die neueste Version.</strong> Der Dormer-Changelog listet jede Version, und Updates installierst du in Dormers Einstellungen.</li>
+</ul>
+
+<h2 id="dormer-pro-and-what-it-costs">Dormer Pro und was es kostet</h2>
+<p>Dormer ist kostenlos, und die kostenlose Version funktioniert für immer: Musikplayer und Songtexte, Shazam, Dateiablage mit AirDrop und macOS-Teilen, Download-Verfolgung, Rechner und Umrechnungen, Zwischenablage-Verlauf, Kalender, Wetter, Timer, Standard-Anzeigen für Lautstärke und Helligkeit und eingebaute Updates.</p>
+<p>Dormer Pro ist eine einmalige Lizenz für 10,99 € pro Mac, ohne Abo. Sie ergänzt MixVol (Lautstärke pro App), Live-Ergebnisse, ChatGPT und Claude, Anpassung, synchrones Hören, Titel für kopierte Bilder, Anrufe und erweiterte Hinweise sowie den Pixel-Begleiter. Die 14-tägige Testphase beginnt beim ersten Öffnen von Dormer und braucht weder Konto noch Karte. Nach der Testphase laufen die kostenlosen Funktionen weiter, und du kannst Pro mit einem Lizenzschlüssel freischalten.</p>
+<figure><img src="/blog/mac-volume-mixer/dormer-home.jpg" alt="Die Startseite von Dormer: die MacBook-Notch als Dachgaube gezeichnet, mit einer Pixel-Katze darin" width="1600" height="900" loading="lazy" decoding="async"></figure>
+<p>Die kostenlose App und Dormer Pro bekommst du bei <a href="https://dormernotch.com/">dormernotch.com</a>.</p>
+
+<h2 id="making-the-notch-work-for-different-routines">Die Notch für verschiedene Routinen nutzen</h2>
+<p><strong>Studierende.</strong> Halte Vorlesungston und Lernmusik auf verschiedenen Pegeln, kopiere Bestätigungscodes für Campus-Logins und frage den KI-Assistenten nach dem, was auf deinem Bildschirm ist, ohne das Fenster zu wechseln.</p>
+<p><strong>Berufstätige.</strong> Senke die Lautstärke der Anruf-App, wenn du eine Aufnahme hören musst, schicke den Anruf an deine Kopfhörer, antworte aus der Notch auf eine Nachricht und halte Timer und Kalender für das nächste Meeting im Blick.</p>
+<p><strong>Musikfans.</strong> Gleiche den Pegel einer Playlist an alles andere an, das gerade läuft, folge synchronisierten Songtexten und höre mit einem Mac in der Nähe über Dormers direktes Teilen gemeinsam.</p>
+<p><strong>Alle mit einer Notch.</strong> Sieh die Notch als den Teil des Bildschirms, auf den du blickst, nicht als den, in dem du arbeitest. Kleine Anpassungen dort ersparen dir die ständigen Ausflüge in die Systemeinstellungen.</p>
+
+<figure><img src="/blog/mac-volume-mixer/routines.jpg" alt="Dormer für verschiedene Routinen: Studierende, Berufstätige, Musikfans und Notch-Nutzer" width="1280" height="720" loading="lazy" decoding="async"></figure>
+
+<h2 id="faq">FAQ</h2>
+<h3>Hat macOS einen Lautstärkemixer?</h3>
+<p>Nein. macOS hat eine einzige Ausgabelautstärke, einen Stummschalter und einen Balance-Regler in den Toneinstellungen. Regler auf App-Ebene können nicht über diesen Ausgabepegel hinausgehen. Regler pro App kommen von einem Hilfsprogramm wie Dormer.</p>
+<h3>Wie komme ich auf einem Mac an die Lautstärkeregelung?</h3>
+<p>Nutze die Lautstärketasten, die Tonsteuerung in der Menüleiste oder im Kontrollzentrum oder Systemeinstellungen &gt; Ton. Hältst du beim Drücken einer Lautstärketaste die Optionstaste, springst du in die Toneinstellungen, und Option-Umschalt-Lauter oder -Leiser regelt in kleineren Schritten.</p>
+<h3>Wie ändere ich die Lautstärke einer einzelnen App auf dem Mac?</h3>
+<p>Nutze eine Lautstärkeregelung pro App. Mit Dormers MixVol stellst du jede App in der Notch deines MacBook ein, schaltest sie stumm oder verstärkst sie. MixVol gehört zu Dormer Pro, und die 14-tägige kostenlose Testphase beginnt beim ersten Öffnen von Dormer, ganz ohne Konto.</p>
+<h3>Warum ist mein Mac trotz Maximalregler einer App noch leise?</h3>
+<p>In macOS kann eine App nicht lauter werden als die Ausgabelautstärke deines Mac. Erhöhe den Gesamtpegel, stelle sicher, dass „Stumm“ aus ist, prüfe die Balance und vergewissere dich unter Systemeinstellungen &gt; Ton &gt; Ausgabe, dass das richtige Ausgabegerät gewählt ist. Mit Dormer kannst du diese eine App außerdem um bis zu 200 % verstärken.</p>
+<h3>Ist Dormer kostenlos?</h3>
+<p>Ja, Dormer ist kostenlos und seine kostenlosen Funktionen laufen weiter. Die Lautstärke pro App gehört zu Dormer Pro, einer einmaligen Lizenz von 10,99 € pro Mac, mit einer 14-tägigen kostenlosen Testphase ab dem ersten Öffnen von Dormer.</p>
+
+<h2 id="sources">Quellen</h2>
+<ul>
+<li><a href="https://support.apple.com/guide/mac-help/change-the-sound-output-settings-mchlp2256/mac">Change the sound output settings on Mac - Apple Support</a></li>
+<li><a href="https://support.apple.com/guide/mac-help/adjust-the-volume-mchl1f98810b/mac">Turn your Mac volume up or down - Apple Support</a></li>
+<li><a href="https://support.apple.com/en-us/102650">Mac keyboard shortcuts - Apple Support</a></li>
+<li><a href="https://support.apple.com/guide/mac-help/adjust-brightness-and-volume-mchlgtd_bright01/mac">Adjust brightness and volume on your Mac - Apple Support</a></li>
+<li><a href="https://support.apple.com/guide/mac-help/change-sound-settings-on-mac-mchl9777ee30/mac">Change Sound settings on Mac - Apple Support</a></li>
+<li><a href="https://support.apple.com/guide/mac-help/quickly-change-settings-with-control-center-mchlc9d0e1f2/mac">Quickly change settings with Control Center on Mac - Apple Support</a></li>
+<li><a href="https://www.forbes.com/sites/barrycollins/2026/05/06/apple-still-hasnt-built-a-mac-volume-mixer-these-apps-fill-the-gap/">Apple still hasn't built a Mac volume mixer - Forbes</a></li>
+</ul>
+
+<div class="cta"><p><strong>Teste Dormer kostenlos.</strong> Für MacBooks mit Apple-Chip und Notch mit macOS 14.2 oder neuer. Die 14-tägige Dormer-Pro-Testphase beginnt beim ersten Öffnen von Dormer. Kein Konto, keine Karte.</p><a class="btn" href="/de/">Dormer holen</a></div>
+</section>
+</main>
+<footer><div class="wrap">
+  <span>© 2026 Dormer</span> <a href="/de/">Zurück zu Dormer</a> <a href="/de/blog/">Blog</a> <a href="/de/compare/">Notch-Apps vergleichen</a> <a href="/de/changelog/">Versionen</a> <a href="/de/privacy/">Datenschutz</a> <a href="https://github.com/Zerdoxy741/dormer">GitHub</a>
+</div></footer>
+</body>
+</html>

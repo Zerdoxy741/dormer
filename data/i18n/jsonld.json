@@ -1,0 +1,56 @@
+{
+ "de": {
+  "app_desc": "Eine Dynamic Island für die Notch deines MacBook mit kostenlosem Musikplayer, Dateiablage und Zwischenablage-Verlauf sowie optionalen Pro-Funktionen.",
+  "offer": "Kostenlose Version, plus 14 Tage kostenlose Testphase von Dormer Pro",
+  "film_name": "Dormer — zwei Minuten in der Notch",
+  "film_desc": "Ein 2-minütiger Film, der Dormer auf einem MacBook zeigt: Musik, KI, Widgets, Nachrichten und die Pixelkatze, die in der Notch lebt."
+ },
+ "es": {
+  "app_desc": "Una Dynamic Island para la muesca de tu MacBook con reproductor de música, estante de archivos e historial del portapapeles gratuitos, y funciones Pro opcionales.",
+  "offer": "Versión gratuita, más 14 días de prueba gratuita de Dormer Pro",
+  "film_name": "Dormer — dos minutos en la notch",
+  "film_desc": "Una película de 2 minutos que muestra Dormer en un MacBook: música, IA, widgets, mensajes y el gato de píxeles que vive en la notch."
+ },
+ "it": {
+  "app_desc": "Una Dynamic Island per la notch del tuo MacBook con lettore musicale, ripiano file e cronologia degli appunti gratuiti, più funzioni Pro opzionali.",
+  "offer": "Versione gratuita, più 14 giorni di prova gratuita di Dormer Pro",
+  "film_name": "Dormer — due minuti nella notch",
+  "film_desc": "Un film di 2 minuti che mostra Dormer su un MacBook: musica, IA, widget, messaggi e il gatto di pixel che vive nella notch."
+ },
+ "pt-BR": {
+  "app_desc": "Uma Dynamic Island para o notch do seu MacBook com player de música, prateleira de arquivos e histórico da área de transferência gratuitos, mais recursos Pro opcionais.",
+  "offer": "Versão gratuita, mais 14 dias de teste grátis do Dormer Pro",
+  "film_name": "Dormer — dois minutos no notch",
+  "film_desc": "Um filme de 2 minutos mostrando o Dormer num MacBook: música, IA, widgets, mensagens e o gato de pixels que mora no notch."
+ },
+ "ru": {
+  "app_desc": "Dynamic Island для выреза твоего MacBook с бесплатными плеером, полкой для файлов и историей буфера обмена, плюс дополнительные функции Pro.",
+  "offer": "Бесплатная версия и 14 дней бесплатного пробного периода Dormer Pro",
+  "film_name": "Dormer — две минуты в вырезе",
+  "film_desc": "Двухминутный фильм о Dormer на MacBook: музыка, ИИ, виджеты, сообщения и пиксельный кот, который живёт в вырезе."
+ },
+ "ja": {
+  "app_desc": "MacBook のノッチを Dynamic Island に。無料の音楽プレーヤー、ファイルの棚、クリップボード履歴に加え、オプションの Pro 機能も。",
+  "offer": "無料版と、Dormer Pro の 14 日間無料トライアル",
+  "film_name": "Dormer — ノッチの中の 2 分間",
+  "film_desc": "MacBook 上の Dormer を紹介する 2 分間のフィルム。音楽、AI、ウィジェット、メッセージ、そしてノッチに住むピクセルの猫。"
+ },
+ "zh-Hans": {
+  "app_desc": "为你的 MacBook 刘海打造的 Dynamic Island，内含免费的音乐播放器、文件架和剪贴板历史，另有可选的 Pro 功能。",
+  "offer": "免费版，另有 14 天 Dormer Pro 免费试用",
+  "film_name": "Dormer —— 刘海里的两分钟",
+  "film_desc": "一部 2 分钟的短片，展示 MacBook 上的 Dormer：音乐、AI、小组件、消息，以及住在刘海里的像素猫。"
+ },
+ "hi": {
+  "app_desc": "तुम्हारे MacBook के नॉच के लिए एक Dynamic Island, जिसमें मुफ़्त म्यूज़िक प्लेयर, फ़ाइल शेल्फ़ और क्लिपबोर्ड इतिहास है, साथ में वैकल्पिक Pro सुविधाएँ।",
+  "offer": "मुफ़्त संस्करण, साथ में Dormer Pro का 14 दिन का मुफ़्त ट्रायल",
+  "film_name": "Dormer — नॉच में दो मिनट",
+  "film_desc": "MacBook पर Dormer दिखाने वाली 2 मिनट की फ़िल्म: संगीत, AI, विजेट, संदेश और नॉच में रहने वाली पिक्सेल बिल्ली।"
+ },
+ "ar": {
+  "app_desc": "جزيرة Dynamic Island لنوتش MacBook الخاص بك، مع مشغّل موسيقى ورف ملفات وسجل حافظة مجانية، وميزات Pro اختيارية.",
+  "offer": "نسخة مجانية، مع تجربة مجانية لمدة 14 يومًا لـ Dormer Pro",
+  "film_name": "Dormer — دقيقتان داخل النوتش",
+  "film_desc": "فيلم مدته دقيقتان يعرض Dormer على MacBook: الموسيقى والذكاء الاصطناعي والويدجت والرسائل والقطة البكسل التي تعيش في النوتش."
+ }
+}

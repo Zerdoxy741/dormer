@@ -1,0 +1,290 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Микшер громкости на Mac: управляй громкостью каждого приложения из выреза · Dormer</title>
+<meta name="description" content="В macOS нет микшера громкости по приложениям. Здесь — что делают настройки «Звука» от Apple, как выровнять звук приложение за приложением и как Dormer помещает ползунки в вырез твоего MacBook.">
+<meta name="theme-color" content="#1b2147">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon-96.png?v=2" type="image/png" sizes="96x96">
+<link rel="icon" href="/logo.svg?v=2" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=2">
+<link rel="canonical" href="https://dormernotch.com/ru/blog/mac-volume-mixer/">
+<link rel="alternate" hreflang="en" href="https://dormernotch.com/blog/mac-volume-mixer/">
+<link rel="alternate" hreflang="de" href="https://dormernotch.com/de/blog/mac-volume-mixer/">
+<link rel="alternate" hreflang="es" href="https://dormernotch.com/es/blog/mac-volume-mixer/">
+<link rel="alternate" hreflang="it" href="https://dormernotch.com/it/blog/mac-volume-mixer/">
+<link rel="alternate" hreflang="pt-BR" href="https://dormernotch.com/pt-br/blog/mac-volume-mixer/">
+<link rel="alternate" hreflang="ru" href="https://dormernotch.com/ru/blog/mac-volume-mixer/">
+<link rel="alternate" hreflang="ja" href="https://dormernotch.com/ja/blog/mac-volume-mixer/">
+<link rel="alternate" hreflang="zh-Hans" href="https://dormernotch.com/zh/blog/mac-volume-mixer/">
+<link rel="alternate" hreflang="hi" href="https://dormernotch.com/hi/blog/mac-volume-mixer/">
+<link rel="alternate" hreflang="ar" href="https://dormernotch.com/ar/blog/mac-volume-mixer/">
+<link rel="alternate" hreflang="x-default" href="https://dormernotch.com/blog/mac-volume-mixer/">
+<link rel="alternate" type="application/rss+xml" title="Блог Dormer" href="https://dormernotch.com/blog/feed.xml">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Микшер громкости на Mac: управляй громкостью каждого приложения из выреза">
+<meta property="og:description" content="В macOS нет микшера громкости по приложениям. Здесь — что делают настройки «Звука» от Apple, как выровнять звук приложение за приложением и как Dormer помещает ползунки в вырез твоего MacBook.">
+<meta property="og:image" content="https://dormernotch.com/blog/mac-volume-mixer/cover.jpg">
+<meta property="og:url" content="https://dormernotch.com/ru/blog/mac-volume-mixer/">
+<meta property="og:site_name" content="Dormer">
+<meta property="article:published_time" content="2026-11-27">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Микшер громкости на Mac: управляй громкостью каждого приложения из выреза", "description": "В macOS нет микшера громкости по приложениям. Здесь — что делают настройки «Звука» от Apple, как выровнять звук приложение за приложением и как Dormer помещает ползунки в вырез твоего MacBook.", "image": "https://dormernotch.com/blog/mac-volume-mixer/cover.jpg", "datePublished": "2026-11-27", "dateModified": "2026-11-27", "inLanguage": "ru", "mainEntityOfPage": "https://dormernotch.com/blog/mac-volume-mixer/", "author": {"@type": "Organization", "name": "Dormer", "url": "https://dormernotch.com/ru/"}, "publisher": {"@type": "Organization", "name": "Dormer", "logo": {"@type": "ImageObject", "url": "https://dormernotch.com/icon.png"}}}]</script>
+<link rel="preload" href="/fonts/young-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/figtree-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/figtree-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<style>@font-face {font-family: 'Young Serif';font-style: normal;font-weight: 400;font-display: swap;src: url(/fonts/young-serif-latin-400-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}@font-face {font-family: 'Young Serif';font-style: normal;font-weight: 400;font-display: swap;src: url(/fonts/young-serif-latin-ext-400-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 400;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-400-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 400;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-ext-400-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 500;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-500-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 500;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-ext-500-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 600;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-600-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 600;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-ext-600-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 700;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-700-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 700;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-ext-700-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}</style>
+<style>
+:root{--sky:#1b2147;--sky2:#141936;--deep:#0f1330;--lamp:#ffcf70;--lamp-ink:#241c33;--ink:#f3ead8;--mist:#b3b8da;--faint:#8a91bb;--line:rgba(243,234,216,.13);--line2:rgba(243,234,216,.24);--serif:"Young Serif",Georgia,serif;--sans:"Figtree",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{overflow-x:clip;background:var(--deep);scrollbar-color:#6b4a5a var(--deep)}
+body{background:linear-gradient(180deg,var(--sky) 0,var(--sky) 900px,var(--sky2) 2200px,var(--deep) 100%);color:var(--ink);font:17px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
+::selection{background:var(--lamp);color:var(--lamp-ink)}
+:focus-visible{outline:2px solid var(--lamp);outline-offset:3px;border-radius:6px}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+.narrow{max-width:820px}
+nav{position:sticky;top:0;z-index:5;background:rgba(27,33,71,.94);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:16px;height:64px}
+.brand{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-size:21px}
+.brand img{width:30px;height:30px;border-radius:8px}
+.sp{margin-left:auto}
+.lang{display:inline-block;border:1px solid var(--line2);border-radius:8px;padding:4px 9px;font-size:13px;font-weight:600;color:var(--mist)}
+.lang:hover{color:var(--ink);border-color:var(--ink)}
+.navlink{font-size:15px;font-weight:600;color:var(--mist)}
+.navlink:hover,.navlink[aria-current]{color:var(--lamp)}
+.btn{display:inline-flex;align-items:center;gap:9px;border-radius:12px;padding:14px 22px;font-weight:600;font-size:16px;background:var(--lamp);color:var(--lamp-ink);transition:background .2s,box-shadow .2s}
+.btn:hover{background:#ffdb8f;box-shadow:0 10px 28px -8px rgba(255,207,112,.55)}
+.btn.sm{padding:9px 15px;font-size:14.5px;border-radius:10px}
+header{padding:84px 0 20px}
+h1,h2{font-family:var(--serif);font-weight:400;letter-spacing:-.012em;text-wrap:balance}
+h1{font-size:clamp(38px,5.8vw,68px);line-height:1.02;max-width:16ch}
+.lead{color:var(--mist);font-size:19px;margin-top:20px;max-width:62ch}
+section{padding:56px 0}
+h2{font-size:clamp(28px,3.4vw,38px);line-height:1.12;margin-bottom:22px}
+footer{border-top:1px solid var(--line);padding:30px 0 44px;font-size:14.5px;color:var(--faint)}
+footer .wrap{display:flex;gap:20px;flex-wrap:wrap}
+footer a:hover{color:var(--ink)}
+.doc h2{margin-top:44px}.doc h2:first-child{margin-top:0}.doc h3{font-size:18px;font-weight:600;margin-top:22px}
+.doc p,.doc li{color:var(--mist);max-width:68ch}.doc p+p{margin-top:12px}.doc ul{margin:10px 0 0 22px}.doc li{margin-top:6px}
+.doc strong{color:var(--ink);font-weight:600}.doc a{text-decoration:underline;text-underline-offset:3px}.doc a:hover{color:var(--ink)}
+.doc code{font-size:14px;background:rgba(243,234,216,.08);border-radius:6px;padding:2px 6px;word-break:break-all}
+.doc pre{background:rgba(243,234,216,.06);border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-top:10px;overflow-x:auto;font-size:14px;color:var(--ink)}
+.updated{color:var(--faint);font-size:14px;margin-top:14px}
+.rel{border-top:1px solid var(--line);padding-top:22px;margin-top:26px}.rel:first-of-type{border-top:0;margin-top:0;padding-top:0}
+.rel h3{margin-top:0;font-family:var(--serif);font-weight:400;font-size:24px}.rel .when{color:var(--faint);font-size:14px;margin-top:2px}
+.rel h4{margin:18px 0 6px;font-size:16px;font-weight:600;color:var(--lamp)}
+.rel .sum{color:var(--faint);font-size:13.5px;margin-top:10px}
+@media (max-width:640px){header{padding-top:56px}.wrap{padding:0 18px}.brand span{display:none}nav .wrap{gap:12px}}
+.doc h2{scroll-margin-top:80px}.doc ol{margin:10px 0 0 22px}.doc ol li{padding-left:4px}
+.doc figure{margin:28px 0 0}.doc figure img,.cover img{display:block;width:100%;height:auto;border-radius:14px;border:1px solid var(--line)}
+.cover{margin:26px 0 8px}.byline{color:var(--faint);font-size:14px;margin-top:14px}
+.cta{margin-top:44px;padding:22px 24px;border:1px solid var(--line);border-radius:14px;background:rgba(243,234,216,.04)}
+.cta p{margin:0}.cta a.btn{display:inline-block;margin-top:14px;background:var(--lamp,#ffcf70);color:#1b2147;font-weight:600;
+text-decoration:none;padding:10px 18px;border-radius:10px}.cta a.btn:hover{color:#1b2147;filter:brightness(1.05)}
+.posts{list-style:none;margin:0!important;padding:0}.posts li{border-top:1px solid var(--line);padding:22px 0;margin:0!important;max-width:none}
+.posts li:first-child{border-top:0;padding-top:0}.posts a{text-decoration:none!important;color:var(--ink);font-family:var(--serif);font-size:24px;line-height:1.25}
+.doc table{width:100%;border-collapse:collapse;margin-top:18px;font-size:15px}.doc th,.doc td{text-align:left;vertical-align:top;padding:10px 12px;border-bottom:1px solid var(--line)}
+.doc th{color:var(--ink);font-weight:600;border-bottom-color:var(--line2)}.doc .tbl{overflow-x:auto}
+.posts a:hover{text-decoration:underline!important}.posts p{margin-top:6px}.posts .when{color:var(--faint);font-size:14px;margin-top:6px}
+</style>
+<style id="lm-css">
+.lm{position:relative;font-size:13px;font-family:inherit}
+.lm summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:7px;border:1px solid var(--line2,rgba(243,234,216,.24));border-radius:8px;padding:4px 9px;font-weight:600;color:var(--mist,#b3b8da);user-select:none}
+.lm summary::-webkit-details-marker{display:none}
+.lm summary::after{content:"";width:5px;height:5px;border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(45deg) translateY(-2px)}
+.lm summary:hover,.lm[open] summary{color:var(--ink,#f3ead8);border-color:var(--ink,#f3ead8)}
+.lm ul{position:absolute;inset-inline-end:0;top:calc(100% + 8px);z-index:80;list-style:none;margin:0;padding:6px;min-width:200px;max-height:75vh;overflow:auto;background:#141936;border:1px solid var(--line2,rgba(243,234,216,.24));border-radius:12px;box-shadow:0 14px 34px rgba(0,0,0,.45)}
+.lm li{margin:0;padding:0}
+.lm li a{display:block;padding:9px 12px;border-radius:8px;color:var(--ink,#f3ead8);white-space:nowrap;text-decoration:none;font-size:15px}
+.lm li a:hover,.lm li a:focus-visible{background:rgba(243,234,216,.12)}
+.lm li a[aria-current]{color:var(--lamp,#ffcf70);font-weight:600}
+.mt{max-width:1120px;margin:0 auto;padding:12px 24px}
+.mt p{margin:0;padding:10px 14px;border:1px solid var(--line2,rgba(243,234,216,.24));border-inline-start:4px solid var(--lamp,#ffcf70);border-radius:10px;background:rgba(255,207,112,.1);color:var(--ink,#f3ead8);font-size:15px;line-height:1.5}
+.mt a{text-decoration:underline;text-underline-offset:3px}
+</style>
+<script>document.addEventListener('keydown',function(e){if(e.key==='Escape'){var m=document.querySelector('.lm[open]');if(m){m.open=false;m.querySelector('summary').focus()}}});
+document.addEventListener('click',function(e){var m=document.querySelector('.lm[open]');if(m&&!m.contains(e.target))m.open=false});</script>
+<style id="lx">html:lang(ru){--serif:Georgia,"Times New Roman",serif;--sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}html:lang(de) body,html:lang(ru) body,html:lang(hi) body{overflow-wrap:break-word;hyphens:auto}html:lang(de) :is(h1,h2,h3,h4,.btn,.card,li,td,th),html:lang(ru) :is(h1,h2,h3,h4,.btn,.card,li,td,th),html:lang(hi) :is(h1,h2,h3,h4,.btn,.card,li,td,th){overflow-wrap:break-word;hyphens:auto;min-width:0}html:lang(de) h1,html:lang(ru) h1,html:lang(de) h2,html:lang(ru) h2{font-size-adjust:none}</style>
+</head>
+<body>
+<nav><div class="wrap">
+  <a class="brand" href="/ru/" aria-label="Dormer"><img src="/icon-64.png?v=2" alt="Dormer logo" width="32" height="32"><span>Dormer</span></a> <span class="sp"></span> <a class="navlink" href="/ru/blog/">Блог</a> <a class="navlink" href="/ru/">Главная</a>
+</div></nav>
+<header><div class="wrap narrow">
+  <h1>Микшер громкости на Mac: управляй громкостью каждого приложения из выреза</h1>
+  <p class="byline">Команда Dormer · <time datetime="2026-11-27">27 ноября 2026</time></p>
+  <figure class="cover"><img src="/blog/mac-volume-mixer/cover.jpg" alt="Абстрактные ползунки громкости вокруг выреза MacBook" width="1260" height="720" fetchpriority="high"></figure>
+</div></header>
+<main class="wrap narrow doc">
+<section>
+<p>В Mac нет встроенного микшера громкости. Элементы управления Apple задают один уровень для всего компьютера, поэтому громкий видеозвонок может заглушить твою музыку, а тихая вкладка браузера — потеряться под игрой. Чтобы получить ползунки для каждого приложения, как в Windows, нужна небольшая утилита. Если у твоего MacBook есть вырез, Dormer помещает туда регулировку громкости по приложениям — рядом с музыкой, календарём, историей буфера обмена и другими инструментами, к которым ты тянешься во время работы.</p>
+<p>В этом руководстве — что macOS даёт из коробки, где это заканчивается, как выровнять звук между приложениями и что проверить, когда приложение не слушается.</p>
+
+<h2 id="tl-dr">Коротко</h2>
+<ul>
+<li>macOS управляет общей громкостью вывода, <a href="https://support.apple.com/guide/mac-help/change-the-sound-output-settings-mchlp2256/mac">а регуляторы на уровне приложения могут быть только равны этому уровню или ниже</a>. Списка приложений с отдельными ползунками нет.</li>
+<li>Встроенные средства Apple — клавиши громкости, регулятор «Звук» в Пункте управления и панель настроек «Звук». Все они двигают общий уровень.</li>
+<li>Микшер по приложениям закрывает этот пробел. Микшер Dormer, MixVol, живёт в вырезе: один ползунок на приложение, отключение звука по приложениям, усиление до 200 % для тихих приложений и, при желании, отдельное устройство вывода для каждого приложения.</li>
+<li>Dormer можно скачать бесплатно, учётная запись не нужна. MixVol входит в Dormer Pro — разовую лицензию за 10,99 € на каждый Mac, а 14-дневный бесплатный пробный период Pro начинается, когда ты впервые открываешь Dormer.</li>
+</ul>
+
+<h2 id="table-of-contents">Содержание</h2>
+<ul>
+<li><a href="#what-macos-gives-you-for-volume">Что macOS даёт для громкости</a></li>
+<li><a href="#why-there-is-no-real-mixer-on-a-mac">Почему на Mac нет настоящего микшера</a></li>
+<li><a href="#what-a-good-mac-volume-mixer-should-do">Что должен уметь хороший микшер громкости для Mac</a></li>
+<li><a href="#per-app-volume-in-the-notch-with-dormer">Громкость по приложениям в вырезе с Dormer</a></li>
+<li><a href="#how-to-set-up-per-app-volume-control">Как настроить регулировку громкости по приложениям</a></li>
+<li><a href="#how-to-get-louder-sound-and-a-better-balance">Как сделать звук громче и баланс лучше</a></li>
+<li><a href="#when-an-app-is-missing-or-will-not-change">Когда приложения нет в списке или громкость не меняется</a></li>
+<li><a href="#dormer-pro-and-what-it-costs">Dormer Pro и сколько он стоит</a></li>
+<li><a href="#making-the-notch-work-for-different-routines">Как заставить вырез работать на разные сценарии</a></li>
+<li><a href="#faq">Частые вопросы</a></li>
+<li><a href="#sources">Источники</a></li>
+</ul>
+
+<h2 id="what-macos-gives-you-for-volume">Что macOS даёт для громкости</h2>
+<p>Прежде чем что-то добавлять, полезно знать, что система уже умеет, потому что некоторые её элементы управления легко не заметить.</p>
+<p>Справка Mac от Apple перечисляет <a href="https://support.apple.com/guide/mac-help/adjust-the-volume-mchl1f98810b/mac">три встроенных способа изменить громкость</a>: клавиши громкости или Control Strip, ползунок «Звук» в строке меню или Пункте управления и регуляторы громкости внутри некоторых приложений, например приложения Apple TV.</p>
+<p>Несколько деталей, которые стоит знать:</p>
+<ul>
+<li><strong>Маленькие шаги.</strong> Каждое нажатие клавиши громкости — один шаг. На <a href="https://support.apple.com/en-us/102650">странице сочетаний клавиш</a> Apple описано Option–Shift–Громче или Тише для более мелких шагов, что удобно, когда один шаг слишком громкий, а следующий слишком тихий.</li>
+<li><strong>Быстрый переход к настройкам.</strong> Если удерживать Option, нажимая клавишу громкости, <a href="https://support.apple.com/guide/mac-help/adjust-brightness-and-volume-mchlgtd_bright01/mac">откроются настройки «Звука»</a>.</li>
+<li><strong>Закрепить ползунок.</strong> В <a href="https://support.apple.com/guide/mac-help/quickly-change-settings-with-control-center-mchlc9d0e1f2/mac">руководстве по Пункту управления</a> Apple сказано, что регулятор «Звук» меняет громкость и переключает динамик или устройство, которое Mac использует для вывода. Можно щёлкнуть по нему с нажатым Control и выбрать «Добавить в строку меню», чтобы он всегда был виден.</li>
+<li><strong>Громкость уведомлений.</strong> В настройках «Звука» <a href="https://support.apple.com/guide/mac-help/change-sound-settings-on-mac-mchl9777ee30/mac">громкость уведомлений зависит от громкости вывода Mac</a>, поэтому снижение общего уровня делает тише и звуки уведомлений.</li>
+</ul>
+<p>В «Системные настройки &gt; Звук &gt; Вывод» ты выбираешь устройство, а затем используешь «Громкость вывода», «Выключить звук» или «Баланс». У ввода своя громкость и индикатор уровня микрофона.</p>
+
+<h2 id="why-there-is-no-real-mixer-on-a-mac">Почему на Mac нет настоящего микшера</h2>
+<p>В Windows давно есть список запущенных приложений с ползунком у каждого. На Mac в документации самой Apple описана единая громкость вывода, а регуляторы приложений <a href="https://support.apple.com/guide/mac-help/change-the-sound-output-settings-mchlp2256/mac">не могут её превысить</a>. В прессе в 2026 году отмечали, что <a href="https://www.forbes.com/sites/barrycollins/2026/05/06/apple-still-hasnt-built-a-mac-volume-mixer-these-apps-fill-the-gap/">Apple по-прежнему не сделала микшер громкости для Mac</a>, поэтому и существует целая категория сторонних утилит.</p>
+<p>Практический эффект легко узнать:</p>
+<ul>
+<li>Ты слушаешь плейлист, а приложение для встреч играет на полную.</li>
+<li>Звук уведомления из мессенджера намного громче видео, которое ты смотришь.</li>
+<li>Ты хочешь подкаст громче фоновой музыки, но у них один ползунок на двоих.</li>
+</ul>
+<p>Обычный обходной путь — снизить общую громкость, а затем подкручивать регуляторы внутри каждого приложения, если он там есть. Для нескольких приложений это работает. Для вкладок браузера, мессенджеров и всего, что не имеет собственного ползунка, — нет.</p>
+
+<h2 id="what-a-good-mac-volume-mixer-should-do">Что должен уметь хороший микшер громкости для Mac</h2>
+<p>Студент, который переключается между записями лекций и музыкой для учёбы, или специалист, весь день сидящий на звонках, — важны одни и те же несколько вещей:</p>
+<ol>
+<li><strong>Один ползунок на каждое приложение, которое издаёт звук.</strong> Ты должен видеть только то, что играет, а не длинный список простаивающих приложений.</li>
+<li><strong>Быстрый доступ.</strong> Если микшер спрятан в трёх кликах в окне настроек, посреди звонка ты им не воспользуешься. Он должен быть там, куда можно дотянуться мгновенно.</li>
+<li><strong>Без учётной записи и лишних хлопот.</strong> Инструмент для громкости не должен просить регистрации.</li>
+<li><strong>Вписывается в остальной твой распорядок.</strong> Громкостью ты пользуешься по несколько секунд. Лучше всего она работает рядом с тем, что ты проверяешь постоянно: что играет, что в календаре, что ты только что скопировал.</li>
+</ol>
+<p>Вырез хорошо подходит ко второму и четвёртому пункту. Он всегда на экране, вверху, и иначе пропадает впустую.</p>
+
+<h2 id="per-app-volume-in-the-notch-with-dormer">Громкость по приложениям в вырезе с Dormer</h2>
+<p>Dormer создан для MacBook с вырезом. Он превращает эту выемку в маленькую панель управления, и его микшер по приложениям, MixVol, — один из инструментов. Вместо того чтобы открывать «Системные настройки» или искать по меню, ты регулируешь уровень каждого приложения из выреза.</p>
+<p>Что умеет MixVol:</p>
+<ul>
+<li><strong>Один ползунок на каждое играющее приложение.</strong> Появляются только приложения, которые действительно издают звук, с индикатором уровня в реальном времени. Можно выбрать показ всех приложений.</li>
+<li><strong>Усиление тихих приложений.</strong> Подними приложение выше 100 %, до 200 %, если его звук слишком тихий. При усилении ползунок становится оранжевым, а мягкий лимитер не даёт громким пикам искажаться.</li>
+<li><strong>Отключение звука одного приложения.</strong> Заглуши мессенджер, не трогая музыку.</li>
+<li><strong>Своё устройство вывода для каждого приложения.</strong> Оставь звонок в AirPods, пока музыка играет на динамиках.</li>
+<li><strong>Профили.</strong> Сохрани настройку, например «Встреча» или «Фокус», и возвращайся к ней одним щелчком.</li>
+<li><strong>Доступ из строки меню.</strong> Если хочешь, микшер может быть и в строке меню.</li>
+</ul>
+<p>Дело не столько в самом ползунке, сколько в том, что вокруг него. В том же месте Dormer даёт тебе:</p>
+<ul>
+<li>Воспроизведение музыки с обложкой, управлением и синхронизированными текстами для Spotify и Apple Music, а также бесплатное распознавание песен через Shazam.</li>
+<li>Совместное прослушивание с Mac поблизости (Pro). Друзья видят твою песню в своём вырезе и слушают синхронно, напрямую с Mac на Mac, без сервера и учётной записи.</li>
+<li>Бесплатную полку для файлов с отправкой через AirDrop, меню «Поделиться» macOS и отслеживанием загрузок, а также виджеты календаря, погоды и таймера.</li>
+<li>Ответы на сообщения и копирование кодов подтверждения из SMS и писем одним щелчком.</li>
+<li>Бесплатную историю буфера обмена, а в Pro — названия изображений, создаваемые на устройстве.</li>
+<li>Claude и ChatGPT из выреза (Pro) по твоей собственной подписке. К вопросу можно приложить снимок экрана, чтобы ассистент знал, на что ты смотришь, а одним щелчком это отключается.</li>
+<li>Бесплатные уведомления об AirPods и батарее, оповещения о звонках и ближайших событиях (Pro) и пиксельного питомца (кот, пёс, кролик, робот или привидение), который живёт в вырезе (Pro).</li>
+</ul>
+<p>Применительно к громкости эта связка означает, что ты можешь убавить звук видеозвонка, прибавить музыку, скопировать код из SMS и ответить на сообщение, не выходя из приложения, в котором ты находишься.</p>
+
+<h3>Пример на практике</h3>
+<p>Допустим, ты пишешь работу: плейлист для учёбы играет на комфортной громкости, а во вкладке браузера открыто видео лекции.</p>
+<ol>
+<li>Установи общую громкость Mac на комфортный уровень клавишами громкости или ползунком «Звук».</li>
+<li>Открой вырез и убавь видео лекции, если оно слишком подавляет.</li>
+<li>Прибавь или убавь плейлист независимо. Если лекция записана слишком тихо, усиль её выше 100 % вместо того, чтобы делать громче всё.</li>
+<li>Когда поступает звонок, настрой приложение звонка отдельно или отправь его в наушники, а музыку оставь как есть.</li>
+</ol>
+
+<h2 id="how-to-set-up-per-app-volume-control">Как настроить регулировку громкости по приложениям</h2>
+<ol>
+<li><strong>Проверь свой Mac.</strong> Dormer создан для MacBook с чипом Apple и вырезом, на которых работает macOS 14.2 (Sonoma) или новее.</li>
+<li><strong>Скачай Dormer</strong> на <a href="https://dormernotch.com/">dormernotch.com</a>. Создавать учётную запись не нужно, а в загрузку входят 14 дней Dormer Pro, куда включён MixVol.</li>
+<li><strong>Открой его в первый раз.</strong> Dormer нотаризован Apple. Перетащи Dormer в «Программы» и открой; если macOS просит подтвердить, нажми «Открыть». Принимай разрешения, которые Dormer запрашивает по мере необходимости.</li>
+<li><strong>Найди микшер.</strong> Наведи указатель на вырез, чтобы открыть его, и переключись на микшер. Включи что-нибудь в двух приложениях, чтобы появились оба.</li>
+<li><strong>Сначала настрой общую громкость.</strong> Используй клавиши громкости или ползунок Пункта управления, чтобы общий уровень был комфортным.</li>
+<li><strong>Выровняй каждое приложение.</strong> Сначала убавь громкое, а не прибавляй тихое. Используй усиление только для приложений, которые остаются слишком тихими.</li>
+</ol>
+<p>Примечания к версиям и контрольные суммы каждого выпуска — в <a href="https://dormernotch.com/changelog">журнале изменений Dormer</a>.</p>
+
+<h2 id="how-to-get-louder-sound-and-a-better-balance">Как сделать звук громче и баланс лучше</h2>
+<p>«Как сделать громкость больше?» — частый следующий вопрос. В macOS регуляторы уровня приложения не могут превышать настройку вывода Mac, поэтому тихое приложение часто ограничено общим уровнем, а не само собой. Действуй в таком порядке:</p>
+<ol>
+<li><strong>Прибавь общую громкость.</strong> Используй клавиши громкости или Option–Shift–Громче для более мелких шагов.</li>
+<li><strong>Проверь устройство вывода.</strong> В «Системные настройки &gt; Звук &gt; Вывод» убедись, что используется нужный динамик или наушники. Apple отмечает, что регулятор «Звук» в Пункте управления тоже позволяет переключать устройства.</li>
+<li><strong>Проверь баланс.</strong> На панели «Вывод» есть ползунок «Баланс». Если одна сторона тише, он может быть просто сдвинут.</li>
+<li><strong>Проверь громкость самого приложения.</strong> В некоторых приложениях, например Apple TV, есть собственный ползунок, который накладывается на системный уровень.</li>
+<li><strong>Усиль только нужное приложение.</strong> С MixVol подними тихое приложение выше 100 % и убавь громкое, пока они не сравняются, вместо того чтобы делать громче весь Mac.</li>
+</ol>
+<p>Если тихий источник — видео или звонок, обычно хватает выравнивания уровней между приложениями, и оно бережёт твои уши от резких скачков при смене источника.</p>
+
+<h2 id="when-an-app-is-missing-or-will-not-change">Когда приложения нет в списке или громкость не меняется</h2>
+<p>Микшер показывает приложения, которые в данный момент издают звук. Если чего-то нет:</p>
+<ul>
+<li><strong>Запусти воспроизведение.</strong> Приложение на паузе или молчащее не появится, пока не начнёт воспроизводить звук, если только ты не включишь показ всех приложений.</li>
+<li><strong>Проверь общий уровень и отключение звука.</strong> Если в настройках «Звука» включено «Выключить звук» или громкость вывода очень низкая, любое приложение будет звучать тихо, где бы ни стоял его ползунок.</li>
+<li><strong>Убедись в устройстве вывода.</strong> Звук может идти на другой динамик или наушники, а не на те, что ты слушаешь, в том числе на вывод, выбранный для этого приложения в микшере.</li>
+<li><strong>Поищи регулятор внутри приложения.</strong> У некоторых проигрывателей есть свой ползунок громкости, накладывающийся на системный уровень.</li>
+<li><strong>Перезапусти играющее приложение.</strong> После повторного открытия оно заново регистрирует свой звук.</li>
+<li><strong>Обнови до последнего выпуска.</strong> В журнале изменений Dormer перечислена каждая версия, а обновления устанавливаются из настроек Dormer.</li>
+</ul>
+
+<h2 id="dormer-pro-and-what-it-costs">Dormer Pro и сколько он стоит</h2>
+<p>Dormer можно скачать бесплатно, и бесплатная версия работает всегда: музыкальный плеер и тексты, Shazam, полка для файлов с AirDrop и функцией «Поделиться» macOS, отслеживание загрузок, калькулятор и конвертеры, история буфера обмена, календарь, погода, таймер, стандартные индикаторы громкости и яркости и встроенные обновления.</p>
+<p>Dormer Pro — разовая лицензия за 10,99 € на каждый Mac, без подписки. Она добавляет громкость по приложениям MixVol, счёт матчей в реальном времени, ChatGPT и Claude, настройку внешнего вида, синхронное прослушивание, названия скопированных изображений, звонки и расширенные оповещения, а также пиксельного питомца. 14-дневный пробный период начинается при первом открытии Dormer и не требует ни учётной записи, ни карты. После него бесплатные функции продолжают работать, а Pro можно разблокировать лицензионным ключом.</p>
+<figure><img src="/blog/mac-volume-mixer/dormer-home.jpg" alt="Главная страница Dormer: вырез MacBook, нарисованный как слуховое окно, с пиксельным котом внутри" width="1600" height="900" loading="lazy" decoding="async"></figure>
+<p>Бесплатное приложение и Dormer Pro можно получить на <a href="https://dormernotch.com/">dormernotch.com</a>.</p>
+
+<h2 id="making-the-notch-work-for-different-routines">Как заставить вырез работать на разные сценарии</h2>
+<p><strong>Студенты.</strong> Держи звук лекций и музыку для учёбы на разных уровнях, копируй коды подтверждения для входа в университетские сервисы и спрашивай ИИ-ассистента о том, что на экране, не переключая окно.</p>
+<p><strong>Специалисты.</strong> Убавляй громкость приложения звонка, когда нужно послушать запись, отправляй звонок в наушники, отвечай на сообщения из выреза и держи таймер и календарь на виду для следующей встречи.</p>
+<p><strong>Любители музыки.</strong> Подгоняй уровень плейлиста под всё остальное, что играет, следи за синхронизированными текстами и слушай вместе с Mac поблизости через прямую передачу Dormer.</p>
+<p><strong>Все, у кого есть вырез.</strong> Относись к вырезу как к части экрана, на которую ты бросаешь взгляд, а не к той, в которой работаешь. Небольшие настройки там избавляют от постоянных походов в «Системные настройки».</p>
+
+<figure><img src="/blog/mac-volume-mixer/routines.jpg" alt="Dormer для разных сценариев: студенты, специалисты, любители музыки и владельцы Mac с вырезом" width="1280" height="720" loading="lazy" decoding="async"></figure>
+
+<h2 id="faq">Частые вопросы</h2>
+<h3>Есть ли в macOS микшер громкости?</h3>
+<p>Нет. В macOS одна громкость вывода, переключатель отключения звука и ползунок баланса в настройках «Звука». Регуляторы уровня приложения не могут превышать этот уровень вывода. Ползунки по приложениям даёт такая утилита, как Dormer.</p>
+<h3>Как получить доступ к регулировке громкости на Mac?</h3>
+<p>Используй клавиши громкости, регулятор «Звук» в строке меню или Пункте управления, либо «Системные настройки &gt; Звук». Если удерживать Option при нажатии клавиши громкости, откроются настройки «Звука», а Option–Shift–Громче или Тише меняет громкость более мелкими шагами.</p>
+<h3>Как изменить громкость одного приложения на Mac?</h3>
+<p>Используй регулировку громкости по приложениям. С MixVol из Dormer ты регулируешь, отключаешь звук или усиливаешь каждое приложение из выреза своего MacBook. MixVol входит в Dormer Pro, а 14-дневный бесплатный пробный период начинается, когда ты впервые открываешь Dormer, без учётной записи.</p>
+<h3>Почему мой Mac всё ещё тихий, хотя ползунок приложения на максимуме?</h3>
+<p>В macOS приложение не может превышать громкость вывода Mac. Подними общий уровень, убедись, что звук не отключён, проверь баланс и подтверди, что в «Системные настройки &gt; Звук &gt; Вывод» выбрано правильное устройство вывода. С Dormer ты можешь также усилить именно это приложение до 200 %.</p>
+<h3>Dormer бесплатный?</h3>
+<p>Да, Dormer можно скачать бесплатно, и его бесплатные функции продолжают работать. Громкость по приложениям входит в Dormer Pro — разовую лицензию за 10,99 € на каждый Mac, с 14-дневным бесплатным пробным периодом, который начинается при первом открытии Dormer.</p>
+
+<h2 id="sources">Источники</h2>
+<ul>
+<li><a href="https://support.apple.com/guide/mac-help/change-the-sound-output-settings-mchlp2256/mac">Change the sound output settings on Mac - Apple Support</a></li>
+<li><a href="https://support.apple.com/guide/mac-help/adjust-the-volume-mchl1f98810b/mac">Turn your Mac volume up or down - Apple Support</a></li>
+<li><a href="https://support.apple.com/en-us/102650">Mac keyboard shortcuts - Apple Support</a></li>
+<li><a href="https://support.apple.com/guide/mac-help/adjust-brightness-and-volume-mchlgtd_bright01/mac">Adjust brightness and volume on your Mac - Apple Support</a></li>
+<li><a href="https://support.apple.com/guide/mac-help/change-sound-settings-on-mac-mchl9777ee30/mac">Change Sound settings on Mac - Apple Support</a></li>
+<li><a href="https://support.apple.com/guide/mac-help/quickly-change-settings-with-control-center-mchlc9d0e1f2/mac">Quickly change settings with Control Center on Mac - Apple Support</a></li>
+<li><a href="https://www.forbes.com/sites/barrycollins/2026/05/06/apple-still-hasnt-built-a-mac-volume-mixer-these-apps-fill-the-gap/">Apple still hasn't built a Mac volume mixer - Forbes</a></li>
+</ul>
+
+<div class="cta"><p><strong>Попробуй Dormer бесплатно.</strong> Для MacBook с чипом Apple и вырезом, на macOS 14.2 или новее. 14-дневный пробный период Dormer Pro начинается при первом открытии Dormer. Без учётной записи и без карты.</p><a class="btn" href="/ru/">Получить Dormer</a></div>
+</section>
+</main>
+<footer><div class="wrap">
+  <span>© 2026 Dormer</span> <a href="/ru/">Назад к Dormer</a> <a href="/ru/blog/">Блог</a> <a href="/ru/compare/">Сравнить приложения для выреза</a> <a href="/ru/changelog/">Версии</a> <a href="/ru/privacy/">Конфиденциальность</a> <a href="https://github.com/Zerdoxy741/dormer">GitHub</a>
+</div></footer>
+</body>
+</html>

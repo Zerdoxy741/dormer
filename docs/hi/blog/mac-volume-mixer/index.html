@@ -1,0 +1,290 @@
+<!doctype html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mac वॉल्यूम मिक्सर: नॉच से हर ऐप की आवाज़ नियंत्रित करें · Dormer</title>
+<meta name="description" content="macOS में हर ऐप के लिए अलग वॉल्यूम मिक्सर नहीं है। यहाँ बताया गया है कि Apple की साउंड सेटिंग क्या करती हैं, ऐप-दर-ऐप आवाज़ कैसे संतुलित करें और Dormer तुम्हारे MacBook के नॉच में स्लाइडर कैसे लाता है।">
+<meta name="theme-color" content="#1b2147">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon-96.png?v=2" type="image/png" sizes="96x96">
+<link rel="icon" href="/logo.svg?v=2" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=2">
+<link rel="canonical" href="https://dormernotch.com/hi/blog/mac-volume-mixer/">
+<link rel="alternate" hreflang="en" href="https://dormernotch.com/blog/mac-volume-mixer/">
+<link rel="alternate" hreflang="de" href="https://dormernotch.com/de/blog/mac-volume-mixer/">
+<link rel="alternate" hreflang="es" href="https://dormernotch.com/es/blog/mac-volume-mixer/">
+<link rel="alternate" hreflang="it" href="https://dormernotch.com/it/blog/mac-volume-mixer/">
+<link rel="alternate" hreflang="pt-BR" href="https://dormernotch.com/pt-br/blog/mac-volume-mixer/">
+<link rel="alternate" hreflang="ru" href="https://dormernotch.com/ru/blog/mac-volume-mixer/">
+<link rel="alternate" hreflang="ja" href="https://dormernotch.com/ja/blog/mac-volume-mixer/">
+<link rel="alternate" hreflang="zh-Hans" href="https://dormernotch.com/zh/blog/mac-volume-mixer/">
+<link rel="alternate" hreflang="hi" href="https://dormernotch.com/hi/blog/mac-volume-mixer/">
+<link rel="alternate" hreflang="ar" href="https://dormernotch.com/ar/blog/mac-volume-mixer/">
+<link rel="alternate" hreflang="x-default" href="https://dormernotch.com/blog/mac-volume-mixer/">
+<link rel="alternate" type="application/rss+xml" title="Dormer ब्लॉग" href="https://dormernotch.com/blog/feed.xml">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Mac वॉल्यूम मिक्सर: नॉच से हर ऐप की आवाज़ नियंत्रित करें">
+<meta property="og:description" content="macOS में हर ऐप के लिए अलग वॉल्यूम मिक्सर नहीं है। यहाँ बताया गया है कि Apple की साउंड सेटिंग क्या करती हैं, ऐप-दर-ऐप आवाज़ कैसे संतुलित करें और Dormer तुम्हारे MacBook के नॉच में स्लाइडर कैसे लाता है।">
+<meta property="og:image" content="https://dormernotch.com/blog/mac-volume-mixer/cover.jpg">
+<meta property="og:url" content="https://dormernotch.com/hi/blog/mac-volume-mixer/">
+<meta property="og:site_name" content="Dormer">
+<meta property="article:published_time" content="2026-11-27">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Mac वॉल्यूम मिक्सर: नॉच से हर ऐप की आवाज़ नियंत्रित करें", "description": "macOS में हर ऐप के लिए अलग वॉल्यूम मिक्सर नहीं है। यहाँ बताया गया है कि Apple की साउंड सेटिंग क्या करती हैं, ऐप-दर-ऐप आवाज़ कैसे संतुलित करें और Dormer तुम्हारे MacBook के नॉच में स्लाइडर कैसे लाता है।", "image": "https://dormernotch.com/blog/mac-volume-mixer/cover.jpg", "datePublished": "2026-11-27", "dateModified": "2026-11-27", "inLanguage": "hi", "mainEntityOfPage": "https://dormernotch.com/blog/mac-volume-mixer/", "author": {"@type": "Organization", "name": "Dormer", "url": "https://dormernotch.com/hi/"}, "publisher": {"@type": "Organization", "name": "Dormer", "logo": {"@type": "ImageObject", "url": "https://dormernotch.com/icon.png"}}}]</script>
+<link rel="preload" href="/fonts/young-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/figtree-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/figtree-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<style>@font-face {font-family: 'Young Serif';font-style: normal;font-weight: 400;font-display: swap;src: url(/fonts/young-serif-latin-400-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}@font-face {font-family: 'Young Serif';font-style: normal;font-weight: 400;font-display: swap;src: url(/fonts/young-serif-latin-ext-400-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 400;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-400-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 400;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-ext-400-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 500;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-500-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 500;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-ext-500-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 600;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-600-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 600;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-ext-600-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 700;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-700-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 700;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-ext-700-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}</style>
+<style>
+:root{--sky:#1b2147;--sky2:#141936;--deep:#0f1330;--lamp:#ffcf70;--lamp-ink:#241c33;--ink:#f3ead8;--mist:#b3b8da;--faint:#8a91bb;--line:rgba(243,234,216,.13);--line2:rgba(243,234,216,.24);--serif:"Young Serif",Georgia,serif;--sans:"Figtree",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{overflow-x:clip;background:var(--deep);scrollbar-color:#6b4a5a var(--deep)}
+body{background:linear-gradient(180deg,var(--sky) 0,var(--sky) 900px,var(--sky2) 2200px,var(--deep) 100%);color:var(--ink);font:17px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
+::selection{background:var(--lamp);color:var(--lamp-ink)}
+:focus-visible{outline:2px solid var(--lamp);outline-offset:3px;border-radius:6px}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+.narrow{max-width:820px}
+nav{position:sticky;top:0;z-index:5;background:rgba(27,33,71,.94);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:16px;height:64px}
+.brand{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-size:21px}
+.brand img{width:30px;height:30px;border-radius:8px}
+.sp{margin-left:auto}
+.lang{display:inline-block;border:1px solid var(--line2);border-radius:8px;padding:4px 9px;font-size:13px;font-weight:600;color:var(--mist)}
+.lang:hover{color:var(--ink);border-color:var(--ink)}
+.navlink{font-size:15px;font-weight:600;color:var(--mist)}
+.navlink:hover,.navlink[aria-current]{color:var(--lamp)}
+.btn{display:inline-flex;align-items:center;gap:9px;border-radius:12px;padding:14px 22px;font-weight:600;font-size:16px;background:var(--lamp);color:var(--lamp-ink);transition:background .2s,box-shadow .2s}
+.btn:hover{background:#ffdb8f;box-shadow:0 10px 28px -8px rgba(255,207,112,.55)}
+.btn.sm{padding:9px 15px;font-size:14.5px;border-radius:10px}
+header{padding:84px 0 20px}
+h1,h2{font-family:var(--serif);font-weight:400;letter-spacing:-.012em;text-wrap:balance}
+h1{font-size:clamp(38px,5.8vw,68px);line-height:1.02;max-width:16ch}
+.lead{color:var(--mist);font-size:19px;margin-top:20px;max-width:62ch}
+section{padding:56px 0}
+h2{font-size:clamp(28px,3.4vw,38px);line-height:1.12;margin-bottom:22px}
+footer{border-top:1px solid var(--line);padding:30px 0 44px;font-size:14.5px;color:var(--faint)}
+footer .wrap{display:flex;gap:20px;flex-wrap:wrap}
+footer a:hover{color:var(--ink)}
+.doc h2{margin-top:44px}.doc h2:first-child{margin-top:0}.doc h3{font-size:18px;font-weight:600;margin-top:22px}
+.doc p,.doc li{color:var(--mist);max-width:68ch}.doc p+p{margin-top:12px}.doc ul{margin:10px 0 0 22px}.doc li{margin-top:6px}
+.doc strong{color:var(--ink);font-weight:600}.doc a{text-decoration:underline;text-underline-offset:3px}.doc a:hover{color:var(--ink)}
+.doc code{font-size:14px;background:rgba(243,234,216,.08);border-radius:6px;padding:2px 6px;word-break:break-all}
+.doc pre{background:rgba(243,234,216,.06);border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-top:10px;overflow-x:auto;font-size:14px;color:var(--ink)}
+.updated{color:var(--faint);font-size:14px;margin-top:14px}
+.rel{border-top:1px solid var(--line);padding-top:22px;margin-top:26px}.rel:first-of-type{border-top:0;margin-top:0;padding-top:0}
+.rel h3{margin-top:0;font-family:var(--serif);font-weight:400;font-size:24px}.rel .when{color:var(--faint);font-size:14px;margin-top:2px}
+.rel h4{margin:18px 0 6px;font-size:16px;font-weight:600;color:var(--lamp)}
+.rel .sum{color:var(--faint);font-size:13.5px;margin-top:10px}
+@media (max-width:640px){header{padding-top:56px}.wrap{padding:0 18px}.brand span{display:none}nav .wrap{gap:12px}}
+.doc h2{scroll-margin-top:80px}.doc ol{margin:10px 0 0 22px}.doc ol li{padding-left:4px}
+.doc figure{margin:28px 0 0}.doc figure img,.cover img{display:block;width:100%;height:auto;border-radius:14px;border:1px solid var(--line)}
+.cover{margin:26px 0 8px}.byline{color:var(--faint);font-size:14px;margin-top:14px}
+.cta{margin-top:44px;padding:22px 24px;border:1px solid var(--line);border-radius:14px;background:rgba(243,234,216,.04)}
+.cta p{margin:0}.cta a.btn{display:inline-block;margin-top:14px;background:var(--lamp,#ffcf70);color:#1b2147;font-weight:600;
+text-decoration:none;padding:10px 18px;border-radius:10px}.cta a.btn:hover{color:#1b2147;filter:brightness(1.05)}
+.posts{list-style:none;margin:0!important;padding:0}.posts li{border-top:1px solid var(--line);padding:22px 0;margin:0!important;max-width:none}
+.posts li:first-child{border-top:0;padding-top:0}.posts a{text-decoration:none!important;color:var(--ink);font-family:var(--serif);font-size:24px;line-height:1.25}
+.doc table{width:100%;border-collapse:collapse;margin-top:18px;font-size:15px}.doc th,.doc td{text-align:left;vertical-align:top;padding:10px 12px;border-bottom:1px solid var(--line)}
+.doc th{color:var(--ink);font-weight:600;border-bottom-color:var(--line2)}.doc .tbl{overflow-x:auto}
+.posts a:hover{text-decoration:underline!important}.posts p{margin-top:6px}.posts .when{color:var(--faint);font-size:14px;margin-top:6px}
+</style>
+<style id="lm-css">
+.lm{position:relative;font-size:13px;font-family:inherit}
+.lm summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:7px;border:1px solid var(--line2,rgba(243,234,216,.24));border-radius:8px;padding:4px 9px;font-weight:600;color:var(--mist,#b3b8da);user-select:none}
+.lm summary::-webkit-details-marker{display:none}
+.lm summary::after{content:"";width:5px;height:5px;border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(45deg) translateY(-2px)}
+.lm summary:hover,.lm[open] summary{color:var(--ink,#f3ead8);border-color:var(--ink,#f3ead8)}
+.lm ul{position:absolute;inset-inline-end:0;top:calc(100% + 8px);z-index:80;list-style:none;margin:0;padding:6px;min-width:200px;max-height:75vh;overflow:auto;background:#141936;border:1px solid var(--line2,rgba(243,234,216,.24));border-radius:12px;box-shadow:0 14px 34px rgba(0,0,0,.45)}
+.lm li{margin:0;padding:0}
+.lm li a{display:block;padding:9px 12px;border-radius:8px;color:var(--ink,#f3ead8);white-space:nowrap;text-decoration:none;font-size:15px}
+.lm li a:hover,.lm li a:focus-visible{background:rgba(243,234,216,.12)}
+.lm li a[aria-current]{color:var(--lamp,#ffcf70);font-weight:600}
+.mt{max-width:1120px;margin:0 auto;padding:12px 24px}
+.mt p{margin:0;padding:10px 14px;border:1px solid var(--line2,rgba(243,234,216,.24));border-inline-start:4px solid var(--lamp,#ffcf70);border-radius:10px;background:rgba(255,207,112,.1);color:var(--ink,#f3ead8);font-size:15px;line-height:1.5}
+.mt a{text-decoration:underline;text-underline-offset:3px}
+</style>
+<script>document.addEventListener('keydown',function(e){if(e.key==='Escape'){var m=document.querySelector('.lm[open]');if(m){m.open=false;m.querySelector('summary').focus()}}});
+document.addEventListener('click',function(e){var m=document.querySelector('.lm[open]');if(m&&!m.contains(e.target))m.open=false});</script>
+<style id="lx">html:lang(hi){--serif:"Kohinoor Devanagari","Devanagari Sangam MN","Noto Serif Devanagari","Nirmala UI",serif;--sans:-apple-system,"Kohinoor Devanagari","Devanagari Sangam MN","Noto Sans Devanagari","Nirmala UI",sans-serif}html:lang(hi) body{line-height:1.75}html:lang(de) body,html:lang(ru) body,html:lang(hi) body{overflow-wrap:break-word;hyphens:auto}html:lang(de) :is(h1,h2,h3,h4,.btn,.card,li,td,th),html:lang(ru) :is(h1,h2,h3,h4,.btn,.card,li,td,th),html:lang(hi) :is(h1,h2,h3,h4,.btn,.card,li,td,th){overflow-wrap:break-word;hyphens:auto;min-width:0}html:lang(de) h1,html:lang(ru) h1,html:lang(de) h2,html:lang(ru) h2{font-size-adjust:none}html:lang(ar) *,html:lang(hi) *{letter-spacing:0!important}html:lang(ar) :is(code,pre,kbd,samp,.ltr){direction:ltr;unicode-bidi:isolate;text-align:left}</style>
+</head>
+<body>
+<nav><div class="wrap">
+  <a class="brand" href="/hi/" aria-label="Dormer"><img src="/icon-64.png?v=2" alt="Dormer logo" width="32" height="32"><span>Dormer</span></a> <span class="sp"></span> <a class="navlink" href="/hi/blog/">ब्लॉग</a> <a class="navlink" href="/hi/">होम</a>
+</div></nav>
+<header><div class="wrap narrow">
+  <h1>Mac वॉल्यूम मिक्सर: नॉच से हर ऐप की आवाज़ नियंत्रित करें</h1>
+  <p class="byline">Dormer टीम की ओर से · <time datetime="2026-11-27">27 नवंबर 2026</time></p>
+  <figure class="cover"><img src="/blog/mac-volume-mixer/cover.jpg" alt="MacBook के नॉच के चारों ओर सजे अमूर्त वॉल्यूम स्लाइडर" width="1260" height="720" fetchpriority="high"></figure>
+</div></header>
+<main class="wrap narrow doc">
+<section>
+<p>Mac में अंतर्निहित वॉल्यूम मिक्सर नहीं होता। Apple के नियंत्रण पूरी मशीन के लिए एक ही स्तर तय करते हैं, इसलिए ज़ोरदार वीडियो कॉल तुम्हारे संगीत को दबा सकती है और ब्राउज़र का शांत टैब किसी गेम के नीचे खो सकता है। Windows जैसे हर ऐप के स्लाइडर पाने के लिए एक छोटी उपयोगिता चाहिए। अगर तुम्हारे MacBook में नॉच है, तो Dormer ऐप-दर-ऐप वॉल्यूम नियंत्रण वहीं रखता है, संगीत, कैलेंडर, क्लिपबोर्ड इतिहास और काम करते समय इस्तेमाल होने वाले बाकी औज़ारों के बगल में।</p>
+<p>यह गाइड बताती है कि macOS डिफ़ॉल्ट रूप से क्या देता है, वह कहाँ रुक जाता है, ऐप्स के बीच आवाज़ कैसे संतुलित करें और जब कोई ऐप बात न माने तो क्या जाँचें।</p>
+
+<h2 id="tl-dr">संक्षेप में</h2>
+<ul>
+<li>macOS कुल आउटपुट वॉल्यूम नियंत्रित करता है, <a href="https://support.apple.com/guide/mac-help/change-the-sound-output-settings-mchlp2256/mac">और ऐप-स्तर के नियंत्रण उस आउटपुट स्तर के बराबर या उससे नीचे ही हो सकते हैं</a>। अलग-अलग स्लाइडर वाले ऐप्स की कोई सूची नहीं है।</li>
+<li>Apple के अंतर्निहित औज़ार हैं: वॉल्यूम कुंजियाँ, कंट्रोल सेंटर में साउंड नियंत्रण और साउंड सेटिंग पैनल। सब मुख्य स्तर को ही हिलाते हैं।</li>
+<li>ऐप-दर-ऐप मिक्सर इस कमी को भरता है। Dormer का मिक्सर MixVol नॉच में रहता है: हर ऐप के लिए एक स्लाइडर, हर ऐप का अलग म्यूट, धीमे ऐप्स के लिए 200% तक बूस्ट और, चाहो तो, हर ऐप के लिए अलग आउटपुट डिवाइस।</li>
+<li>Dormer मुफ़्त में डाउनलोड होता है और इसके लिए खाता नहीं चाहिए। MixVol Dormer Pro का हिस्सा है, जो हर Mac के लिए €10.99 का एक बार का लाइसेंस है, और 14 दिन का मुफ़्त Pro ट्रायल तब शुरू होता है जब तुम Dormer पहली बार खोलते हो।</li>
+</ul>
+
+<h2 id="table-of-contents">विषय-सूची</h2>
+<ul>
+<li><a href="#what-macos-gives-you-for-volume">वॉल्यूम के लिए macOS क्या देता है</a></li>
+<li><a href="#why-there-is-no-real-mixer-on-a-mac">Mac में असली मिक्सर क्यों नहीं है</a></li>
+<li><a href="#what-a-good-mac-volume-mixer-should-do">अच्छे Mac वॉल्यूम मिक्सर को क्या करना चाहिए</a></li>
+<li><a href="#per-app-volume-in-the-notch-with-dormer">Dormer के साथ नॉच में ऐप-दर-ऐप वॉल्यूम</a></li>
+<li><a href="#how-to-set-up-per-app-volume-control">ऐप-दर-ऐप वॉल्यूम नियंत्रण कैसे सेट करें</a></li>
+<li><a href="#how-to-get-louder-sound-and-a-better-balance">ज़्यादा तेज़ आवाज़ और बेहतर संतुलन कैसे पाएँ</a></li>
+<li><a href="#when-an-app-is-missing-or-will-not-change">जब कोई ऐप दिखे नहीं या बदले नहीं</a></li>
+<li><a href="#dormer-pro-and-what-it-costs">Dormer Pro और उसकी कीमत</a></li>
+<li><a href="#making-the-notch-work-for-different-routines">अलग-अलग दिनचर्या के लिए नॉच को काम का बनाना</a></li>
+<li><a href="#faq">अक्सर पूछे जाने वाले सवाल</a></li>
+<li><a href="#sources">स्रोत</a></li>
+</ul>
+
+<h2 id="what-macos-gives-you-for-volume">वॉल्यूम के लिए macOS क्या देता है</h2>
+<p>कुछ जोड़ने से पहले यह ठीक-ठीक जानना मददगार है कि सिस्टम पहले से क्या करता है, क्योंकि उसके कई नियंत्रण आसानी से छूट जाते हैं।</p>
+<p>Apple की Mac सहायता <a href="https://support.apple.com/guide/mac-help/adjust-the-volume-mchl1f98810b/mac">वॉल्यूम बदलने के तीन अंतर्निहित तरीके</a> बताती है: वॉल्यूम कुंजियाँ या Control Strip, मेनू बार या कंट्रोल सेंटर में साउंड स्लाइडर, और कुछ ऐप्स के भीतर के वॉल्यूम नियंत्रण, जैसे Apple TV ऐप।</p>
+<p>जानने लायक कुछ ब्योरे:</p>
+<ul>
+<li><strong>छोटे कदम।</strong> वॉल्यूम कुंजी का हर दबाव एक कदम चलता है। Apple का <a href="https://support.apple.com/en-us/102650">कीबोर्ड शॉर्टकट पेज</a> छोटे बदलावों के लिए Option–Shift–वॉल्यूम बढ़ाएँ या घटाएँ बताता है, जो तब काम आता है जब एक कदम बहुत तेज़ और अगला बहुत धीमा हो।</li>
+<li><strong>सेटिंग तक तुरंत।</strong> वॉल्यूम कुंजी दबाते समय Option दबाए रखने से <a href="https://support.apple.com/guide/mac-help/adjust-brightness-and-volume-mchlgtd_bright01/mac">साउंड सेटिंग खुलती हैं</a>।</li>
+<li><strong>स्लाइडर को जमा लें।</strong> Apple की <a href="https://support.apple.com/guide/mac-help/quickly-change-settings-with-control-center-mchlc9d0e1f2/mac">कंट्रोल सेंटर गाइड</a> के अनुसार साउंड नियंत्रण वॉल्यूम बदलता है और यह भी बदलता है कि तुम्हारा Mac आउटपुट के लिए कौन-सा स्पीकर या डिवाइस इस्तेमाल करे। तुम उस पर Control-क्लिक करके “मेनू बार में जोड़ें” चुन सकते हो ताकि वह दिखता रहे।</li>
+<li><strong>अलर्ट की आवाज़।</strong> साउंड सेटिंग में <a href="https://support.apple.com/guide/mac-help/change-sound-settings-on-mac-mchl9777ee30/mac">अलर्ट की आवाज़ तुम्हारे Mac के आउटपुट वॉल्यूम के सापेक्ष होती है</a>, इसलिए मुख्य स्तर घटाने से अलर्ट की आवाज़ें भी धीमी हो जाती हैं।</li>
+</ul>
+<p>सिस्टम सेटिंग &gt; साउंड &gt; आउटपुट में तुम डिवाइस चुनते हो और फिर आउटपुट वॉल्यूम, म्यूट या बैलेंस इस्तेमाल करते हो। इनपुट की अपनी आवाज़ और तुम्हारे माइक्रोफ़ोन के लिए एक स्तर मीटर होता है।</p>
+
+<h2 id="why-there-is-no-real-mixer-on-a-mac">Mac में असली मिक्सर क्यों नहीं है</h2>
+<p>Windows में लंबे समय से चल रहे ऐप्स की सूची दिखती है, हर एक के लिए एक स्लाइडर के साथ। Mac पर Apple के अपने दस्तावेज़ एक ही आउटपुट वॉल्यूम बताते हैं, जिसे ऐप के नियंत्रण <a href="https://support.apple.com/guide/mac-help/change-the-sound-output-settings-mchlp2256/mac">पार नहीं कर सकते</a>। 2026 की प्रेस रिपोर्टों ने बताया कि <a href="https://www.forbes.com/sites/barrycollins/2026/05/06/apple-still-hasnt-built-a-mac-volume-mixer-these-apps-fill-the-gap/">Apple ने अब भी Mac वॉल्यूम मिक्सर नहीं बनाया है</a>, इसीलिए तीसरे पक्ष की उपयोगिताओं की एक पूरी श्रेणी मौजूद है।</p>
+<p>व्यावहारिक असर आसानी से पहचाना जा सकता है:</p>
+<ul>
+<li>तुम कोई प्लेलिस्ट सुन रहे हो और मीटिंग ऐप पूरी आवाज़ में बज रहा है।</li>
+<li>चैट ऐप की सूचना की आवाज़ तुम्हारे देखे जा रहे वीडियो से कहीं ज़्यादा तेज़ है।</li>
+<li>तुम पॉडकास्ट को बैकग्राउंड संगीत से ऊँचा चाहते हो, पर दोनों एक ही स्लाइडर साझा करते हैं।</li>
+</ul>
+<p>ज़्यादातर लोग यह उपाय करते हैं कि मुख्य आवाज़ घटाकर हर ऐप के भीतर के नियंत्रण से छेड़छाड़ करते हैं, जब ऐप में वह हो। कुछ ऐप्स के लिए यह चलता है। ब्राउज़र टैब, चैट ऐप्स और हर उस चीज़ के लिए यह टूट जाता है जिसका अपना स्लाइडर नहीं है।</p>
+
+<h2 id="what-a-good-mac-volume-mixer-should-do">अच्छे Mac वॉल्यूम मिक्सर को क्या करना चाहिए</h2>
+<p>चाहे तुम लेक्चर रिकॉर्डिंग और पढ़ाई के संगीत के बीच बदलता छात्र हो, या दिनभर कॉल पर रहने वाला पेशेवर, यही कुछ बातें मायने रखती हैं:</p>
+<ol>
+<li><strong>आवाज़ करने वाले हर ऐप के लिए एक स्लाइडर।</strong> तुम्हें सिर्फ़ वही दिखना चाहिए जो बज रहा है, निष्क्रिय ऐप्स की लंबी सूची नहीं।</li>
+<li><strong>तेज़ पहुँच।</strong> अगर मिक्सर सेटिंग विंडो में तीन क्लिक भीतर है, तो कॉल के बीच तुम उसे इस्तेमाल नहीं करोगे। वह ऐसी जगह होना चाहिए जहाँ तुरंत पहुँचा जा सके।</li>
+<li><strong>न खाता, न झंझट।</strong> वॉल्यूम के औज़ार को साइन अप करने को नहीं कहना चाहिए।</li>
+<li><strong>तुम्हारी बाकी दिनचर्या में फ़िट बैठे।</strong> वॉल्यूम तुम एक बार में कुछ सेकंड के लिए छूते हो। यह उन चीज़ों के बगल में सबसे अच्छा काम करता है जिन्हें तुम लगातार देखते हो: क्या बज रहा है, कैलेंडर में क्या है, अभी क्या कॉपी किया।</li>
+</ol>
+<p>नॉच दूसरे और चौथे बिंदु पर अच्छा बैठता है। वह हमेशा स्क्रीन पर, सबसे ऊपर रहता है, और वरना बेकार जगह है।</p>
+
+<h2 id="per-app-volume-in-the-notch-with-dormer">Dormer के साथ नॉच में ऐप-दर-ऐप वॉल्यूम</h2>
+<p>Dormer नॉच वाले MacBook के लिए बना है। वह उस कटाव को एक छोटी नियंत्रण सतह बना देता है, और उसका ऐप-दर-ऐप मिक्सर MixVol उसके औज़ारों में से एक है। सिस्टम सेटिंग खोलने या मेनू में खोजने की जगह तुम हर ऐप का स्तर नॉच से ही बदलते हो।</p>
+<p>MixVol क्या करता है:</p>
+<ul>
+<li><strong>आवाज़ करने वाले हर ऐप के लिए एक स्लाइडर।</strong> सिर्फ़ वही ऐप्स दिखते हैं जो वाकई आवाज़ कर रहे हैं, लाइव स्तर मीटर के साथ। तुम चाहो तो सभी ऐप्स दिखाना चुन सकते हो।</li>
+<li><strong>धीमे ऐप्स को बूस्ट करें।</strong> जब किसी ऐप का अपना ऑडियो बहुत धीमा हो, तो उसे 100% से ऊपर, 200% तक बढ़ाओ। बूस्ट करने पर स्लाइडर नारंगी हो जाता है, और एक नरम लिमिटर तेज़ शिखरों को विकृत होने से रोकता है।</li>
+<li><strong>एक ऐप को म्यूट करें।</strong> संगीत को छुए बिना किसी चैट ऐप को शांत करो।</li>
+<li><strong>हर ऐप के लिए अलग आउटपुट।</strong> संगीत स्पीकर पर बजते समय कॉल को अपने AirPods में रखो।</li>
+<li><strong>प्रोफ़ाइल।</strong> “मीटिंग” या “फ़ोकस” जैसी कोई सेटिंग सहेजो और एक क्लिक में उस पर लौट आओ।</li>
+<li><strong>मेनू बार से पहुँच।</strong> अगर तुम चाहो, तो मिक्सर मेनू बार में भी रह सकता है।</li>
+</ul>
+<p>बात स्लाइडर की उतनी नहीं है जितनी उसके आसपास की चीज़ों की। उसी जगह Dormer तुम्हें देता है:</p>
+<ul>
+<li>Spotify और Apple Music के लिए कवर, नियंत्रण और सिंक किए बोल के साथ संगीत प्लेबैक, साथ में Shazam से मुफ़्त गाना पहचान।</li>
+<li>पास के Mac के साथ साथ सुनना (Pro)। दोस्त तुम्हारा गाना अपने नॉच में देखते हैं और सिंक में सुनते हैं, सीधे Mac से Mac, बिना सर्वर या खाते के।</li>
+<li>AirDrop से भेजने, macOS के शेयर मेनू और डाउनलोड ट्रैकिंग वाली मुफ़्त फ़ाइल शेल्फ़, साथ में कैलेंडर, मौसम और टाइमर विजेट।</li>
+<li>संदेशों के जवाब और SMS व ईमेल से सत्यापन कोड एक क्लिक में कॉपी करना।</li>
+<li>मुफ़्त क्लिपबोर्ड इतिहास, और Pro में डिवाइस पर बने तस्वीरों के शीर्षक।</li>
+<li>नॉच से Claude और ChatGPT (Pro), तुम्हारी अपनी सदस्यता से। सवाल के साथ स्क्रीनशॉट जा सकता है ताकि सहायक जाने कि तुम क्या देख रहे हो, और एक क्लिक से यह बंद हो जाता है।</li>
+<li>मुफ़्त AirPods और बैटरी अलर्ट, कॉल और आने वाले कार्यक्रमों के अलर्ट (Pro), और नॉच में रहने वाला पिक्सेल साथी (बिल्ली, कुत्ता, खरगोश, रोबोट या भूत) (Pro)।</li>
+</ul>
+<p>ख़ास तौर पर वॉल्यूम के लिए इस मेल का मतलब है कि तुम वीडियो कॉल का स्तर घटा सकते हो, संगीत बढ़ा सकते हो, SMS से कोड कॉपी कर सकते हो और संदेश का जवाब दे सकते हो, जिस ऐप में हो उसे छोड़े बिना।</p>
+
+<h3>एक काम का उदाहरण</h3>
+<p>मान लो तुम आराम की आवाज़ पर पढ़ाई की प्लेलिस्ट के साथ पेपर लिख रहे हो, और ब्राउज़र टैब में लेक्चर का वीडियो खुला है।</p>
+<ol>
+<li>वॉल्यूम कुंजियों या साउंड स्लाइडर से अपने Mac की मुख्य आवाज़ को आरामदेह कुल स्तर पर रखो।</li>
+<li>नॉच खोलो और अगर लेक्चर वीडियो हावी हो रहा हो तो उसे घटाओ।</li>
+<li>प्लेलिस्ट को स्वतंत्र रूप से बढ़ाओ या घटाओ। अगर लेक्चर बहुत धीमा रिकॉर्ड हुआ है, तो सब कुछ बढ़ाने की जगह उसे 100% से ऊपर बूस्ट करो।</li>
+<li>जब कॉल आए, कॉल ऐप को अलग से बदलो या उसे अपने हेडफ़ोन पर भेज दो, और संगीत को जहाँ है वहीं रहने दो।</li>
+</ol>
+
+<h2 id="how-to-set-up-per-app-volume-control">ऐप-दर-ऐप वॉल्यूम नियंत्रण कैसे सेट करें</h2>
+<ol>
+<li><strong>अपना Mac जाँचो।</strong> Dormer Apple चिप और नॉच वाले उन MacBook के लिए बना है जिन पर macOS 14.2 (Sonoma) या उसके बाद का संस्करण चलता है।</li>
+<li><a href="https://dormernotch.com/">dormernotch.com</a> से <strong>Dormer डाउनलोड करो</strong>। खाता बनाने की ज़रूरत नहीं है, और डाउनलोड में Dormer Pro के 14 दिन शामिल हैं, जिसमें MixVol आता है।</li>
+<li><strong>पहली बार खोलो।</strong> Dormer पर Apple का नोटरीकरण है। Dormer को Applications में खींचो और खोलो; अगर macOS पुष्टि माँगे तो खोलें पर क्लिक करो। Dormer जो अनुमतियाँ माँगे, वे आने पर स्वीकार करो।</li>
+<li><strong>मिक्सर खोजो।</strong> नॉच पर कर्सर ले जाकर उसे खोलो और मिक्सर पर जाओ। दो ऐप्स में कुछ बजाओ ताकि दोनों दिखें।</li>
+<li><strong>पहले मुख्य आवाज़ तय करो।</strong> वॉल्यूम कुंजियों या कंट्रोल सेंटर के स्लाइडर से कुल स्तर आरामदेह करो।</li>
+<li><strong>हर ऐप संतुलित करो।</strong> धीमे को बढ़ाने के बजाय पहले तेज़ वाले को घटाओ। बूस्ट सिर्फ़ उन ऐप्स के लिए इस्तेमाल करो जो फिर भी बहुत धीमे रहें।</li>
+</ol>
+<p>हर रिलीज़ के संस्करण नोट्स और चेकसम <a href="https://dormernotch.com/changelog">Dormer चेंजलॉग</a> पर हैं।</p>
+
+<h2 id="how-to-get-louder-sound-and-a-better-balance">ज़्यादा तेज़ आवाज़ और बेहतर संतुलन कैसे पाएँ</h2>
+<p>“आवाज़ और तेज़ कैसे करूँ?” अक्सर पूछा जाने वाला अगला सवाल है। macOS में ऐप-स्तर के नियंत्रण तुम्हारे Mac की आउटपुट सेटिंग से ऊपर नहीं जा सकते, इसलिए धीमा ऐप अक्सर ख़ुद से नहीं, मुख्य स्तर से सीमित होता है। इस क्रम में चलो:</p>
+<ol>
+<li><strong>मुख्य आवाज़ बढ़ाओ।</strong> वॉल्यूम कुंजियाँ, या बारीक कदमों के लिए Option–Shift–वॉल्यूम बढ़ाएँ इस्तेमाल करो।</li>
+<li><strong>आउटपुट डिवाइस जाँचो।</strong> सिस्टम सेटिंग &gt; साउंड &gt; आउटपुट में पक्का करो कि तुम वही स्पीकर या हेडफ़ोन इस्तेमाल कर रहे हो जो सोचते हो। Apple बताता है कि कंट्रोल सेंटर का साउंड नियंत्रण डिवाइस बदलने भी देता है।</li>
+<li><strong>बैलेंस जाँचो।</strong> आउटपुट पैनल में बैलेंस स्लाइडर होता है। अगर एक तरफ़ धीमा है, तो वह बस खिसका हुआ हो सकता है।</li>
+<li><strong>ऐप की अपनी आवाज़ जाँचो।</strong> कुछ ऐप्स, जैसे Apple TV, में ऐप के भीतर स्लाइडर होता है जो सिस्टम स्तर के ऊपर बैठता है।</li>
+<li><strong>सिर्फ़ ज़रूरी ऐप बूस्ट करो।</strong> MixVol से धीमे ऐप को 100% से ऊपर उठाओ और तेज़ को तब तक घटाओ जब तक दोनों बराबर न हों, पूरे Mac को तेज़ करने की जगह।</li>
+</ol>
+<p>अगर धीमा स्रोत कोई वीडियो या कॉल है, तो ऐप्स के बीच स्तर मिलाना आम तौर पर काफ़ी होता है, और स्रोत बदलते समय अचानक उछाल से तुम्हारे कानों को बचाता है।</p>
+
+<h2 id="when-an-app-is-missing-or-will-not-change">जब कोई ऐप दिखे नहीं या बदले नहीं</h2>
+<p>मिक्सर उन ऐप्स को सूचीबद्ध करता है जो उस क्षण आवाज़ पैदा कर रहे हैं। अगर कुछ नहीं दिख रहा:</p>
+<ul>
+<li><strong>प्लेबैक शुरू करो।</strong> रुका हुआ या शांत ऐप तब तक नहीं दिखेगा जब तक वह ऑडियो न बजाए, जब तक तुमने सभी ऐप्स दिखाने का विकल्प चालू न किया हो।</li>
+<li><strong>मुख्य स्तर और म्यूट जाँचो।</strong> अगर साउंड सेटिंग में म्यूट चालू है, या आउटपुट वॉल्यूम बहुत कम है, तो हर ऐप धीमा सुनाई देगा, चाहे उसका स्लाइडर कहीं भी हो।</li>
+<li><strong>आउटपुट डिवाइस पक्का करो।</strong> हो सकता है ऑडियो उस स्पीकर या हेडफ़ोन से अलग जगह जा रहा हो जिसे तुम सुन रहे हो, मिक्सर में उस ऐप के लिए चुने गए आउटपुट समेत।</li>
+<li><strong>ऐप के भीतर का नियंत्रण देखो।</strong> कुछ प्लेयर्स का अपना वॉल्यूम स्लाइडर होता है जो सिस्टम स्तर पर चढ़ता है।</li>
+<li><strong>बज रहा ऐप फिर से शुरू करो।</strong> दोबारा खोलने पर वह अपना ऑडियो फिर दर्ज कराता है।</li>
+<li><strong>नवीनतम रिलीज़ पर अपडेट करो।</strong> Dormer चेंजलॉग हर संस्करण सूचीबद्ध करता है, और अपडेट Dormer की सेटिंग से इंस्टॉल होते हैं।</li>
+</ul>
+
+<h2 id="dormer-pro-and-what-it-costs">Dormer Pro और उसकी कीमत</h2>
+<p>Dormer मुफ़्त में डाउनलोड होता है, और मुफ़्त संस्करण हमेशा चलता रहता है: संगीत प्लेयर और बोल, Shazam, AirDrop और macOS शेयरिंग वाली फ़ाइल शेल्फ़, डाउनलोड ट्रैकिंग, कैलकुलेटर और रूपांतरण, क्लिपबोर्ड इतिहास, कैलेंडर, मौसम, टाइमर, मानक वॉल्यूम और ब्राइटनेस संकेतक और अंतर्निहित अपडेट।</p>
+<p>Dormer Pro हर Mac के लिए €10.99 का एक बार का लाइसेंस है, बिना सदस्यता के। इसमें MixVol का ऐप-दर-ऐप वॉल्यूम, लाइव स्कोर, ChatGPT और Claude, अनुकूलन, सिंक किया हुआ सुनना, कॉपी की तस्वीरों के शीर्षक, कॉल और उन्नत अलर्ट, और पिक्सेल साथी जुड़ते हैं। 14 दिन का ट्रायल तब शुरू होता है जब तुम पहली बार Dormer खोलते हो और इसके लिए खाता या कार्ड नहीं चाहिए। ट्रायल के बाद मुफ़्त सुविधाएँ चलती रहती हैं और तुम लाइसेंस कुंजी से Pro अनलॉक कर सकते हो।</p>
+<figure><img src="/blog/mac-volume-mixer/dormer-home.jpg" alt="Dormer का होम पेज: MacBook का नॉच छत की खिड़की की तरह बना हुआ, भीतर एक पिक्सेल बिल्ली" width="1600" height="900" loading="lazy" decoding="async"></figure>
+<p>मुफ़्त ऐप और Dormer Pro दोनों तुम <a href="https://dormernotch.com/">dormernotch.com</a> पर पा सकते हो।</p>
+
+<h2 id="making-the-notch-work-for-different-routines">अलग-अलग दिनचर्या के लिए नॉच को काम का बनाना</h2>
+<p><strong>छात्र।</strong> लेक्चर का ऑडियो और पढ़ाई का संगीत अलग स्तरों पर रखो, कैंपस लॉगिन के सत्यापन कोड कॉपी करो, और विंडो बदले बिना AI सहायक से अपनी स्क्रीन की चीज़ों के बारे में पूछो।</p>
+<p><strong>पेशेवर।</strong> जब रिकॉर्डिंग सुननी हो तो कॉल ऐप की आवाज़ घटाओ, कॉल को हेडफ़ोन पर भेजो, नॉच से संदेश का जवाब दो, और अगली मीटिंग के लिए टाइमर और कैलेंडर को दिखता रखो।</p>
+<p><strong>संगीत प्रेमी।</strong> प्लेलिस्ट का स्तर बाकी जो भी बज रहा है उससे मिलाओ, सिंक किए बोल के साथ चलो, और Dormer की सीधी साझेदारी से पास के Mac के साथ साथ सुनो।</p>
+<p><strong>नॉच वाले सभी।</strong> नॉच को स्क्रीन का वह हिस्सा मानो जिस पर तुम नज़र डालते हो, वह नहीं जिसमें काम करते हो। वहाँ के छोटे बदलाव सिस्टम सेटिंग के बार-बार के चक्कर बचाते हैं।</p>
+
+<figure><img src="/blog/mac-volume-mixer/routines.jpg" alt="अलग-अलग दिनचर्या के लिए Dormer: छात्र, पेशेवर, संगीत प्रेमी और नॉच उपयोगकर्ता" width="1280" height="720" loading="lazy" decoding="async"></figure>
+
+<h2 id="faq">अक्सर पूछे जाने वाले सवाल</h2>
+<h3>क्या macOS में वॉल्यूम मिक्सर है?</h3>
+<p>नहीं। macOS में साउंड सेटिंग में एक आउटपुट वॉल्यूम, एक म्यूट स्विच और एक बैलेंस स्लाइडर है। ऐप-स्तर के नियंत्रण उस आउटपुट स्तर से ऊपर नहीं जा सकते। ऐप-दर-ऐप स्लाइडर Dormer जैसी किसी उपयोगिता से आते हैं।</p>
+<h3>Mac पर वॉल्यूम नियंत्रण तक कैसे पहुँचूँ?</h3>
+<p>वॉल्यूम कुंजियाँ, मेनू बार या कंट्रोल सेंटर में साउंड नियंत्रण, या सिस्टम सेटिंग &gt; साउंड इस्तेमाल करो। वॉल्यूम कुंजी दबाते समय Option दबाए रखने से साउंड सेटिंग खुलती हैं, और Option–Shift–वॉल्यूम बढ़ाएँ या घटाएँ छोटे कदमों में बदलता है।</p>
+<h3>Mac पर एक ऐप की आवाज़ कैसे बदलूँ?</h3>
+<p>ऐप-दर-ऐप वॉल्यूम नियंत्रण इस्तेमाल करो। Dormer के MixVol से तुम अपने MacBook के नॉच से हर ऐप को बदल, म्यूट या बूस्ट कर सकते हो। MixVol Dormer Pro का हिस्सा है, और 14 दिन का मुफ़्त ट्रायल तब शुरू होता है जब तुम Dormer पहली बार खोलते हो, खाते की ज़रूरत के बिना।</p>
+<h3>ऐप का स्लाइडर अधिकतम होने पर भी मेरा Mac धीमा क्यों है?</h3>
+<p>macOS में कोई ऐप तुम्हारे Mac के आउटपुट वॉल्यूम से ऊपर नहीं जा सकता। मुख्य स्तर बढ़ाओ, पक्का करो कि म्यूट बंद है, बैलेंस जाँचो और पुष्टि करो कि सिस्टम सेटिंग &gt; साउंड &gt; आउटपुट में सही आउटपुट डिवाइस चुना है। Dormer से तुम उस एक ऐप को 200% तक बूस्ट भी कर सकते हो।</p>
+<h3>क्या Dormer मुफ़्त है?</h3>
+<p>हाँ, Dormer मुफ़्त में डाउनलोड होता है और उसकी मुफ़्त सुविधाएँ चलती रहती हैं। ऐप-दर-ऐप वॉल्यूम Dormer Pro का हिस्सा है, जो हर Mac के लिए €10.99 का एक बार का लाइसेंस है, और 14 दिन का मुफ़्त ट्रायल तब शुरू होता है जब तुम Dormer पहली बार खोलते हो।</p>
+
+<h2 id="sources">स्रोत</h2>
+<ul>
+<li><a href="https://support.apple.com/guide/mac-help/change-the-sound-output-settings-mchlp2256/mac">Change the sound output settings on Mac - Apple Support</a></li>
+<li><a href="https://support.apple.com/guide/mac-help/adjust-the-volume-mchl1f98810b/mac">Turn your Mac volume up or down - Apple Support</a></li>
+<li><a href="https://support.apple.com/en-us/102650">Mac keyboard shortcuts - Apple Support</a></li>
+<li><a href="https://support.apple.com/guide/mac-help/adjust-brightness-and-volume-mchlgtd_bright01/mac">Adjust brightness and volume on your Mac - Apple Support</a></li>
+<li><a href="https://support.apple.com/guide/mac-help/change-sound-settings-on-mac-mchl9777ee30/mac">Change Sound settings on Mac - Apple Support</a></li>
+<li><a href="https://support.apple.com/guide/mac-help/quickly-change-settings-with-control-center-mchlc9d0e1f2/mac">Quickly change settings with Control Center on Mac - Apple Support</a></li>
+<li><a href="https://www.forbes.com/sites/barrycollins/2026/05/06/apple-still-hasnt-built-a-mac-volume-mixer-these-apps-fill-the-gap/">Apple still hasn't built a Mac volume mixer - Forbes</a></li>
+</ul>
+
+<div class="cta"><p><strong>Dormer मुफ़्त आज़माओ।</strong> Apple चिप और नॉच वाले MacBook के लिए, macOS 14.2 या उसके बाद के संस्करण पर। 14 दिन का Dormer Pro ट्रायल तब शुरू होता है जब तुम Dormer पहली बार खोलते हो। कोई खाता नहीं, कोई कार्ड नहीं।</p><a class="btn" href="/hi/">Dormer पाएँ</a></div>
+</section>
+</main>
+<footer><div class="wrap">
+  <span>© 2026 Dormer</span> <a href="/hi/">Dormer पर वापस</a> <a href="/hi/blog/">ब्लॉग</a> <a href="/hi/compare/">नॉच ऐप्स की तुलना</a> <a href="/hi/changelog/">संस्करण</a> <a href="/hi/privacy/">गोपनीयता</a> <a href="https://github.com/Zerdoxy741/dormer">GitHub</a>
+</div></footer>
+</body>
+</html>

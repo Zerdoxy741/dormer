@@ -12,14 +12,70 @@
 body{margin:0;min-height:100vh;display:grid;place-items:center;background:#1b2147;color:#f3ead8;font:17px/1.5 -apple-system,system-ui,sans-serif;text-align:center;padding:24px;box-sizing:border-box}
 img{width:72px;height:72px;border-radius:18px}h1{font-size:28px;font-weight:600;margin:18px 0 6px}p{margin:0;color:rgba(243,234,216,.7)}
 a{color:#f3ead8;text-underline-offset:3px}.links{margin-top:22px;display:flex;gap:18px;justify-content:center;flex-wrap:wrap}
+html:lang(ru) body{font-family:-apple-system,system-ui,sans-serif}html:lang(ja) body{font-family:-apple-system,"Hiragino Sans",sans-serif}html:lang(zh-Hans) body{font-family:-apple-system,"PingFang SC",sans-serif}html:lang(hi) body{font-family:-apple-system,"Kohinoor Devanagari",sans-serif;line-height:1.75}html:lang(ar) body{font-family:-apple-system,"Geeza Pro",sans-serif;line-height:1.75}
 </style>
 </head>
 <body>
 <main>
-  <img src="/icon.png?v=2" alt="Dormer">
+<section lang="en" data-title="Page not found · Dormer">
+  <img src="/icon.png?v=2" alt="Dormer" width="72" height="72">
   <h1>This page doesn't exist</h1>
-  <p lang="fr">Cette page n'existe pas.</p>
-  <div class="links"><a href="/">Dormer home</a><a href="/fr/">Accueil en français</a><a href="/changelog/">Versions</a></div>
+  <div class="links"><a href="/">Dormer home</a><a href="/changelog/">Versions</a></div>
+</section>
+<section lang="fr" data-title="Page introuvable · Dormer" hidden>
+  <img src="/icon.png?v=2" alt="Dormer" width="72" height="72">
+  <h1>Cette page n'existe pas.</h1>
+  <div class="links"><a href="/fr/">Accueil Dormer</a><a href="/fr/versions/">Versions</a></div>
+</section>
+<section lang="de" data-title="Seite nicht gefunden · Dormer" hidden>
+  <img src="/icon.png?v=2" alt="Dormer" width="72" height="72">
+  <h1>Diese Seite gibt es nicht</h1>
+  <div class="links"><a href="/de/">Dormer-Startseite</a><a href="/de/changelog/">Versionen</a></div>
+</section>
+<section lang="es" data-title="Página no encontrada · Dormer" hidden>
+  <img src="/icon.png?v=2" alt="Dormer" width="72" height="72">
+  <h1>Esta página no existe</h1>
+  <div class="links"><a href="/es/">Inicio de Dormer</a><a href="/es/changelog/">Versiones</a></div>
+</section>
+<section lang="it" data-title="Pagina non trovata · Dormer" hidden>
+  <img src="/icon.png?v=2" alt="Dormer" width="72" height="72">
+  <h1>Questa pagina non esiste</h1>
+  <div class="links"><a href="/it/">Home di Dormer</a><a href="/it/changelog/">Versioni</a></div>
+</section>
+<section lang="pt-BR" data-title="Página não encontrada · Dormer" hidden>
+  <img src="/icon.png?v=2" alt="Dormer" width="72" height="72">
+  <h1>Esta página não existe</h1>
+  <div class="links"><a href="/pt-br/">Início do Dormer</a><a href="/pt-br/changelog/">Versões</a></div>
+</section>
+<section lang="ru" data-title="Страница не найдена · Dormer" hidden>
+  <img src="/icon.png?v=2" alt="Dormer" width="72" height="72">
+  <h1>Такой страницы нет</h1>
+  <div class="links"><a href="/ru/">Главная Dormer</a><a href="/ru/changelog/">Версии</a></div>
+</section>
+<section lang="ja" data-title="ページが見つかりません · Dormer" hidden>
+  <img src="/icon.png?v=2" alt="Dormer" width="72" height="72">
+  <h1>このページは存在しません</h1>
+  <div class="links"><a href="/ja/">Dormer のホーム</a><a href="/ja/changelog/">バージョン</a></div>
+</section>
+<section lang="zh-Hans" data-title="页面未找到 · Dormer" hidden>
+  <img src="/icon.png?v=2" alt="Dormer" width="72" height="72">
+  <h1>这个页面不存在</h1>
+  <div class="links"><a href="/zh/">Dormer 首页</a><a href="/zh/changelog/">版本</a></div>
+</section>
+<section lang="hi" data-title="पेज नहीं मिला · Dormer" hidden>
+  <img src="/icon.png?v=2" alt="Dormer" width="72" height="72">
+  <h1>यह पेज मौजूद नहीं है</h1>
+  <div class="links"><a href="/hi/">Dormer का होम</a><a href="/hi/changelog/">संस्करण</a></div>
+</section>
+<section lang="ar" dir="rtl" data-title="الصفحة غير موجودة · Dormer" hidden>
+  <img src="/icon.png?v=2" alt="Dormer" width="72" height="72">
+  <h1>هذه الصفحة غير موجودة</h1>
+  <div class="links"><a href="/ar/">الصفحة الرئيسية لـ Dormer</a><a href="/ar/changelog/">الإصدارات</a></div>
+</section>
 </main>
+<script>(function(){var m={"fr":"fr","de":"de","es":"es","it":"it","pt-br":"pt-BR","ru":"ru","ja":"ja","zh":"zh-Hans","hi":"hi","ar":"ar"},p=null;try{p=localStorage.getItem('lang')}catch(e){}
+var l=m[location.pathname.split('/')[1]]||p||'en',s=document.querySelector('section[lang="'+l+'"]');if(!s){s=document.querySelector('section[lang="en"]')}
+document.querySelectorAll('main section').forEach(function(x){x.hidden=x!==s});document.documentElement.lang=s.lang;
+if(s.dir)document.documentElement.dir=s.dir;document.title=s.dataset.title;})();</script>
 </body>
 </html>
