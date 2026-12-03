@@ -15,7 +15,6 @@
  "site.home.a5b95bf912": "<a class=\"btn pri\" href=\"/download\"> <svg/> Scarica per Mac</a> <a class=\"tlink\" href=\"#pricing\">14 giorni di Pro gratis</a>",
  "site.home.14b663fa52": "Per Mac con chip Apple, con macOS 14.2 o successivo. Pensato per il notch. Nessun account.",
  "site.home.675c5c5d08": "Due minuti nel notch.",
- "site.home.1eefd18214": "Tutto il tour in un film: musica, IA, widget, messaggi e un gatto che non sta fermo. Con l'audio, 2 min 13 s.",
  "site.home.aa59b17af0": "Film di Dormer",
  "site.home.00d8b3239d": "Musica del film: una colonna sonora originale suonata con “Salamander Grand Piano V3” di Alexander Holm (<a href=\"https://creativecommons.org/licenses/by/3.0/\" rel=\"license noopener\">CC BY 3.0</a>) e “MuldjordKit” di Lars Muldjord, <a href=\"https://drumgizmo.org/\" rel=\"noopener\">drumgizmo.org</a>, versione FreePats (<a href=\"https://creativecommons.org/licenses/by/4.0/\" rel=\"license noopener\">CC BY 4.0</a>).",
  "site.home.f145a4ff3f": "Cosa rende Dormer diverso.",
@@ -854,5 +853,6 @@
  "site.blog-mac-volume-mixer.8f2a5cd9ba": "Usa un controllo del volume per app. Con MixVol di Dormer regoli, silenzi o amplifichi ogni app dal notch del tuo MacBook. MixVol fa parte di Dormer Pro, e la prova gratuita di 7 giorni inizia alla prima apertura di Dormer, senza bisogno di un account.",
  "site.blog-mac-volume-mixer.3061595b47": "Sì, Dormer si scarica gratis e le sue funzioni gratuite continuano a funzionare. Il volume per app fa parte di Dormer Pro, una licenza una tantum da 10,99 € per Mac, con una prova gratuita di 7 giorni che inizia alla prima apertura di Dormer.",
  "site.blog-mac-volume-mixer.1b7361a346": "<strong>Prova Dormer gratis.</strong> Per MacBook con chip Apple e notch, con macOS 14.2 o successivo. La prova di 7 giorni di Dormer Pro inizia alla prima apertura di Dormer. Nessun account, nessuna carta.",
- "site.home.4e89fba2e6": "<s class=\"was\">€19.99</s> €10.99<span class=\"offer\">Offerta di lancio</span>"
+ "site.home.4e89fba2e6": "<s class=\"was\">€19.99</s> €10.99<span class=\"offer\">Offerta di lancio</span>",
+ "site.home.3a338e8b7e": "Tutto il tour in un film: musica, IA, widget, messaggi e un gatto che non sta fermo. Con l'audio, 2 min 46 s."
 }

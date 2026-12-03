@@ -15,7 +15,6 @@
  "site.home.a5b95bf912": "<a class=\"btn pri\" href=\"/download\"> <svg/> 下载 Mac 版</a> <a class=\"tlink\" href=\"#pricing\">免费试用 14 天 Pro</a>",
  "site.home.14b663fa52": "适用于搭载 Apple 芯片、运行 macOS 14.2 或更高版本的 Mac。为刘海而生。无需账户。",
  "site.home.675c5c5d08": "刘海里的两分钟。",
- "site.home.1eefd18214": "整个体验浓缩成一部影片：音乐、AI、小组件、消息，还有一只坐不住的猫。有声音，2 分 13 秒。",
  "site.home.aa59b17af0": "Dormer 影片",
  "site.home.00d8b3239d": "影片配乐：原创乐曲，使用 Alexander Holm 的“Salamander Grand Piano V3”（<a href=\"https://creativecommons.org/licenses/by/3.0/\" rel=\"license noopener\">CC BY 3.0</a>）和 Lars Muldjord 的“MuldjordKit”（<a href=\"https://drumgizmo.org/\" rel=\"noopener\">drumgizmo.org</a>，FreePats 版本，<a href=\"https://creativecommons.org/licenses/by/4.0/\" rel=\"license noopener\">CC BY 4.0</a>）演奏。",
  "site.home.f145a4ff3f": "Dormer 的与众不同。",
@@ -854,5 +853,6 @@
  "site.blog-mac-volume-mixer.8f2a5cd9ba": "使用按应用的音量控制。借助 Dormer 的 MixVol，你可以在 MacBook 的刘海里调节、静音或增益每个应用。MixVol 属于 Dormer Pro，7 天免费试用从你首次打开 Dormer 时开始，无需账户。",
  "site.blog-mac-volume-mixer.3061595b47": "是的，Dormer 可免费下载，其免费功能会一直可用。按应用音量属于 Dormer Pro，每台 Mac 一次性 10.99 欧元的许可证，7 天免费试用从你首次打开 Dormer 时开始。",
  "site.blog-mac-volume-mixer.1b7361a346": "<strong>免费试用 Dormer。</strong>适用于搭载 Apple 芯片、带刘海并运行 macOS 14.2 或更高版本的 MacBook。7 天 Dormer Pro 试用从你首次打开 Dormer 时开始。无需账户，无需银行卡。",
- "site.home.4e89fba2e6": "<s class=\"was\">€19.99</s> €10.99<span class=\"offer\">首发优惠</span>"
+ "site.home.4e89fba2e6": "<s class=\"was\">€19.99</s> €10.99<span class=\"offer\">首发优惠</span>",
+ "site.home.3a338e8b7e": "整个体验浓缩成一部影片：音乐、AI、小组件、消息，还有一只坐不住的猫。有声音，2 分 46 秒。"
 }

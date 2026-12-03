@@ -15,7 +15,6 @@
  "site.home.a5b95bf912": "<a class=\"btn pri\" href=\"/download\"> <svg/> Descargar para Mac</a> <a class=\"tlink\" href=\"#pricing\">14 días de Pro gratis</a>",
  "site.home.14b663fa52": "Para Mac con chip de Apple, con macOS 14.2 o posterior. Pensado para el notch. Sin cuenta.",
  "site.home.675c5c5d08": "Dos minutos en el notch.",
- "site.home.1eefd18214": "Toda la visita en una película: música, IA, widgets, mensajes y un gato que no se está quieto. Con sonido, 2 min 13 s.",
  "site.home.aa59b17af0": "Película de Dormer",
  "site.home.00d8b3239d": "Música de la película: una banda sonora original tocada con «Salamander Grand Piano V3» de Alexander Holm (<a href=\"https://creativecommons.org/licenses/by/3.0/\" rel=\"license noopener\">CC BY 3.0</a>) y «MuldjordKit» de Lars Muldjord, <a href=\"https://drumgizmo.org/\" rel=\"noopener\">drumgizmo.org</a>, versión FreePats (<a href=\"https://creativecommons.org/licenses/by/4.0/\" rel=\"license noopener\">CC BY 4.0</a>).",
  "site.home.f145a4ff3f": "Lo que hace diferente a Dormer.",
@@ -854,5 +853,6 @@
  "site.blog-mac-volume-mixer.8f2a5cd9ba": "Usa un control de volumen por app. Con MixVol de Dormer ajustas, silencias o amplificas cada app desde el notch de tu MacBook. MixVol forma parte de Dormer Pro, y la prueba gratuita de 7 días empieza al abrir Dormer por primera vez, sin necesidad de cuenta.",
  "site.blog-mac-volume-mixer.3061595b47": "Sí, Dormer se descarga gratis y sus funciones gratuitas siguen funcionando. El volumen por app forma parte de Dormer Pro, una licencia única de 10,99 € por Mac, con una prueba gratuita de 7 días que empieza al abrir Dormer por primera vez.",
  "site.blog-mac-volume-mixer.1b7361a346": "<strong>Prueba Dormer gratis.</strong> Para MacBook con chip de Apple y notch, con macOS 14.2 o posterior. La prueba de 7 días de Dormer Pro empieza al abrir Dormer por primera vez. Sin cuenta, sin tarjeta.",
- "site.home.4e89fba2e6": "<s class=\"was\">€19.99</s> €10.99<span class=\"offer\">Oferta de lanzamiento</span>"
+ "site.home.4e89fba2e6": "<s class=\"was\">€19.99</s> €10.99<span class=\"offer\">Oferta de lanzamiento</span>",
+ "site.home.3a338e8b7e": "Toda la visita en una película: música, IA, widgets, mensajes y un gato que no se está quieto. Con sonido, 2 min 46 s."
 }

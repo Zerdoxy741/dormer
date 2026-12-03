@@ -15,7 +15,6 @@
  "site.home.a5b95bf912": "<a class=\"btn pri\" href=\"/download\"> <svg/> Mac के लिए डाउनलोड करें</a> <a class=\"tlink\" href=\"#pricing\">14 दिन का Pro मुफ़्त</a>",
  "site.home.14b663fa52": "Apple चिप वाले Mac के लिए, macOS 14.2 या बाद के वर्शन पर। नॉच के लिए बना। खाते की ज़रूरत नहीं।",
  "site.home.675c5c5d08": "नॉच में दो मिनट।",
- "site.home.1eefd18214": "पूरा दौरा एक फ़िल्म में: संगीत, AI, विजेट, संदेश, और एक बिल्ली जो टिककर नहीं बैठती। आवाज़ के साथ, 2 मिनट 13 सेकंड।",
  "site.home.aa59b17af0": "Dormer फ़िल्म",
  "site.home.00d8b3239d": "फ़िल्म का संगीत: Alexander Holm के “Salamander Grand Piano V3” (<a href=\"https://creativecommons.org/licenses/by/3.0/\" rel=\"license noopener\">CC BY 3.0</a>) और Lars Muldjord के “MuldjordKit” (<a href=\"https://drumgizmo.org/\" rel=\"noopener\">drumgizmo.org</a>, FreePats वर्शन, <a href=\"https://creativecommons.org/licenses/by/4.0/\" rel=\"license noopener\">CC BY 4.0</a>) से बजाई गई मौलिक रचना।",
  "site.home.f145a4ff3f": "Dormer को अलग क्या बनाता है।",
@@ -854,5 +853,6 @@
  "site.blog-mac-volume-mixer.8f2a5cd9ba": "ऐप-दर-ऐप वॉल्यूम नियंत्रण इस्तेमाल करो। Dormer के MixVol से तुम अपने MacBook के नॉच से हर ऐप को बदल, म्यूट या बूस्ट कर सकते हो। MixVol Dormer Pro का हिस्सा है, और 7 दिन का मुफ़्त ट्रायल तब शुरू होता है जब तुम Dormer पहली बार खोलते हो, खाते की ज़रूरत के बिना।",
  "site.blog-mac-volume-mixer.3061595b47": "हाँ, Dormer मुफ़्त में डाउनलोड होता है और उसकी मुफ़्त सुविधाएँ चलती रहती हैं। ऐप-दर-ऐप वॉल्यूम Dormer Pro का हिस्सा है, जो हर Mac के लिए €10.99 का एक बार का लाइसेंस है, और 7 दिन का मुफ़्त ट्रायल तब शुरू होता है जब तुम Dormer पहली बार खोलते हो।",
  "site.blog-mac-volume-mixer.1b7361a346": "<strong>Dormer मुफ़्त आज़माओ।</strong> Apple चिप और नॉच वाले MacBook के लिए, macOS 14.2 या उसके बाद के संस्करण पर। 7 दिन का Dormer Pro ट्रायल तब शुरू होता है जब तुम Dormer पहली बार खोलते हो। कोई खाता नहीं, कोई कार्ड नहीं।",
- "site.home.4e89fba2e6": "<s class=\"was\">€19.99</s> €10.99<span class=\"offer\">लॉन्च ऑफ़र</span>"
+ "site.home.4e89fba2e6": "<s class=\"was\">€19.99</s> €10.99<span class=\"offer\">लॉन्च ऑफ़र</span>",
+ "site.home.3a338e8b7e": "पूरा दौरा एक फ़िल्म में: संगीत, AI, विजेट, संदेश, और एक बिल्ली जो टिककर नहीं बैठती। आवाज़ के साथ, 2 मिनट 46 सेकंड।"
 }

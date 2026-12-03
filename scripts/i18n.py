@@ -75,10 +75,14 @@ def alternates(key: str) -> str:
 
 
 def redirect_script() -> str:
-    """Renvoie vers la langue choisie plus tôt (jamais d'après la langue du navigateur), seulement depuis l'accueil."""
+    """Renvoie vers la langue choisie plus tôt, seulement depuis l'accueil. Sans choix enregistré, l'accueil anglais
+    renvoie vers la langue du navigateur quand le site la propose (comme le faisait le site en anglais / français)."""
     home = {LANGS[l][1]: path("home", l) for l in ORDER}
     return ("<script>(function(){var P=document.documentElement.lang,p=null;try{p=localStorage.getItem('lang')}catch(e){}\n"
             f"var u={json.dumps(home, separators=(',', ':'))};\n"
+            "if(!p&&P==='en'){var L=navigator.languages||[navigator.language||''];"
+            "for(var i=0;i<L.length&&!p;i++){var b=String(L[i]).toLowerCase().split('-')[0];"
+            "if(b==='en')break;p=b==='pt'?'pt-BR':b==='zh'?'zh-Hans':(u[b]?b:null);}}\n"
             "if(p&&p!==P&&u[p]&&location.protocol!=='file:'&&location.pathname===u[P])location.replace(u[p]+location.hash);})();</script>")
 
 
@@ -193,7 +197,7 @@ def apply(src: str, key: str, lang: str, extra: dict | None = None):
     src = re.sub(r"<!--langmenu-->.*?<!--/langmenu-->", lambda _: legacy_link(key), src, flags=re.S)
     p, ids = segments(src, key)
     tab = {**table(lang), **(small(f"demo-{lang}.json").get("seg", {}) if key == "home" else {}), **(extra or {})}
-    edits, done, mapping = [], [], {}
+    edits, done, mapping, attrs = [], [], {}, {}
     for x, i in zip(p.segs, ids):
         t = tab.get(i)
         dm = re.fullmatch(r"([A-Z][a-z]+) (\d{1,2}), (\d{4})", x.text) if x.kind == "text" else None
@@ -209,11 +213,13 @@ def apply(src: str, key: str, lang: str, extra: dict | None = None):
         elif x.kind == "title":
             edits.append((x.start, x.end, html.escape(t, quote=False)))
         else:
-            a, b = x.tag
-            tag = src[a:b]
-            new = re.sub(rf'(\s{re.escape(x.attr)}\s*=\s*")[^"]*(")',
+            attrs.setdefault(x.tag, []).append((x.attr, t))   # plusieurs attributs d'une même balise (title + aria-label)
+    for (a, b), items in attrs.items():
+        tag = src[a:b]
+        for attr, t in items:
+            tag = re.sub(rf'(\s{re.escape(attr)}\s*=\s*")[^"]*(")',
                          lambda m: m.group(1) + html.escape(t, quote=True) + m.group(2), tag, count=1)
-            edits.append((a, b, new))
+        edits.append((a, b, tag))
     edits += [(a, b, "") for a, b in p.cuts]
     edits.sort(key=lambda e: (e[0], -(e[1] - e[0])))
     out, pos = [], 0

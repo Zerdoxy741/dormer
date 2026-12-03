@@ -15,7 +15,6 @@
  "site.home.a5b95bf912": "<a class=\"btn pri\" href=\"/download\"> <svg/> نزّل لـ Mac</a> <a class=\"tlink\" href=\"#pricing\">14 يومًا من Pro مجانًا</a>",
  "site.home.14b663fa52": "لأجهزة Mac بشريحة Apple، بنظام macOS 14.2 أو أحدث. مصمم للنوتش. دون حساب.",
  "site.home.675c5c5d08": "دقيقتان في النوتش.",
- "site.home.1eefd18214": "الجولة كاملة في فيلم واحد: موسيقى وذكاء اصطناعي وأدوات ورسائل وقطة لا تهدأ. مع الصوت، 2 د 13 ث.",
  "site.home.aa59b17af0": "فيلم Dormer",
  "site.home.00d8b3239d": "موسيقى الفيلم: مقطوعة أصلية عُزفت بـ «Salamander Grand Piano V3» لـ Alexander Holm (<a href=\"https://creativecommons.org/licenses/by/3.0/\" rel=\"license noopener\">CC BY 3.0</a>) و«MuldjordKit» لـ Lars Muldjord، <a href=\"https://drumgizmo.org/\" rel=\"noopener\">drumgizmo.org</a>، إصدار FreePats (<a href=\"https://creativecommons.org/licenses/by/4.0/\" rel=\"license noopener\">CC BY 4.0</a>).",
  "site.home.f145a4ff3f": "ما الذي يميّز Dormer.",
@@ -854,5 +853,6 @@
  "site.blog-mac-volume-mixer.8f2a5cd9ba": "استخدم تحكمًا في الصوت لكل تطبيق. مع MixVol من Dormer تضبط كل تطبيق أو تكتمه أو تعزّزه من نوتش MacBook. MixVol جزء من Dormer Pro، وتبدأ التجربة المجانية لمدة 7 أيام عند فتح Dormer أول مرة، دون حاجة إلى حساب.",
  "site.blog-mac-volume-mixer.3061595b47": "نعم، تنزيل Dormer مجاني وتبقى ميزاته المجانية تعمل. الصوت لكل تطبيق جزء من Dormer Pro، وهو ترخيص لمرة واحدة بسعر 10.99 يورو لكل Mac، مع تجربة مجانية لمدة 7 أيام تبدأ عند فتح Dormer أول مرة.",
  "site.blog-mac-volume-mixer.1b7361a346": "<strong>جرّب Dormer مجانًا.</strong> لأجهزة MacBook بشريحة Apple ونوتش، مع macOS 14.2 أو أحدث. تبدأ تجربة Dormer Pro لمدة 7 أيام عند فتح Dormer أول مرة. بلا حساب وبلا بطاقة.",
- "site.home.4e89fba2e6": "<s class=\"was\">€19.99</s> €10.99<span class=\"offer\">عرض الإطلاق</span>"
+ "site.home.4e89fba2e6": "<s class=\"was\">€19.99</s> €10.99<span class=\"offer\">عرض الإطلاق</span>",
+ "site.home.3a338e8b7e": "الجولة كاملة في فيلم واحد: موسيقى وذكاء اصطناعي وأدوات ورسائل وقطة لا تهدأ. مع الصوت، 2 د 46 ث."
 }

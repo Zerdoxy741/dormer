@@ -30,7 +30,7 @@ SITE = "https://dormernotch.com"
 DOWNLOAD = "https://dormernotch.com/download"
 BUY = "https://buy.polar.sh/polar_cl_i0J4wAjf6ZKOnhGaEk4EFbYijV0jW689W7zpv001BK6"
 LASTMOD = "2026-11-27"
-FILM_DATE = "2026-11-26T20:00:00+01:00"
+FILM_DATE = "2026-12-14T09:00:00+01:00"
 
 PRICES = json.loads((ROOT.parent / "data" / "prices.json").read_text())["apps"]
 
@@ -172,7 +172,7 @@ def seo_block(page: str, lang: str) -> str:
                     {"@type": "Offer", "name": "Dormer Pro", "price": f'{PRICES["Dormer"]["lifetime"]:.2f}',
                      "priceCurrency": PRICES["Dormer"]["currency"], "url": BUY, **pro_price_spec()}]},
         {"@type": "VideoObject", "name": t["film_name"], "description": t["film_desc"],
-         "thumbnailUrl": f"{SITE}/film/poster.jpg", "uploadDate": FILM_DATE, "duration": "PT2M13S",
+         "thumbnailUrl": f"{SITE}/film/poster.jpg", "uploadDate": FILM_DATE, "duration": "PT2M46S",
          "contentUrl": f"{SITE}/film/dormer.mp4", "embedUrl": f"{url}#film", "inLanguage": lang},
         {"@type": "FAQPage", "inLanguage": lang, "mainEntity": faq_items(page, lang)},
     ]

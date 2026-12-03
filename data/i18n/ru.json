@@ -15,7 +15,6 @@
  "site.home.a5b95bf912": "<a class=\"btn pri\" href=\"/download\"> <svg/> Скачать для Mac</a> <a class=\"tlink\" href=\"#pricing\">14 дней Pro бесплатно</a>",
  "site.home.14b663fa52": "Для Mac с чипом Apple и macOS 14.2 или новее. Создано для чёлки. Без аккаунта.",
  "site.home.675c5c5d08": "Две минуты в чёлке.",
- "site.home.1eefd18214": "Вся экскурсия в одном фильме: музыка, ИИ, виджеты, сообщения и кот, который не сидит на месте. Со звуком, 2 мин 13 с.",
  "site.home.aa59b17af0": "Фильм о Dormer",
  "site.home.00d8b3239d": "Музыка фильма: оригинальная композиция, сыгранная с «Salamander Grand Piano V3» Александра Холма (<a href=\"https://creativecommons.org/licenses/by/3.0/\" rel=\"license noopener\">CC BY 3.0</a>) и «MuldjordKit» Ларса Мулдьёрда, <a href=\"https://drumgizmo.org/\" rel=\"noopener\">drumgizmo.org</a>, версия FreePats (<a href=\"https://creativecommons.org/licenses/by/4.0/\" rel=\"license noopener\">CC BY 4.0</a>).",
  "site.home.f145a4ff3f": "Чем Dormer отличается.",
@@ -854,5 +853,6 @@
  "site.blog-mac-volume-mixer.8f2a5cd9ba": "Используй регулировку громкости по приложениям. С MixVol из Dormer ты регулируешь, отключаешь звук или усиливаешь каждое приложение из выреза своего MacBook. MixVol входит в Dormer Pro, а 7-дневный бесплатный пробный период начинается, когда ты впервые открываешь Dormer, без учётной записи.",
  "site.blog-mac-volume-mixer.3061595b47": "Да, Dormer можно скачать бесплатно, и его бесплатные функции продолжают работать. Громкость по приложениям входит в Dormer Pro — разовую лицензию за 10,99 € на каждый Mac, с 7-дневным бесплатным пробным периодом, который начинается при первом открытии Dormer.",
  "site.blog-mac-volume-mixer.1b7361a346": "<strong>Попробуй Dormer бесплатно.</strong> Для MacBook с чипом Apple и вырезом, на macOS 14.2 или новее. 7-дневный пробный период Dormer Pro начинается при первом открытии Dormer. Без учётной записи и без карты.",
- "site.home.4e89fba2e6": "<s class=\"was\">€19.99</s> €10.99<span class=\"offer\">Стартовое предложение</span>"
+ "site.home.4e89fba2e6": "<s class=\"was\">€19.99</s> €10.99<span class=\"offer\">Стартовое предложение</span>",
+ "site.home.3a338e8b7e": "Вся экскурсия в одном фильме: музыка, ИИ, виджеты, сообщения и кот, который не сидит на месте. Со звуком, 2 мин 46 с."
 }

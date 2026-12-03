@@ -15,7 +15,6 @@
  "site.home.a5b95bf912": "<a class=\"btn pri\" href=\"/download\"> <svg/> Mac版をダウンロード</a> <a class=\"tlink\" href=\"#pricing\">Proを14日間無料で</a>",
  "site.home.14b663fa52": "Appleシリコン搭載のMac、macOS 14.2以降に対応。ノッチのために作りました。アカウント不要。",
  "site.home.675c5c5d08": "ノッチの中の2分間。",
- "site.home.1eefd18214": "ツアーをまるごと1本のムービーに：音楽、AI、ウィジェット、メッセージ、そしてじっとしていないネコ。音声あり、2分13秒。",
  "site.home.aa59b17af0": "Dormerのムービー",
  "site.home.00d8b3239d": "ムービーの音楽：Alexander Holmの「Salamander Grand Piano V3」（<a href=\"https://creativecommons.org/licenses/by/3.0/\" rel=\"license noopener\">CC BY 3.0</a>）とLars Muldjordの「MuldjordKit」（<a href=\"https://drumgizmo.org/\" rel=\"noopener\">drumgizmo.org</a>、FreePats版、<a href=\"https://creativecommons.org/licenses/by/4.0/\" rel=\"license noopener\">CC BY 4.0</a>）で演奏したオリジナル曲。",
  "site.home.f145a4ff3f": "Dormerが違うところ。",
@@ -854,5 +853,6 @@
  "site.blog-mac-volume-mixer.8f2a5cd9ba": "App ごとの音量コントロールを使います。Dormer の MixVol なら、MacBook のノッチから各 App を調整、ミュート、ブーストできます。MixVol は Dormer Pro の一部で、7 日間の無料試用は Dormer を初めて開いたときに始まり、アカウントは不要です。",
  "site.blog-mac-volume-mixer.3061595b47": "はい、Dormer は無料でダウンロードでき、無料機能はずっと使えます。App ごとの音量は Dormer Pro の一部で、Mac 1 台につき 10.99 ユーロの買い切りライセンスです。7 日間の無料試用は Dormer を初めて開いたときに始まります。",
  "site.blog-mac-volume-mixer.1b7361a346": "<strong>Dormer を無料で試す。</strong>Apple シリコン搭載でノッチがあり、macOS 14.2 以降の MacBook 向け。7 日間の Dormer Pro 試用は、Dormer を初めて開いたときに始まります。アカウントもカードも不要です。",
- "site.home.4e89fba2e6": "<s class=\"was\">€19.99</s> €10.99<span class=\"offer\">発売記念価格</span>"
+ "site.home.4e89fba2e6": "<s class=\"was\">€19.99</s> €10.99<span class=\"offer\">発売記念価格</span>",
+ "site.home.3a338e8b7e": "ツアーをまるごと1本のムービーに：音楽、AI、ウィジェット、メッセージ、そしてじっとしていないネコ。音声あり、2分46秒。"
 }

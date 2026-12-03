@@ -15,7 +15,6 @@
  "site.home.a5b95bf912": "<a class=\"btn pri\" href=\"/download\"> <svg/> Für Mac laden</a> <a class=\"tlink\" href=\"#pricing\">14 Tage Pro gratis</a>",
  "site.home.14b663fa52": "Für Macs mit Apple Chip, ab macOS 14.2. Gemacht für die Notch. Kein Konto nötig.",
  "site.home.675c5c5d08": "Zwei Minuten in der Notch.",
- "site.home.1eefd18214": "Die ganze Tour in einem Film: Musik, KI, Widgets, Nachrichten und eine Katze, die nicht stillsitzen kann. Mit Ton, 2 Min. 13 Sek.",
  "site.home.aa59b17af0": "Dormer-Film",
  "site.home.00d8b3239d": "Filmmusik: eine Originalkomposition, gespielt mit „Salamander Grand Piano V3“ von Alexander Holm (<a href=\"https://creativecommons.org/licenses/by/3.0/\" rel=\"license noopener\">CC BY 3.0</a>) und „MuldjordKit“ von Lars Muldjord, <a href=\"https://drumgizmo.org/\" rel=\"noopener\">drumgizmo.org</a>, FreePats-Version (<a href=\"https://creativecommons.org/licenses/by/4.0/\" rel=\"license noopener\">CC BY 4.0</a>).",
  "site.home.f145a4ff3f": "Was Dormer besonders macht.",
@@ -854,5 +853,6 @@
  "site.blog-mac-volume-mixer.8f2a5cd9ba": "Nutze eine Lautstärkeregelung pro App. Mit Dormers MixVol stellst du jede App in der Notch deines MacBook ein, schaltest sie stumm oder verstärkst sie. MixVol gehört zu Dormer Pro, und die 7-tägige kostenlose Testphase beginnt beim ersten Öffnen von Dormer, ganz ohne Konto.",
  "site.blog-mac-volume-mixer.3061595b47": "Ja, Dormer ist kostenlos und seine kostenlosen Funktionen laufen weiter. Die Lautstärke pro App gehört zu Dormer Pro, einer einmaligen Lizenz von 10,99 € pro Mac, mit einer 7-tägigen kostenlosen Testphase ab dem ersten Öffnen von Dormer.",
  "site.blog-mac-volume-mixer.1b7361a346": "<strong>Teste Dormer kostenlos.</strong> Für MacBooks mit Apple-Chip und Notch mit macOS 14.2 oder neuer. Die 7-tägige Dormer-Pro-Testphase beginnt beim ersten Öffnen von Dormer. Kein Konto, keine Karte.",
- "site.home.4e89fba2e6": "<s class=\"was\">€19.99</s> €10.99<span class=\"offer\">Einführungsangebot</span>"
+ "site.home.4e89fba2e6": "<s class=\"was\">€19.99</s> €10.99<span class=\"offer\">Einführungsangebot</span>",
+ "site.home.3a338e8b7e": "Die ganze Tour in einem Film: Musik, KI, Widgets, Nachrichten und eine Katze, die nicht stillsitzen kann. Mit Ton, 2 Min. 46 Sek."
 }
