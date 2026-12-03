@@ -38,7 +38,7 @@ var u={"en":"/","fr":"/fr/","de":"/de/","es":"/es/","it":"/it/","pt-BR":"/pt-br/
 if(!p&&P==='en'){var L=navigator.languages||[navigator.language||''];for(var i=0;i<L.length&&!p;i++){var b=String(L[i]).toLowerCase().split('-')[0];if(b==='en')break;p=b==='pt'?'pt-BR':b==='zh'?'zh-Hans':(u[b]?b:null);}}
 if(p&&p!==P&&u[p]&&location.protocol!=='file:'&&location.pathname===u[P])location.replace(u[p]+location.hash);})();</script>
 <script type="application/ld+json">
-{"@context": "https://schema.org", "@graph": [{"@type": "SoftwareApplication", "name": "Dormer", "url": "https://dormernotch.com/zh/", "image": "https://dormernotch.com/icon.png", "operatingSystem": "macOS 14.2+ (Apple silicon)", "applicationCategory": "UtilitiesApplication", "description": "为你的 MacBook 刘海打造的 Dynamic Island，内含免费的音乐播放器、文件架和剪贴板历史，另有可选的 Pro 功能。", "downloadUrl": "https://dormernotch.com/download", "inLanguage": "zh-Hans", "offers": [{"@type": "Offer", "price": "0", "priceCurrency": "EUR", "description": "免费版，另有 7 天 Dormer Pro 免费试用"}, {"@type": "Offer", "name": "Dormer Pro", "price": "10.99", "priceCurrency": "EUR", "url": "https://buy.polar.sh/polar_cl_i0J4wAjf6ZKOnhGaEk4EFbYijV0jW689W7zpv001BK6", "priceSpecification": [{"@type": "UnitPriceSpecification", "price": "10.99", "priceCurrency": "EUR"}, {"@type": "UnitPriceSpecification", "priceType": "https://schema.org/StrikethroughPrice", "price": "19.99", "priceCurrency": "EUR"}]}]}, {"@type": "VideoObject", "name": "Dormer —— 刘海里的两分钟", "description": "一部 2 分钟的短片，展示 MacBook 上的 Dormer：音乐、AI、小组件、消息，以及住在刘海里的像素猫。", "thumbnailUrl": "https://dormernotch.com/film/poster.jpg", "uploadDate": "2026-12-14T09:00:00+01:00", "duration": "PT2M46S", "contentUrl": "https://dormernotch.com/film/dormer.mp4", "embedUrl": "https://dormernotch.com/zh/#film", "inLanguage": "zh-Hans"}, {"@type": "FAQPage", "inLanguage": "zh-Hans", "mainEntity": [{"@type": "Question", "name": "能在我的 Mac 上用吗？", "acceptedAnswer": {"@type": "Answer", "text": "Dormer 可在搭载 Apple 芯片、运行 macOS 14.2（Sonoma）或更高版本的 Mac 上运行。它为 MacBook 刘海而设计；在没有刘海的屏幕上，会显示为刘海或药丸形状。"}}, {"@type": "Question", "name": "免费试用是怎么运作的？", "acceptedAnswer": {"@type": "Answer", "text": "首次打开 Dormer 后的 7 天内，Pro 功能全部开启。之后免费功能继续可用，你可以用许可证密钥解锁 Pro。"}}, {"@type": "Question", "name": "我的许可证可以用在几台 Mac 上？", "acceptedAnswer": {"@type": "Answer", "text": "一个许可证激活一台 Mac。换了新 Mac？先在 Dormer 的设置中停用，再到新 Mac 上激活。"}}, {"@type": "Question", "name": "我能把歌分享给朋友的 Mac 吗？", "acceptedAnswer": {"@type": "Answer", "text": "可以，只要对方的 Mac 也装有 Dormer（Pro 或免费试用），并且你们离得近，通过 Wi-Fi 或蓝牙。在两台 Mac 上都开启“设置 › 音乐与 Shazam › 附近分享”，然后使用歌名旁的按钮。只会发送歌名、歌手和歌曲链接，以及你的名字。"}}, {"@type": "Question", "name": "可以关掉桌宠吗？", "acceptedAnswer": {"@type": "Answer", "text": "可以。打开“设置 › 自定义 › 桌宠”，关闭“刘海桌宠”。你也可以让它留在刘海里，只是不让它在你的窗口上走动。"}}, {"@type": "Question", "name": "AI 功能需要 API 密钥或其他订阅吗？", "acceptedAnswer": {"@type": "Answer", "text": "不需要 API 密钥。Dormer 使用各服务的官方工具，并用你自己的账户登录：ChatGPT 用 Codex（Dormer 会替你安装；可用性取决于你的 ChatGPT 套餐），Claude 用 Claude Code，需要有权使用 Claude Code 的账户。你无需向 Dormer 额外付费。"}}, {"@type": "Question", "name": "Dormer 支持哪些 AI？", "acceptedAnswer": {"@type": "Answer", "text": "Claude、ChatGPT、Claude Code 和 Codex。它们的实时动态以及你的 Claude Code 和 Codex 会话可免费查看；在刘海中提问、授权、回复和使用额度属于 Pro。Dormer 还会显示 Copilot CLI、Cursor、Gemini CLI 或 Antigravity 是否正在工作，并跟踪 Safari、Chrome、Arc 或 Edge 中的 Gemini 和 Perplexity。Pro 版桌宠可以通过 Apple Intelligence（macOS 27.2 或更高版本），或通过 Ollama、LM Studio 运行的本地模型说话。"}}, {"@type": "Question", "name": "我的数据是私密的吗？", "acceptedAnswer": {"@type": "Answer", "text": "是的。剪贴板历史保存在你 Mac 的内存中，窗口预览也是。Pro 的通知历史在你的 Mac 上保存 7 天，不含验证码。你选择附到 AI 请求中的内容会发送给该服务商。“一起听”在附近的 Mac 之间直接通信，无需服务器。向 ChatGPT 或 Claude 提的问题直接从你的 Mac 发给 OpenAI 或 Anthropic，从不经过 Dormer。"}}, {"@type": "Question", "name": "怎么更新？", "acceptedAnswer": {"@type": "Answer", "text": "更新是内置的：打开“设置 › 关于 › 检查更新”。你的设置会保留。"}}, {"@type": "Question", "name": "怎么退出 Dormer？", "acceptedAnswer": {"@type": "Answer", "text": "右键点按刘海 › 退出 Dormer。"}}]}]}
+{"@context": "https://schema.org", "@graph": [{"@type": "SoftwareApplication", "name": "Dormer", "url": "https://dormernotch.com/zh/", "image": "https://dormernotch.com/icon.png", "operatingSystem": "macOS 14.2+ (Apple silicon)", "applicationCategory": "UtilitiesApplication", "description": "为你的 MacBook 刘海打造的 Dynamic Island，内含免费的音乐播放器、文件架和剪贴板历史，另有可选的 Pro 功能。", "downloadUrl": "https://dormernotch.com/download", "inLanguage": "zh-Hans", "offers": [{"@type": "Offer", "price": "0", "priceCurrency": "EUR", "description": "免费版，另有 7 天 Dormer Pro 免费试用"}, {"@type": "Offer", "name": "Dormer Pro", "price": "10.99", "priceCurrency": "EUR", "url": "https://buy.polar.sh/polar_cl_i0J4wAjf6ZKOnhGaEk4EFbYijV0jW689W7zpv001BK6", "priceSpecification": [{"@type": "UnitPriceSpecification", "price": "10.99", "priceCurrency": "EUR"}, {"@type": "UnitPriceSpecification", "priceType": "https://schema.org/StrikethroughPrice", "price": "19.99", "priceCurrency": "EUR"}]}]}, {"@type": "VideoObject", "name": "Dormer —— 刘海里的两分钟", "description": "一部 2 分钟的短片，展示 MacBook 上的 Dormer：音乐、AI、小组件、消息，以及住在刘海里的像素猫。", "thumbnailUrl": "https://dormernotch.com/film/poster.jpg", "uploadDate": "2026-12-14T09:00:00+01:00", "duration": "PT2M46S", "contentUrl": "https://dormernotch.com/film/dormer.mp4", "embedUrl": "https://dormernotch.com/zh/#film", "inLanguage": "zh-Hans"}, {"@type": "FAQPage", "inLanguage": "zh-Hans", "mainEntity": [{"@type": "Question", "name": "能在我的 Mac 上用吗？", "acceptedAnswer": {"@type": "Answer", "text": "Dormer 可在搭载 Apple 芯片、运行 macOS 14.2（Sonoma）或更高版本的 Mac 上运行。它为 MacBook 刘海而设计；在没有刘海的屏幕上，会显示为刘海或药丸形状。"}}, {"@type": "Question", "name": "免费试用是怎么运作的？", "acceptedAnswer": {"@type": "Answer", "text": "首次打开 Dormer 后的 7 天内，Pro 功能全部开启。之后免费功能继续可用，你可以用许可证密钥解锁 Pro。"}}, {"@type": "Question", "name": "我的许可证可以用在几台 Mac 上？", "acceptedAnswer": {"@type": "Answer", "text": "一个许可证激活一台 Mac。换了新 Mac？先在 Dormer 的设置中停用，再到新 Mac 上激活。"}}, {"@type": "Question", "name": "我能把歌分享给朋友的 Mac 吗？", "acceptedAnswer": {"@type": "Answer", "text": "可以，只要对方的 Mac 也装有 Dormer（Pro 或免费试用），并且你们离得近，通过 Wi-Fi 或蓝牙。在两台 Mac 上都开启“设置 › 音乐与 Shazam › 附近分享”，然后使用歌名旁的按钮。只会发送歌名、歌手和歌曲链接，以及你的名字。"}}, {"@type": "Question", "name": "可以关掉桌宠吗？", "acceptedAnswer": {"@type": "Answer", "text": "可以。打开“设置 › 自定义 › 桌宠”，关闭“刘海桌宠”。你也可以让它留在刘海里，只是不让它在你的窗口上走动。"}}, {"@type": "Question", "name": "AI 功能需要 API 密钥或其他订阅吗？", "acceptedAnswer": {"@type": "Answer", "text": "不需要 API 密钥。Dormer 使用各服务的官方工具，并用你自己的账户登录：ChatGPT 用 Codex（Dormer 会替你安装；可用性取决于你的 ChatGPT 套餐），Claude 用 Claude Code，需要有权使用 Claude Code 的账户。你无需向 Dormer 额外付费。"}}, {"@type": "Question", "name": "Dormer 支持哪些 AI？", "acceptedAnswer": {"@type": "Answer", "text": "Claude、ChatGPT、Claude Code 和 Codex。它们的实时动态以及你的 Claude Code 和 Codex 会话可免费查看；在刘海中提问、授权、回复和使用额度属于 Pro。Dormer 还会显示 Copilot CLI、Cursor、Gemini CLI 或 Antigravity 是否正在工作，并跟踪 Safari、Chrome、Arc 或 Edge 中的 Gemini 和 Perplexity。Pro 版桌宠可以通过 Apple Intelligence（macOS 27.2 或更高版本），或通过 Ollama、LM Studio 运行的本地模型说话。"}}, {"@type": "Question", "name": "我的数据是私密的吗？", "acceptedAnswer": {"@type": "Answer", "text": "是的。剪贴板历史保存在你 Mac 的内存中，窗口预览也是。Pro 的通知历史在你的 Mac 上保存 7 天，不含验证码。你选择附到 AI 请求中的内容会发送给该服务商。“一起听”在附近的 Mac 之间直接通信，无需服务器。向 ChatGPT 或 Claude 提的问题直接从你的 Mac 发给 OpenAI 或 Anthropic，从不经过 Dormer。2FA 验证码（Pro）用你 Mac 的 Secure Enclave 中的密钥加密，各服务的密钥保存在它的钥匙串中。"}}, {"@type": "Question", "name": "怎么更新？", "acceptedAnswer": {"@type": "Answer", "text": "更新是内置的：打开“设置 › 关于 › 检查更新”。你的设置会保留。"}}, {"@type": "Question", "name": "怎么退出 Dormer？", "acceptedAnswer": {"@type": "Answer", "text": "右键点按刘海 › 退出 Dormer。"}}]}]}
 </script>
 <!--/seo-->
 <!--fonts-->
@@ -470,6 +470,7 @@ section{padding:110px 0}
 /* four small exclusives: each one shown as the notch itself, hanging from the top of a screen */
 .exlist{display:grid;grid-template-columns:1fr 1fr;gap:72px 56px;margin-top:84px}
 .ex h3{font-size:26px;line-height:1.15;margin-top:26px}
+.ex h3 .pro{display:inline-block;margin-left:4px;font-family:var(--sans);font-size:13px;font-weight:600;letter-spacing:0;line-height:1.5;color:var(--lamp);border:1px solid rgba(255,207,112,.45);border-radius:6px;padding:0 7px;vertical-align:5px}
 .ex p{color:var(--mist);margin-top:10px;max-width:46ch}
 .eave{border-top:2px solid var(--line2);display:flex;justify-content:center;align-items:flex-start;padding:0 12px;min-height:128px}
 .mn{width:100%;max-width:400px;background:#000;color:#fff;border-radius:0 0 26px 26px;padding:16px 18px 18px;font:13px/1.4 -apple-system,BlinkMacSystemFont,"SF Pro Text",var(--sans);box-shadow:0 18px 40px -12px rgba(4,6,20,.7)}
@@ -549,6 +550,53 @@ section{padding:110px 0}
 .rest dt{font-weight:600;font-size:17.5px;margin-bottom:4px}
 .rest dd{color:var(--mist);font-size:15.5px;line-height:1.55}
 .rest .pro{display:inline-block;margin-left:8px;font-size:12px;font-weight:600;color:var(--lamp);border:1px solid rgba(255,207,112,.45);border-radius:6px;padding:0 6px;vertical-align:1px}
+.rest dd .pro{margin-left:0}
+
+/* security: a code sealed into the Secure Enclave chip (plays once in view, replay on click; static when motion is reduced) */
+.secg{display:grid;grid-template-columns:1fr 1fr;gap:56px;margin-top:48px;align-items:center}
+.seal{display:flex;flex-direction:column;align-items:center;text-align:center}
+.sstage{width:100%;display:flex;flex-direction:column;align-items:center}
+.seal .eave{width:100%;min-height:0}
+.seal .mn .mrow > div{text-align:start}
+.scode{display:flex;height:27px;align-items:center;font-size:19px;font-weight:700;font-variant-numeric:tabular-nums;direction:ltr}
+.scode i{font-style:normal;position:relative;width:.64em;text-align:center}
+.scode i::before{content:attr(data-d);opacity:0}
+.scode i::after{content:"";position:absolute;left:50%;top:50%;width:7px;height:7px;margin:-3.5px 0 0 -3.5px;border-radius:50%;background:#fff}
+.scode i.sp{width:.4em}.scode i.sp::after{display:none}
+.stag{margin-inline-start:auto;font-size:11.5px;font-weight:600;color:var(--lamp);border:1px solid rgba(255,207,112,.45);border-radius:6px;padding:1px 7px;white-space:nowrap}
+.swire{position:relative;width:2px;height:40px;background:repeating-linear-gradient(var(--line2) 0 4px,transparent 4px 8px)}
+.swire b{position:absolute;left:50%;top:0;width:8px;height:8px;margin-left:-4px;border-radius:50%;background:var(--lamp);box-shadow:0 0 10px var(--lamp);opacity:0}
+.schip{width:76px;height:76px;color:var(--lamp);filter:drop-shadow(0 0 14px rgba(255,207,112,.45))}
+.schip svg{width:100%;height:100%;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round;overflow:visible}
+.schip .core{fill:rgba(255,207,112,.1)}
+.scap{color:var(--mist);font-size:15px;line-height:1.55;margin-top:16px;max-width:36ch}
+.rp{margin-top:14px;display:inline-flex;gap:7px;align-items:center;min-height:36px;padding:6px 15px;border-radius:999px;border:1px solid var(--line2);background:none;color:var(--ink);font:inherit;font-size:14px;cursor:pointer;transition:border-color .2s}
+.rp[hidden]{display:none}
+.rp svg{width:15px;height:15px}
+.rp:hover{border-color:rgba(255,207,112,.6)}
+.rp:focus-visible{outline:2px solid var(--lamp);outline-offset:2px}
+.rest.secl{grid-template-columns:1fr;margin-top:0}
+.rest.secl > div:first-child{border-top:0;padding-top:0}
+.secmore{margin-top:6px;padding-top:18px;border-top:1px solid var(--line);font-size:15.5px}
+.secmore a{color:var(--lamp);text-decoration:underline;text-underline-offset:3px}
+.seal.arm:not(.play) .scode i::before{opacity:1}
+.seal.arm:not(.play) .scode i::after{transform:scale(0)}
+.seal.arm:not(.play) .stag{opacity:0}
+.seal.arm:not(.play) .schip .sh{transform:translateY(-4px)}
+.seal.arm:not(.play) .schip{color:#5d6390;filter:none}
+.seal.play .scode i::before{animation:sdig .3s ease calc(.7s + var(--i) * .08s) backwards}
+.seal.play .scode i::after{animation:sdot .3s cubic-bezier(.2,.9,.3,1.2) calc(.78s + var(--i) * .08s) backwards}
+.seal.play .swire b{animation:sbeam .55s ease-in 1.5s}
+.seal.play .schip{animation:schip .55s ease 2s backwards}
+.seal.play .schip .sh{animation:sshut .35s ease 2s backwards}
+.seal.play .stag{animation:sfade .4s ease 2.35s backwards}
+@keyframes sdig{from{opacity:1}to{opacity:0}}
+@keyframes sdot{from{transform:scale(0)}to{transform:scale(1)}}
+@keyframes sbeam{0%{opacity:0;transform:translateY(0)}20%,85%{opacity:1}100%{opacity:0;transform:translateY(34px)}}
+@keyframes schip{from{color:#5d6390;filter:none}to{color:#ffcf70;filter:drop-shadow(0 0 14px rgba(255,207,112,.45))}}
+@keyframes sshut{from{transform:translateY(-4px)}to{transform:none}}
+@keyframes sfade{from{opacity:0}to{opacity:1}}
+@media (max-width:900px){.secg{grid-template-columns:1fr;gap:44px}}
 
 /* pricing */
 .plans{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:52px;max-width:900px}
@@ -663,7 +711,7 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
           
         </p>
         <div class="ctas">
-          <a class="btn pri" href="/download"> <svg/> 下载 Mac 版</a> <a class="tlink" href="#pricing">免费试用 7 天 Pro</a>
+          <a class="btn pri" href="/download"> <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3a1 1 0 0 1 1 1v9.6l3.3-3.3a1 1 0 1 1 1.4 1.4l-5 5a1 1 0 0 1-1.4 0l-5-5a1 1 0 1 1 1.4-1.4L11 13.6V4a1 1 0 0 1 1-1zM5 19h14a1 1 0 1 1 0 2H5a1 1 0 1 1 0-2z"/></svg> 下载 Mac 版</a> <a class="tlink" href="#pricing">免费试用 7 天 Pro</a>
         </div>
         <p class="meta">适用于搭载 Apple 芯片、运行 macOS 14.2 或更高版本的 Mac。为刘海而生。无需账户。</p>
       </div>
@@ -809,10 +857,10 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
       </div>
       <div class="ex">
         <div class="eave"><div class="mn" aria-hidden="true">
-          <div class="mpal"><svg/><span>prod</span><kbd>⌃⌥空格</kbd></div>
+          <div class="mpal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span>prod</span><kbd>⌃⌥空格</kbd></div>
           <div class="mlist">
-            <div class="on"><svg/><span><b>prod-web</b><span class="mut">SSH 主机</span></span></div>
-            <div><svg/><span><b>左半边</b><span class="mut">窗口</span></span></div>
+            <div class="on"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="4 17 10 11 4 5"/><line x1="12" y1="19" x2="20" y2="19"/></svg><span><b>prod-web</b><span class="mut">SSH 主机</span></span></div>
+            <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><line x1="12" y1="4" x2="12" y2="20"/></svg><span><b>左半边</b><span class="mut">窗口</span></span></div>
           </div>
         </div></div>
         <h3>窗口井井有条，其余交给命令面板。</h3>
@@ -830,7 +878,7 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
       <div class="ex">
         <div class="eave"><div class="mn" aria-hidden="true">
           <div class="mrow"><span class="av" style="background:#f2b48c">L</span><div><span class="mut">信息</span><b>Léa</b><br>你今晚来吗？</div></div>
-          <div class="mfield"><span>来，我在路上！</span><i><svg/></i></div>
+          <div class="mfield"><span>来，我在路上！</span><i><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M6 11l6-6 6 6"/></svg></i></div>
         </div></div>
         <h3>不用放下手头的事就能回复。</h3>
         <p>获得辅助功能权限后，应用支持时可直接在刘海中回复。对于“信息”，macOS 可能还会请求“自动化”权限。</p>
@@ -883,7 +931,7 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
           </div>
         </div></div>
         <h3>比赛和赛事的实时比分。<span class="pro">Pro</span></h3>
-        <p>关注你的足球俱乐部（欧冠、英超、西甲、法甲…）、NBA 球队、一级方程式车手（名次和圈数）以及 ATP/WTA 球员。比分显示在收起刘海的两侧，开赛和进球时有横幅提示。无需账户。</p>
+        <p>关注你的足球俱乐部（欧冠、英超、西甲、法甲、MLS…）、NBA、WNBA、NFL、NHL 和 MLB 球队、橄榄球（Top 14、六国赛）、F1 车手（名次和圈数）以及 ATP/WTA 球员。比分停留在收起的刘海两翼，还有积分榜和你为每支球队选择的提醒。无需账户。</p>
       </div>
       <div class="ex">
         <div class="eave"><div class="mn" aria-hidden="true">
@@ -893,7 +941,7 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
           <div class="mbar"><span class="mut">点按小组件查看详情页</span><span class="mdone">完成</span></div>
         </div></div>
         <h3>点一下就展开的小组件。</h3>
-        <p>点按天气、比分、日历、电池、性能或任务，它的完整页面就会在刘海中打开。直接在刘海里编辑：拖动小组件，它会自动吸附到位，还能选择像素风场景。使用 <span class="pro">Pro</span>，可以添加、移除或调整小组件大小，为每个小组件设置独立场景，并用“股市”关注股票和加密货币。</p>
+        <p>点按天气、比分、日历、电池、性能或任务，它的完整页面就会在刘海中打开。直接在刘海里编辑：拖动小组件，它会自动吸附到位，还能选择像素风场景。使用 <span class="pro">Pro</span>，可以添加、移除或调整小组件大小，为每个小组件设置独立场景，并用“股市”关注行情：来自 CoinGecko 的加密货币（无需账户）、用你的免费 Twelve Data 密钥查看股票和指数、来自 Finnhub 的新闻、价格提醒，以及保存在你 Mac 上的投资组合。</p>
       </div>
       <div class="ex">
         <div class="eave"><div class="mn">
@@ -992,7 +1040,7 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
       </div>
       <div>
         <span class="ric" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg></span>
-        <span class="rtxt"><dt>日历与天气</dt><dd>今天的日程、加入在线会议的按钮、即将开始的会议提醒（<span class="pro">Pro</span>），以及本地天气：未来几小时的降雨、紫外线、空气质量和可调的预警，基于你的大致位置或所选城市。</dd></span>
+        <span class="rtxt"><dt>日历与天气</dt><dd>当天的日程、在线会议的“加入”按钮、日程前提醒（<span class="pro">Pro</span>），以及本地天气：未来几小时的降雨、风、紫外线和空气质量，还有阵风、高温、低温、紫外线或空气质量提醒，可设为夜间静音（大致位置或所选城市）。</dd></span>
       </div>
       <div>
         <span class="ric" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2 2"/><path d="M9 2h6"/></svg></span>
@@ -1055,6 +1103,49 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
         <span class="rtxt"><dt>11 种语言、引导浏览与帮助</dt><dd>Dormer 支持英语、法语、德语、西班牙语、意大利语、巴西葡萄牙语、俄语、日语、简体中文、印地语和阿拉伯语。引导浏览带你认识主要功能；遇到问题时，“帮助”会检查你的安装。</dd></span>
       </div>
     </dl>
+  </div>
+</section>
+
+<section id="security">
+  <div class="wrap">
+    <div class="head">
+      <h2>你的秘密，留在你的 Mac 上。</h2>
+      <p class="lead">无需创建账户。敏感的内容锁在这台 Mac 上，不需要保留的内容从不写入磁盘。</p>
+    </div>
+    <div class="secg">
+      <div class="seal" id="seal">
+        <div class="sstage" aria-hidden="true">
+          <div class="eave"><div class="mn">
+            <div class="mrow"><span class="mic" style="background:#30d15822;color:#30d158"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 5 6v5c0 4.4 3 8.3 7 9.5 4-1.2 7-5.1 7-9.5V6z"/><path d="m9 12 2 2 4-4"/></svg></span><div><span class="mut">GitHub</span><b class="scode"><i data-d="3" style="--i:0"></i><i data-d="8" style="--i:1"></i><i data-d="1" style="--i:2"></i><i class="sp"></i><i data-d="2" style="--i:3"></i><i data-d="0" style="--i:4"></i><i data-d="4" style="--i:5"></i></b></div><span class="stag">已封存</span></div>
+          </div></div>
+          <div class="swire"><b></b></div>
+          <div class="schip"><svg viewBox="0 0 64 64"><path d="M24 6v8M32 6v8M40 6v8M24 50v8M32 50v8M40 50v8M6 24h8M6 32h8M6 40h8M50 24h8M50 32h8M50 40h8"/><rect class="core" x="14" y="14" width="36" height="36" rx="7"/><path class="sh" d="M26.5 31v-4a5.5 5.5 0 0 1 11 0v4"/><rect x="23" y="31" width="18" height="12" rx="3"/><circle cx="32" cy="37" r="1.4" fill="currentColor" stroke="none"/></svg></div>
+        </div>
+        <p class="scap">用这台 Mac 的 Secure Enclave 中的密钥加密。复制出去，在其他 Mac 上也打不开。</p>
+        <button type="button" class="rp" id="sealRp" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg>再看一次</button>
+      </div>
+      <div>
+        <dl class="rest secl">
+      <div>
+        <rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/>
+        <span class="rtxt"><dt>封存的 2FA 验证码<span class="pro">Pro</span></dt><dd>加密它们的密钥永远不会离开你 Mac 的 Secure Enclave：复制的文件或备份在别处都打不开。如果愿意，还可以加上 Touch ID 或密码。</dd></span>
+      </div>
+      <div>
+        <circle cx="7.5" cy="15.5" r="4.5"/><path d="m10.7 12.3 9.3-9.3M17 6l3 3M14.5 8.5l2 2"/>
+        <span class="rtxt"><dt>密钥放在钥匙串里</dt><dd>你的 GitLab、Vercel、Todoist、Twelve Data 和 Finnhub 密钥都保存在这台 Mac 的钥匙串中。Dormer 从不同步或备份它们，从不把它们放进网址，只会发送给各自的服务。</dd></span>
+      </div>
+      <div>
+        <path d="M3 3l18 18"/><path d="M10.6 5.1A10 10 0 0 1 12 5c5 0 9 4.5 10 7a13 13 0 0 1-3.2 4.4M6.6 6.6A13 13 0 0 0 2 12c1 2.5 5 7 10 7a9.7 9.7 0 0 0 5.4-1.6"/><path d="M9.9 9.9a3 3 0 0 0 4.2 4.2"/>
+        <span class="rtxt"><dt>共享屏幕时看不见</dt><dd>你共享屏幕时，验证码会被隐藏。显示验证码时，Dormer 还会请 macOS 不让刘海出现在截屏和录屏中。复制的验证码会在 30 秒后从剪贴板清除。</dd></span>
+      </div>
+      <div>
+        <rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/>
+        <span class="rtxt"><dt>只在内存中，或干脆不保留</dt><dd>剪贴板历史和窗口预览只保存在内存中，退出后就消失。通知历史在你的 Mac 上保留 7 天，不含验证码。向 Claude 或 ChatGPT 提问时，问题会用你自己的账户从 Mac 直接发送到 Anthropic 或 OpenAI。</dd></span>
+      </div>
+        </dl>
+        <p class="secmore"><a href="/zh/privacy/">哪些数据会离开你的 Mac，逐项说明</a></p>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -1139,7 +1230,7 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
       <details><summary>AI 功能需要 API 密钥或其他订阅吗？</summary><p>不需要 API 密钥。Dormer 使用各服务的官方工具，并用你自己的账户登录：ChatGPT 用 Codex（Dormer 会替你安装；可用性取决于你的 ChatGPT 套餐），Claude 用 Claude Code，需要有权使用 Claude Code 的账户。你无需向 Dormer 额外付费。</p></details>
 
       <details><summary>Dormer 支持哪些 AI？</summary><p>Claude、ChatGPT、Claude Code 和 Codex。它们的实时动态以及你的 Claude Code 和 Codex 会话可免费查看；在刘海中提问、授权、回复和使用额度属于 Pro。Dormer 还会显示 Copilot CLI、Cursor、Gemini CLI 或 Antigravity 是否正在工作，并跟踪 Safari、Chrome、Arc 或 Edge 中的 Gemini 和 Perplexity。Pro 版桌宠可以通过 Apple Intelligence（macOS 27.2 或更高版本），或通过 Ollama、LM Studio 运行的本地模型说话。</p></details>
-      <details><summary>我的数据是私密的吗？</summary><p>是的。剪贴板历史保存在你 Mac 的内存中，窗口预览也是。Pro 的通知历史在你的 Mac 上保存 7 天，不含验证码。你选择附到 AI 请求中的内容会发送给该服务商。“一起听”在附近的 Mac 之间直接通信，无需服务器。向 ChatGPT 或 Claude 提的问题直接从你的 Mac 发给 OpenAI 或 Anthropic，从不经过 Dormer。</p></details>
+      <details><summary>我的数据是私密的吗？</summary><p>是的。剪贴板历史保存在你 Mac 的内存中，窗口预览也是。Pro 的通知历史在你的 Mac 上保存 7 天，不含验证码。你选择附到 AI 请求中的内容会发送给该服务商。“一起听”在附近的 Mac 之间直接通信，无需服务器。向 ChatGPT 或 Claude 提的问题直接从你的 Mac 发给 OpenAI 或 Anthropic，从不经过 Dormer。2FA 验证码（Pro）用你 Mac 的 Secure Enclave 中的密钥加密，各服务的密钥保存在它的钥匙串中。</p></details>
       <details><summary>怎么更新？</summary><p>更新是内置的：打开“设置 › 关于 › 检查更新”。你的设置会保留。</p></details>
       <details><summary>怎么退出 Dormer？</summary><p>右键点按刘海 › 退出 Dormer。</p></details>
     </div>
@@ -1819,6 +1910,16 @@ function drawCat(cv, eyes){ // eyes: 'open' | 'left' | 'right' | 'closed' | 'hap
     requestAnimationFrame(frame);
   }
   requestAnimationFrame(frame);
+})();
+
+// the 2FA code seals itself into the chip once, when the security section comes into view; the button replays it
+(function(){
+  const el = document.getElementById('seal'), rp = document.getElementById('sealRp');
+  if (!el || matchMedia('(prefers-reduced-motion: reduce)').matches || !window.IntersectionObserver) return;
+  const play = () => { el.classList.remove('play'); void el.offsetWidth; el.classList.add('play'); };
+  el.classList.add('arm'); rp.hidden = false; rp.addEventListener('click', play);
+  const io = new IntersectionObserver(es => { if (es.some(e => e.isIntersecting)) { io.disconnect(); play(); } }, { threshold: .6 });
+  io.observe(el.querySelector('.sstage'));
 })();
 
 // the last cat sleeps in its dormer, and wakes up when you reach for the button

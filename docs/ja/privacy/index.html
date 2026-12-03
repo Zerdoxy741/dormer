@@ -97,7 +97,7 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
 <header><div class="wrap narrow">
   <h1>プライバシー</h1>
   <p class="lead">Dormer はほとんどすべてを Mac の中に留めます。何がいつ外に出るのかを、ここに正確に書きます。</p>
-  <p class="updated">2026年11月26日更新</p>
+  <p class="updated">2026年12月3日更新</p>
 </div></header>
 <main class="wrap narrow doc">
 <section>
@@ -108,14 +108,16 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
 <h2>権限</h2>
 <p>macOS は、機能が必要としたときに各権限を求めます。許可しなくても構いません。その権限が必要な機能だけが使えなくなります。</p>
 <ul>
-<li><strong>アクセシビリティ:</strong> macOS 標準の表示の代わりにノッチへ音量と明るさを表示し、通話や ChatGPT を追い、ウィンドウスイッチャーを動かすために使います。Dormer は入力内容を記録しません。スイッチャーは画面に表示されている間だけキー入力を読み取ります。</li>
-<li><strong>Mac のサウンド:</strong> イコライザーを音楽に合わせて動かすために使います。音はリアルタイムで解析され、録音されません。</li>
+<li><strong>アクセシビリティ:</strong> macOS 標準の表示の代わりにノッチへ音量と明るさを表示し、通話や ChatGPT を追い、ウィンドウスイッチャーを動かすために使います。Dormer は入力内容を記録しません。スイッチャーは画面に表示されている間だけキー入力を読み取ります。ブラウザでGeminiやPerplexityが回答中かどうかを知るためにも使います。読むのはタブのアドレス（またはウィンドウのタイトル）とボタンのラベルだけで、ページの内容は読みません。</li>
+<li><strong>Mac のサウンド:</strong> イコライザーを音楽に合わせて動かすために使います。音はリアルタイムで解析され、録音されません。ただし、ご自身で開始した会議メモ（Dormer Pro）の間は除きます。</li>
 <li><strong>ミュージックと Spotify:</strong> 再生中の曲を表示・操作するために使います。</li>
 <li><strong>カレンダーとリマインダー:</strong> 今後の予定を表示し、ノッチからリマインダーをスヌーズするために使います。Mac の外には何も出ません。</li>
-<li><strong>マイク（任意）:</strong> Shazam のためだけに、あなたが求めたときに数秒間使います。</li>
+<li><strong>マイク（任意）:</strong> Shazamで依頼したときの数秒間と、録音中の音声入力と会議メモ（Dormer Pro）に使います。音声はMac上で文字起こしされ、何も送信されません。</li>
+<li><strong>音声認識（任意）:</strong> 音声入力と会議メモのため。処理はMac上で行われます。</li>
+<li><strong>オートメーション（任意）:</strong> メッセージで返信を送るため、そしてブラウザで再生中の音楽を読み取り操作するために使います。</li>
 <li><strong>位置情報（任意）:</strong> 天気のために使い、約 1 km に丸められます。</li>
 <li><strong>Bluetooth とローカルネットワーク:</strong> AirPods のアニメーションと、Dormer が動いている近くの Mac の検出（いっしょに聴く）に使います。</li>
-<li><strong>画面収録（任意）:</strong> 質問にスクリーンショットを添付するとき、ウィンドウスイッチャーのプレビュー（メモリ上）、または「画面を見る」を有効にしたときのペットのために限って使います。最後の場合、Apple のオンデバイス AI が Mac 上で画像を説明し、そのあと忘れます。何も送信されません。プレビューとペットが画面を見る機能は、初期設定ではオフです。</li>
+<li><strong>画面収録（任意）:</strong> 質問にスクリーンショットを添付するとき、ウィンドウスイッチャーとDockのウィンドウプレビュー（メモリ上）、画面の収録（動画はMacに保存されます）、または「画面を見る」を有効にしたときのペットのために限って使います。最後の場合、Apple のオンデバイス AI が Mac 上で画像を説明し、そのあと忘れます。何も送信されません。プレビューとペットが画面を見る機能は、初期設定ではオフです。</li>
 </ul>
 
 <h2>クリップボード</h2>
@@ -124,9 +126,17 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
 <h2>通知、ウィンドウ、AI に添付したファイル</h2>
 <ul>
 <li><strong>通知履歴（Dormer Pro、初期設定でオン）:</strong> ノッチに表示された通知は、Mac に 7 日間保存され、あなたのアカウントだけが読め、Time Machine のバックアップから除外され、送信されません。通話、チェックを外した App、確認コードは記録されません。「内容を表示」がオフならメッセージ本文も記録されません。1 件だけ削除する、すべて消去する、履歴をオフにする、のいずれも可能です。</li>
-<li><strong>ウィンドウスイッチャー（初期設定でオフ）:</strong> ウィンドウのタイトルとプレビューはメモリ上に留まります。特定のウィンドウへの直接ショートカットは、その App、タイトル、開いている書類を Mac 上に記憶します。</li>
+<li><strong>ウィンドウスイッチャー（初期設定でオフ）:</strong> ウィンドウのタイトルとプレビューはメモリ上に留まります。特定のウィンドウへの直接ショートカットは、その App、タイトル、開いている書類を Mac 上に記憶します。Dockのプレビュー（Dormer Pro）もメモリ上に置かれます。</li>
 <li><strong>AI に添付したファイル:</strong> あなたが確認したときにだけ、選んだサービスへ送られます。ドロップしたものを Dormer がコピーする必要がある場合は、送信後または削除後にそのコピーを消します。ただしコーディングエージェントが開く必要があるときは、Mac に残ります。</li>
 <li><strong>AI の使用状況:</strong> Dormer は、Claude Code と Codex が Mac に保存しているファイルから使用量の数値を読み取ります。会話の内容を表示したり、認証情報を読んだりはしません。Claude の上限については、「インストール」をクリックしたときに限り、Claude Code の設定にステータス行を追加できます。</li>
+</ul>
+
+<h2>コード、鍵、録音・録画</h2>
+<ul>
+<li><strong>2FAコード（Dormer Pro）:</strong> Macに保存され、そのSecure Enclave内で作られ外に出られない鍵で暗号化されます。コピーしたファイルやバックアップは、ほかのMacでは開けません。送信されることはなく、設定のバックアップにも含まれません。画面共有中は隠され、表示中はノッチをスクリーンショットや収録に写さないようDormerがmacOSに求めます（この要求を無視するキャプチャツールもあります）。コピーしたコードは30秒後にクリップボードから消えます。</li>
+<li><strong>サービスの鍵:</strong> GitLab、Vercel、Todoist、Twelve Data、Finnhubの鍵は、このMacのキーチェーンに保管されます。Dormerはそれらを同期せず、設定のバックアップに含めず、Webアドレスやログに書かず、それぞれのサービスにだけ送ります。</li>
+<li><strong>会議メモと音声入力（Dormer Pro）:</strong> Mac上で文字起こしされ、会議は利用可能な場合AppleのオンデバイスモデルがMac上で要約します。何も送信されません。会議の音声は、残すよう選ばない限り文字起こしのあとに削除されます。画面収録はMacに保存されます。</li>
+<li><strong>設定のバックアップとレイアウトのプロファイル:</strong> 好きな場所に保存するファイルです。プロファイルに含まれるのはノッチのレイアウトだけです。バックアップには、2FAのアカウント、鍵、「株式」のポートフォリオ、会議の録音は一切含まれません。</li>
 </ul>
 
 <h2>診断情報</h2>
@@ -163,7 +173,12 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
 <ul>
 <li><strong>アップデート:</strong> Dormer は GitHub に新しいバージョンがあるか確認し、インストール済みのアプリと同じ証明書、または Dormer の Apple「Developer ID」証明書で署名されたアップデートだけをインストールします。</li>
 <li><strong>Pro ライセンス:</strong> ライセンスキーは、購入を扱う Polar で確認されます。</li>
-<li><strong>天気:</strong> Mac のおおよその位置（約 1 km の精度）または都市名が Open-Meteo に送られます。</li>
+<li><strong>天気:</strong> Mac のおおよその位置（約 1 km の精度）または都市名が Open-Meteo に送られます。予報と空気質のためです。設定で入力した都市もOpen-Meteoで検索されます。</li>
+<li><strong>株式（Dormer Pro）:</strong> フォローしている暗号資産は、アカウントなしでCoinGeckoに問い合わせます。株と指数はTwelve Dataに、ニュースはFinnhubに、ご自身の鍵を追加した場合に限り問い合わせます。為替レートはFrankfurter（欧州中央銀行のレート）から取得します。送るのはフォロー中のシンボルだけで、ウィジェットが画面にあるときかアラートを設定しているときに限ります。ポートフォリオはMacに残ります。</li>
+<li><strong>計算機:</strong> 通貨の換算のために、DormerはFrankfurterにその日のレートを問い合わせ、それ以外は何も送りません。</li>
+<li><strong>GitHub、GitLab、Vercel、タスクのウィジェット:</strong> GitHubは、ご自身のアカウントでサインインした公式ツールghで読み取ります。GitLab（gitlab.comまたは自前のサーバ）、Vercel、Todoistには、ご自身の鍵で直接問い合わせます。問い合わせるのはウィジェットに表示する内容だけです。リマインダーはMacの中にとどまります。</li>
+<li><strong>ペット（Dormer Pro）:</strong> Apple Intelligenceなら、すべてMac上で行われます。OllamaやLM Studioの場合、Dormerが話すのはご自身のMac上のモデル（127.0.0.1）だけです。</li>
+<li><strong>Codexのインストール:</strong> ChatGPT用にCodexのインストールをDormerに頼むと、OpenAIの公式ツールをGitHubからダウンロードします。</li>
 <li><strong>ライブスコア（ESPN）:</strong> この機能をオンにすると、Dormer はスコア、チーム一覧、テニスのランキングを <code>site.api.espn.com</code> に直接リクエストします。リクエストにはスポーツとリーグが含まれます。Dormer は Mac 上でお気に入りに合わせて結果を絞り込み、結果に付属するロゴや旗を読み込みます。ESPN のアカウントは不要です。ESPN には接続に使うパブリック IP アドレスが見えます。この機能は <strong>設定 › スポーツ › 自分のチームを追う</strong> でオフにできます。<a href="https://support.espn.com/hc/en-us/articles/360035445411-Privacy-Policy">ESPN のプライバシーポリシー</a></li>
 <li><strong>歌詞とジャケット:</strong> 曲名とアーティスト名が lrclib.net と Apple の iTunes 検索に送られます。</li>
 <li><strong>Shazam:</strong> 曲を認識するために、録音ではなく音の指紋が Shazam（Apple）に送られます。</li>

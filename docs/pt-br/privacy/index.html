@@ -97,7 +97,7 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
 <header><div class="wrap narrow">
   <h1>Privacidade</h1>
   <p class="lead">O Dormer guarda quase tudo no seu Mac. Aqui está exatamente o que sai dele e quando.</p>
-  <p class="updated">Atualizado em 26 de novembro de 2026</p>
+  <p class="updated">Atualizado em 3 de dezembro de 2026</p>
 </div></header>
 <main class="wrap narrow doc">
 <section>
@@ -108,14 +108,16 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
 <h2>Permissões</h2>
 <p>O macOS pede cada permissão quando um recurso precisa dela. Você pode dizer não: só deixam de funcionar os recursos que dependem dela.</p>
 <ul>
-<li><strong>Acessibilidade:</strong> para mostrar volume e brilho no notch no lugar dos indicadores do próprio macOS, acompanhar chamadas e o ChatGPT e fazer o seletor de janelas funcionar. O Dormer não registra o que você digita; o seletor só lê teclas enquanto está na tela.</li>
-<li><strong>Som do Mac:</strong> para mover o equalizador no ritmo da música. O som é analisado ao vivo; nada é gravado.</li>
+<li><strong>Acessibilidade:</strong> para mostrar volume e brilho no notch no lugar dos indicadores do próprio macOS, acompanhar chamadas e o ChatGPT e fazer o seletor de janelas funcionar. O Dormer não registra o que você digita; o seletor só lê teclas enquanto está na tela. Ela também permite ao Dormer ver quando o Gemini ou o Perplexity está respondendo no seu navegador: ele lê só o endereço da aba (ou o título da janela) e os rótulos dos botões, não a página.</li>
+<li><strong>Som do Mac:</strong> para mover o equalizador no ritmo da música. O som é analisado ao vivo; nada é gravado. Exceto durante as notas de reunião que você mesmo inicia (Dormer Pro).</li>
 <li><strong>Música e Spotify:</strong> para mostrar e controlar a música atual.</li>
 <li><strong>Calendário e Lembretes:</strong> para seus próximos eventos e para adiar um lembrete pelo notch. Nada sai do seu Mac.</li>
-<li><strong>Microfone (opcional):</strong> só para o Shazam, por alguns segundos, quando você pede.</li>
+<li><strong>Microfone (opcional):</strong> para o Shazam, alguns segundos quando você pede, e para o ditado e as notas de reunião (Dormer Pro) enquanto você grava. A fala é transcrita no seu Mac; nada é enviado.</li>
+<li><strong>Reconhecimento de fala (opcional):</strong> para o ditado e as notas de reunião, no seu Mac.</li>
+<li><strong>Automação (opcional):</strong> para enviar uma resposta no Mensagens e para ler e controlar a música de um navegador.</li>
 <li><strong>Localização (opcional):</strong> para a previsão do tempo, arredondada para cerca de 1 km.</li>
 <li><strong>Bluetooth e rede local:</strong> para a animação dos AirPods e para encontrar Macs próximos com o Dormer (Ouvir juntos).</li>
-<li><strong>Gravação de tela (opcional):</strong> só para anexar uma captura a uma pergunta, para as prévias do seletor de janelas (mantidas na memória) ou, com “Olhar sua tela”, para o mascote. Neste último caso, a IA da Apple no dispositivo descreve a imagem no seu Mac e depois a esquece: nada é enviado. As prévias e o olhar do mascote para a tela vêm desativados por padrão.</li>
+<li><strong>Gravação de tela (opcional):</strong> só para anexar uma captura a uma pergunta, para as prévias de janelas no seletor e no Dock (mantidas na memória), para gravar sua tela (o vídeo é salvo no seu Mac) ou, com “Olhar sua tela”, para o mascote. Neste último caso, a IA da Apple no dispositivo descreve a imagem no seu Mac e depois a esquece: nada é enviado. As prévias e o olhar do mascote para a tela vêm desativados por padrão.</li>
 </ul>
 
 <h2>Área de transferência</h2>
@@ -124,9 +126,17 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
 <h2>Notificações, janelas e arquivos anexados à IA</h2>
 <ul>
 <li><strong>Histórico de notificações (Dormer Pro, ativado por padrão):</strong> as notificações exibidas no notch ficam guardadas por 7 dias no seu Mac, legíveis só pela sua conta, excluídas dos backups do Time Machine e nunca enviadas. Chamadas, apps desmarcados e códigos de verificação não são registrados; sem “Mostrar conteúdo”, o texto das mensagens também não. Você pode apagar um item, esvaziar tudo ou desativar o histórico.</li>
-<li><strong>Seletor de janelas (desativado por padrão):</strong> títulos e prévias das janelas ficam na memória. Um atalho direto para uma janela lembra, no seu Mac, o app, o título e o documento aberto.</li>
+<li><strong>Seletor de janelas (desativado por padrão):</strong> títulos e prévias das janelas ficam na memória. Um atalho direto para uma janela lembra, no seu Mac, o app, o título e o documento aberto. As prévias do Dock (Dormer Pro) também ficam na memória.</li>
 <li><strong>Arquivos anexados à IA:</strong> só vão para o serviço que você escolheu, quando você confirma. Se o Dormer precisar copiar algo que você soltou, apaga a cópia depois de enviada ou removida, a menos que um agente de programação precise abri-la: nesse caso ela fica no seu Mac.</li>
 <li><strong>Uso da IA:</strong> o Dormer lê os números de uso nos arquivos que o Claude Code e o Codex guardam no seu Mac, sem mostrar suas conversas nem ler suas credenciais. Para os limites do Claude, pode adicionar uma linha de status aos ajustes do Claude Code, só se você clicar em “Instalar”.</li>
+</ul>
+
+<h2>Códigos, chaves e gravações</h2>
+<ul>
+<li><strong>Códigos 2FA (Dormer Pro):</strong> ficam guardados no seu Mac, criptografados com uma chave criada no Secure Enclave dele e que não pode sair de lá: um arquivo copiado ou um backup não abre em outro Mac. Nunca são enviados e não fazem parte do backup dos ajustes. Enquanto você compartilha a tela, eles ficam ocultos; quando aparecem, o Dormer pede ao macOS para manter o notch fora das capturas e gravações (algumas ferramentas de captura ignoram esse pedido). Um código copiado é apagado da Área de Transferência após 30 segundos.</li>
+<li><strong>Chaves de serviços:</strong> suas chaves do GitLab, Vercel, Todoist, Twelve Data e Finnhub ficam no Keychain deste Mac. O Dormer nunca as sincroniza, nunca as coloca no backup dos ajustes, nunca as escreve em um endereço web ou em um registro e só as envia ao próprio serviço.</li>
+<li><strong>Notas de reunião e ditado (Dormer Pro):</strong> são transcritos no seu Mac, e uma reunião é resumida pelo modelo da Apple no dispositivo quando ele está disponível. Nada é enviado. O áudio de uma reunião é apagado depois da transcrição, a menos que você escolha guardá-lo. As gravações de tela são salvas no seu Mac.</li>
+<li><strong>Backup dos ajustes e perfis de layout:</strong> são arquivos que você guarda onde quiser. Um perfil só contém o layout do notch. O backup nunca contém suas contas 2FA, suas chaves, sua carteira da Bolsa nem suas gravações de reunião.</li>
 </ul>
 
 <h2>Diagnóstico</h2>
@@ -163,7 +173,12 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
 <ul>
 <li><strong>Atualizações:</strong> o Dormer pergunta ao GitHub se há uma nova versão e só instala uma atualização assinada com o mesmo certificado do app instalado ou com o certificado “Developer ID” da Apple do Dormer.</li>
 <li><strong>Licença Pro:</strong> sua chave de licença é verificada com a Polar, que cuida das compras.</li>
-<li><strong>Previsão do tempo:</strong> a localização aproximada do Mac (a cerca de 1 km) ou o nome da cidade é enviado ao Open-Meteo.</li>
+<li><strong>Previsão do tempo:</strong> a localização aproximada do Mac (a cerca de 1 km) ou o nome da cidade é enviado ao Open-Meteo. Isso serve para a previsão e a qualidade do ar. A cidade que você digita nos ajustes também é buscada no Open-Meteo.</li>
+<li><strong>Bolsa (Dormer Pro):</strong> as criptomoedas que você acompanha são pedidas ao CoinGecko, sem conta. Ações e índices são pedidos ao Twelve Data, e as notícias ao Finnhub, com a sua própria chave, só se você adicionar uma. As taxas de câmbio vêm do Frankfurter (taxas do Banco Central Europeu). Só os símbolos que você acompanha são enviados, e só enquanto o widget está na tela ou há um alerta definido. Sua carteira fica no seu Mac.</li>
+<li><strong>Calculadora:</strong> para as conversões de moeda, o Dormer pede ao Frankfurter as taxas do dia e não envia mais nada.</li>
+<li><strong>Widgets do GitHub, GitLab, Vercel e Tarefas:</strong> o GitHub é lido pela ferramenta oficial gh, conectada à sua conta. GitLab (gitlab.com ou o seu próprio servidor), Vercel e Todoist são consultados diretamente, com a sua chave. Só é pedido o que o widget mostra. Os Lembretes ficam no seu Mac.</li>
+<li><strong>Companheiro (Dormer Pro):</strong> com o Apple Intelligence, tudo acontece no seu Mac. Com Ollama ou LM Studio, o Dormer só conversa com o modelo no seu próprio Mac (127.0.0.1).</li>
+<li><strong>Instalação do Codex:</strong> se você pedir ao Dormer para instalar o Codex para o ChatGPT, ele baixa a ferramenta oficial da OpenAI do GitHub.</li>
 <li><strong>Placares ao vivo (ESPN):</strong> quando você ativa este recurso, o Dormer solicita placares, listas de times e rankings de tênis diretamente a <code>site.api.espn.com</code>. As solicitações indicam o esporte e a liga. O Dormer filtra os resultados pelos seus favoritos no seu Mac e carrega os logotipos ou bandeiras que acompanham os resultados. Você não precisa de conta na ESPN. A ESPN vê o endereço IP público com que você se conecta. Você pode desativar o recurso em <strong>Ajustes › Esportes › Seguir meus times</strong>. <a href="https://support.espn.com/hc/en-us/articles/360035445411-Privacy-Policy">Política de privacidade da ESPN</a>.</li>
 <li><strong>Letras e capas:</strong> o título da música e o artista são enviados ao lrclib.net e à busca do iTunes da Apple.</li>
 <li><strong>Shazam:</strong> uma impressão digital do som, não a gravação, é enviada ao Shazam (Apple) para reconhecer a música.</li>

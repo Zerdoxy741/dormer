@@ -38,7 +38,7 @@ var u={"en":"/","fr":"/fr/","de":"/de/","es":"/es/","it":"/it/","pt-BR":"/pt-br/
 if(!p&&P==='en'){var L=navigator.languages||[navigator.language||''];for(var i=0;i<L.length&&!p;i++){var b=String(L[i]).toLowerCase().split('-')[0];if(b==='en')break;p=b==='pt'?'pt-BR':b==='zh'?'zh-Hans':(u[b]?b:null);}}
 if(p&&p!==P&&u[p]&&location.protocol!=='file:'&&location.pathname===u[P])location.replace(u[p]+location.hash);})();</script>
 <script type="application/ld+json">
-{"@context": "https://schema.org", "@graph": [{"@type": "SoftwareApplication", "name": "Dormer", "url": "https://dormernotch.com/ja/", "image": "https://dormernotch.com/icon.png", "operatingSystem": "macOS 14.2+ (Apple silicon)", "applicationCategory": "UtilitiesApplication", "description": "MacBook のノッチを Dynamic Island に。無料の音楽プレーヤー、ファイルの棚、クリップボード履歴に加え、オプションの Pro 機能も。", "downloadUrl": "https://dormernotch.com/download", "inLanguage": "ja", "offers": [{"@type": "Offer", "price": "0", "priceCurrency": "EUR", "description": "無料版と、Dormer Pro の 7 日間無料トライアル"}, {"@type": "Offer", "name": "Dormer Pro", "price": "10.99", "priceCurrency": "EUR", "url": "https://buy.polar.sh/polar_cl_i0J4wAjf6ZKOnhGaEk4EFbYijV0jW689W7zpv001BK6", "priceSpecification": [{"@type": "UnitPriceSpecification", "price": "10.99", "priceCurrency": "EUR"}, {"@type": "UnitPriceSpecification", "priceType": "https://schema.org/StrikethroughPrice", "price": "19.99", "priceCurrency": "EUR"}]}]}, {"@type": "VideoObject", "name": "Dormer — ノッチの中の 2 分間", "description": "MacBook 上の Dormer を紹介する 2 分間のフィルム。音楽、AI、ウィジェット、メッセージ、そしてノッチに住むピクセルの猫。", "thumbnailUrl": "https://dormernotch.com/film/poster.jpg", "uploadDate": "2026-12-14T09:00:00+01:00", "duration": "PT2M46S", "contentUrl": "https://dormernotch.com/film/dormer.mp4", "embedUrl": "https://dormernotch.com/ja/#film", "inLanguage": "ja"}, {"@type": "FAQPage", "inLanguage": "ja", "mainEntity": [{"@type": "Question", "name": "自分のMacで動きますか？", "acceptedAnswer": {"@type": "Answer", "text": "DormerはAppleシリコン搭載で、macOS 14.2（Sonoma）以降のMacで動作します。MacBookのノッチ向けに設計されており、ノッチのない画面ではノッチまたはピルで表示します。"}}, {"@type": "Question", "name": "無料体験はどう動きますか？", "acceptedAnswer": {"@type": "Answer", "text": "初めてDormerを開いてから7日間、Pro機能がオンになります。その後も無料機能は使い続けられ、ライセンスキーでProを解放できます。"}}, {"@type": "Question", "name": "ライセンスは何台のMacで使えますか？", "acceptedAnswer": {"@type": "Answer", "text": "1つのライセンスで1台のMacを有効化できます。新しいMacに移るときは、先にDormerの設定で無効化してから、新しいMacで有効化してください。"}}, {"@type": "Question", "name": "友だちのMacに曲を共有できますか？", "acceptedAnswer": {"@type": "Answer", "text": "はい。相手のMacにもDormer（Proまたは無料体験中）が入っていて、近くにいればWi-FiかBluetoothで共有できます。両方のMacで「設定 › ミュージックとShazam › 近くで共有」をオンにし、曲名の横のボタンを使います。送られるのは曲名、アーティスト、曲のリンクと、あなたの名前だけです。"}}, {"@type": "Question", "name": "コンパニオンはオフにできますか？", "acceptedAnswer": {"@type": "Answer", "text": "はい。「設定 › カスタマイズ › コンパニオン」を開き、「ノッチのコンパニオン」をオフにします。ノッチには残して、ウインドウの上を歩かないようにすることもできます。"}}, {"@type": "Question", "name": "AIにAPIキーや別のサブスクリプションは必要ですか？", "acceptedAnswer": {"@type": "Answer", "text": "APIキーは不要です。Dormerは各サービスの公式ツールを、あなた自身のアカウントでサインインして使います。ChatGPTにはCodex（Dormerがインストールします。利用可否はChatGPTのプランによります）、ClaudeにはClaude Code（Claude Codeを使えるアカウントが必要）です。Dormerへの追加料金はありません。"}}, {"@type": "Question", "name": "DormerはどのAIに対応していますか？", "acceptedAnswer": {"@type": "Answer", "text": "Claude、ChatGPT、Claude Code、Codexです。作業中の表示と、Claude CodeやCodexのセッションは無料で見られます。ノッチでの質問、許可、返信、使用量の上限はProの機能です。Copilot CLI、Cursor、Gemini CLI、Antigravityの作業中も表示し、Safari、Chrome、Arc、EdgeのGeminiとPerplexityも追跡します。Proのコンパニオンは、Apple Intelligence（macOS 27.2以降）か、OllamaやLM Studioのローカルモデルで話せます。"}}, {"@type": "Question", "name": "データは非公開ですか？", "acceptedAnswer": {"@type": "Answer", "text": "はい。クリップボード履歴はMacのメモリ内にとどまり、ウインドウのプレビューも同様です。Proの通知履歴はMac上に7日間保存され、確認コードは含まれません。AIへのリクエストに添付すると選んだものは、そのプロバイダに送られます。「一緒に聴く」は近くのMac同士が、サーバなしで直接通信します。ChatGPTやClaudeへの質問は、Dormerを経由せず、MacからOpenAIやAnthropicへ直接送られます。"}}, {"@type": "Question", "name": "アップデートの方法は？", "acceptedAnswer": {"@type": "Answer", "text": "アップデートは内蔵です。「設定 › 情報 › アップデートを確認」を開いてください。設定は保持されます。"}}, {"@type": "Question", "name": "Dormerを終了するには？", "acceptedAnswer": {"@type": "Answer", "text": "ノッチを右クリック › Dormerを終了。"}}]}]}
+{"@context": "https://schema.org", "@graph": [{"@type": "SoftwareApplication", "name": "Dormer", "url": "https://dormernotch.com/ja/", "image": "https://dormernotch.com/icon.png", "operatingSystem": "macOS 14.2+ (Apple silicon)", "applicationCategory": "UtilitiesApplication", "description": "MacBook のノッチを Dynamic Island に。無料の音楽プレーヤー、ファイルの棚、クリップボード履歴に加え、オプションの Pro 機能も。", "downloadUrl": "https://dormernotch.com/download", "inLanguage": "ja", "offers": [{"@type": "Offer", "price": "0", "priceCurrency": "EUR", "description": "無料版と、Dormer Pro の 7 日間無料トライアル"}, {"@type": "Offer", "name": "Dormer Pro", "price": "10.99", "priceCurrency": "EUR", "url": "https://buy.polar.sh/polar_cl_i0J4wAjf6ZKOnhGaEk4EFbYijV0jW689W7zpv001BK6", "priceSpecification": [{"@type": "UnitPriceSpecification", "price": "10.99", "priceCurrency": "EUR"}, {"@type": "UnitPriceSpecification", "priceType": "https://schema.org/StrikethroughPrice", "price": "19.99", "priceCurrency": "EUR"}]}]}, {"@type": "VideoObject", "name": "Dormer — ノッチの中の 2 分間", "description": "MacBook 上の Dormer を紹介する 2 分間のフィルム。音楽、AI、ウィジェット、メッセージ、そしてノッチに住むピクセルの猫。", "thumbnailUrl": "https://dormernotch.com/film/poster.jpg", "uploadDate": "2026-12-14T09:00:00+01:00", "duration": "PT2M46S", "contentUrl": "https://dormernotch.com/film/dormer.mp4", "embedUrl": "https://dormernotch.com/ja/#film", "inLanguage": "ja"}, {"@type": "FAQPage", "inLanguage": "ja", "mainEntity": [{"@type": "Question", "name": "自分のMacで動きますか？", "acceptedAnswer": {"@type": "Answer", "text": "DormerはAppleシリコン搭載で、macOS 14.2（Sonoma）以降のMacで動作します。MacBookのノッチ向けに設計されており、ノッチのない画面ではノッチまたはピルで表示します。"}}, {"@type": "Question", "name": "無料体験はどう動きますか？", "acceptedAnswer": {"@type": "Answer", "text": "初めてDormerを開いてから7日間、Pro機能がオンになります。その後も無料機能は使い続けられ、ライセンスキーでProを解放できます。"}}, {"@type": "Question", "name": "ライセンスは何台のMacで使えますか？", "acceptedAnswer": {"@type": "Answer", "text": "1つのライセンスで1台のMacを有効化できます。新しいMacに移るときは、先にDormerの設定で無効化してから、新しいMacで有効化してください。"}}, {"@type": "Question", "name": "友だちのMacに曲を共有できますか？", "acceptedAnswer": {"@type": "Answer", "text": "はい。相手のMacにもDormer（Proまたは無料体験中）が入っていて、近くにいればWi-FiかBluetoothで共有できます。両方のMacで「設定 › ミュージックとShazam › 近くで共有」をオンにし、曲名の横のボタンを使います。送られるのは曲名、アーティスト、曲のリンクと、あなたの名前だけです。"}}, {"@type": "Question", "name": "コンパニオンはオフにできますか？", "acceptedAnswer": {"@type": "Answer", "text": "はい。「設定 › カスタマイズ › コンパニオン」を開き、「ノッチのコンパニオン」をオフにします。ノッチには残して、ウインドウの上を歩かないようにすることもできます。"}}, {"@type": "Question", "name": "AIにAPIキーや別のサブスクリプションは必要ですか？", "acceptedAnswer": {"@type": "Answer", "text": "APIキーは不要です。Dormerは各サービスの公式ツールを、あなた自身のアカウントでサインインして使います。ChatGPTにはCodex（Dormerがインストールします。利用可否はChatGPTのプランによります）、ClaudeにはClaude Code（Claude Codeを使えるアカウントが必要）です。Dormerへの追加料金はありません。"}}, {"@type": "Question", "name": "DormerはどのAIに対応していますか？", "acceptedAnswer": {"@type": "Answer", "text": "Claude、ChatGPT、Claude Code、Codexです。作業中の表示と、Claude CodeやCodexのセッションは無料で見られます。ノッチでの質問、許可、返信、使用量の上限はProの機能です。Copilot CLI、Cursor、Gemini CLI、Antigravityの作業中も表示し、Safari、Chrome、Arc、EdgeのGeminiとPerplexityも追跡します。Proのコンパニオンは、Apple Intelligence（macOS 27.2以降）か、OllamaやLM Studioのローカルモデルで話せます。"}}, {"@type": "Question", "name": "データは非公開ですか？", "acceptedAnswer": {"@type": "Answer", "text": "はい。クリップボード履歴はMacのメモリ内にとどまり、ウインドウのプレビューも同様です。Proの通知履歴はMac上に7日間保存され、確認コードは含まれません。AIへのリクエストに添付すると選んだものは、そのプロバイダに送られます。「一緒に聴く」は近くのMac同士が、サーバなしで直接通信します。ChatGPTやClaudeへの質問は、Dormerを経由せず、MacからOpenAIやAnthropicへ直接送られます。2FAコード（Pro）はMacのSecure Enclaveの鍵で暗号化され、各サービスの鍵はそのMacのキーチェーンに保管されます。"}}, {"@type": "Question", "name": "アップデートの方法は？", "acceptedAnswer": {"@type": "Answer", "text": "アップデートは内蔵です。「設定 › 情報 › アップデートを確認」を開いてください。設定は保持されます。"}}, {"@type": "Question", "name": "Dormerを終了するには？", "acceptedAnswer": {"@type": "Answer", "text": "ノッチを右クリック › Dormerを終了。"}}]}]}
 </script>
 <!--/seo-->
 <!--fonts-->
@@ -470,6 +470,7 @@ section{padding:110px 0}
 /* four small exclusives: each one shown as the notch itself, hanging from the top of a screen */
 .exlist{display:grid;grid-template-columns:1fr 1fr;gap:72px 56px;margin-top:84px}
 .ex h3{font-size:26px;line-height:1.15;margin-top:26px}
+.ex h3 .pro{display:inline-block;margin-left:4px;font-family:var(--sans);font-size:13px;font-weight:600;letter-spacing:0;line-height:1.5;color:var(--lamp);border:1px solid rgba(255,207,112,.45);border-radius:6px;padding:0 7px;vertical-align:5px}
 .ex p{color:var(--mist);margin-top:10px;max-width:46ch}
 .eave{border-top:2px solid var(--line2);display:flex;justify-content:center;align-items:flex-start;padding:0 12px;min-height:128px}
 .mn{width:100%;max-width:400px;background:#000;color:#fff;border-radius:0 0 26px 26px;padding:16px 18px 18px;font:13px/1.4 -apple-system,BlinkMacSystemFont,"SF Pro Text",var(--sans);box-shadow:0 18px 40px -12px rgba(4,6,20,.7)}
@@ -549,6 +550,53 @@ section{padding:110px 0}
 .rest dt{font-weight:600;font-size:17.5px;margin-bottom:4px}
 .rest dd{color:var(--mist);font-size:15.5px;line-height:1.55}
 .rest .pro{display:inline-block;margin-left:8px;font-size:12px;font-weight:600;color:var(--lamp);border:1px solid rgba(255,207,112,.45);border-radius:6px;padding:0 6px;vertical-align:1px}
+.rest dd .pro{margin-left:0}
+
+/* security: a code sealed into the Secure Enclave chip (plays once in view, replay on click; static when motion is reduced) */
+.secg{display:grid;grid-template-columns:1fr 1fr;gap:56px;margin-top:48px;align-items:center}
+.seal{display:flex;flex-direction:column;align-items:center;text-align:center}
+.sstage{width:100%;display:flex;flex-direction:column;align-items:center}
+.seal .eave{width:100%;min-height:0}
+.seal .mn .mrow > div{text-align:start}
+.scode{display:flex;height:27px;align-items:center;font-size:19px;font-weight:700;font-variant-numeric:tabular-nums;direction:ltr}
+.scode i{font-style:normal;position:relative;width:.64em;text-align:center}
+.scode i::before{content:attr(data-d);opacity:0}
+.scode i::after{content:"";position:absolute;left:50%;top:50%;width:7px;height:7px;margin:-3.5px 0 0 -3.5px;border-radius:50%;background:#fff}
+.scode i.sp{width:.4em}.scode i.sp::after{display:none}
+.stag{margin-inline-start:auto;font-size:11.5px;font-weight:600;color:var(--lamp);border:1px solid rgba(255,207,112,.45);border-radius:6px;padding:1px 7px;white-space:nowrap}
+.swire{position:relative;width:2px;height:40px;background:repeating-linear-gradient(var(--line2) 0 4px,transparent 4px 8px)}
+.swire b{position:absolute;left:50%;top:0;width:8px;height:8px;margin-left:-4px;border-radius:50%;background:var(--lamp);box-shadow:0 0 10px var(--lamp);opacity:0}
+.schip{width:76px;height:76px;color:var(--lamp);filter:drop-shadow(0 0 14px rgba(255,207,112,.45))}
+.schip svg{width:100%;height:100%;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round;overflow:visible}
+.schip .core{fill:rgba(255,207,112,.1)}
+.scap{color:var(--mist);font-size:15px;line-height:1.55;margin-top:16px;max-width:36ch}
+.rp{margin-top:14px;display:inline-flex;gap:7px;align-items:center;min-height:36px;padding:6px 15px;border-radius:999px;border:1px solid var(--line2);background:none;color:var(--ink);font:inherit;font-size:14px;cursor:pointer;transition:border-color .2s}
+.rp[hidden]{display:none}
+.rp svg{width:15px;height:15px}
+.rp:hover{border-color:rgba(255,207,112,.6)}
+.rp:focus-visible{outline:2px solid var(--lamp);outline-offset:2px}
+.rest.secl{grid-template-columns:1fr;margin-top:0}
+.rest.secl > div:first-child{border-top:0;padding-top:0}
+.secmore{margin-top:6px;padding-top:18px;border-top:1px solid var(--line);font-size:15.5px}
+.secmore a{color:var(--lamp);text-decoration:underline;text-underline-offset:3px}
+.seal.arm:not(.play) .scode i::before{opacity:1}
+.seal.arm:not(.play) .scode i::after{transform:scale(0)}
+.seal.arm:not(.play) .stag{opacity:0}
+.seal.arm:not(.play) .schip .sh{transform:translateY(-4px)}
+.seal.arm:not(.play) .schip{color:#5d6390;filter:none}
+.seal.play .scode i::before{animation:sdig .3s ease calc(.7s + var(--i) * .08s) backwards}
+.seal.play .scode i::after{animation:sdot .3s cubic-bezier(.2,.9,.3,1.2) calc(.78s + var(--i) * .08s) backwards}
+.seal.play .swire b{animation:sbeam .55s ease-in 1.5s}
+.seal.play .schip{animation:schip .55s ease 2s backwards}
+.seal.play .schip .sh{animation:sshut .35s ease 2s backwards}
+.seal.play .stag{animation:sfade .4s ease 2.35s backwards}
+@keyframes sdig{from{opacity:1}to{opacity:0}}
+@keyframes sdot{from{transform:scale(0)}to{transform:scale(1)}}
+@keyframes sbeam{0%{opacity:0;transform:translateY(0)}20%,85%{opacity:1}100%{opacity:0;transform:translateY(34px)}}
+@keyframes schip{from{color:#5d6390;filter:none}to{color:#ffcf70;filter:drop-shadow(0 0 14px rgba(255,207,112,.45))}}
+@keyframes sshut{from{transform:translateY(-4px)}to{transform:none}}
+@keyframes sfade{from{opacity:0}to{opacity:1}}
+@media (max-width:900px){.secg{grid-template-columns:1fr;gap:44px}}
 
 /* pricing */
 .plans{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:52px;max-width:900px}
@@ -663,7 +711,7 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
           
         </p>
         <div class="ctas">
-          <a class="btn pri" href="/download"> <svg/> Mac版をダウンロード</a> <a class="tlink" href="#pricing">Proを7日間無料で</a>
+          <a class="btn pri" href="/download"> <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3a1 1 0 0 1 1 1v9.6l3.3-3.3a1 1 0 1 1 1.4 1.4l-5 5a1 1 0 0 1-1.4 0l-5-5a1 1 0 1 1 1.4-1.4L11 13.6V4a1 1 0 0 1 1-1zM5 19h14a1 1 0 1 1 0 2H5a1 1 0 1 1 0-2z"/></svg> Mac版をダウンロード</a> <a class="tlink" href="#pricing">Proを7日間無料で</a>
         </div>
         <p class="meta">Appleシリコン搭載のMac、macOS 14.2以降に対応。ノッチのために作りました。アカウント不要。</p>
       </div>
@@ -809,10 +857,10 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
       </div>
       <div class="ex">
         <div class="eave"><div class="mn" aria-hidden="true">
-          <div class="mpal"><svg/><span>prod</span><kbd>⌃⌥スペース</kbd></div>
+          <div class="mpal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span>prod</span><kbd>⌃⌥スペース</kbd></div>
           <div class="mlist">
-            <div class="on"><svg/><span><b>prod-web</b><span class="mut">SSHホスト</span></span></div>
-            <div><svg/><span><b>左半分</b><span class="mut">ウインドウ</span></span></div>
+            <div class="on"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="4 17 10 11 4 5"/><line x1="12" y1="19" x2="20" y2="19"/></svg><span><b>prod-web</b><span class="mut">SSHホスト</span></span></div>
+            <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><line x1="12" y1="4" x2="12" y2="20"/></svg><span><b>左半分</b><span class="mut">ウインドウ</span></span></div>
           </div>
         </div></div>
         <h3>ウインドウはきれいに、あとはパレットで。</h3>
@@ -830,7 +878,7 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
       <div class="ex">
         <div class="eave"><div class="mn" aria-hidden="true">
           <div class="mrow"><span class="av" style="background:#f2b48c">L</span><div><span class="mut">メッセージ</span><b>Léa</b><br>今夜来る？</div></div>
-          <div class="mfield"><span>うん、向かってる！</span><i><svg/></i></div>
+          <div class="mfield"><span>うん、向かってる！</span><i><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M6 11l6-6 6 6"/></svg></i></div>
         </div></div>
         <h3>いまの作業を止めずに返信。</h3>
         <p>アクセシビリティの許可があれば、Appが対応している場合はノッチから返信できます。メッセージAppではmacOSがオートメーションの許可も求めることがあります。</p>
@@ -883,7 +931,7 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
           </div>
         </div></div>
         <h3>試合とレースのライブスコア。<span class="pro">Pro</span></h3>
-        <p>サッカークラブ（チャンピオンズリーグ、プレミアリーグ、ラ・リーガ、リーグ・アンなど）、NBAチーム、フォーミュラ1のドライバー（順位と周回）、ATP/WTAの選手を追えます。スコアは閉じたノッチの両側に表示され、キックオフやゴールのバナーも出ます。アカウント不要。</p>
+        <p>サッカーのクラブ（チャンピオンズリーグ、プレミアリーグ、ラ・リーガ、リーグ・アン、MLS…）、NBA・WNBA・NFL・NHL・MLBのチーム、ラグビー（トップ14、シックス・ネーションズ）、F1ドライバー（順位と周回）、ATP/WTAの選手を追いかけられます。スコアは閉じたノッチの両翼に表示され、順位表やチームごとに選んだ通知も届きます。アカウント不要。</p>
       </div>
       <div class="ex">
         <div class="eave"><div class="mn" aria-hidden="true">
@@ -893,7 +941,7 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
           <div class="mbar"><span class="mut">ウィジェットをクリックで詳細ページへ</span><span class="mdone">完了</span></div>
         </div></div>
         <h3>クリックで開くウィジェット。</h3>
-        <p>天気、スコア、カレンダー、バッテリー、パフォーマンス、タスクをクリックすると、詳細ページがノッチいっぱいに開きます。ノッチの中でそのまま編集でき、ウィジェットをドラッグするとぴたりと収まり、ピクセルアートのシーンも選べます。<span class="pro">Pro</span>なら、ウィジェットの追加・削除・サイズ変更、ウィジェットごとのシーン、「株式」での株や暗号資産のチェックも。</p>
+        <p>天気、スコア、カレンダー、バッテリー、パフォーマンス、タスクをクリックすると、詳細ページがノッチいっぱいに開きます。ノッチの中でそのまま編集でき、ウィジェットをドラッグするとぴたりと収まり、ピクセルアートのシーンも選べます。<span class="pro">Pro</span>なら、ウィジェットの追加・削除・サイズ変更、ウィジェットごとのシーン、「株式」でのチェックも（CoinGeckoの暗号資産はアカウント不要、株と指数は無料のTwelve Dataキー、ニュースはFinnhub、価格アラート、Macに残るポートフォリオ）。</p>
       </div>
       <div class="ex">
         <div class="eave"><div class="mn">
@@ -992,7 +1040,7 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
       </div>
       <div>
         <span class="ric" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg></span>
-        <span class="rtxt"><dt>カレンダーと天気</dt><dd>今日の予定、オンライン会議の参加ボタン、まもなく始まる会議の通知（<span class="pro">Pro</span>）、そして大まかな現在地または選んだ都市の天気。数時間先の雨、UV、大気質、調整できるアラートも。</dd></span>
+        <span class="rtxt"><dt>カレンダーと天気</dt><dd>今日の予定、オンライン会議の「参加」ボタン、予定前のリマインダー（<span class="pro">Pro</span>）、そして数時間先の雨、風、UV、空気質がわかる地域の天気。突風、暑さ、寒さ、UV、空気質の通知は、夜間は鳴らさないようにもできます（おおよその現在地または選んだ都市）。</dd></span>
       </div>
       <div>
         <span class="ric" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2 2"/><path d="M9 2h6"/></svg></span>
@@ -1055,6 +1103,49 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
         <span class="rtxt"><dt>11言語、ガイドツアー、ヘルプ</dt><dd>Dormerは英語、フランス語、ドイツ語、スペイン語、イタリア語、ポルトガル語（ブラジル）、ロシア語、日本語、簡体字中国語、ヒンディー語、アラビア語に対応。ガイドツアーで使い方がわかり、困ったときはヘルプがインストールを確認します。</dd></span>
       </div>
     </dl>
+  </div>
+</section>
+
+<section id="security">
+  <div class="wrap">
+    <div class="head">
+      <h2>大切な秘密は、Macの中に。</h2>
+      <p class="lead">アカウントは不要です。大切な情報はこのMacに閉じ込められ、残す必要のないものはディスクに書き込まれません。</p>
+    </div>
+    <div class="secg">
+      <div class="seal" id="seal">
+        <div class="sstage" aria-hidden="true">
+          <div class="eave"><div class="mn">
+            <div class="mrow"><span class="mic" style="background:#30d15822;color:#30d158"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 5 6v5c0 4.4 3 8.3 7 9.5 4-1.2 7-5.1 7-9.5V6z"/><path d="m9 12 2 2 4-4"/></svg></span><div><span class="mut">GitHub</span><b class="scode"><i data-d="3" style="--i:0"></i><i data-d="8" style="--i:1"></i><i data-d="1" style="--i:2"></i><i class="sp"></i><i data-d="2" style="--i:3"></i><i data-d="0" style="--i:4"></i><i data-d="4" style="--i:5"></i></b></div><span class="stag">封印済み</span></div>
+          </div></div>
+          <div class="swire"><b></b></div>
+          <div class="schip"><svg viewBox="0 0 64 64"><path d="M24 6v8M32 6v8M40 6v8M24 50v8M32 50v8M40 50v8M6 24h8M6 32h8M6 40h8M50 24h8M50 32h8M50 40h8"/><rect class="core" x="14" y="14" width="36" height="36" rx="7"/><path class="sh" d="M26.5 31v-4a5.5 5.5 0 0 1 11 0v4"/><rect x="23" y="31" width="18" height="12" rx="3"/><circle cx="32" cy="37" r="1.4" fill="currentColor" stroke="none"/></svg></div>
+        </div>
+        <p class="scap">このMacのSecure Enclaveの鍵で暗号化。コピーしても、ほかのMacでは開けません。</p>
+        <button type="button" class="rp" id="sealRp" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg>もう一度</button>
+      </div>
+      <div>
+        <dl class="rest secl">
+      <div>
+        <rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/>
+        <span class="rtxt"><dt>封印された2FAコード<span class="pro">Pro</span></dt><dd>暗号化に使う鍵は、MacのSecure Enclaveから決して出ません。コピーしたファイルやバックアップは、ほかの場所では開けません。必要ならTouch IDやパスワードも追加できます。</dd></span>
+      </div>
+      <div>
+        <circle cx="7.5" cy="15.5" r="4.5"/><path d="m10.7 12.3 9.3-9.3M17 6l3 3M14.5 8.5l2 2"/>
+        <span class="rtxt"><dt>鍵はキーチェーンに</dt><dd>GitLab、Vercel、Todoist、Twelve Data、Finnhubの鍵は、このMacのキーチェーンに保管されます。Dormerはそれらを同期もバックアップもせず、Webアドレスに含めることもなく、それぞれのサービスにだけ送ります。</dd></span>
+      </div>
+      <div>
+        <path d="M3 3l18 18"/><path d="M10.6 5.1A10 10 0 0 1 12 5c5 0 9 4.5 10 7a13 13 0 0 1-3.2 4.4M6.6 6.6A13 13 0 0 0 2 12c1 2.5 5 7 10 7a9.7 9.7 0 0 0 5.4-1.6"/><path d="M9.9 9.9a3 3 0 0 0 4.2 4.2"/>
+        <span class="rtxt"><dt>画面共有中は見えない</dt><dd>画面を共有しているあいだ、コードは隠されます。表示中は、ノッチをスクリーンショットや収録に写さないようDormerがmacOSに求めます。コピーしたコードは30秒後にクリップボードから消えます。</dd></span>
+      </div>
+      <div>
+        <rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/>
+        <span class="rtxt"><dt>メモリの中だけ、または残さない</dt><dd>クリップボード履歴とウィンドウのプレビューはメモリ上にあり、終了すると消えます。通知履歴は確認コードを除いて7日間Macに残ります。ClaudeやChatGPTへの質問は、ご自身のアカウントでMacからAnthropicやOpenAIへ直接届きます。</dd></span>
+      </div>
+        </dl>
+        <p class="secmore"><a href="/ja/privacy/">Macから出ていくもの（機能ごと）</a></p>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -1139,7 +1230,7 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
       <details><summary>AIにAPIキーや別のサブスクリプションは必要ですか？</summary><p>APIキーは不要です。Dormerは各サービスの公式ツールを、あなた自身のアカウントでサインインして使います。ChatGPTにはCodex（Dormerがインストールします。利用可否はChatGPTのプランによります）、ClaudeにはClaude Code（Claude Codeを使えるアカウントが必要）です。Dormerへの追加料金はありません。</p></details>
 
       <details><summary>DormerはどのAIに対応していますか？</summary><p>Claude、ChatGPT、Claude Code、Codexです。作業中の表示と、Claude CodeやCodexのセッションは無料で見られます。ノッチでの質問、許可、返信、使用量の上限はProの機能です。Copilot CLI、Cursor、Gemini CLI、Antigravityの作業中も表示し、Safari、Chrome、Arc、EdgeのGeminiとPerplexityも追跡します。Proのコンパニオンは、Apple Intelligence（macOS 27.2以降）か、OllamaやLM Studioのローカルモデルで話せます。</p></details>
-      <details><summary>データは非公開ですか？</summary><p>はい。クリップボード履歴はMacのメモリ内にとどまり、ウインドウのプレビューも同様です。Proの通知履歴はMac上に7日間保存され、確認コードは含まれません。AIへのリクエストに添付すると選んだものは、そのプロバイダに送られます。「一緒に聴く」は近くのMac同士が、サーバなしで直接通信します。ChatGPTやClaudeへの質問は、Dormerを経由せず、MacからOpenAIやAnthropicへ直接送られます。</p></details>
+      <details><summary>データは非公開ですか？</summary><p>はい。クリップボード履歴はMacのメモリ内にとどまり、ウインドウのプレビューも同様です。Proの通知履歴はMac上に7日間保存され、確認コードは含まれません。AIへのリクエストに添付すると選んだものは、そのプロバイダに送られます。「一緒に聴く」は近くのMac同士が、サーバなしで直接通信します。ChatGPTやClaudeへの質問は、Dormerを経由せず、MacからOpenAIやAnthropicへ直接送られます。2FAコード（Pro）はMacのSecure Enclaveの鍵で暗号化され、各サービスの鍵はそのMacのキーチェーンに保管されます。</p></details>
       <details><summary>アップデートの方法は？</summary><p>アップデートは内蔵です。「設定 › 情報 › アップデートを確認」を開いてください。設定は保持されます。</p></details>
       <details><summary>Dormerを終了するには？</summary><p>ノッチを右クリック › Dormerを終了。</p></details>
     </div>
@@ -1819,6 +1910,16 @@ function drawCat(cv, eyes){ // eyes: 'open' | 'left' | 'right' | 'closed' | 'hap
     requestAnimationFrame(frame);
   }
   requestAnimationFrame(frame);
+})();
+
+// the 2FA code seals itself into the chip once, when the security section comes into view; the button replays it
+(function(){
+  const el = document.getElementById('seal'), rp = document.getElementById('sealRp');
+  if (!el || matchMedia('(prefers-reduced-motion: reduce)').matches || !window.IntersectionObserver) return;
+  const play = () => { el.classList.remove('play'); void el.offsetWidth; el.classList.add('play'); };
+  el.classList.add('arm'); rp.hidden = false; rp.addEventListener('click', play);
+  const io = new IntersectionObserver(es => { if (es.some(e => e.isIntersecting)) { io.disconnect(); play(); } }, { threshold: .6 });
+  io.observe(el.querySelector('.sstage'));
 })();
 
 // the last cat sleeps in its dormer, and wakes up when you reach for the button
