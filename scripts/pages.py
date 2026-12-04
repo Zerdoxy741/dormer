@@ -93,7 +93,7 @@ def _page(key: str, lang: str, title: str, desc: str, h1: str, lead: str, body: 
 <header><div class="wrap narrow">
   <h1>{h1}</h1>
   <p class="lead">{lead}</p>
-  <p class="updated">{(UPDATED_TERMS if key == "terms" else UPDATED)[lang]}</p>
+  <p class="updated">{(UPDATED_TERMS if key in ("terms", "privacy") else UPDATED)[lang]}</p>
 </div></header>
 <main class="wrap narrow doc">
 <section>
@@ -170,6 +170,7 @@ PRIVACY = {
 
 <h2>Le site dormernotch.com</h2>
 <p>Le site utilise Cloudflare Web Analytics pour compter ses visites : nombre de pages vues, pays, navigateur, site d'où vient le visiteur. Il n'y a ni cookie ni suivi d'une page à l'autre ou d'un site à l'autre, et aucune donnée n'est utilisée pour te reconnaître ni pour de la publicité. On ne voit que des totaux.</p>
+<p>En bas de l'accueil, les badges des sites qui présentent Dormer (comme MacTools Pro) sont chargés depuis ces sites : ils voient l'adresse IP utilisée pour se connecter, comme pour toute image d'un autre site.</p>
 
 <h2>Les fonctions qui utilisent Internet</h2>
 <ul>
@@ -244,6 +245,7 @@ PRIVACY = {
 
 <h2>The dormernotch.com website</h2>
 <p>The website uses Cloudflare Web Analytics to count visits: page views, country, browser, referring site. There are no cookies and no tracking across pages or sites, and no data is used to recognize you or for ads. Only totals are visible.</p>
+<p>At the bottom of the home page, badges from sites that feature Dormer (such as MacTools Pro) are loaded from those sites: they see the IP address used to connect, as with any image from another site.</p>
 
 <h2>Features that use the internet</h2>
 <ul>

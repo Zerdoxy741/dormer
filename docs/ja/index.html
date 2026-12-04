@@ -247,6 +247,12 @@ nav .links a:hover{color:var(--ink)}
 
 /* sections */
 section{padding:110px 0}
+#seen{padding:16px 0 64px;text-align:center}
+#seen .label{font-size:13px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--faint);margin:0 0 18px}
+#seen .badges{display:flex;flex-wrap:wrap;gap:16px 24px;justify-content:center;align-items:center}
+#seen .badges a{display:block;border-radius:10px;transition:opacity .2s}
+#seen .badges a:hover{opacity:.85}
+#seen .badges img{display:block;height:54px;width:auto}
 .head{max-width:760px}
 #film{padding-top:40px}
 .film{position:relative;margin-top:44px;border-radius:16px;overflow:hidden;background:#000;box-shadow:0 0 0 1px rgba(255,207,112,.28),0 40px 90px -40px rgba(4,6,20,.9)}
@@ -908,6 +914,15 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
     <div class="ctas"><a class="btn pri" id="wake" href="/download">Mac版をダウンロード</a></div>
   </div>
 </div>
+
+<section id="seen" aria-labelledby="seen-title">
+  <div class="wrap">
+    <p class="label" id="seen-title">掲載先</p>
+    <div class="badges">
+      <a href="https://www.mactools.pro"><img src="https://www.mactools.pro/mactools-badge-light.svg" alt="Listed on MacTools Pro" /></a>
+    </div>
+  </div>
+</section>
 
 </main>
 <footer>
