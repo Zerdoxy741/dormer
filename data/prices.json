@@ -12,10 +12,10 @@
     },
     "NotchNook": {
       "sync": "notchnook",
-      "lifetime": 19.0,
+      "lifetime": 21.0,
       "monthly": 3.0,
       "currency": "USD",
-      "checked": "2026-12-02",
+      "checked": "2026-12-05",
       "source": "https://lo.cafe/notchnook/"
     },
     "Alcove": {
