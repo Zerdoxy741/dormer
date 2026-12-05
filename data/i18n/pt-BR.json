@@ -837,5 +837,9 @@
  "site.home.5359124087": "Visto em",
  "site.home.8b22b31e41": "Listed on MacTools Pro",
  "site.privacy.7dc06a33e5": "Atualizado em 4 de dezembro de 2026",
- "site.privacy.d1a1cd0229": "No fim da página inicial, os selos dos sites que apresentam o Dormer (como o MacTools Pro) são carregados desses sites: eles veem o endereço IP usado na conexão, como acontece com qualquer imagem de outro site."
+ "site.privacy.d1a1cd0229": "No fim da página inicial, os selos dos sites que apresentam o Dormer (como o MacTools Pro) são carregados desses sites: eles veem o endereço IP usado na conexão, como acontece com qualquer imagem de outro site.",
+ "site.home.8e13f4050b": "<a class=\"btn pri\" href=\"https://buy.polar.sh/polar_cl_i0J4wAjf6ZKOnhGaEk4EFbYijV0jW689W7zpv001BK6\" data-polar-checkout data-polar-checkout-theme=\"dark\">Obter o Dormer Pro</a>",
+ "site.home.d9eba3124c": "<a href=\"/compare/\">Comparar apps de notch</a> <a href=\"/blog/\">Blog</a> <a href=\"https://github.com/Zerdoxy741/dormer\">GitHub</a> <a href=\"https://buy.polar.sh/polar_cl_i0J4wAjf6ZKOnhGaEk4EFbYijV0jW689W7zpv001BK6\" data-polar-checkout data-polar-checkout-theme=\"dark\">Dormer Pro</a> <a href=\"/changelog/\">Versões</a> <a href=\"/privacy/\">Privacidade</a> <a href=\"/legal/\">Aviso legal</a> <a href=\"/terms/\">Termos de uso</a>",
+ "site.privacy.f8f21ebd4e": "Atualizado em 5 de dezembro de 2026",
+ "site.privacy.805b34ac92": "Na página inicial, o botão de compra do Dormer Pro abre o pagamento da Polar sobre a página. O script é carregado do jsDelivr (cdn.jsdelivr.net), que vê o endereço IP usado na conexão. O que você digita para pagar vai direto para a Polar, nunca para o Dormer."
 }

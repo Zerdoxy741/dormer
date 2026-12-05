@@ -837,5 +837,9 @@
  "site.home.5359124087": "见于",
  "site.home.8b22b31e41": "Listed on MacTools Pro",
  "site.privacy.7dc06a33e5": "更新于 2026 年 12 月 4 日",
- "site.privacy.d1a1cd0229": "首页底部展示 Dormer 的网站徽章（例如 MacTools Pro）从这些网站加载：和加载任何其他网站的图片一样，它们会看到用于连接的 IP 地址。"
+ "site.privacy.d1a1cd0229": "首页底部展示 Dormer 的网站徽章（例如 MacTools Pro）从这些网站加载：和加载任何其他网站的图片一样，它们会看到用于连接的 IP 地址。",
+ "site.home.8e13f4050b": "<a class=\"btn pri\" href=\"https://buy.polar.sh/polar_cl_i0J4wAjf6ZKOnhGaEk4EFbYijV0jW689W7zpv001BK6\" data-polar-checkout data-polar-checkout-theme=\"dark\">获取 Dormer Pro</a>",
+ "site.home.d9eba3124c": "<a href=\"/compare/\">对比刘海应用</a> <a href=\"/blog/\">博客</a> <a href=\"https://github.com/Zerdoxy741/dormer\">GitHub</a> <a href=\"https://buy.polar.sh/polar_cl_i0J4wAjf6ZKOnhGaEk4EFbYijV0jW689W7zpv001BK6\" data-polar-checkout data-polar-checkout-theme=\"dark\">Dormer Pro</a> <a href=\"/changelog/\">版本</a> <a href=\"/privacy/\">隐私</a> <a href=\"/legal/\">法律声明</a> <a href=\"/terms/\">使用条款</a>",
+ "site.privacy.f8f21ebd4e": "更新于 2026 年 12 月 5 日",
+ "site.privacy.805b34ac92": "在首页，点击 Dormer Pro 的购买按钮会在页面上方打开 Polar 的结账窗口。其脚本从 jsDelivr（cdn.jsdelivr.net）加载，jsDelivr 会看到用于连接的 IP 地址。你为付款输入的信息直接发送给 Polar，绝不会发给 Dormer。"
 }

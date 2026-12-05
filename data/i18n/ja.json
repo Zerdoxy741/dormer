@@ -837,5 +837,9 @@
  "site.home.5359124087": "掲載先",
  "site.home.8b22b31e41": "Listed on MacTools Pro",
  "site.privacy.7dc06a33e5": "2026年12月4日更新",
- "site.privacy.d1a1cd0229": "ホームページの下部にある、Dormer を紹介しているサイト（MacTools Pro など）のバッジは、それぞれのサイトから読み込まれます。他のサイトの画像と同じく、接続に使われた IP アドレスがそのサイトに見えます。"
+ "site.privacy.d1a1cd0229": "ホームページの下部にある、Dormer を紹介しているサイト（MacTools Pro など）のバッジは、それぞれのサイトから読み込まれます。他のサイトの画像と同じく、接続に使われた IP アドレスがそのサイトに見えます。",
+ "site.home.8e13f4050b": "<a class=\"btn pri\" href=\"https://buy.polar.sh/polar_cl_i0J4wAjf6ZKOnhGaEk4EFbYijV0jW689W7zpv001BK6\" data-polar-checkout data-polar-checkout-theme=\"dark\">Dormer Proを手に入れる</a>",
+ "site.home.d9eba3124c": "<a href=\"/compare/\">ノッチアプリを比較</a> <a href=\"/blog/\">ブログ</a> <a href=\"https://github.com/Zerdoxy741/dormer\">GitHub</a> <a href=\"https://buy.polar.sh/polar_cl_i0J4wAjf6ZKOnhGaEk4EFbYijV0jW689W7zpv001BK6\" data-polar-checkout data-polar-checkout-theme=\"dark\">Dormer Pro</a> <a href=\"/changelog/\">バージョン</a> <a href=\"/privacy/\">プライバシー</a> <a href=\"/legal/\">法的表示</a> <a href=\"/terms/\">利用規約</a>",
+ "site.privacy.f8f21ebd4e": "2026年12月5日更新",
+ "site.privacy.805b34ac92": "ホームページでは、Dormer Pro の購入ボタンを押すとページの上に Polar の決済画面が開きます。そのスクリプトは jsDelivr（cdn.jsdelivr.net）から読み込まれ、接続に使われた IP アドレスが jsDelivr に見えます。支払いのために入力した内容は Polar に直接送られ、Dormer には届きません。"
 }
