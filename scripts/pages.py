@@ -352,6 +352,7 @@ TERMS = {
 <li><strong>Gratuit :</strong> la notch, la musique, le calendrier, la météo et les autres fonctions de base restent gratuites, sans limite de durée.</li>
 <li><strong>Essai :</strong> au premier lancement, l’essai des fonctions Pro démarre et dure 14 jours, sans carte bancaire. À la fin de l'essai, les fonctions Pro se mettent en pause ; tes réglages sont gardés.</li>
 <li><strong>Dormer Pro :</strong> {PRICE['fr']}{PRICE_NOTE['fr']}, payé une seule fois, sans abonnement. Le prix affiché au moment de l'achat fait foi.</li>
+<li><strong>Licence :</strong> une licence Dormer Pro s'active sur deux Mac. Pour passer à un autre Mac, désactive-la dans les réglages de Dormer sur l'ancien, puis active-la sur le nouveau.</li>
 <li><strong>Mises à jour :</strong> les versions publiées après ton achat restent incluses, sans nouveau paiement.</li>
 </ul>
 
@@ -395,6 +396,7 @@ TERMS = {
 <li><strong>Free:</strong> the notch, music, calendar, weather and the other core features stay free, with no time limit.</li>
 <li><strong>Trial:</strong> the 14-day Pro trial starts when you first open Dormer, no card needed. When the trial ends, Pro features pause; your settings are kept.</li>
 <li><strong>Dormer Pro:</strong> {PRICE['en']}{PRICE_NOTE['en']}, paid once, no subscription. The price shown at checkout is the one that applies.</li>
+<li><strong>License:</strong> a Dormer Pro license activates on two Macs. To move to another Mac, deactivate it in Dormer's settings on the old one, then activate it on the new one.</li>
 <li><strong>Updates:</strong> versions released after your purchase stay included, at no extra cost.</li>
 </ul>
 
