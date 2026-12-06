@@ -481,11 +481,14 @@ EN_HEADINGS = {"what's new", "new", "new features", "fixes", "bug fixes", "impro
 
 def _split_notes(notes: str) -> tuple[list, list | None]:
     """From 0.10 the GitHub note is French, then English: the English part starts at the first
-    English heading (« - **What's new** », « - **Fixes** »…). Older notes are French only (None)."""
+    English heading (« - **What's new** », « - **Fixes** »…), or just after « - **English** ». Older notes are French only (None)."""
     lines = [l.strip() for l in notes.splitlines() if l.strip()]
     for i, l in enumerate(lines):
         h = re.fullmatch(r"[•\-*]\s*\*\*(.+?)\*\*", l)
-        if i and h and h.group(1).strip().lower().replace("’", "'") in EN_HEADINGS:
+        name = h.group(1).strip().lower().replace("’", "'") if h else ""
+        if i and name == "english":  # « - **English** » only separates the two parts: shown in neither
+            return lines[:i], lines[i + 1:]
+        if i and name in EN_HEADINGS:
             return lines[:i], lines[i:]
     return lines, None
 
