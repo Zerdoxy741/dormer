@@ -380,6 +380,17 @@ PORTAL = "https://polar.sh/dormer-and-co/portal"   # espace client Polar (clés,
 CONTACT = "info@dormernotch.com"
 
 
+# Pages en une seule adresse (après l'achat, retour du paiement) : affiche la section de la langue choisie sur le site,
+# sinon de la langue du navigateur, sinon l'anglais.
+PICK_LANG_JS = ("<script>(function(){var L=" + json.dumps([LANGS[l][1] for l in ORDER], separators=(',', ':')) +
+                ",p=null;try{p=localStorage.getItem('lang')}catch(e){}\n"
+                "function f(c){c=(c||'').toLowerCase();for(var i=0;i<L.length;i++){if(L[i].toLowerCase()===c)return L[i]}"
+                "c=c.split('-')[0];if(c==='pt')return'pt-BR';if(c==='zh')return'zh-Hans';return L.indexOf(c)>=0?c:null}\n"
+                "var l=f(p);(navigator.languages||[navigator.language]).forEach(function(x){l=l||f(x)});l=l||'en';\n"
+                "var s=document.querySelector('section[lang=\"'+l+'\"]');document.querySelectorAll('body>section').forEach(function(x){x.hidden=x!==s});\n"
+                "document.documentElement.lang=s.lang;if(s.dir)document.documentElement.dir=s.dir;document.title=s.dataset.title;})();</script>")
+
+
 def page_thanks() -> str:
     """Page de retour après l'achat sur Polar (une seule adresse de retour) : le bloc de la langue choisie sur le site,
     sinon de la langue du navigateur, s'affiche. Textes dans data/i18n/thanks.json, gabarit dans scripts/thanks.html."""
@@ -406,14 +417,61 @@ def page_thanks() -> str:
         dir_ = ' dir="rtl"' if rtl else ""
         blocks.append(f'<section lang="{LANGS[l][1]}"{dir_} data-title="{html.escape(u["title"])}"'
                       f'{"" if l == "en" else " hidden"}>\n{body}\n</section>')
-    langs = [LANGS[l][1] for l in ORDER]
-    js = ("<script>(function(){var L=" + json.dumps(langs, separators=(',', ':')) + ",p=null;try{p=localStorage.getItem('lang')}catch(e){}\n"
-          "function f(c){c=(c||'').toLowerCase();for(var i=0;i<L.length;i++){if(L[i].toLowerCase()===c)return L[i]}"
-          "c=c.split('-')[0];if(c==='pt')return'pt-BR';if(c==='zh')return'zh-Hans';return L.indexOf(c)>=0?c:null}\n"
-          "var l=f(p);(navigator.languages||[navigator.language]).forEach(function(x){l=l||f(x)});l=l||'en';\n"
-          "var s=document.querySelector('section[lang=\"'+l+'\"]');document.querySelectorAll('body>section').forEach(function(x){x.hidden=x!==s});\n"
-          "document.documentElement.lang=s.lang;if(s.dir)document.documentElement.dir=s.dir;document.title=s.dataset.title;})();</script>")
-    return src.replace(tpl.group(0), "\n".join(blocks) + "\n" + js)
+    return src.replace(tpl.group(0), "\n".join(blocks) + "\n" + PICK_LANG_JS)
+
+
+CHECKOUT = "https://buy.polar.sh/polar_cl_i0J4wAjf6ZKOnhGaEk4EFbYijV0jW689W7zpv001BK6"
+
+
+def page_return(prices: dict, offer: dict | None) -> str:
+    """Page de retour quand on quitte le paiement Polar : code de réduction (data/i18n/return.json) et nombre de codes
+    restants (functions/api/codes-left.js). Pendant l'offre de lancement (`offer` : code, montant et date de fin déjà
+    formatés par langue, dates ISO), elle montre le code de lancement à la place. Gabarit : scripts/return.html."""
+    t = small("return.json")
+    disc = t["discount"]
+    src = (Path(__file__).resolve().parent / "return.html").read_text()
+    tpl = re.search(r"<!--section-->\n(.*?)\n<!--/section-->", src, re.S)
+    esc = lambda x: html.escape(x, quote=False)
+    attr = lambda x: html.escape(x, quote=True)
+    mail = f'<a href="mailto:{CONTACT}">{CONTACT}</a>'
+    blocks = []
+    for l in ORDER:
+        u = t[l]
+        rtl = LANGS[l][3] == "rtl"
+        loc = LANGS[l][1]   # langue du paiement Polar (si sa traduction est activée ; sinon anglais)
+        launch = ""
+        if offer:
+            amt, until = offer["amount"][l], offer["until"][l]
+            launch = (f'<div class="code rise" data-card="launch" data-from="{offer["from"]}" data-until="{offer["until_iso"]}" hidden style="animation-delay:.8s">\n'
+                      f'    <div class="pct">{esc(u["launch"].format(amount=amt, until=until))}</div>\n'
+                      f'    <div class="row"><span class="val">{esc(offer["code"])}</span><button class="copy" type="button" data-copied="{attr(u["copied"])}">{esc(u["copy"])}</button></div>\n'
+                      f'    <p class="small">{esc(u["launch_small"])}</p>\n'
+                      f'    <div class="cta"><a class="btn" href="{CHECKOUT}?discount_code={offer["code"]}&amp;locale={loc}">{esc(u["launch_cta"].format(amount=amt))}</a>'
+                      f'<a class="alt" href="{path("home", l)}">{esc(u["alt"])}</a></div>\n  </div>\n  ')
+        fill = {"HOME": path("home", l), "HOMELABEL": esc(small("ui.json")[l]["home"]), "LAUNCHCARD": launch,
+                "LEDE": esc(u["lede"].format(price=prices[l])), "LEDEOFFER": ("" if l in ("ja", "zh-Hans") else " ") + esc(u["lede_offer"]), "CODE": disc["code"], "COPY": esc(u["copy"]), "COPIED": attr(u["copied"]),
+                "LEFT": attr(u["left"]), "GONE": esc(u["gone"].format(max=disc["max"])), "BUY": attr(u["buy"]),
+                "CHECKOUT": f"{CHECKOUT}?locale={loc}", "CHECKOUTCODE": f"{CHECKOUT}?discount_code={disc['code']}&amp;locale={loc}",
+                "ASK": esc(u["ask"]).replace("{mail}", mail),
+                **{k.upper(): esc(u[k]) for k in ("tag", "h1", "pct", "small", "cta", "alt", "w1h", "w1p", "w2h", "w2p", "w3h", "w3p")}}
+        body = re.sub(r"@([A-Z0-9]+)@", lambda m: fill[m.group(1)], tpl.group(1))
+        for i in ("g", "t"):
+            body = body.replace(f'id="{i}"', f'id="{i}-{l}"').replace(f"url(#{i})", f"url(#{i}-{l})")
+        dir_ = ' dir="rtl"' if rtl else ""
+        blocks.append(f'<section lang="{LANGS[l][1]}"{dir_} data-title="{html.escape(u["title"])}"'
+                      f'{"" if l == "en" else " hidden"}>\n{body}\n</section>')
+    # Copier ; offre de lancement selon la date ; compteur lu chez Polar (sans réponse : pas de compteur, le code reste)
+    js = ("<script>(function(){var s=document.querySelector('body>section:not([hidden])');if(!s)return;\n"
+          "s.querySelectorAll('.copy').forEach(function(b){b.onclick=function(){var v=b.parentNode.querySelector('.val').textContent;"
+          "try{navigator.clipboard.writeText(v)}catch(e){}b.textContent=b.dataset.copied}});\n"
+          "var L=s.querySelector('[data-card=launch]'),C=s.querySelector('[data-card=code]'),n=Date.now();\n"
+          "var O=s.querySelector('.lede .off');\nif(L&&n>=Date.parse(L.dataset.from+'T00:00:00')&&n<=Date.parse(L.dataset.until+'T23:59:59')){L.hidden=false;C.hidden=true;O.hidden=true;return}\n"
+          "fetch('/api/codes-left').then(function(r){return r.ok?r.json():null}).then(function(d){if(!d||typeof d.left!=='number')return;\n"
+          "if(d.left<=0||!d.active){['.row','.small','.left'].forEach(function(q){var e=C.querySelector(q);if(e)e.hidden=true});"
+          "O.hidden=true;if(d.left<=0)C.querySelector('.gone').hidden=false;C.querySelector('.pct').hidden=true;var a=C.querySelector('.btn');a.href=a.dataset.buy;a.textContent=a.dataset.buyLabel;return}\n"
+          "var e=C.querySelector('.left');e.querySelector('span').innerHTML=e.dataset.t.replace('{n}','<b>'+d.left+'</b>').replace('{max}',d.max);"
+          "e.querySelector('.bar i').style.width=(100*d.left/d.max)+'%';e.hidden=false}).catch(function(){})})();</script>")
+    return src.replace(tpl.group(0), "\n".join(blocks) + "\n" + PICK_LANG_JS + "\n" + js)
 
 
 def llms(file: Path) -> str:

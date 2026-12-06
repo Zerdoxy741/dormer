@@ -665,6 +665,25 @@ def build_languages():
             write(i18n.path(key, lang).strip("/") + "/index.html", out)
     write("404.html", i18n.page_404())
     write("thanks/index.html", i18n.page_thanks())
+    write("return/index.html", i18n.page_return(*return_page_data()))
+
+
+def return_page_data():
+    """Price of Dormer Pro in each language's format, and the launch offer (data/offer.json, when its code is set and
+    it hasn't ended) for the page people reach when they leave the Polar checkout."""
+    import datetime
+
+    def amount(x, lang):
+        s = money(x, "EUR", "fr" if lang == "fr" else "en")
+        return s.replace(".", ",") if i18n.LANGS[lang][0] in COMMA_LANGS else s
+    prices = {l: amount(PRICES["Dormer"]["lifetime"], l) for l in i18n.ORDER}
+    f = ROOT.parent / "data" / "offer.json"
+    o = json.loads(f.read_text()) if f.exists() else {}
+    if not o.get("code") or o["until"] < datetime.date.today().isoformat():
+        return prices, None
+    return prices, {"code": o["code"], "from": o["from"], "until_iso": o["until"],
+                    "amount": {l: amount(o["amount"], l) for l in i18n.ORDER},
+                    "until": {l: note_date(o["until"], l) for l in i18n.ORDER}}
 
 
 def main():
