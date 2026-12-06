@@ -1,0 +1,1127 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Thank you · Dormer Pro</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#1b2147">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/logo.svg?v=2" type="image/svg+xml">
+<style>
+@font-face {font-family: 'Young Serif';font-style: normal;font-weight: 400;font-display: swap;src: url(/fonts/young-serif-latin-400-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}
+@font-face {font-family: 'Young Serif';font-style: normal;font-weight: 400;font-display: swap;src: url(/fonts/young-serif-latin-ext-400-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}
+@font-face {font-family: 'Figtree';font-style: normal;font-weight: 400;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-400-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}
+@font-face {font-family: 'Figtree';font-style: normal;font-weight: 400;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-ext-400-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}
+@font-face {font-family: 'Figtree';font-style: normal;font-weight: 500;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-500-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}
+@font-face {font-family: 'Figtree';font-style: normal;font-weight: 500;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-ext-500-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}
+@font-face {font-family: 'Figtree';font-style: normal;font-weight: 600;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-600-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}
+@font-face {font-family: 'Figtree';font-style: normal;font-weight: 600;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-ext-600-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}
+
+:root{
+  --sky:#1b2147;--sky2:#141936;--deep:#0f1330;--room:#232a5a;
+  --lamp:#ffcf70;--lamp-ink:#241c33;
+  --tile:#6b4a5a;--tile-hi:#80596b;--tile-lo:#4f3546;--brick:#7a4b52;
+  --ink:#f3ead8;--mist:#b3b8da;--faint:#8a91bb;
+  --line:rgba(243,234,216,.13);--line2:rgba(243,234,216,.24);
+  --serif:"Young Serif",Georgia,serif;
+  --sans:"Figtree",-apple-system,BlinkMacSystemFont,sans-serif;
+  --ease:cubic-bezier(.22,1,.36,1);
+}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{min-height:100vh;background-color:var(--sky);background-image:linear-gradient(180deg,var(--sky) 0,var(--sky) 55%,var(--sky2) 85%,var(--deep) 100%);color:var(--ink);font:17px/1.6 var(--sans);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit}
+.stars{position:fixed;inset:0;pointer-events:none;background-image:
+  radial-gradient(1.2px 1.2px at 8% 14%,#fff8 50%,transparent),radial-gradient(1px 1px at 22% 38%,#fff6 50%,transparent),
+  radial-gradient(1.4px 1.4px at 37% 9%,#fff9 50%,transparent),radial-gradient(1px 1px at 64% 22%,#fff7 50%,transparent),
+  radial-gradient(1.2px 1.2px at 78% 11%,#fff8 50%,transparent),radial-gradient(1px 1px at 91% 31%,#fff6 50%,transparent),
+  radial-gradient(1px 1px at 13% 63%,#fff5 50%,transparent),radial-gradient(1.2px 1.2px at 86% 58%,#fff6 50%,transparent),
+  radial-gradient(1px 1px at 52% 46%,#fff4 50%,transparent),radial-gradient(1px 1px at 70% 74%,#fff4 50%,transparent)}
+.moon{position:absolute;top:72px;right:9vw;width:46px;height:46px;border-radius:50%;box-shadow:-11px 6px 0 0 #e9e1d2;transform:rotate(-20deg);opacity:.9}
+
+nav{max-width:1080px;margin:0 auto;padding:20px 28px;display:flex;align-items:center;justify-content:space-between;position:relative;z-index:2}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font:22px var(--serif)}
+.brand svg{width:28px;height:28px}
+nav .home{color:var(--mist);text-decoration:none;font-size:15px}
+nav .home:hover{color:var(--ink)}
+
+main{max-width:1080px;margin:0 auto;padding:8px 28px 72px;position:relative}
+.hero{display:grid;justify-items:center;text-align:center}
+
+/* La lucarne : sa fenêtre s'allume quand la page arrive */
+.dormer{width:260px;height:auto;overflow:visible;margin-bottom:6px}
+.dormer .glow{opacity:0;transform-origin:130px 128px;transform:scale(.6);animation:glow 1.4s .35s var(--ease) forwards}
+.dormer .pane{fill:#0b0e22;animation:on .5s .35s ease-out forwards}
+.dormer .cat{opacity:0;animation:cat .6s 1.05s var(--ease) forwards}
+.dormer .tail{transform-origin:138px 168px;animation:tail 3.2s 1.8s ease-in-out infinite}
+@keyframes on{to{fill:var(--lamp)}}
+@keyframes glow{to{opacity:1;transform:none}}
+@keyframes cat{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+@keyframes tail{0%,70%,100%{transform:none}80%{transform:rotate(-14deg)}90%{transform:rotate(4deg)}}
+
+.tag{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:600;color:var(--lamp);letter-spacing:.01em;margin:4px 0 14px}
+.tag i{width:7px;height:7px;border-radius:50%;background:var(--lamp);box-shadow:0 0 0 4px rgba(255,207,112,.18)}
+h1{font:400 clamp(40px,5vw,64px)/1.04 var(--serif);letter-spacing:-.012em;margin:0;text-wrap:balance}
+.lede{max-width:600px;margin:16px auto 0;color:var(--mist);font-size:18px;text-wrap:pretty}
+.rise{opacity:0;transform:translateY(10px);animation:rise .7s var(--ease) forwards}
+@keyframes rise{to{opacity:1;transform:none}}
+
+/* Trois étapes */
+.steps{margin:52px auto 0;max-width:920px;display:grid;grid-template-columns:repeat(3,1fr);gap:14px;counter-reset:s;padding:0;list-style:none}
+.step{position:relative;border-radius:20px;background:rgba(255,255,255,.055);border:1px solid var(--line);padding:22px 22px 24px;min-width:0}
+.step::before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:rgba(255,207,112,.14);color:var(--lamp);font-weight:600;font-size:15px;margin-bottom:14px}
+.step h2{font:600 18px/1.3 var(--sans);margin:0 0 6px;letter-spacing:0}
+.step p{margin:0;color:var(--mist);font-size:15.5px;line-height:1.55}
+.path{display:inline-flex;flex-wrap:wrap;align-items:center;gap:6px 4px;margin-top:12px;font-size:14px;color:var(--ink)}
+.path span{background:rgba(255,255,255,.08);border:1px solid var(--line);border-radius:7px;padding:2px 8px}
+.path i{display:inline-flex;align-items:center;gap:4px;font-style:normal}
+.path b{color:var(--faint);display:inline-flex}
+
+/* Le champ, comme dans les Réglages de Dormer */
+.field{margin-top:14px;display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.field .in{flex:1 1 96px;min-width:96px;height:28px;border-radius:6px;background:#1d1f2b;border:1px solid rgba(255,255,255,.12);font:13px/26px ui-monospace,Menlo,monospace;color:var(--ink);padding:0 8px;white-space:nowrap;overflow:hidden;text-overflow:clip;position:relative}
+.field .bs{display:flex;gap:6px}
+.field .b{height:28px;border-radius:6px;padding:0 10px;font:500 13px/28px -apple-system,var(--sans);background:rgba(255,255,255,.12);color:var(--ink);flex:none}
+.field .b.go{background:var(--lamp);color:var(--lamp-ink)}
+
+/* Bas de page : trois réponses courtes */
+.faq{margin:44px auto 0;max-width:920px;display:grid;grid-template-columns:repeat(3,1fr);gap:28px;border-top:1px solid var(--line);padding-top:28px}
+.faq h3{font:600 15.5px/1.4 var(--sans);margin:0 0 4px}
+.faq p{margin:0;color:var(--mist);font-size:15px;line-height:1.55}
+.faq a{text-underline-offset:3px;text-decoration-color:var(--line2)}
+.faq a:hover{text-decoration-color:var(--lamp)}
+
+.dl{margin:40px auto 0;display:flex;gap:14px;align-items:center;justify-content:center;flex-wrap:wrap;color:var(--mist);font-size:15.5px}
+.btn{display:inline-flex;align-items:center;gap:10px;border-radius:12px;padding:12px 20px;font-weight:600;font-size:15.5px;text-decoration:none;background:var(--lamp);color:var(--lamp-ink);transition:background .2s,transform .2s,box-shadow .2s}
+.btn:hover{background:#ffdb8f;box-shadow:0 10px 28px -8px rgba(255,207,112,.55);transform:translateY(-1px)}
+.btn:active{transform:scale(.98)}
+.btn svg{width:17px;height:17px}
+
+@media (max-width:820px){
+  .steps,.faq{grid-template-columns:1fr}
+  .faq{gap:20px}
+  .moon{right:24px;top:64px;width:34px;height:34px;box-shadow:-8px 5px 0 0 #e9e1d2}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-delay:0s!important;animation-iteration-count:1!important}
+  .btn:hover{transform:none}
+}
+html:lang(ru) body{font-family:-apple-system,system-ui,sans-serif}html:lang(ja) body{font-family:-apple-system,"Hiragino Sans",sans-serif}html:lang(zh-Hans) body{font-family:-apple-system,"PingFang SC",sans-serif}html:lang(hi) body{font-family:-apple-system,"Kohinoor Devanagari",sans-serif;line-height:1.75}html:lang(ar) body{font-family:-apple-system,"Geeza Pro",sans-serif;line-height:1.75}
+html:lang(ru) h1,html:lang(ja) h1,html:lang(zh-Hans) h1,html:lang(hi) h1,html:lang(ar) h1{font-family:inherit;font-weight:700;letter-spacing:0;line-height:1.2}
+html:lang(ru) .brand,html:lang(ja) .brand,html:lang(zh-Hans) .brand,html:lang(hi) .brand,html:lang(ar) .brand{font-family:"Young Serif",Georgia,serif}
+[dir=rtl] .path svg{transform:scaleX(-1)}
+[dir=rtl] .moon{right:auto;left:9vw;transform:scaleX(-1) rotate(-20deg)}
+</style>
+</head>
+<body>
+<div class="stars" aria-hidden="true"></div>
+<div class="moon" aria-hidden="true"></div>
+<section lang="en" data-title="Thank you · Dormer Pro">
+<nav>
+  <a class="brand" href="/">
+    <svg viewBox="0 0 28 28" aria-hidden="true"><path d="M3 13 14 4l11 9v1H3z" fill="#6b4a5a"/><rect x="6" y="13" width="16" height="12" rx="2" fill="#232a5a"/><rect x="10.5" y="16" width="7" height="7" rx="1" fill="#ffcf70"/></svg>
+    Dormer
+  </a>
+  <a class="home" href="/">Dormer home</a>
+</nav>
+
+<main>
+  <section class="hero">
+    <svg class="dormer" viewBox="0 0 260 210" aria-hidden="true">
+      <defs>
+        <radialGradient id="g-en" cx="50%" cy="50%" r="50%">
+          <stop offset="0" stop-color="#ffcf70" stop-opacity=".55"/>
+          <stop offset=".45" stop-color="#ffcf70" stop-opacity=".16"/>
+          <stop offset="1" stop-color="#ffcf70" stop-opacity="0"/>
+        </radialGradient>
+        <pattern id="t-en" width="14" height="8" patternUnits="userSpaceOnUse">
+          <rect width="14" height="8" fill="#6b4a5a"/>
+          <path d="M0 7.5q3.5-4 7 0t7 0" fill="none" stroke="#4f3546" stroke-width="1.2"/>
+        </pattern>
+      </defs>
+      <ellipse class="glow" cx="130" cy="128" rx="128" ry="92" fill="url(#g-en)"/>
+      <!-- toit en pente derrière -->
+      <path d="M0 200 40 150h180l40 50z" fill="url(#t-en)"/>
+      <!-- cheminée -->
+      <rect x="196" y="112" width="22" height="44" fill="#7a4b52"/><rect x="192" y="106" width="30" height="8" rx="1" fill="#5f3940"/>
+      <!-- la lucarne -->
+      <rect x="78" y="92" width="104" height="94" fill="#232a5a"/>
+      <path d="M62 98 130 40l68 58" fill="none" stroke="#4f3546" stroke-width="10" stroke-linejoin="round"/>
+      <path d="M66 96 130 42l64 54z" fill="url(#t-en)"/>
+      <circle cx="130" cy="74" r="7" fill="#3a2433"/>
+      <!-- fenêtre -->
+      <rect x="98" y="104" width="64" height="72" rx="4" fill="#3a2433"/>
+      <rect class="pane" x="103" y="109" width="54" height="62" rx="2"/>
+      <!-- le chat en pixels, assis sur le rebord -->
+      <g class="cat" fill="#241c33">
+        <rect x="138" y="152" width="14" height="19"/>
+        <rect x="136" y="141" width="18" height="13"/>
+        <rect x="136" y="136" width="4" height="6"/><rect x="150" y="136" width="4" height="6"/>
+        <g class="tail"><rect x="134" y="166" width="6" height="5"/><rect x="132" y="158" width="4" height="10"/></g>
+      </g>
+      <rect x="103" y="138" width="54" height="3" fill="#3a2433"/>
+      <rect x="128.5" y="109" width="3" height="31" fill="#3a2433"/>
+      <rect x="94" y="174" width="72" height="6" rx="1" fill="#4f3546"/>
+    </svg>
+
+    <div class="tag rise" style="animation-delay:.9s"><i></i>Payment received</div>
+    <h1 class="rise" style="animation-delay:1s">Thank you. Dormer Pro is yours.</h1>
+    <p class="lede rise" style="animation-delay:1.08s">Your license key is on its way by email. One minute of setup left.</p>
+  </section>
+
+  <ol class="steps">
+    <li class="step rise" style="animation-delay:1.2s">
+      <h2>Copy your key</h2>
+      <p>It’s in the email from Polar, the service that handles our payments. It usually arrives within a minute.</p>
+    </li>
+    <li class="step rise" style="animation-delay:1.27s">
+      <h2>Open Settings</h2>
+      <p>In Dormer’s Settings, the license is on the About page, below Updates.</p>
+      <div class="path"><span>Settings</span><i><b aria-hidden="true"><svg viewBox="0 0 8 12" width="6" height="9"><path d="M2 1.5 6.5 6 2 10.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></b><span>About</span></i><i><b aria-hidden="true"><svg viewBox="0 0 8 12" width="6" height="9"><path d="M2 1.5 6.5 6 2 10.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></b><span>License</span></i></div>
+    </li>
+    <li class="step rise" style="animation-delay:1.34s">
+      <h2>Paste, then Activate</h2>
+      <p>Every Pro feature unlocks right away on this Mac.</p>
+      <div class="field" aria-hidden="true"><div class="in" dir="ltr">A3F9-C2E1</div><div class="bs"><div class="b">Paste</div><div class="b go">Activate</div></div></div>
+    </li>
+  </ol>
+
+  <div class="faq rise" style="animation-delay:1.45s">
+    <div>
+      <h3>Two Macs per license</h3>
+      <p>Activate the same key on your second Mac. To switch Macs, choose “Remove from this Mac” on the old one.</p>
+    </div>
+    <div>
+      <h3>No email?</h3>
+      <p>Check your spam folder. Your key is also in your <a href="https://polar.sh/dormer-and-co/portal">Polar customer portal</a>.</p>
+    </div>
+    <div>
+      <h3>A question?</h3>
+      <p>Write to <a href="mailto:info@dormernotch.com">info@dormernotch.com</a>. We answer ourselves.</p>
+    </div>
+  </div>
+
+  <div class="dl rise" style="animation-delay:1.55s">
+    <span>Dormer isn’t on this Mac yet?</span>
+    <a class="btn" href="/download"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v12m0 0-5-5m5 5 5-5M5 20h14"/></svg>Download for Mac</a>
+  </div>
+</main>
+</section>
+<section lang="fr" data-title="Merci · Dormer Pro" hidden>
+<nav>
+  <a class="brand" href="/fr/">
+    <svg viewBox="0 0 28 28" aria-hidden="true"><path d="M3 13 14 4l11 9v1H3z" fill="#6b4a5a"/><rect x="6" y="13" width="16" height="12" rx="2" fill="#232a5a"/><rect x="10.5" y="16" width="7" height="7" rx="1" fill="#ffcf70"/></svg>
+    Dormer
+  </a>
+  <a class="home" href="/fr/">Accueil Dormer</a>
+</nav>
+
+<main>
+  <section class="hero">
+    <svg class="dormer" viewBox="0 0 260 210" aria-hidden="true">
+      <defs>
+        <radialGradient id="g-fr" cx="50%" cy="50%" r="50%">
+          <stop offset="0" stop-color="#ffcf70" stop-opacity=".55"/>
+          <stop offset=".45" stop-color="#ffcf70" stop-opacity=".16"/>
+          <stop offset="1" stop-color="#ffcf70" stop-opacity="0"/>
+        </radialGradient>
+        <pattern id="t-fr" width="14" height="8" patternUnits="userSpaceOnUse">
+          <rect width="14" height="8" fill="#6b4a5a"/>
+          <path d="M0 7.5q3.5-4 7 0t7 0" fill="none" stroke="#4f3546" stroke-width="1.2"/>
+        </pattern>
+      </defs>
+      <ellipse class="glow" cx="130" cy="128" rx="128" ry="92" fill="url(#g-fr)"/>
+      <!-- toit en pente derrière -->
+      <path d="M0 200 40 150h180l40 50z" fill="url(#t-fr)"/>
+      <!-- cheminée -->
+      <rect x="196" y="112" width="22" height="44" fill="#7a4b52"/><rect x="192" y="106" width="30" height="8" rx="1" fill="#5f3940"/>
+      <!-- la lucarne -->
+      <rect x="78" y="92" width="104" height="94" fill="#232a5a"/>
+      <path d="M62 98 130 40l68 58" fill="none" stroke="#4f3546" stroke-width="10" stroke-linejoin="round"/>
+      <path d="M66 96 130 42l64 54z" fill="url(#t-fr)"/>
+      <circle cx="130" cy="74" r="7" fill="#3a2433"/>
+      <!-- fenêtre -->
+      <rect x="98" y="104" width="64" height="72" rx="4" fill="#3a2433"/>
+      <rect class="pane" x="103" y="109" width="54" height="62" rx="2"/>
+      <!-- le chat en pixels, assis sur le rebord -->
+      <g class="cat" fill="#241c33">
+        <rect x="138" y="152" width="14" height="19"/>
+        <rect x="136" y="141" width="18" height="13"/>
+        <rect x="136" y="136" width="4" height="6"/><rect x="150" y="136" width="4" height="6"/>
+        <g class="tail"><rect x="134" y="166" width="6" height="5"/><rect x="132" y="158" width="4" height="10"/></g>
+      </g>
+      <rect x="103" y="138" width="54" height="3" fill="#3a2433"/>
+      <rect x="128.5" y="109" width="3" height="31" fill="#3a2433"/>
+      <rect x="94" y="174" width="72" height="6" rx="1" fill="#4f3546"/>
+    </svg>
+
+    <div class="tag rise" style="animation-delay:.9s"><i></i>Paiement reçu</div>
+    <h1 class="rise" style="animation-delay:1s">Merci, Dormer Pro est à toi.</h1>
+    <p class="lede rise" style="animation-delay:1.08s">Ta clé de licence arrive par e-mail. Il reste une minute de réglage.</p>
+  </section>
+
+  <ol class="steps">
+    <li class="step rise" style="animation-delay:1.2s">
+      <h2>Copie ta clé</h2>
+      <p>Elle est dans l’e-mail de Polar, le service qui gère nos paiements. Il arrive en général dans la minute.</p>
+    </li>
+    <li class="step rise" style="animation-delay:1.27s">
+      <h2>Ouvre les réglages</h2>
+      <p>Dans les Réglages de Dormer, la licence se trouve sur la page À propos, sous les mises à jour.</p>
+      <div class="path"><span>Réglages</span><i><b aria-hidden="true"><svg viewBox="0 0 8 12" width="6" height="9"><path d="M2 1.5 6.5 6 2 10.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></b><span>À propos</span></i><i><b aria-hidden="true"><svg viewBox="0 0 8 12" width="6" height="9"><path d="M2 1.5 6.5 6 2 10.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></b><span>Licence</span></i></div>
+    </li>
+    <li class="step rise" style="animation-delay:1.34s">
+      <h2>Colle, puis Activer</h2>
+      <p>Toutes les fonctions Pro se débloquent tout de suite sur ce Mac.</p>
+      <div class="field" aria-hidden="true"><div class="in" dir="ltr">A3F9-C2E1</div><div class="bs"><div class="b">Coller</div><div class="b go">Activer</div></div></div>
+    </li>
+  </ol>
+
+  <div class="faq rise" style="animation-delay:1.45s">
+    <div>
+      <h3>Deux Mac par licence</h3>
+      <p>Active la même clé sur ton deuxième Mac. Pour changer de Mac, choisis « Retirer de ce Mac » sur l’ancien.</p>
+    </div>
+    <div>
+      <h3>Pas d’e-mail ?</h3>
+      <p>Regarde dans les indésirables. Ta clé est aussi dans ton <a href="https://polar.sh/dormer-and-co/portal">espace client Polar</a>.</p>
+    </div>
+    <div>
+      <h3>Une question ?</h3>
+      <p>Écris à <a href="mailto:info@dormernotch.com">info@dormernotch.com</a>. On répond nous-mêmes.</p>
+    </div>
+  </div>
+
+  <div class="dl rise" style="animation-delay:1.55s">
+    <span>Dormer n’est pas encore sur ce Mac ?</span>
+    <a class="btn" href="/download"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v12m0 0-5-5m5 5 5-5M5 20h14"/></svg>Télécharger pour Mac</a>
+  </div>
+</main>
+</section>
+<section lang="de" data-title="Danke · Dormer Pro" hidden>
+<nav>
+  <a class="brand" href="/de/">
+    <svg viewBox="0 0 28 28" aria-hidden="true"><path d="M3 13 14 4l11 9v1H3z" fill="#6b4a5a"/><rect x="6" y="13" width="16" height="12" rx="2" fill="#232a5a"/><rect x="10.5" y="16" width="7" height="7" rx="1" fill="#ffcf70"/></svg>
+    Dormer
+  </a>
+  <a class="home" href="/de/">Dormer-Startseite</a>
+</nav>
+
+<main>
+  <section class="hero">
+    <svg class="dormer" viewBox="0 0 260 210" aria-hidden="true">
+      <defs>
+        <radialGradient id="g-de" cx="50%" cy="50%" r="50%">
+          <stop offset="0" stop-color="#ffcf70" stop-opacity=".55"/>
+          <stop offset=".45" stop-color="#ffcf70" stop-opacity=".16"/>
+          <stop offset="1" stop-color="#ffcf70" stop-opacity="0"/>
+        </radialGradient>
+        <pattern id="t-de" width="14" height="8" patternUnits="userSpaceOnUse">
+          <rect width="14" height="8" fill="#6b4a5a"/>
+          <path d="M0 7.5q3.5-4 7 0t7 0" fill="none" stroke="#4f3546" stroke-width="1.2"/>
+        </pattern>
+      </defs>
+      <ellipse class="glow" cx="130" cy="128" rx="128" ry="92" fill="url(#g-de)"/>
+      <!-- toit en pente derrière -->
+      <path d="M0 200 40 150h180l40 50z" fill="url(#t-de)"/>
+      <!-- cheminée -->
+      <rect x="196" y="112" width="22" height="44" fill="#7a4b52"/><rect x="192" y="106" width="30" height="8" rx="1" fill="#5f3940"/>
+      <!-- la lucarne -->
+      <rect x="78" y="92" width="104" height="94" fill="#232a5a"/>
+      <path d="M62 98 130 40l68 58" fill="none" stroke="#4f3546" stroke-width="10" stroke-linejoin="round"/>
+      <path d="M66 96 130 42l64 54z" fill="url(#t-de)"/>
+      <circle cx="130" cy="74" r="7" fill="#3a2433"/>
+      <!-- fenêtre -->
+      <rect x="98" y="104" width="64" height="72" rx="4" fill="#3a2433"/>
+      <rect class="pane" x="103" y="109" width="54" height="62" rx="2"/>
+      <!-- le chat en pixels, assis sur le rebord -->
+      <g class="cat" fill="#241c33">
+        <rect x="138" y="152" width="14" height="19"/>
+        <rect x="136" y="141" width="18" height="13"/>
+        <rect x="136" y="136" width="4" height="6"/><rect x="150" y="136" width="4" height="6"/>
+        <g class="tail"><rect x="134" y="166" width="6" height="5"/><rect x="132" y="158" width="4" height="10"/></g>
+      </g>
+      <rect x="103" y="138" width="54" height="3" fill="#3a2433"/>
+      <rect x="128.5" y="109" width="3" height="31" fill="#3a2433"/>
+      <rect x="94" y="174" width="72" height="6" rx="1" fill="#4f3546"/>
+    </svg>
+
+    <div class="tag rise" style="animation-delay:.9s"><i></i>Zahlung erhalten</div>
+    <h1 class="rise" style="animation-delay:1s">Danke! Dormer Pro gehört dir.</h1>
+    <p class="lede rise" style="animation-delay:1.08s">Dein Lizenzschlüssel kommt per E-Mail. Noch eine Minute Einrichtung.</p>
+  </section>
+
+  <ol class="steps">
+    <li class="step rise" style="animation-delay:1.2s">
+      <h2>Schlüssel kopieren</h2>
+      <p>Er steht in der E-Mail von Polar, dem Dienst, der unsere Zahlungen abwickelt. Sie kommt meist innerhalb einer Minute.</p>
+    </li>
+    <li class="step rise" style="animation-delay:1.27s">
+      <h2>Einstellungen öffnen</h2>
+      <p>In den Einstellungen von Dormer findest du die Lizenz auf der Seite „Über“, unter den Updates.</p>
+      <div class="path"><span>Einstellungen</span><i><b aria-hidden="true"><svg viewBox="0 0 8 12" width="6" height="9"><path d="M2 1.5 6.5 6 2 10.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></b><span>Über</span></i><i><b aria-hidden="true"><svg viewBox="0 0 8 12" width="6" height="9"><path d="M2 1.5 6.5 6 2 10.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></b><span>Lizenz</span></i></div>
+    </li>
+    <li class="step rise" style="animation-delay:1.34s">
+      <h2>Einsetzen, dann Aktivieren</h2>
+      <p>Alle Pro-Funktionen sind auf diesem Mac sofort freigeschaltet.</p>
+      <div class="field" aria-hidden="true"><div class="in" dir="ltr">A3F9-C2E1</div><div class="bs"><div class="b">Einsetzen</div><div class="b go">Aktivieren</div></div></div>
+    </li>
+  </ol>
+
+  <div class="faq rise" style="animation-delay:1.45s">
+    <div>
+      <h3>Zwei Macs pro Lizenz</h3>
+      <p>Aktiviere denselben Schlüssel auf deinem zweiten Mac. Zum Wechseln wählst du auf dem alten Mac „Von diesem Mac entfernen“.</p>
+    </div>
+    <div>
+      <h3>Keine E-Mail?</h3>
+      <p>Schau im Spam-Ordner nach. Dein Schlüssel steht auch in deinem <a href="https://polar.sh/dormer-and-co/portal">Polar-Kundenportal</a>.</p>
+    </div>
+    <div>
+      <h3>Eine Frage?</h3>
+      <p>Schreib an <a href="mailto:info@dormernotch.com">info@dormernotch.com</a>. Wir antworten selbst.</p>
+    </div>
+  </div>
+
+  <div class="dl rise" style="animation-delay:1.55s">
+    <span>Dormer ist noch nicht auf diesem Mac?</span>
+    <a class="btn" href="/download"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v12m0 0-5-5m5 5 5-5M5 20h14"/></svg>Für Mac laden</a>
+  </div>
+</main>
+</section>
+<section lang="es" data-title="Gracias · Dormer Pro" hidden>
+<nav>
+  <a class="brand" href="/es/">
+    <svg viewBox="0 0 28 28" aria-hidden="true"><path d="M3 13 14 4l11 9v1H3z" fill="#6b4a5a"/><rect x="6" y="13" width="16" height="12" rx="2" fill="#232a5a"/><rect x="10.5" y="16" width="7" height="7" rx="1" fill="#ffcf70"/></svg>
+    Dormer
+  </a>
+  <a class="home" href="/es/">Inicio de Dormer</a>
+</nav>
+
+<main>
+  <section class="hero">
+    <svg class="dormer" viewBox="0 0 260 210" aria-hidden="true">
+      <defs>
+        <radialGradient id="g-es" cx="50%" cy="50%" r="50%">
+          <stop offset="0" stop-color="#ffcf70" stop-opacity=".55"/>
+          <stop offset=".45" stop-color="#ffcf70" stop-opacity=".16"/>
+          <stop offset="1" stop-color="#ffcf70" stop-opacity="0"/>
+        </radialGradient>
+        <pattern id="t-es" width="14" height="8" patternUnits="userSpaceOnUse">
+          <rect width="14" height="8" fill="#6b4a5a"/>
+          <path d="M0 7.5q3.5-4 7 0t7 0" fill="none" stroke="#4f3546" stroke-width="1.2"/>
+        </pattern>
+      </defs>
+      <ellipse class="glow" cx="130" cy="128" rx="128" ry="92" fill="url(#g-es)"/>
+      <!-- toit en pente derrière -->
+      <path d="M0 200 40 150h180l40 50z" fill="url(#t-es)"/>
+      <!-- cheminée -->
+      <rect x="196" y="112" width="22" height="44" fill="#7a4b52"/><rect x="192" y="106" width="30" height="8" rx="1" fill="#5f3940"/>
+      <!-- la lucarne -->
+      <rect x="78" y="92" width="104" height="94" fill="#232a5a"/>
+      <path d="M62 98 130 40l68 58" fill="none" stroke="#4f3546" stroke-width="10" stroke-linejoin="round"/>
+      <path d="M66 96 130 42l64 54z" fill="url(#t-es)"/>
+      <circle cx="130" cy="74" r="7" fill="#3a2433"/>
+      <!-- fenêtre -->
+      <rect x="98" y="104" width="64" height="72" rx="4" fill="#3a2433"/>
+      <rect class="pane" x="103" y="109" width="54" height="62" rx="2"/>
+      <!-- le chat en pixels, assis sur le rebord -->
+      <g class="cat" fill="#241c33">
+        <rect x="138" y="152" width="14" height="19"/>
+        <rect x="136" y="141" width="18" height="13"/>
+        <rect x="136" y="136" width="4" height="6"/><rect x="150" y="136" width="4" height="6"/>
+        <g class="tail"><rect x="134" y="166" width="6" height="5"/><rect x="132" y="158" width="4" height="10"/></g>
+      </g>
+      <rect x="103" y="138" width="54" height="3" fill="#3a2433"/>
+      <rect x="128.5" y="109" width="3" height="31" fill="#3a2433"/>
+      <rect x="94" y="174" width="72" height="6" rx="1" fill="#4f3546"/>
+    </svg>
+
+    <div class="tag rise" style="animation-delay:.9s"><i></i>Pago recibido</div>
+    <h1 class="rise" style="animation-delay:1s">Gracias. Dormer Pro ya es tuyo.</h1>
+    <p class="lede rise" style="animation-delay:1.08s">Tu clave de licencia llega por correo. Queda un minuto de configuración.</p>
+  </section>
+
+  <ol class="steps">
+    <li class="step rise" style="animation-delay:1.2s">
+      <h2>Copia tu clave</h2>
+      <p>Está en el correo de Polar, el servicio que gestiona nuestros pagos. Suele llegar en menos de un minuto.</p>
+    </li>
+    <li class="step rise" style="animation-delay:1.27s">
+      <h2>Abre los ajustes</h2>
+      <p>En los Ajustes de Dormer, la licencia está en la página Acerca de, debajo de las actualizaciones.</p>
+      <div class="path"><span>Ajustes</span><i><b aria-hidden="true"><svg viewBox="0 0 8 12" width="6" height="9"><path d="M2 1.5 6.5 6 2 10.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></b><span>Acerca de</span></i><i><b aria-hidden="true"><svg viewBox="0 0 8 12" width="6" height="9"><path d="M2 1.5 6.5 6 2 10.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></b><span>Licencia</span></i></div>
+    </li>
+    <li class="step rise" style="animation-delay:1.34s">
+      <h2>Pega y pulsa Activar</h2>
+      <p>Todas las funciones Pro se desbloquean al momento en este Mac.</p>
+      <div class="field" aria-hidden="true"><div class="in" dir="ltr">A3F9-C2E1</div><div class="bs"><div class="b">Pegar</div><div class="b go">Activar</div></div></div>
+    </li>
+  </ol>
+
+  <div class="faq rise" style="animation-delay:1.45s">
+    <div>
+      <h3>Dos Mac por licencia</h3>
+      <p>Activa la misma clave en tu segundo Mac. Para cambiar de Mac, elige «Retirar de este Mac» en el anterior.</p>
+    </div>
+    <div>
+      <h3>¿No te llega el correo?</h3>
+      <p>Mira en la carpeta de spam. Tu clave también está en tu <a href="https://polar.sh/dormer-and-co/portal">portal de cliente de Polar</a>.</p>
+    </div>
+    <div>
+      <h3>¿Alguna pregunta?</h3>
+      <p>Escribe a <a href="mailto:info@dormernotch.com">info@dormernotch.com</a>. Respondemos nosotros mismos.</p>
+    </div>
+  </div>
+
+  <div class="dl rise" style="animation-delay:1.55s">
+    <span>¿Dormer aún no está en este Mac?</span>
+    <a class="btn" href="/download"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v12m0 0-5-5m5 5 5-5M5 20h14"/></svg>Descargar para Mac</a>
+  </div>
+</main>
+</section>
+<section lang="it" data-title="Grazie · Dormer Pro" hidden>
+<nav>
+  <a class="brand" href="/it/">
+    <svg viewBox="0 0 28 28" aria-hidden="true"><path d="M3 13 14 4l11 9v1H3z" fill="#6b4a5a"/><rect x="6" y="13" width="16" height="12" rx="2" fill="#232a5a"/><rect x="10.5" y="16" width="7" height="7" rx="1" fill="#ffcf70"/></svg>
+    Dormer
+  </a>
+  <a class="home" href="/it/">Home di Dormer</a>
+</nav>
+
+<main>
+  <section class="hero">
+    <svg class="dormer" viewBox="0 0 260 210" aria-hidden="true">
+      <defs>
+        <radialGradient id="g-it" cx="50%" cy="50%" r="50%">
+          <stop offset="0" stop-color="#ffcf70" stop-opacity=".55"/>
+          <stop offset=".45" stop-color="#ffcf70" stop-opacity=".16"/>
+          <stop offset="1" stop-color="#ffcf70" stop-opacity="0"/>
+        </radialGradient>
+        <pattern id="t-it" width="14" height="8" patternUnits="userSpaceOnUse">
+          <rect width="14" height="8" fill="#6b4a5a"/>
+          <path d="M0 7.5q3.5-4 7 0t7 0" fill="none" stroke="#4f3546" stroke-width="1.2"/>
+        </pattern>
+      </defs>
+      <ellipse class="glow" cx="130" cy="128" rx="128" ry="92" fill="url(#g-it)"/>
+      <!-- toit en pente derrière -->
+      <path d="M0 200 40 150h180l40 50z" fill="url(#t-it)"/>
+      <!-- cheminée -->
+      <rect x="196" y="112" width="22" height="44" fill="#7a4b52"/><rect x="192" y="106" width="30" height="8" rx="1" fill="#5f3940"/>
+      <!-- la lucarne -->
+      <rect x="78" y="92" width="104" height="94" fill="#232a5a"/>
+      <path d="M62 98 130 40l68 58" fill="none" stroke="#4f3546" stroke-width="10" stroke-linejoin="round"/>
+      <path d="M66 96 130 42l64 54z" fill="url(#t-it)"/>
+      <circle cx="130" cy="74" r="7" fill="#3a2433"/>
+      <!-- fenêtre -->
+      <rect x="98" y="104" width="64" height="72" rx="4" fill="#3a2433"/>
+      <rect class="pane" x="103" y="109" width="54" height="62" rx="2"/>
+      <!-- le chat en pixels, assis sur le rebord -->
+      <g class="cat" fill="#241c33">
+        <rect x="138" y="152" width="14" height="19"/>
+        <rect x="136" y="141" width="18" height="13"/>
+        <rect x="136" y="136" width="4" height="6"/><rect x="150" y="136" width="4" height="6"/>
+        <g class="tail"><rect x="134" y="166" width="6" height="5"/><rect x="132" y="158" width="4" height="10"/></g>
+      </g>
+      <rect x="103" y="138" width="54" height="3" fill="#3a2433"/>
+      <rect x="128.5" y="109" width="3" height="31" fill="#3a2433"/>
+      <rect x="94" y="174" width="72" height="6" rx="1" fill="#4f3546"/>
+    </svg>
+
+    <div class="tag rise" style="animation-delay:.9s"><i></i>Pagamento ricevuto</div>
+    <h1 class="rise" style="animation-delay:1s">Grazie, Dormer Pro è tuo.</h1>
+    <p class="lede rise" style="animation-delay:1.08s">La tua chiave di licenza arriva via email. Manca un minuto di configurazione.</p>
+  </section>
+
+  <ol class="steps">
+    <li class="step rise" style="animation-delay:1.2s">
+      <h2>Copia la chiave</h2>
+      <p>La trovi nell’email di Polar, il servizio che gestisce i nostri pagamenti. Di solito arriva entro un minuto.</p>
+    </li>
+    <li class="step rise" style="animation-delay:1.27s">
+      <h2>Apri le impostazioni</h2>
+      <p>Nelle Impostazioni di Dormer, la licenza è nella pagina Informazioni, sotto gli aggiornamenti.</p>
+      <div class="path"><span>Impostazioni</span><i><b aria-hidden="true"><svg viewBox="0 0 8 12" width="6" height="9"><path d="M2 1.5 6.5 6 2 10.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></b><span>Informazioni</span></i><i><b aria-hidden="true"><svg viewBox="0 0 8 12" width="6" height="9"><path d="M2 1.5 6.5 6 2 10.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></b><span>Licenza</span></i></div>
+    </li>
+    <li class="step rise" style="animation-delay:1.34s">
+      <h2>Incolla, poi Attiva</h2>
+      <p>Tutte le funzioni Pro si sbloccano subito su questo Mac.</p>
+      <div class="field" aria-hidden="true"><div class="in" dir="ltr">A3F9-C2E1</div><div class="bs"><div class="b">Incolla</div><div class="b go">Attiva</div></div></div>
+    </li>
+  </ol>
+
+  <div class="faq rise" style="animation-delay:1.45s">
+    <div>
+      <h3>Due Mac per licenza</h3>
+      <p>Attiva la stessa chiave sul tuo secondo Mac. Per cambiare Mac, scegli «Rimuovi da questo Mac» su quello vecchio.</p>
+    </div>
+    <div>
+      <h3>Nessuna email?</h3>
+      <p>Controlla nella posta indesiderata. La chiave è anche nel tuo <a href="https://polar.sh/dormer-and-co/portal">portale cliente Polar</a>.</p>
+    </div>
+    <div>
+      <h3>Una domanda?</h3>
+      <p>Scrivi a <a href="mailto:info@dormernotch.com">info@dormernotch.com</a>. Rispondiamo noi, di persona.</p>
+    </div>
+  </div>
+
+  <div class="dl rise" style="animation-delay:1.55s">
+    <span>Dormer non è ancora su questo Mac?</span>
+    <a class="btn" href="/download"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v12m0 0-5-5m5 5 5-5M5 20h14"/></svg>Scarica per Mac</a>
+  </div>
+</main>
+</section>
+<section lang="pt-BR" data-title="Obrigado · Dormer Pro" hidden>
+<nav>
+  <a class="brand" href="/pt-br/">
+    <svg viewBox="0 0 28 28" aria-hidden="true"><path d="M3 13 14 4l11 9v1H3z" fill="#6b4a5a"/><rect x="6" y="13" width="16" height="12" rx="2" fill="#232a5a"/><rect x="10.5" y="16" width="7" height="7" rx="1" fill="#ffcf70"/></svg>
+    Dormer
+  </a>
+  <a class="home" href="/pt-br/">Início do Dormer</a>
+</nav>
+
+<main>
+  <section class="hero">
+    <svg class="dormer" viewBox="0 0 260 210" aria-hidden="true">
+      <defs>
+        <radialGradient id="g-pt-BR" cx="50%" cy="50%" r="50%">
+          <stop offset="0" stop-color="#ffcf70" stop-opacity=".55"/>
+          <stop offset=".45" stop-color="#ffcf70" stop-opacity=".16"/>
+          <stop offset="1" stop-color="#ffcf70" stop-opacity="0"/>
+        </radialGradient>
+        <pattern id="t-pt-BR" width="14" height="8" patternUnits="userSpaceOnUse">
+          <rect width="14" height="8" fill="#6b4a5a"/>
+          <path d="M0 7.5q3.5-4 7 0t7 0" fill="none" stroke="#4f3546" stroke-width="1.2"/>
+        </pattern>
+      </defs>
+      <ellipse class="glow" cx="130" cy="128" rx="128" ry="92" fill="url(#g-pt-BR)"/>
+      <!-- toit en pente derrière -->
+      <path d="M0 200 40 150h180l40 50z" fill="url(#t-pt-BR)"/>
+      <!-- cheminée -->
+      <rect x="196" y="112" width="22" height="44" fill="#7a4b52"/><rect x="192" y="106" width="30" height="8" rx="1" fill="#5f3940"/>
+      <!-- la lucarne -->
+      <rect x="78" y="92" width="104" height="94" fill="#232a5a"/>
+      <path d="M62 98 130 40l68 58" fill="none" stroke="#4f3546" stroke-width="10" stroke-linejoin="round"/>
+      <path d="M66 96 130 42l64 54z" fill="url(#t-pt-BR)"/>
+      <circle cx="130" cy="74" r="7" fill="#3a2433"/>
+      <!-- fenêtre -->
+      <rect x="98" y="104" width="64" height="72" rx="4" fill="#3a2433"/>
+      <rect class="pane" x="103" y="109" width="54" height="62" rx="2"/>
+      <!-- le chat en pixels, assis sur le rebord -->
+      <g class="cat" fill="#241c33">
+        <rect x="138" y="152" width="14" height="19"/>
+        <rect x="136" y="141" width="18" height="13"/>
+        <rect x="136" y="136" width="4" height="6"/><rect x="150" y="136" width="4" height="6"/>
+        <g class="tail"><rect x="134" y="166" width="6" height="5"/><rect x="132" y="158" width="4" height="10"/></g>
+      </g>
+      <rect x="103" y="138" width="54" height="3" fill="#3a2433"/>
+      <rect x="128.5" y="109" width="3" height="31" fill="#3a2433"/>
+      <rect x="94" y="174" width="72" height="6" rx="1" fill="#4f3546"/>
+    </svg>
+
+    <div class="tag rise" style="animation-delay:.9s"><i></i>Pagamento recebido</div>
+    <h1 class="rise" style="animation-delay:1s">Obrigado! O Dormer Pro é seu.</h1>
+    <p class="lede rise" style="animation-delay:1.08s">Sua chave de licença chega por e-mail. Falta um minuto de configuração.</p>
+  </section>
+
+  <ol class="steps">
+    <li class="step rise" style="animation-delay:1.2s">
+      <h2>Copie sua chave</h2>
+      <p>Ela está no e-mail da Polar, o serviço que cuida dos nossos pagamentos. Costuma chegar em menos de um minuto.</p>
+    </li>
+    <li class="step rise" style="animation-delay:1.27s">
+      <h2>Abra os ajustes</h2>
+      <p>Nos Ajustes do Dormer, a licença fica na página Sobre, abaixo das atualizações.</p>
+      <div class="path"><span>Ajustes</span><i><b aria-hidden="true"><svg viewBox="0 0 8 12" width="6" height="9"><path d="M2 1.5 6.5 6 2 10.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></b><span>Sobre</span></i><i><b aria-hidden="true"><svg viewBox="0 0 8 12" width="6" height="9"><path d="M2 1.5 6.5 6 2 10.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></b><span>Licença</span></i></div>
+    </li>
+    <li class="step rise" style="animation-delay:1.34s">
+      <h2>Cole e clique em Ativar</h2>
+      <p>Todos os recursos Pro são liberados na hora neste Mac.</p>
+      <div class="field" aria-hidden="true"><div class="in" dir="ltr">A3F9-C2E1</div><div class="bs"><div class="b">Colar</div><div class="b go">Ativar</div></div></div>
+    </li>
+  </ol>
+
+  <div class="faq rise" style="animation-delay:1.45s">
+    <div>
+      <h3>Dois Macs por licença</h3>
+      <p>Ative a mesma chave no seu segundo Mac. Para trocar de Mac, escolha “Remover deste Mac” no antigo.</p>
+    </div>
+    <div>
+      <h3>Não recebeu o e-mail?</h3>
+      <p>Olhe na pasta de spam. Sua chave também está no seu <a href="https://polar.sh/dormer-and-co/portal">portal de cliente da Polar</a>.</p>
+    </div>
+    <div>
+      <h3>Alguma dúvida?</h3>
+      <p>Escreva para <a href="mailto:info@dormernotch.com">info@dormernotch.com</a>. Nós mesmos respondemos.</p>
+    </div>
+  </div>
+
+  <div class="dl rise" style="animation-delay:1.55s">
+    <span>O Dormer ainda não está neste Mac?</span>
+    <a class="btn" href="/download"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v12m0 0-5-5m5 5 5-5M5 20h14"/></svg>Baixar para Mac</a>
+  </div>
+</main>
+</section>
+<section lang="ru" data-title="Спасибо · Dormer Pro" hidden>
+<nav>
+  <a class="brand" href="/ru/">
+    <svg viewBox="0 0 28 28" aria-hidden="true"><path d="M3 13 14 4l11 9v1H3z" fill="#6b4a5a"/><rect x="6" y="13" width="16" height="12" rx="2" fill="#232a5a"/><rect x="10.5" y="16" width="7" height="7" rx="1" fill="#ffcf70"/></svg>
+    Dormer
+  </a>
+  <a class="home" href="/ru/">Главная Dormer</a>
+</nav>
+
+<main>
+  <section class="hero">
+    <svg class="dormer" viewBox="0 0 260 210" aria-hidden="true">
+      <defs>
+        <radialGradient id="g-ru" cx="50%" cy="50%" r="50%">
+          <stop offset="0" stop-color="#ffcf70" stop-opacity=".55"/>
+          <stop offset=".45" stop-color="#ffcf70" stop-opacity=".16"/>
+          <stop offset="1" stop-color="#ffcf70" stop-opacity="0"/>
+        </radialGradient>
+        <pattern id="t-ru" width="14" height="8" patternUnits="userSpaceOnUse">
+          <rect width="14" height="8" fill="#6b4a5a"/>
+          <path d="M0 7.5q3.5-4 7 0t7 0" fill="none" stroke="#4f3546" stroke-width="1.2"/>
+        </pattern>
+      </defs>
+      <ellipse class="glow" cx="130" cy="128" rx="128" ry="92" fill="url(#g-ru)"/>
+      <!-- toit en pente derrière -->
+      <path d="M0 200 40 150h180l40 50z" fill="url(#t-ru)"/>
+      <!-- cheminée -->
+      <rect x="196" y="112" width="22" height="44" fill="#7a4b52"/><rect x="192" y="106" width="30" height="8" rx="1" fill="#5f3940"/>
+      <!-- la lucarne -->
+      <rect x="78" y="92" width="104" height="94" fill="#232a5a"/>
+      <path d="M62 98 130 40l68 58" fill="none" stroke="#4f3546" stroke-width="10" stroke-linejoin="round"/>
+      <path d="M66 96 130 42l64 54z" fill="url(#t-ru)"/>
+      <circle cx="130" cy="74" r="7" fill="#3a2433"/>
+      <!-- fenêtre -->
+      <rect x="98" y="104" width="64" height="72" rx="4" fill="#3a2433"/>
+      <rect class="pane" x="103" y="109" width="54" height="62" rx="2"/>
+      <!-- le chat en pixels, assis sur le rebord -->
+      <g class="cat" fill="#241c33">
+        <rect x="138" y="152" width="14" height="19"/>
+        <rect x="136" y="141" width="18" height="13"/>
+        <rect x="136" y="136" width="4" height="6"/><rect x="150" y="136" width="4" height="6"/>
+        <g class="tail"><rect x="134" y="166" width="6" height="5"/><rect x="132" y="158" width="4" height="10"/></g>
+      </g>
+      <rect x="103" y="138" width="54" height="3" fill="#3a2433"/>
+      <rect x="128.5" y="109" width="3" height="31" fill="#3a2433"/>
+      <rect x="94" y="174" width="72" height="6" rx="1" fill="#4f3546"/>
+    </svg>
+
+    <div class="tag rise" style="animation-delay:.9s"><i></i>Оплата получена</div>
+    <h1 class="rise" style="animation-delay:1s">Спасибо! Dormer Pro теперь твой.</h1>
+    <p class="lede rise" style="animation-delay:1.08s">Лицензионный ключ придёт по почте. Осталась минута настройки.</p>
+  </section>
+
+  <ol class="steps">
+    <li class="step rise" style="animation-delay:1.2s">
+      <h2>Скопируй ключ</h2>
+      <p>Он в письме от Polar — сервиса, который принимает наши платежи. Обычно письмо приходит в течение минуты.</p>
+    </li>
+    <li class="step rise" style="animation-delay:1.27s">
+      <h2>Открой настройки</h2>
+      <p>В настройках Dormer лицензия находится на странице «О программе», под обновлениями.</p>
+      <div class="path"><span>Настройки</span><i><b aria-hidden="true"><svg viewBox="0 0 8 12" width="6" height="9"><path d="M2 1.5 6.5 6 2 10.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></b><span>О программе</span></i><i><b aria-hidden="true"><svg viewBox="0 0 8 12" width="6" height="9"><path d="M2 1.5 6.5 6 2 10.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></b><span>Лицензия</span></i></div>
+    </li>
+    <li class="step rise" style="animation-delay:1.34s">
+      <h2>Вставь и нажми «Активировать»</h2>
+      <p>Все функции Pro сразу откроются на этом Mac.</p>
+      <div class="field" aria-hidden="true"><div class="in" dir="ltr">A3F9-C2E1</div><div class="bs"><div class="b">Вставить</div><div class="b go">Активировать</div></div></div>
+    </li>
+  </ol>
+
+  <div class="faq rise" style="animation-delay:1.45s">
+    <div>
+      <h3>Два Mac на лицензию</h3>
+      <p>Активируй тот же ключ на втором Mac. Чтобы сменить Mac, выбери «Удалить с этого Mac» на старом.</p>
+    </div>
+    <div>
+      <h3>Нет письма?</h3>
+      <p>Проверь папку «Спам». Ключ также есть в твоём <a href="https://polar.sh/dormer-and-co/portal">личном кабинете Polar</a>.</p>
+    </div>
+    <div>
+      <h3>Есть вопрос?</h3>
+      <p>Пиши на <a href="mailto:info@dormernotch.com">info@dormernotch.com</a>. Отвечаем сами.</p>
+    </div>
+  </div>
+
+  <div class="dl rise" style="animation-delay:1.55s">
+    <span>Dormer ещё не установлен на этом Mac?</span>
+    <a class="btn" href="/download"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v12m0 0-5-5m5 5 5-5M5 20h14"/></svg>Скачать для Mac</a>
+  </div>
+</main>
+</section>
+<section lang="ja" data-title="ご購入ありがとうございます · Dormer Pro" hidden>
+<nav>
+  <a class="brand" href="/ja/">
+    <svg viewBox="0 0 28 28" aria-hidden="true"><path d="M3 13 14 4l11 9v1H3z" fill="#6b4a5a"/><rect x="6" y="13" width="16" height="12" rx="2" fill="#232a5a"/><rect x="10.5" y="16" width="7" height="7" rx="1" fill="#ffcf70"/></svg>
+    Dormer
+  </a>
+  <a class="home" href="/ja/">Dormer のホーム</a>
+</nav>
+
+<main>
+  <section class="hero">
+    <svg class="dormer" viewBox="0 0 260 210" aria-hidden="true">
+      <defs>
+        <radialGradient id="g-ja" cx="50%" cy="50%" r="50%">
+          <stop offset="0" stop-color="#ffcf70" stop-opacity=".55"/>
+          <stop offset=".45" stop-color="#ffcf70" stop-opacity=".16"/>
+          <stop offset="1" stop-color="#ffcf70" stop-opacity="0"/>
+        </radialGradient>
+        <pattern id="t-ja" width="14" height="8" patternUnits="userSpaceOnUse">
+          <rect width="14" height="8" fill="#6b4a5a"/>
+          <path d="M0 7.5q3.5-4 7 0t7 0" fill="none" stroke="#4f3546" stroke-width="1.2"/>
+        </pattern>
+      </defs>
+      <ellipse class="glow" cx="130" cy="128" rx="128" ry="92" fill="url(#g-ja)"/>
+      <!-- toit en pente derrière -->
+      <path d="M0 200 40 150h180l40 50z" fill="url(#t-ja)"/>
+      <!-- cheminée -->
+      <rect x="196" y="112" width="22" height="44" fill="#7a4b52"/><rect x="192" y="106" width="30" height="8" rx="1" fill="#5f3940"/>
+      <!-- la lucarne -->
+      <rect x="78" y="92" width="104" height="94" fill="#232a5a"/>
+      <path d="M62 98 130 40l68 58" fill="none" stroke="#4f3546" stroke-width="10" stroke-linejoin="round"/>
+      <path d="M66 96 130 42l64 54z" fill="url(#t-ja)"/>
+      <circle cx="130" cy="74" r="7" fill="#3a2433"/>
+      <!-- fenêtre -->
+      <rect x="98" y="104" width="64" height="72" rx="4" fill="#3a2433"/>
+      <rect class="pane" x="103" y="109" width="54" height="62" rx="2"/>
+      <!-- le chat en pixels, assis sur le rebord -->
+      <g class="cat" fill="#241c33">
+        <rect x="138" y="152" width="14" height="19"/>
+        <rect x="136" y="141" width="18" height="13"/>
+        <rect x="136" y="136" width="4" height="6"/><rect x="150" y="136" width="4" height="6"/>
+        <g class="tail"><rect x="134" y="166" width="6" height="5"/><rect x="132" y="158" width="4" height="10"/></g>
+      </g>
+      <rect x="103" y="138" width="54" height="3" fill="#3a2433"/>
+      <rect x="128.5" y="109" width="3" height="31" fill="#3a2433"/>
+      <rect x="94" y="174" width="72" height="6" rx="1" fill="#4f3546"/>
+    </svg>
+
+    <div class="tag rise" style="animation-delay:.9s"><i></i>お支払いを確認しました</div>
+    <h1 class="rise" style="animation-delay:1s">ご購入ありがとうございます。</h1>
+    <p class="lede rise" style="animation-delay:1.08s">ライセンスキーはメールで届きます。あとは1分の設定だけです。</p>
+  </section>
+
+  <ol class="steps">
+    <li class="step rise" style="animation-delay:1.2s">
+      <h2>キーをコピー</h2>
+      <p>決済を担当する Polar からのメールに記載されています。通常1分以内に届きます。</p>
+    </li>
+    <li class="step rise" style="animation-delay:1.27s">
+      <h2>設定を開く</h2>
+      <p>Dormer の設定の「情報」ページ、アップデートの下にライセンスがあります。</p>
+      <div class="path"><span>設定</span><i><b aria-hidden="true"><svg viewBox="0 0 8 12" width="6" height="9"><path d="M2 1.5 6.5 6 2 10.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></b><span>情報</span></i><i><b aria-hidden="true"><svg viewBox="0 0 8 12" width="6" height="9"><path d="M2 1.5 6.5 6 2 10.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></b><span>ライセンス</span></i></div>
+    </li>
+    <li class="step rise" style="animation-delay:1.34s">
+      <h2>ペーストして有効化</h2>
+      <p>この Mac ですべての Pro 機能がすぐに使えるようになります。</p>
+      <div class="field" aria-hidden="true"><div class="in" dir="ltr">A3F9-C2E1</div><div class="bs"><div class="b">ペースト</div><div class="b go">有効化</div></div></div>
+    </li>
+  </ol>
+
+  <div class="faq rise" style="animation-delay:1.45s">
+    <div>
+      <h3>1ライセンスで Mac 2台</h3>
+      <p>2台目の Mac でも同じキーを有効化できます。Mac を替えるときは、古い Mac で「このMacから削除」を選んでください。</p>
+    </div>
+    <div>
+      <h3>メールが届かない場合</h3>
+      <p>迷惑メールフォルダを確認してください。キーは<a href="https://polar.sh/dormer-and-co/portal">Polar のカスタマーポータル</a>でも確認できます。</p>
+    </div>
+    <div>
+      <h3>ご質問は</h3>
+      <p><a href="mailto:info@dormernotch.com">info@dormernotch.com</a> までご連絡ください。開発者が直接お答えします。</p>
+    </div>
+  </div>
+
+  <div class="dl rise" style="animation-delay:1.55s">
+    <span>この Mac にまだ Dormer がない場合</span>
+    <a class="btn" href="/download"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v12m0 0-5-5m5 5 5-5M5 20h14"/></svg>Mac版をダウンロード</a>
+  </div>
+</main>
+</section>
+<section lang="zh-Hans" data-title="谢谢 · Dormer Pro" hidden>
+<nav>
+  <a class="brand" href="/zh/">
+    <svg viewBox="0 0 28 28" aria-hidden="true"><path d="M3 13 14 4l11 9v1H3z" fill="#6b4a5a"/><rect x="6" y="13" width="16" height="12" rx="2" fill="#232a5a"/><rect x="10.5" y="16" width="7" height="7" rx="1" fill="#ffcf70"/></svg>
+    Dormer
+  </a>
+  <a class="home" href="/zh/">Dormer 首页</a>
+</nav>
+
+<main>
+  <section class="hero">
+    <svg class="dormer" viewBox="0 0 260 210" aria-hidden="true">
+      <defs>
+        <radialGradient id="g-zh-Hans" cx="50%" cy="50%" r="50%">
+          <stop offset="0" stop-color="#ffcf70" stop-opacity=".55"/>
+          <stop offset=".45" stop-color="#ffcf70" stop-opacity=".16"/>
+          <stop offset="1" stop-color="#ffcf70" stop-opacity="0"/>
+        </radialGradient>
+        <pattern id="t-zh-Hans" width="14" height="8" patternUnits="userSpaceOnUse">
+          <rect width="14" height="8" fill="#6b4a5a"/>
+          <path d="M0 7.5q3.5-4 7 0t7 0" fill="none" stroke="#4f3546" stroke-width="1.2"/>
+        </pattern>
+      </defs>
+      <ellipse class="glow" cx="130" cy="128" rx="128" ry="92" fill="url(#g-zh-Hans)"/>
+      <!-- toit en pente derrière -->
+      <path d="M0 200 40 150h180l40 50z" fill="url(#t-zh-Hans)"/>
+      <!-- cheminée -->
+      <rect x="196" y="112" width="22" height="44" fill="#7a4b52"/><rect x="192" y="106" width="30" height="8" rx="1" fill="#5f3940"/>
+      <!-- la lucarne -->
+      <rect x="78" y="92" width="104" height="94" fill="#232a5a"/>
+      <path d="M62 98 130 40l68 58" fill="none" stroke="#4f3546" stroke-width="10" stroke-linejoin="round"/>
+      <path d="M66 96 130 42l64 54z" fill="url(#t-zh-Hans)"/>
+      <circle cx="130" cy="74" r="7" fill="#3a2433"/>
+      <!-- fenêtre -->
+      <rect x="98" y="104" width="64" height="72" rx="4" fill="#3a2433"/>
+      <rect class="pane" x="103" y="109" width="54" height="62" rx="2"/>
+      <!-- le chat en pixels, assis sur le rebord -->
+      <g class="cat" fill="#241c33">
+        <rect x="138" y="152" width="14" height="19"/>
+        <rect x="136" y="141" width="18" height="13"/>
+        <rect x="136" y="136" width="4" height="6"/><rect x="150" y="136" width="4" height="6"/>
+        <g class="tail"><rect x="134" y="166" width="6" height="5"/><rect x="132" y="158" width="4" height="10"/></g>
+      </g>
+      <rect x="103" y="138" width="54" height="3" fill="#3a2433"/>
+      <rect x="128.5" y="109" width="3" height="31" fill="#3a2433"/>
+      <rect x="94" y="174" width="72" height="6" rx="1" fill="#4f3546"/>
+    </svg>
+
+    <div class="tag rise" style="animation-delay:.9s"><i></i>付款成功</div>
+    <h1 class="rise" style="animation-delay:1s">谢谢，Dormer Pro 归你了。</h1>
+    <p class="lede rise" style="animation-delay:1.08s">许可证密钥会通过邮件发给你。只差一分钟的设置。</p>
+  </section>
+
+  <ol class="steps">
+    <li class="step rise" style="animation-delay:1.2s">
+      <h2>复制密钥</h2>
+      <p>密钥在 Polar 发来的邮件里，Polar 是为我们处理付款的服务。邮件通常一分钟内送达。</p>
+    </li>
+    <li class="step rise" style="animation-delay:1.27s">
+      <h2>打开设置</h2>
+      <p>在 Dormer 的设置中，许可证位于“关于”页面的更新部分下方。</p>
+      <div class="path"><span>设置</span><i><b aria-hidden="true"><svg viewBox="0 0 8 12" width="6" height="9"><path d="M2 1.5 6.5 6 2 10.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></b><span>关于</span></i><i><b aria-hidden="true"><svg viewBox="0 0 8 12" width="6" height="9"><path d="M2 1.5 6.5 6 2 10.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></b><span>许可证</span></i></div>
+    </li>
+    <li class="step rise" style="animation-delay:1.34s">
+      <h2>粘贴，然后激活</h2>
+      <p>这台 Mac 上的所有 Pro 功能会立即解锁。</p>
+      <div class="field" aria-hidden="true"><div class="in" dir="ltr">A3F9-C2E1</div><div class="bs"><div class="b">粘贴</div><div class="b go">激活</div></div></div>
+    </li>
+  </ol>
+
+  <div class="faq rise" style="animation-delay:1.45s">
+    <div>
+      <h3>一个许可证，两台 Mac</h3>
+      <p>在第二台 Mac 上激活同一个密钥即可。换 Mac 时，在旧 Mac 上选择“从这台 Mac 移除”。</p>
+    </div>
+    <div>
+      <h3>没收到邮件？</h3>
+      <p>看看垃圾邮件文件夹。密钥也在你的<a href="https://polar.sh/dormer-and-co/portal">Polar 客户门户</a>里。</p>
+    </div>
+    <div>
+      <h3>有问题？</h3>
+      <p>写信到 <a href="mailto:info@dormernotch.com">info@dormernotch.com</a>。我们亲自回复。</p>
+    </div>
+  </div>
+
+  <div class="dl rise" style="animation-delay:1.55s">
+    <span>这台 Mac 上还没有 Dormer？</span>
+    <a class="btn" href="/download"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v12m0 0-5-5m5 5 5-5M5 20h14"/></svg>下载 Mac 版</a>
+  </div>
+</main>
+</section>
+<section lang="hi" data-title="धन्यवाद · Dormer Pro" hidden>
+<nav>
+  <a class="brand" href="/hi/">
+    <svg viewBox="0 0 28 28" aria-hidden="true"><path d="M3 13 14 4l11 9v1H3z" fill="#6b4a5a"/><rect x="6" y="13" width="16" height="12" rx="2" fill="#232a5a"/><rect x="10.5" y="16" width="7" height="7" rx="1" fill="#ffcf70"/></svg>
+    Dormer
+  </a>
+  <a class="home" href="/hi/">Dormer का होम</a>
+</nav>
+
+<main>
+  <section class="hero">
+    <svg class="dormer" viewBox="0 0 260 210" aria-hidden="true">
+      <defs>
+        <radialGradient id="g-hi" cx="50%" cy="50%" r="50%">
+          <stop offset="0" stop-color="#ffcf70" stop-opacity=".55"/>
+          <stop offset=".45" stop-color="#ffcf70" stop-opacity=".16"/>
+          <stop offset="1" stop-color="#ffcf70" stop-opacity="0"/>
+        </radialGradient>
+        <pattern id="t-hi" width="14" height="8" patternUnits="userSpaceOnUse">
+          <rect width="14" height="8" fill="#6b4a5a"/>
+          <path d="M0 7.5q3.5-4 7 0t7 0" fill="none" stroke="#4f3546" stroke-width="1.2"/>
+        </pattern>
+      </defs>
+      <ellipse class="glow" cx="130" cy="128" rx="128" ry="92" fill="url(#g-hi)"/>
+      <!-- toit en pente derrière -->
+      <path d="M0 200 40 150h180l40 50z" fill="url(#t-hi)"/>
+      <!-- cheminée -->
+      <rect x="196" y="112" width="22" height="44" fill="#7a4b52"/><rect x="192" y="106" width="30" height="8" rx="1" fill="#5f3940"/>
+      <!-- la lucarne -->
+      <rect x="78" y="92" width="104" height="94" fill="#232a5a"/>
+      <path d="M62 98 130 40l68 58" fill="none" stroke="#4f3546" stroke-width="10" stroke-linejoin="round"/>
+      <path d="M66 96 130 42l64 54z" fill="url(#t-hi)"/>
+      <circle cx="130" cy="74" r="7" fill="#3a2433"/>
+      <!-- fenêtre -->
+      <rect x="98" y="104" width="64" height="72" rx="4" fill="#3a2433"/>
+      <rect class="pane" x="103" y="109" width="54" height="62" rx="2"/>
+      <!-- le chat en pixels, assis sur le rebord -->
+      <g class="cat" fill="#241c33">
+        <rect x="138" y="152" width="14" height="19"/>
+        <rect x="136" y="141" width="18" height="13"/>
+        <rect x="136" y="136" width="4" height="6"/><rect x="150" y="136" width="4" height="6"/>
+        <g class="tail"><rect x="134" y="166" width="6" height="5"/><rect x="132" y="158" width="4" height="10"/></g>
+      </g>
+      <rect x="103" y="138" width="54" height="3" fill="#3a2433"/>
+      <rect x="128.5" y="109" width="3" height="31" fill="#3a2433"/>
+      <rect x="94" y="174" width="72" height="6" rx="1" fill="#4f3546"/>
+    </svg>
+
+    <div class="tag rise" style="animation-delay:.9s"><i></i>भुगतान मिल गया</div>
+    <h1 class="rise" style="animation-delay:1s">धन्यवाद, Dormer Pro अब आपका है।</h1>
+    <p class="lede rise" style="animation-delay:1.08s">आपकी लाइसेंस कुंजी ईमेल से आ रही है। बस एक मिनट की सेटिंग बाकी है।</p>
+  </section>
+
+  <ol class="steps">
+    <li class="step rise" style="animation-delay:1.2s">
+      <h2>अपनी कुंजी कॉपी करें</h2>
+      <p>यह Polar के ईमेल में है, जो हमारे भुगतान संभालने वाली सेवा है। ईमेल आमतौर पर एक मिनट में आ जाता है।</p>
+    </li>
+    <li class="step rise" style="animation-delay:1.27s">
+      <h2>सेटिंग्ज़ खोलें</h2>
+      <p>Dormer की सेटिंग्ज़ में लाइसेंस “परिचय” पेज पर, अपडेट के नीचे है।</p>
+      <div class="path"><span>सेटिंग्ज़</span><i><b aria-hidden="true"><svg viewBox="0 0 8 12" width="6" height="9"><path d="M2 1.5 6.5 6 2 10.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></b><span>परिचय</span></i><i><b aria-hidden="true"><svg viewBox="0 0 8 12" width="6" height="9"><path d="M2 1.5 6.5 6 2 10.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></b><span>लाइसेंस</span></i></div>
+    </li>
+    <li class="step rise" style="animation-delay:1.34s">
+      <h2>पेस्ट करें, फिर सक्रिय करें</h2>
+      <p>इस Mac पर सभी Pro सुविधाएँ तुरंत खुल जाती हैं।</p>
+      <div class="field" aria-hidden="true"><div class="in" dir="ltr">A3F9-C2E1</div><div class="bs"><div class="b">पेस्ट करें</div><div class="b go">सक्रिय करें</div></div></div>
+    </li>
+  </ol>
+
+  <div class="faq rise" style="animation-delay:1.45s">
+    <div>
+      <h3>एक लाइसेंस, दो Mac</h3>
+      <p>अपने दूसरे Mac पर वही कुंजी सक्रिय करें। Mac बदलने के लिए पुराने Mac पर “इस Mac से हटाएँ” चुनें।</p>
+    </div>
+    <div>
+      <h3>ईमेल नहीं आया?</h3>
+      <p>स्पैम फ़ोल्डर देखें। आपकी कुंजी आपके <a href="https://polar.sh/dormer-and-co/portal">Polar ग्राहक पोर्टल</a> में भी है।</p>
+    </div>
+    <div>
+      <h3>कोई सवाल?</h3>
+      <p><a href="mailto:info@dormernotch.com">info@dormernotch.com</a> पर लिखें। जवाब हम खुद देते हैं।</p>
+    </div>
+  </div>
+
+  <div class="dl rise" style="animation-delay:1.55s">
+    <span>इस Mac पर अभी Dormer नहीं है?</span>
+    <a class="btn" href="/download"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v12m0 0-5-5m5 5 5-5M5 20h14"/></svg>Mac के लिए डाउनलोड करें</a>
+  </div>
+</main>
+</section>
+<section lang="ar" dir="rtl" data-title="شكرًا · Dormer Pro" hidden>
+<nav>
+  <a class="brand" href="/ar/">
+    <svg viewBox="0 0 28 28" aria-hidden="true"><path d="M3 13 14 4l11 9v1H3z" fill="#6b4a5a"/><rect x="6" y="13" width="16" height="12" rx="2" fill="#232a5a"/><rect x="10.5" y="16" width="7" height="7" rx="1" fill="#ffcf70"/></svg>
+    Dormer
+  </a>
+  <a class="home" href="/ar/">الصفحة الرئيسية لـ Dormer</a>
+</nav>
+
+<main>
+  <section class="hero">
+    <svg class="dormer" viewBox="0 0 260 210" aria-hidden="true">
+      <defs>
+        <radialGradient id="g-ar" cx="50%" cy="50%" r="50%">
+          <stop offset="0" stop-color="#ffcf70" stop-opacity=".55"/>
+          <stop offset=".45" stop-color="#ffcf70" stop-opacity=".16"/>
+          <stop offset="1" stop-color="#ffcf70" stop-opacity="0"/>
+        </radialGradient>
+        <pattern id="t-ar" width="14" height="8" patternUnits="userSpaceOnUse">
+          <rect width="14" height="8" fill="#6b4a5a"/>
+          <path d="M0 7.5q3.5-4 7 0t7 0" fill="none" stroke="#4f3546" stroke-width="1.2"/>
+        </pattern>
+      </defs>
+      <ellipse class="glow" cx="130" cy="128" rx="128" ry="92" fill="url(#g-ar)"/>
+      <!-- toit en pente derrière -->
+      <path d="M0 200 40 150h180l40 50z" fill="url(#t-ar)"/>
+      <!-- cheminée -->
+      <rect x="196" y="112" width="22" height="44" fill="#7a4b52"/><rect x="192" y="106" width="30" height="8" rx="1" fill="#5f3940"/>
+      <!-- la lucarne -->
+      <rect x="78" y="92" width="104" height="94" fill="#232a5a"/>
+      <path d="M62 98 130 40l68 58" fill="none" stroke="#4f3546" stroke-width="10" stroke-linejoin="round"/>
+      <path d="M66 96 130 42l64 54z" fill="url(#t-ar)"/>
+      <circle cx="130" cy="74" r="7" fill="#3a2433"/>
+      <!-- fenêtre -->
+      <rect x="98" y="104" width="64" height="72" rx="4" fill="#3a2433"/>
+      <rect class="pane" x="103" y="109" width="54" height="62" rx="2"/>
+      <!-- le chat en pixels, assis sur le rebord -->
+      <g class="cat" fill="#241c33">
+        <rect x="138" y="152" width="14" height="19"/>
+        <rect x="136" y="141" width="18" height="13"/>
+        <rect x="136" y="136" width="4" height="6"/><rect x="150" y="136" width="4" height="6"/>
+        <g class="tail"><rect x="134" y="166" width="6" height="5"/><rect x="132" y="158" width="4" height="10"/></g>
+      </g>
+      <rect x="103" y="138" width="54" height="3" fill="#3a2433"/>
+      <rect x="128.5" y="109" width="3" height="31" fill="#3a2433"/>
+      <rect x="94" y="174" width="72" height="6" rx="1" fill="#4f3546"/>
+    </svg>
+
+    <div class="tag rise" style="animation-delay:.9s"><i></i>تم استلام الدفع</div>
+    <h1 class="rise" style="animation-delay:1s">شكرًا، Dormer Pro أصبح لك.</h1>
+    <p class="lede rise" style="animation-delay:1.08s">مفتاح الترخيص في طريقه إليك بالبريد. بقيت دقيقة واحدة من الإعداد.</p>
+  </section>
+
+  <ol class="steps">
+    <li class="step rise" style="animation-delay:1.2s">
+      <h2>انسخ مفتاحك</h2>
+      <p>ستجده في رسالة Polar، الخدمة التي تتولى مدفوعاتنا. تصل الرسالة عادةً خلال دقيقة.</p>
+    </li>
+    <li class="step rise" style="animation-delay:1.27s">
+      <h2>افتح الإعدادات</h2>
+      <p>في إعدادات Dormer، تجد الترخيص في صفحة «حول»، أسفل التحديثات.</p>
+      <div class="path"><span>الإعدادات</span><i><b aria-hidden="true"><svg viewBox="0 0 8 12" width="6" height="9"><path d="M2 1.5 6.5 6 2 10.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></b><span>حول</span></i><i><b aria-hidden="true"><svg viewBox="0 0 8 12" width="6" height="9"><path d="M2 1.5 6.5 6 2 10.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></b><span>الترخيص</span></i></div>
+    </li>
+    <li class="step rise" style="animation-delay:1.34s">
+      <h2>الصق ثم اضغط تفعيل</h2>
+      <p>تُفتح كل ميزات Pro فورًا على هذا الـ Mac.</p>
+      <div class="field" aria-hidden="true"><div class="in" dir="ltr">A3F9-C2E1</div><div class="bs"><div class="b">لصق</div><div class="b go">تفعيل</div></div></div>
+    </li>
+  </ol>
+
+  <div class="faq rise" style="animation-delay:1.45s">
+    <div>
+      <h3>جهازا Mac لكل ترخيص</h3>
+      <p>فعّل المفتاح نفسه على جهاز Mac الثاني. لتغيير الجهاز، اختر «إزالة من هذا الـ Mac» على الجهاز القديم.</p>
+    </div>
+    <div>
+      <h3>لم تصلك الرسالة؟</h3>
+      <p>تحقق من مجلد الرسائل غير المرغوب فيها. مفتاحك موجود أيضًا في <a href="https://polar.sh/dormer-and-co/portal">بوابة عملاء Polar</a>.</p>
+    </div>
+    <div>
+      <h3>لديك سؤال؟</h3>
+      <p>راسلنا على <a href="mailto:info@dormernotch.com">info@dormernotch.com</a>. نرد بأنفسنا.</p>
+    </div>
+  </div>
+
+  <div class="dl rise" style="animation-delay:1.55s">
+    <span>لم تثبّت Dormer على هذا الـ Mac بعد؟</span>
+    <a class="btn" href="/download"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v12m0 0-5-5m5 5 5-5M5 20h14"/></svg>نزّل لـ Mac</a>
+  </div>
+</main>
+</section>
+<script>(function(){var L=["en","fr","de","es","it","pt-BR","ru","ja","zh-Hans","hi","ar"],p=null;try{p=localStorage.getItem('lang')}catch(e){}
+function f(c){c=(c||'').toLowerCase();for(var i=0;i<L.length;i++){if(L[i].toLowerCase()===c)return L[i]}c=c.split('-')[0];if(c==='pt')return'pt-BR';if(c==='zh')return'zh-Hans';return L.indexOf(c)>=0?c:null}
+var l=f(p);(navigator.languages||[navigator.language]).forEach(function(x){l=l||f(x)});l=l||'en';
+var s=document.querySelector('section[lang="'+l+'"]');document.querySelectorAll('body>section').forEach(function(x){x.hidden=x!==s});
+document.documentElement.lang=s.lang;if(s.dir)document.documentElement.dir=s.dir;document.title=s.dataset.title;})();</script>
+</body>
+</html>

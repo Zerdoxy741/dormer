@@ -14,7 +14,8 @@ def url_of(f: Path) -> str:
     return SITE + "/" + rel.removesuffix("index.html")
 
 
-pages = {url_of(f): f for f in ROOT.rglob("index.html")}
+# pages en noindex (retour après achat) : ni canonical, ni hreflang, ni sitemap
+pages = {url_of(f): f for f in ROOT.rglob("index.html") if '<meta name="robots" content="noindex">' not in f.read_text()}
 alts = {}
 for u, f in pages.items():
     s = f.read_text()
