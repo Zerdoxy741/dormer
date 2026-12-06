@@ -1153,5 +1153,6 @@
  "site.blog-copy-paste-history-mac.fab2e4d531": "Dormer は無料でダウンロードでき、アカウントを作らずに使えます。ダウンロードには期間限定の Pro 試用が含まれ、Dormer Pro は Mac 2 台で使える買い切りのライセンスで、<a href=\"https://dormernotch.com\">Dormer のサイト</a>に @PRO@ ユーロと掲載されています。",
  "site.blog-copy-paste-history-mac.8f47f1ea39": "Dormer は、Apple シリコン搭載でノッチがあり、macOS 14.2 以降が動く MacBook で動作します。クリップボード履歴は無料です。Dormer Pro は Mac 2 台で使える @PRO@ ユーロの買い切りライセンスで、14 日間の無料試用は Dormer を初めて開いたときに始まります。クリップボード履歴のほかに、ノッチでは同期歌詞つきの音楽、ほかの Mac との近くでの同期リスニング、AirDrop 送信を備えた無料のファイルシェルフ、カレンダー、天気、タイマーのウィジェット、Shazam、メッセージへの返信、App ごとの音量、画面コンテキストを任意で使える Claude と ChatGPT、カスタマイズできるピクセルのペットが使えます。",
  "site.terms.0003a2858f": "<strong>ライセンス:</strong> Dormer Pro のライセンスは Mac 2 台で有効にできます。別の Mac に移るときは、古い Mac の Dormer の設定で無効にしてから、新しい Mac で有効にしてください。",
- "site.compare.6c3966fc14": "各アプリの公式サイトに基づき、2026年11月27日に確認（Dormerの新機能：2026年12月1日）。ダッシュは、そこに記載がないことを示すだけで、機能が存在しないという意味ではありません。間違いを見つけたらGitHubで教えてください。セールなしの通常価格です。Dormer、NotchNook、DynamicLakeの価格は毎日自動で確認しています（@AUTODATE@に確認済み）。ほかは2026年11月25日に手作業で確認しました。"
+ "site.compare.6c3966fc14": "各アプリの公式サイトに基づき、2026年11月27日に確認（Dormerの新機能：2026年12月1日）。ダッシュは、そこに記載がないことを示すだけで、機能が存在しないという意味ではありません。間違いを見つけたらGitHubで教えてください。セールなしの通常価格です。Dormer、NotchNook、DynamicLakeの価格は毎日自動で確認しています（@AUTODATE@に確認済み）。ほかは2026年11月25日に手作業で確認しました。",
+ "site.home.51831dc344": "コード @OFFERCODE@ で @OFFERUNTIL@ まで €@OFFERAMT@"
 }

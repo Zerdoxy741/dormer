@@ -33,6 +33,7 @@ LASTMOD = "2026-11-27"
 FILM_DATE = "2026-12-14T09:00:00+01:00"
 
 PRICES = json.loads((ROOT.parent / "data" / "prices.json").read_text())["apps"]
+OFFER = json.loads((ROOT.parent / "data" / "offer.json").read_text())  # launch code, shown under the Pro price
 
 
 def money(amount: float, currency: str, lang: str) -> str:
@@ -64,12 +65,32 @@ def pro_price_block() -> str:
            f'<span lang="fr">{money(p["lifetime"], p["currency"], "fr")}</span>')
     vat = '<span class="vat"><span lang="en">VAT included</span><span lang="fr">TVA comprise</span></span>'
     if not p.get("regular"):
-        return f"<!--pro-price-->{now}{vat}<!--/pro-price-->"
+        return f"<!--pro-price-->{now}{vat}{offer_tag()}<!--/pro-price-->"
     # Pas de prix barré : un prix de référence barré doit avoir été pratiqué dans les 30 jours (directive Omnibus).
     # On annonce le prix de lancement et le prix qui suivra.
     tag = (f'<span class="offer"><span lang="en">Launch price, then {money(p["regular"], p["currency"], "en")}</span>'
            f'<span lang="fr">Prix de lancement, puis {money(p["regular"], p["currency"], "fr")}</span></span>')
-    return f"<!--pro-price-->{now}{vat}{tag}<!--/pro-price-->"
+    return f"<!--pro-price-->{now}{vat}{tag}{offer_tag()}<!--/pro-price-->"
+
+
+def offer_on() -> bool:
+    import datetime
+    o = OFFER
+    return bool(o.get("code")) and o["from"] <= datetime.date.today().isoformat() <= o["until"]
+
+
+def offer_tag() -> str:
+    """The launch code under the Pro price. No "instead of": the 30-day reference price rule (Omnibus) would apply.
+    English keeps tokens so its translations survive a new code or date; the page hides it itself after 'until'."""
+    if not offer_on():
+        return ""
+    o = OFFER
+    fr = f'{money(o["amount"], o["currency"], "fr")} jusqu’au {day(o["until"], "fr")} avec le code {html.escape(o["code"])}'
+    hide = (f"<script>(function(s){{var n=Date.now();if(n<Date.parse('{o['from']}T00:00:00')||"
+            f"n>Date.parse('{o['until']}T23:59:59'))s.parentNode.remove()}})(document.currentScript)</script>")
+    return (f'<div class="offer">'  # a block: its own segment, apart from the price
+            f'<span lang="en">€{OFFER_AMT} until {OFFER_UNTIL} with the code {OFFER_CODE}</span>'
+            f'<span lang="fr">{fr}</span>{hide}</div>')
 
 
 def pro_price_spec() -> dict:
@@ -584,6 +605,7 @@ COMMA_LANGS = {"fr", "de", "es", "it", "pt-br", "ru"}
 # The day the synced prices were last confirmed (comparison note) changes with every daily sync:
 # a token keeps it out of the translated text, filled in each language's date format when written.
 AUTO_TOKEN = "@AUTODATE@"
+OFFER_AMT, OFFER_UNTIL, OFFER_CODE = "@OFFERAMT@", "@OFFERUNTIL@", "@OFFERCODE@"  # filled at write time, like @PRO@
 PATH_LANG = {"pt-br": "pt-BR", "zh": "zh-Hans", **{l: l for l in ("fr", "de", "es", "it", "ru", "ja", "hi", "ar")}}
 
 
@@ -601,6 +623,12 @@ def fill_pro_amount(rel: str, content: str) -> str:
     if AUTO_TOKEN in content:
         iso, lang = max(a["checked"] for a in PRICES.values() if a.get("sync")), PATH_LANG.get(rel.split("/")[0], "en")
         content = content.replace(AUTO_TOKEN, note_date(iso, lang))
+    if OFFER_CODE in content:
+        o, lang = OFFER, PATH_LANG.get(rel.split("/")[0], "en")
+        amt = f'{o["amount"]:.2f}'.removesuffix(".00")
+        content = (content.replace(OFFER_CODE, html.escape(o["code"]))
+                   .replace(OFFER_UNTIL, note_date(o["until"], lang))
+                   .replace(OFFER_AMT, amt.replace(".", ",") if rel.split("/")[0] in COMMA_LANGS else amt))
     if PRO_TOKEN not in content:
         return content
     n = f'{PRICES["Dormer"]["lifetime"]:.2f}'.removesuffix(".00")

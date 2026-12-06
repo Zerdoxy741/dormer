@@ -1153,5 +1153,6 @@
  "site.blog-copy-paste-history-mac.fab2e4d531": "Dormer 可免费下载，无需创建账户即可使用。下载内含限时的 Pro 试用，Dormer Pro 是可用于两台 Mac 的一次性许可证，在 <a href=\"https://dormernotch.com\">Dormer 网站</a>上标价 @PRO@ 欧元。",
  "site.blog-copy-paste-history-mac.8f47f1ea39": "Dormer 适用于搭载 Apple 芯片、带刘海并运行 macOS 14.2 或更高版本的 MacBook。剪贴板历史是免费的。Dormer Pro 是可用于两台 Mac 的一次性 @PRO@ 欧元的许可证。14 天免费试用从你首次打开 Dormer 时开始。除了剪贴板历史，刘海还提供带同步歌词的音乐、与其他 Mac 的附近同步聆听、带 AirDrop 发送的免费文件架、日历、天气和计时器小组件、Shazam、消息回复、按应用音量、可选屏幕上下文的 Claude 和 ChatGPT，以及可定制的像素桌宠。",
  "site.terms.0003a2858f": "<strong>许可证：</strong>一个 Dormer Pro 许可证可在两台 Mac 上激活。要换到另一台 Mac，请先在旧 Mac 的 Dormer 设置里停用它，再在新 Mac 上激活。",
- "site.compare.6c3966fc14": "依据各应用的官方网站，核查日期为 2026 年 11 月 27 日（Dormer 的新功能：2026 年 12 月 1 日）。破折号表示那里没有提到该功能，并不代表它不可能存在。发现错误？请在 GitHub 上告诉我们。均为常规价格，不含促销。Dormer、NotchNook 和 DynamicLake 的价格每天自动核查（@AUTODATE@已确认）；其他应用的价格于 2026 年 11 月 25 日人工核查。"
+ "site.compare.6c3966fc14": "依据各应用的官方网站，核查日期为 2026 年 11 月 27 日（Dormer 的新功能：2026 年 12 月 1 日）。破折号表示那里没有提到该功能，并不代表它不可能存在。发现错误？请在 GitHub 上告诉我们。均为常规价格，不含促销。Dormer、NotchNook 和 DynamicLake 的价格每天自动核查（@AUTODATE@已确认）；其他应用的价格于 2026 年 11 月 25 日人工核查。",
+ "site.home.51831dc344": "截至 @OFFERUNTIL@，使用代码 @OFFERCODE@ 仅需 €@OFFERAMT@"
 }
