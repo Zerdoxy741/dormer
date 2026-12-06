@@ -476,6 +476,20 @@ def _day(iso: str, lang: str) -> str:
     return f"{m} {d.day}, {d.year}" if lang == "en" else f"{d.day} {m} {d.year}"
 
 
+EN_HEADINGS = {"what's new", "new", "new features", "fixes", "bug fixes", "improvements", "changes"}
+
+
+def _split_notes(notes: str) -> tuple[list, list | None]:
+    """From 0.10 the GitHub note is French, then English: the English part starts at the first
+    English heading (« - **What's new** », « - **Fixes** »…). Older notes are French only (None)."""
+    lines = [l.strip() for l in notes.splitlines() if l.strip()]
+    for i, l in enumerate(lines):
+        h = re.fullmatch(r"[•\-*]\s*\*\*(.+?)\*\*", l)
+        if i and h and h.group(1).strip().lower().replace("’", "'") in EN_HEADINGS:
+            return lines[:i], lines[i:]
+    return lines, None
+
+
 def _releases(lang: str, hooks: dict | None = None) -> str:
     """hooks (languages added by i18n.py): note(version, line) -> translation, day(iso), vt (link text)."""
     hooks = hooks or {}
@@ -483,13 +497,19 @@ def _releases(lang: str, hooks: dict | None = None) -> str:
     rels = json.loads(path.read_text()) if path.exists() else []
     out = []
     for index, r in enumerate(rels):
-        lines = [l.strip() for l in r["notes"].splitlines() if l.strip()]
+        lines, english = _split_notes(r["notes"])
+        if lang == "en" and english:
+            lines = english
         if "note" in hooks:
+            # translations are keyed on the French line; a note with an English part that isn't
+            # fully translated shows that English part as written
             def trl(l, v=r["version"]):
                 bare = re.sub(r"^[-*]\s+", "", l)
                 t = hooks["note"](v, bare)
-                return l[:len(l) - len(bare)] + t if t else l
-            lines = [trl(l) for l in lines]
+                return l[:len(l) - len(bare)] + t if t else None
+            done = [trl(l) for l in lines]
+            shown_en = bool(english) and None in done
+            lines = english if shown_en else [t or l for t, l in zip(done, lines)]
         bullets = [l for l in lines if l[:1] in "•-*"]
         intro = [l for l in lines if l[:1] not in "•-*" and not l.lower().startswith(("nouveautés", "what's new"))]
         body, items = "", []
@@ -503,6 +523,8 @@ def _releases(lang: str, hooks: dict | None = None) -> str:
                 body += f"<h4>{html.escape(title.group(1))}</h4>"
             elif l is not None:
                 items.append(l.lstrip("•-* ").replace("**", "") if bullets else l)
+        if "note" in hooks and shown_en:
+            body = f'<div dir="ltr">{body}</div>'  # English inside an Arabic page reads left to right
         sha = (f'<p class="sum">SHA-256 : <code>{r["sha256"]}</code></p>' if lang == "fr"
                else f'<p class="sum">SHA-256: <code>{r["sha256"]}</code></p>') if r.get("sha256") else ""
         vt = (f'<p class="sum"><a href="{r["virustotal"]}">{hooks.get("vt") or ("Analyse antivirus (VirusTotal)" if lang == "fr" else "Antivirus scan (VirusTotal)")}</a></p>'
@@ -512,7 +534,10 @@ def _releases(lang: str, hooks: dict | None = None) -> str:
                    f'<p class="when">{hooks["day"](r["date"]) if "day" in hooks else _day(r["date"], lang)}{github}</p>{body}{sha}{vt}</div>')
     if not out:
         out.append("<p>—</p>")
-    note = ("<p>Les notes des versions sont écrites en français.</p>" if lang == "en" and not hooks else "")
+    english = [r["version"] for r in rels if _split_notes(r["notes"])[1]]
+    note = "" if lang != "en" or hooks else (
+        f"<p>Notes before Dormer {html.escape(english[-1])} are written in French.</p>" if english
+        else "<p>Les notes des versions sont écrites en français.</p>")
     return note + "\n".join(out)
 
 
