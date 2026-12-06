@@ -100,32 +100,32 @@ PAGES = {  # language -> URL path
 
 TEXT = {
     "en": {
-        "title": "Dormer — Dynamic Island for your MacBook notch | Free app",
+        "title": "Dormer: a Dynamic Island for your MacBook notch | Free app",
         "desc": ("Turn your MacBook notch into a Dynamic Island with free music controls, a file shelf and clipboard history. "
                  "Dormer Pro adds per-app volume, live scores and AI."),
         "keywords": ("MacBook notch app, Dynamic Island Mac, notch music player, macOS notch, AirDrop shelf, "
                      "clipboard history Mac, per-app volume, NotchNook alternative"),
-        "og_title": "Dormer — your notch, wide awake",
+        "og_title": "Dormer: your notch, wide awake",
         "og_desc": "A Dynamic Island for your MacBook notch, with a pixel cat that lives in it.",
         "locale": "en_US",
         "app_desc": "A Dynamic Island for your MacBook notch with a free music player, file shelf and clipboard history, plus optional Pro features.",
-        "offer": "Free version, plus a 7-day free trial of Dormer Pro",
-        "film_name": "Dormer — two minutes in the notch",
-        "film_desc": "A 2-minute film showing Dormer on a MacBook: music, AI, widgets, messages and the pixel cat that lives in the notch.",
+        "offer": "Free version, plus a 14-day free trial of Dormer Pro",
+        "film_name": "Dormer: a few minutes in the notch",
+        "film_desc": "A short film showing Dormer on a MacBook: music, AI, widgets, messages and the pixel cat that lives in the notch.",
     },
     "fr": {
-        "title": "Dormer — Dynamic Island pour l'encoche de ton Mac | Gratuit",
+        "title": "Dormer : une Dynamic Island pour l'encoche de ton Mac | Gratuit",
         "desc": ("Transforme ton encoche en Dynamic Island avec lecteur, étagère et presse-papiers gratuits. "
                  "Dormer Pro ajoute le volume par app, les scores en direct et l’IA."),
         "keywords": ("app encoche MacBook, Dynamic Island Mac, notch Mac, encoche Mac musique, étagère AirDrop, "
                      "presse-papiers Mac, volume par application, alternative à NotchNook"),
-        "og_title": "Dormer — ta notch, enfin réveillée",
+        "og_title": "Dormer : ta notch, enfin réveillée",
         "og_desc": "Une Dynamic Island pour l'encoche de ton MacBook, avec un chat en pixels qui vit dedans.",
         "locale": "fr_FR",
         "app_desc": "Une Dynamic Island pour l’encoche de ton MacBook avec lecteur, étagère et presse-papiers gratuits, et des fonctions Pro en option.",
-        "offer": "Version gratuite, plus 7 jours d'essai gratuit de Dormer Pro",
-        "film_name": "Dormer — deux minutes dans la notch",
-        "film_desc": "Un film de 2 minutes qui montre Dormer sur un MacBook : musique, IA, widgets, messages et le chat en pixels qui vit dans l'encoche.",
+        "offer": "Version gratuite, plus 14 jours d'essai gratuit de Dormer Pro",
+        "film_name": "Dormer : quelques minutes dans la notch",
+        "film_desc": "Un court film qui montre Dormer sur un MacBook : musique, IA, widgets, messages et le chat en pixels qui vit dans l'encoche.",
     },
 }
 
@@ -265,7 +265,7 @@ MATRIX = [
     ("price", [
         ("free",    [Y, N, N, N, N, Y, Y]),
         ("price",   ["$price"] * 7),
-        ("trial",   ["7 d", "48 h", "72 h", "yes", N, "—", "—"]),
+        ("trial",   ["14 d", "48 h", "72 h", "yes", N, "—", "—"]),
         ("macos",   ["14.2+", "14.6+", "15+", N, "14.6+", "14+", "14+"]),
     ]),
 ]
@@ -295,7 +295,7 @@ ALT = {
                  "shortcuts": "Apple Shortcuts & quick actions", "perf": "Mac performance (CPU, GPU, RAM)",
                  "calc": "Calculator & conversions", "picker": "Color picker",
                  "free": "Free version", "price": "Price of the full version", "trial": "Free trial of the paid version", "macos": "Works from macOS"},
-        "trial_words": {"7 d": "7 days", "yes": "Yes"},
+        "trial_words": {"14 d": "14 days", "yes": "Yes"},
         "tiers": {"switcher": "Pro", "attach": "Pro", "agents": "Pro", "claude": "Pro", "light": "Color: Free · Progress: Pro", "shelf": "Free shelf & AirDrop", "shazam": "Free", "calc": "Free",
                   "pinch": "Free", "clip": "History: Free · Image titles: Pro",
                   "hud": "Standard: Free · Custom styles: Pro"},
@@ -320,11 +320,11 @@ ALT = {
                  ("A volume for every app", "Turn the browser down and keep the music up, right from the notch."),
                  ("Pinch for notes & calculator", "Pinch two fingers on the notch to send a quick note to Apple Reminders, or spread them for the scientific calculator, unit/currency conversions and world time zones."),
                  ("Anki cards in the notch", "See due flashcards (new, learning, review) at a glance with a daily review reminder."),
-                 ("Smart health breaks", "Gentle reminders to drink water, stretch or rest your eyes (20-20-20)—automatically paused in calls, fullscreen, Focus mode or when locked.")],
+                 ("Health breaks", "Reminders to drink water, stretch or rest your eyes (20-20-20). They wait while you're on a call, in full screen, in a Focus or locked.")],
         "pick_h": "Which one should you pick?",
         "pick": ("If you want something free and open source with the basics, Boring Notch and Atoll are good picks. "
                  "If you want live sports and a pixel companion in your notch, try Dormer. "
-                 "The 7-day Pro trial starts when you first open the app. The free features remain available afterward."),
+                 "The 14-day Pro trial starts when you first open the app. The free features remain available afterward."),
         "cta": "Download Dormer for Mac", "home": "Back to Dormer", "meta": "For Macs with Apple silicon, on macOS 14.2 or later. Made for the notch.",
         "lang_label": "FR", "lang_aria": "Version française", "download": "Download",
     },
@@ -352,7 +352,7 @@ ALT = {
                  "shortcuts": "Raccourcis Apple et boutons rapides", "perf": "Performances du Mac (CPU, GPU, RAM)",
                  "calc": "Calculatrice et conversions", "picker": "Pipette à couleurs",
                  "free": "Version gratuite", "price": "Prix de la version complète", "trial": "Essai gratuit de la version payante", "macos": "Marche à partir de macOS"},
-        "trial_words": {"7 d": "7 jours", "yes": "Oui"},
+        "trial_words": {"14 d": "14 jours", "yes": "Oui"},
         "tiers": {"switcher": "Pro", "attach": "Pro", "agents": "Pro", "claude": "Pro", "light": "Couleur gratuite · Progression Pro", "shelf": "Étagère et AirDrop gratuits", "shazam": "Gratuit", "calc": "Gratuit",
                   "pinch": "Gratuit", "clip": "Historique gratuit · Titres d’images Pro",
                   "hud": "Indicateurs gratuits · Styles Pro"},
@@ -377,11 +377,11 @@ ALT = {
                  ("Un volume par app", "Baisse le navigateur et garde la musique, directement depuis la notch."),
                  ("Pincement : notes et calculatrice", "Pince deux doigts sur la notch pour envoyer une note dans Rappels, ou écarte-les pour ouvrir la calculatrice scientifique, convertir unités et devises ou vérifier les fuseaux horaires."),
                  ("Cartes Anki dans la notch", "Vois tes cartes à réviser (nouvelles, en cours, révisions) d'un coup d'œil avec un rappel quotidien."),
-                 ("Pauses santé intelligentes", "Rappels pour boire, t'étirer ou reposer tes yeux (20-20-20) — automatiquement coupés en appel, en plein écran, en Concentration ou écran verrouillé.")],
+                 ("Pauses santé", "Des rappels pour boire, t'étirer ou reposer tes yeux (20-20-20). Ils attendent pendant un appel, en plein écran, en Concentration ou écran verrouillé.")],
         "pick_h": "Lequel choisir ?",
         "pick": ("Si tu veux du gratuit et open source avec l'essentiel, Boring Notch et Atoll sont de bons choix. "
                  "Pour avoir les scores en direct et un compagnon en pixels dans ta notch, essaie Dormer. "
-                 "L’essai Pro de 7 jours commence à la première ouverture. Les fonctions gratuites restent disponibles ensuite."),
+                 "L’essai Pro de 14 jours commence à la première ouverture. Les fonctions gratuites restent disponibles ensuite."),
         "cta": "Télécharger Dormer pour Mac", "home": "Retour à Dormer", "meta": "Pour les Mac à puce Apple, sous macOS 14.2 ou plus récent, pensé pour l'encoche.",
         "lang_label": "EN", "lang_aria": "English version", "download": "Télécharger",
     },

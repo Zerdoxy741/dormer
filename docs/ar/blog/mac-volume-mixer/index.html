@@ -113,7 +113,9 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
 [dir=rtl] :is(.stagewrap,.stage,.macscreen) :is(p,b,span,small,em,strong,button,label,li,h4,div){unicode-bidi:plaintext}
 [dir=rtl] .plan li:before{transform:translateY(-3px) rotate(-45deg)}
 [dir=rtl] .mw b{direction:ltr;text-align:right}
-[dir=rtl] :is(.mcode,.mel){direction:ltr;unicode-bidi:isolate}</style>
+[dir=rtl] :is(.mcode,.mel){direction:ltr;unicode-bidi:isolate}
+[dir=rtl] #nt :is(.prog,.ctl){direction:ltr}
+[dir=rtl] #nt :is(.cal small,.secs,.cmd){unicode-bidi:isolate;direction:ltr}</style>
 </head>
 <body>
 <nav><div class="wrap">
@@ -134,7 +136,7 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
 <li>يتحكم macOS في مستوى الإخراج العام، <a href="https://support.apple.com/guide/mac-help/change-the-sound-output-settings-mchlp2256/mac">ولا يمكن لعناصر التحكم على مستوى التطبيق أن تتجاوز مستوى الإخراج هذا</a>. ليست هناك قائمة تطبيقات بمنزلقات منفصلة.</li>
 <li>أدوات Apple المدمجة هي مفاتيح الصوت وعنصر الصوت في مركز التحكم ولوحة إعدادات الصوت. وكلها تحرّك المستوى العام.</li>
 <li>يسدّ المازج لكل تطبيق هذه الفجوة. مازج Dormer، MixVol، يعيش في النوتش: منزلق لكل تطبيق، وكتم لكل تطبيق، وتعزيز حتى 200% للتطبيقات الخافتة، وجهاز إخراج مختلف لكل تطبيق إن أردت.</li>
-<li>تنزيل Dormer مجاني ولا يحتاج إلى حساب. MixVol جزء من Dormer Pro، وهو ترخيص لمرة واحدة بسعر 10.99 يورو لكل Mac، وتبدأ تجربة Pro المجانية لمدة 7 أيام عند فتح Dormer أول مرة.</li>
+<li>تنزيل Dormer مجاني ولا يحتاج إلى حساب. MixVol جزء من Dormer Pro، وهو ترخيص لمرة واحدة بسعر 14.99 يورو لجهازي Mac، وتبدأ تجربة Pro المجانية لمدة 14 يومًا عند فتح Dormer أول مرة.</li>
 </ul>
 
 <h2 id="table-of-contents">المحتويات</h2>
@@ -219,7 +221,7 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
 <h2 id="how-to-set-up-per-app-volume-control">كيف تضبط التحكم في الصوت لكل تطبيق</h2>
 <ol>
 <li><strong>افحص جهاز Mac.</strong> صُمّم Dormer لأجهزة MacBook بشريحة Apple وبنوتش تعمل بنظام macOS 14.2 (Sonoma) أو أحدث.</li>
-<li><strong>نزّل Dormer</strong> من <a href="https://dormernotch.com/">dormernotch.com</a>. لا تحتاج إلى إنشاء حساب، ويشمل التنزيل 7 أيام من Dormer Pro، وهو يغطي MixVol.</li>
+<li><strong>نزّل Dormer</strong> من <a href="https://dormernotch.com/">dormernotch.com</a>. لا تحتاج إلى إنشاء حساب، ويشمل التنزيل 14 يومًا من Dormer Pro، وهو يغطي MixVol.</li>
 <li><strong>افتحه أول مرة.</strong> Dormer موثَّق من Apple. اسحب Dormer إلى «التطبيقات» وافتحه؛ وإن طلب macOS التأكيد فانقر «فتح». اقبل الأذونات التي يطلبها Dormer حين تظهر.</li>
 <li><strong>اعثر على المازج.</strong> مرّر المؤشر فوق النوتش لفتحه وانتقل إلى المازج. شغّل شيئًا في تطبيقين لكي يظهرا معًا.</li>
 <li><strong>اضبط الصوت العام أولًا.</strong> استخدم مفاتيح الصوت أو منزلق مركز التحكم ليصبح المستوى الكلي مريحًا.</li>
@@ -251,7 +253,7 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
 
 <h2 id="dormer-pro-and-what-it-costs">Dormer Pro وكم يكلّف</h2>
 <p>تنزيل Dormer مجاني، والنسخة المجانية تبقى تعمل إلى الأبد: مشغّل الموسيقى والكلمات، وShazam، ورفّ الملفات مع AirDrop ومشاركة macOS، وتتبّع التنزيلات، والآلة الحاسبة والتحويلات، وسجل الحافظة، والتقويم، والطقس، والمؤقّت، ومؤشرات الصوت والسطوع القياسية، والتحديثات المدمجة.</p>
-<p>Dormer Pro ترخيص لمرة واحدة بسعر 10.99 يورو لكل Mac، بلا اشتراك. يضيف الصوت لكل تطبيق عبر MixVol، والنتائج المباشرة، وChatGPT وClaude، والتخصيص، والاستماع المتزامن، وعناوين الصور المنسوخة، والمكالمات والتنبيهات المتقدمة، ورفيق البكسلات. تبدأ تجربة الأيام السبعة أول مرة تفتح فيها Dormer ولا تحتاج إلى حساب أو بطاقة. بعد التجربة تبقى الميزات المجانية تعمل ويمكنك فتح Pro بمفتاح ترخيص.</p>
+<p>Dormer Pro ترخيص لمرة واحدة بسعر 14.99 يورو لجهازي Mac، بلا اشتراك. يضيف الصوت لكل تطبيق عبر MixVol، والنتائج المباشرة، وChatGPT وClaude، والتخصيص، والاستماع المتزامن، وعناوين الصور المنسوخة، والمكالمات والتنبيهات المتقدمة، ورفيق البكسلات. تبدأ تجربة الـ 14 يومًا أول مرة تفتح فيها Dormer ولا تحتاج إلى حساب أو بطاقة. بعد التجربة تبقى الميزات المجانية تعمل ويمكنك فتح Pro بمفتاح ترخيص.</p>
 <figure><img src="/blog/mac-volume-mixer/dormer-home.jpg" alt="الصفحة الرئيسية لـ Dormer: نوتش MacBook مرسوم كنافذة سقف، وبداخله قط من البكسلات" width="1600" height="900" loading="lazy" decoding="async"></figure>
 <p>يمكنك الحصول على التطبيق المجاني وDormer Pro من <a href="https://dormernotch.com/">dormernotch.com</a>.</p>
 
@@ -269,11 +271,11 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
 <h3>كيف أصل إلى عناصر التحكم في الصوت على Mac؟</h3>
 <p>استخدم مفاتيح الصوت، أو عنصر الصوت في شريط القائمة أو مركز التحكم، أو إعدادات النظام &gt; الصوت. الضغط على Option أثناء ضغط مفتاح الصوت ينقلك إلى إعدادات الصوت، وOption–Shift–رفع الصوت أو خفضه يضبط بخطوات أصغر.</p>
 <h3>كيف أغيّر مستوى صوت تطبيق واحد على Mac؟</h3>
-<p>استخدم تحكمًا في الصوت لكل تطبيق. مع MixVol من Dormer تضبط كل تطبيق أو تكتمه أو تعزّزه من نوتش MacBook. MixVol جزء من Dormer Pro، وتبدأ التجربة المجانية لمدة 7 أيام عند فتح Dormer أول مرة، دون حاجة إلى حساب.</p>
+<p>استخدم تحكمًا في الصوت لكل تطبيق. مع MixVol من Dormer تضبط كل تطبيق أو تكتمه أو تعزّزه من نوتش MacBook. MixVol جزء من Dormer Pro، وتبدأ التجربة المجانية لمدة 14 يومًا عند فتح Dormer أول مرة، دون حاجة إلى حساب.</p>
 <h3>لماذا يبقى Mac خافتًا رغم أن منزلق التطبيق في أقصاه؟</h3>
 <p>في macOS لا يستطيع التطبيق تجاوز مستوى إخراج Mac. ارفع المستوى العام، وتأكد من إيقاف الكتم، وافحص التوازن، وتحقق من اختيار جهاز الإخراج الصحيح في إعدادات النظام &gt; الصوت &gt; الإخراج. ومع Dormer يمكنك أيضًا تعزيز ذلك التطبيق وحده حتى 200%.</p>
 <h3>هل Dormer مجاني؟</h3>
-<p>نعم، تنزيل Dormer مجاني وتبقى ميزاته المجانية تعمل. الصوت لكل تطبيق جزء من Dormer Pro، وهو ترخيص لمرة واحدة بسعر 10.99 يورو لكل Mac، مع تجربة مجانية لمدة 7 أيام تبدأ عند فتح Dormer أول مرة.</p>
+<p>نعم، تنزيل Dormer مجاني وتبقى ميزاته المجانية تعمل. الصوت لكل تطبيق جزء من Dormer Pro، وهو ترخيص لمرة واحدة بسعر 14.99 يورو لجهازي Mac، مع تجربة مجانية لمدة 14 يومًا تبدأ عند فتح Dormer أول مرة.</p>
 
 <h2 id="sources">المصادر</h2>
 <ul>
@@ -286,7 +288,7 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
 <li><a href="https://www.forbes.com/sites/barrycollins/2026/05/06/apple-still-hasnt-built-a-mac-volume-mixer-these-apps-fill-the-gap/">Apple still hasn't built a Mac volume mixer - Forbes</a></li>
 </ul>
 
-<div class="cta"><p><strong>جرّب Dormer مجانًا.</strong> لأجهزة MacBook بشريحة Apple ونوتش، مع macOS 14.2 أو أحدث. تبدأ تجربة Dormer Pro لمدة 7 أيام عند فتح Dormer أول مرة. بلا حساب وبلا بطاقة.</p><a class="btn" href="/ar/">احصل على Dormer</a></div>
+<div class="cta"><p><strong>جرّب Dormer مجانًا.</strong> لأجهزة MacBook بشريحة Apple ونوتش، مع macOS 14.2 أو أحدث. تبدأ تجربة Dormer Pro لمدة 14 يومًا عند فتح Dormer أول مرة. بلا حساب وبلا بطاقة.</p><a class="btn" href="/ar/">احصل على Dormer</a></div>
 </section>
 </main>
 <footer><div class="wrap">

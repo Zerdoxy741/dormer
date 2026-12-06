@@ -1,12 +1,11 @@
 {
-  "_about": "Prices shown on dormernotch.com. scripts/sync_prices.py refreshes the apps that have a 'sync' method (a GitHub Action runs it every day); the others are checked by hand. Regular prices, not sales, except Dormer: 'lifetime' is its launch offer (the Polar price), 'regular' its normal price.",
+  "_about": "Prices shown on dormernotch.com. scripts/sync_prices.py refreshes the apps that have a 'sync' method (a GitHub Action runs it every day); the others are checked by hand. Regular prices, not sales. Dormer's 'lifetime' is its Polar price.",
   "apps": {
     "Dormer": {
       "sync": "polar",
       "product_id": "b7c81bb9-b807-46da-b618-b20a12aea518",
       "free": true,
-      "lifetime": 10.99,
-      "regular": 19.99,
+      "lifetime": 14.99,
       "currency": "EUR",
       "checked": "2026-12-02",
       "source": "https://buy.polar.sh/polar_cl_i0J4wAjf6ZKOnhGaEk4EFbYijV0jW689W7zpv001BK6"
