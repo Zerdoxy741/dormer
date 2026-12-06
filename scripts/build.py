@@ -15,7 +15,7 @@ It rewrites:
     the changelog from data/releases.json, written by release.sh)
   - docs/<lang>/… for de, es, zh, it, hi, ar, pt-br, ru, ja: one page per language and per page, made from the
     English pages with the translations in data/i18n/ (scripts/i18n.py; `python3 scripts/check_site.py` checks them)
-  - docs/404.html (11 languages in one file), docs/llms.txt (language list)
+  - docs/404.html and docs/thanks/ (11 languages in one file each), docs/llms.txt (language list)
   - docs/sitemap.xml
   - the Dormer Pro price (<!--pro-price--> … <!--/pro-price-->) and the comparison table prices,
     from data/prices.json (kept up to date by scripts/sync_prices.py)
@@ -664,6 +664,7 @@ def build_languages():
                 out = out.replace("<!--RELS-->", pages._releases(lang, i18n.release_hooks(lang, mapping)))
             write(i18n.path(key, lang).strip("/") + "/index.html", out)
     write("404.html", i18n.page_404())
+    write("thanks/index.html", i18n.page_thanks())
 
 
 def main():

@@ -376,6 +376,46 @@ def page_404() -> str:
     return out.replace("</style>", css + "\n</style>", 1)
 
 
+PORTAL = "https://polar.sh/dormer-and-co/portal"   # espace client Polar (clés, factures)
+CONTACT = "info@dormernotch.com"
+
+
+def page_thanks() -> str:
+    """Page de retour après l'achat sur Polar (une seule adresse de retour) : le bloc de la langue choisie sur le site,
+    sinon de la langue du navigateur, s'affiche. Textes dans data/i18n/thanks.json, gabarit dans scripts/thanks.html."""
+    t = small("thanks.json")
+    src = (Path(__file__).resolve().parent / "thanks.html").read_text()
+    tpl = re.search(r"<!--section-->\n(.*?)\n<!--/section-->", src, re.S)
+    esc = lambda s: html.escape(s, quote=False)
+    blocks = []
+    for l in ORDER:
+        u, a = t[l], t[l]["app"]
+        rtl = LANGS[l][3] == "rtl"
+        def rich(s):
+            s = esc(s).replace("{remove}", esc(a["remove"])).replace("{mail}", f'<a href="mailto:{CONTACT}">{CONTACT}</a>')
+            return re.sub(r"\[(.+?)\]", lambda m: f'<a href="{PORTAL}">{m.group(1)}</a>', s)
+        fill = {"HOME": path("home", l), "HOMELABEL": esc(small("ui.json")[l]["home"]),
+                "SETTINGS": esc(a["settings"]), "ABOUT": esc(a["about"]), "LICENSE": esc(a["license"]),
+                "PASTE": esc(a["paste"]), "ACTIVATE": esc(a["activate"]),
+                **{k.upper(): esc(u[k]) for k in ("tag", "h1", "lede", "s1h", "s1p", "s2h", "s2p", "s3h", "s3p", "f1h", "f2h", "f3h", "dlq", "dl")},
+                "F1P": rich(u["f1p"]), "F2P": rich(u["f2p"]), "F3P": rich(u["f3p"])}
+        body = re.sub(r"@([A-Z0-9]+)@", lambda m: fill[m.group(1)], tpl.group(1))
+        # un motif SVG d'une section cachée ne se dessine pas : identifiants propres à chaque langue
+        for i in ("g", "t"):
+            body = body.replace(f'id="{i}"', f'id="{i}-{l}"').replace(f"url(#{i})", f"url(#{i}-{l})")
+        dir_ = ' dir="rtl"' if rtl else ""
+        blocks.append(f'<section lang="{LANGS[l][1]}"{dir_} data-title="{html.escape(u["title"])}"'
+                      f'{"" if l == "en" else " hidden"}>\n{body}\n</section>')
+    langs = [LANGS[l][1] for l in ORDER]
+    js = ("<script>(function(){var L=" + json.dumps(langs, separators=(',', ':')) + ",p=null;try{p=localStorage.getItem('lang')}catch(e){}\n"
+          "function f(c){c=(c||'').toLowerCase();for(var i=0;i<L.length;i++){if(L[i].toLowerCase()===c)return L[i]}"
+          "c=c.split('-')[0];if(c==='pt')return'pt-BR';if(c==='zh')return'zh-Hans';return L.indexOf(c)>=0?c:null}\n"
+          "var l=f(p);(navigator.languages||[navigator.language]).forEach(function(x){l=l||f(x)});l=l||'en';\n"
+          "var s=document.querySelector('section[lang=\"'+l+'\"]');document.querySelectorAll('body>section').forEach(function(x){x.hidden=x!==s});\n"
+          "document.documentElement.lang=s.lang;if(s.dir)document.documentElement.dir=s.dir;document.title=s.dataset.title;})();</script>")
+    return src.replace(tpl.group(0), "\n".join(blocks) + "\n" + js)
+
+
 def llms(file: Path) -> str:
     text = file.read_text().split("\n## Languages")[0].rstrip("\n")
     lines = ["", "", "## Languages", "",
