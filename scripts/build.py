@@ -537,7 +537,7 @@ def alt_page(lang: str) -> str:
   <div class="tablewrap" role="region" aria-label="{e(t['nav'])}" tabindex="0">
     <table class="cmp"><thead><tr>{head}</tr></thead><tbody>{body}</tbody></table>
   </div>
-  <p class="note">{e(t['note'].format(date=CHECKED[lang]))} {e(t['price_note'].format(auto=day(max(a['checked'] for a in PRICES.values() if a.get('sync')), lang), manual=day(min(a['checked'] for a in PRICES.values() if not a.get('sync')), lang)))}</p>
+  <p class="note">{e(t['note'].format(date=CHECKED[lang]))} {e(t['price_note'].format(auto=AUTO_TOKEN, manual=day(min(a['checked'] for a in PRICES.values() if not a.get('sync')), lang)))}</p>
   <p class="src">{t['sources']}{' :' if lang == 'fr' else ':'} {sources}</p>
 </div></header>
 <main class="wrap narrow">
@@ -581,7 +581,26 @@ PRO_TOKEN = "@PRO@"  # Dormer Pro's amount in prose (blog), from data/prices.jso
 COMMA_LANGS = {"fr", "de", "es", "it", "pt-br", "ru"}
 
 
+# The day the synced prices were last confirmed (comparison note) changes with every daily sync:
+# a token keeps it out of the translated text, filled in each language's date format when written.
+AUTO_TOKEN = "@AUTODATE@"
+PATH_LANG = {"pt-br": "pt-BR", "zh": "zh-Hans", **{l: l for l in ("fr", "de", "es", "it", "ru", "ja", "hi", "ar")}}
+
+
+def note_date(iso: str, lang: str) -> str:
+    """The date as the comparison note writes it in each language (zh: spaced, ru: without « г. »)."""
+    if lang in ("en", "fr"):
+        return day(iso, lang)
+    if lang == "zh-Hans":
+        y, m, d = (int(x) for x in iso.split("-"))
+        return f"{y} 年 {m} 月 {d} 日"
+    return i18n.fmt_date(iso, lang).removesuffix(" г.")
+
+
 def fill_pro_amount(rel: str, content: str) -> str:
+    if AUTO_TOKEN in content:
+        iso, lang = max(a["checked"] for a in PRICES.values() if a.get("sync")), PATH_LANG.get(rel.split("/")[0], "en")
+        content = content.replace(AUTO_TOKEN, note_date(iso, lang))
     if PRO_TOKEN not in content:
         return content
     n = f'{PRICES["Dormer"]["lifetime"]:.2f}'.removesuffix(".00")
