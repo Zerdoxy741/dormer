@@ -75,9 +75,9 @@ def _page(key: str, lang: str, title: str, desc: str, h1: str, lead: str, body: 
 <meta name="description" content="{html.escape(desc)}">
 <meta name="theme-color" content="#1b2147">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
-<link rel="icon" href="/favicon-96.png?v=2" type="image/png" sizes="96x96">
-<link rel="icon" href="/logo.svg?v=2" type="image/svg+xml">
-<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=2">
+<link rel="icon" href="/favicon-96.png?v=3" type="image/png" sizes="96x96">
+<link rel="icon" href="/logo.svg?v=3" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3">
 <link rel="canonical" href="{SITE}{p[lang]}">
 {i18n.alternates(key)}
 {FONT_HEAD}

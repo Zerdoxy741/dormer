@@ -190,7 +190,7 @@ def french(page: str) -> str:
     s = s.replace(f'<link rel="canonical" href="{SITE}/">', f'<link rel="canonical" href="{SITE}/fr/">', 1)
     s = s.replace('<meta property="og:locale" content="en_US">', '<meta property="og:locale" content="fr_FR">', 1)
     # the French page sits one folder down: make asset paths absolute
-    for a, b in [('href="favicon.png?v=2"', 'href="/favicon.png?v=2"'), ('src="icon-64.png?v=2"', 'src="/icon-64.png?v=2"'),
+    for a, b in [('href="favicon.png?v=3"', 'href="/favicon.png?v=3"'), ('src="icon-64.png?v=2"', 'src="/icon-64.png?v=2"'),
                  ('poster="film/poster-768.jpg"', 'poster="/film/poster-768.jpg"'), ('src="film/dormer.mp4"', 'src="/film/dormer.mp4"')]:
         s = s.replace(a, b)
     s = s.replace('href="/compare/"', 'href="/fr/compare/"')
@@ -487,14 +487,14 @@ def alt_page(lang: str) -> str:
 <meta name="description" content="{html.escape(t['desc'], quote=True)}">
 <meta name="theme-color" content="#1b2147">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
-<link rel="icon" href="/favicon-96.png?v=2" type="image/png" sizes="96x96">
-<link rel="icon" href="/logo.svg?v=2" type="image/svg+xml">
-<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=2">
+<link rel="icon" href="/favicon-96.png?v=3" type="image/png" sizes="96x96">
+<link rel="icon" href="/logo.svg?v=3" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3">
 <link rel="canonical" href="{url}">
 {alternates('alt')}
 <meta property="og:title" content="{html.escape(t['title'], quote=True)}">
 <meta property="og:description" content="{html.escape(t['desc'], quote=True)}">
-<meta property="og:image" content="{SITE}/banner.png?v=2">
+<meta property="og:image" content="{SITE}/banner.png?v=3">
 <meta property="og:url" content="{url}">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Dormer">

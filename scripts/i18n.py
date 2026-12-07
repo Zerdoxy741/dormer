@@ -165,7 +165,7 @@ def small(name: str) -> dict:
 
 
 # ───────────────────────── remplacement des segments ─────────────────────────
-ASSETS = [('href="favicon.png?v=2"', 'href="/favicon.png?v=2"'), ('src="icon-64.png?v=2"', 'src="/icon-64.png?v=2"'),
+ASSETS = [('href="favicon.png?v=3"', 'href="/favicon.png?v=3"'), ('src="icon-64.png?v=2"', 'src="/icon-64.png?v=2"'),
           ('poster="film/poster-768.jpg"', 'poster="/film/poster-768.jpg"'), ('src="film/dormer.mp4"', 'src="/film/dormer.mp4"')]
 MISSING: dict = {}
 EN_MONTHS = "January February March April May June July August September October November December".split()
