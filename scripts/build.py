@@ -256,7 +256,7 @@ MATRIX = [
 ALT = {
     "en": {
         "nav": "Compare", "nav_home": "Home",
-        "title": "Dormer vs other Mac notch apps: features and price",
+        "title": "Best Mac Notch Apps Compared: Features, Pricing & Dormer",
         "desc": ("Dormer next to the other notch apps for Mac, feature by feature: music, live sports scores, Dormer highlights, what you find elsewhere, price and setup."),
         "h1": "Dormer next to the other notch apps.",
         "lead": ("Every notch app plays your music. Here's how the best-known ones compare, feature by feature, "
