@@ -633,13 +633,26 @@ def fill_pro_amount(rel: str, content: str) -> str:
     return content.replace(PRO_TOKEN, n.replace(".", ",") if rel.split("/")[0] in COMMA_LANGS else n)
 
 
+TOC_TITLE = {"en": "Table of Contents", "de": "Inhaltsverzeichnis", "es": "Índice", "it": "Indice", "pt-BR": "Índice",
+             "ru": "Содержание", "ja": "目次", "zh-Hans": "目录", "hi": "विषय-सूची", "ar": "المحتويات"}
+
+
+def fill_toc(rel: str, content: str) -> str:
+    if blog.TOC not in content:
+        return content
+    items = "".join(f'<li><a href="#{i}">{re.sub("<[^>]+>", "", t)}</a></li>\n'
+                    for i, t in re.findall(r'<h2 id="([^"]+)">(.*?)</h2>', content, re.S) if i != "tldr")
+    title = TOC_TITLE[PATH_LANG.get(rel.split("/")[0], "en")]
+    return content.replace(blog.TOC, f'<h2 id="table-of-contents">{title}</h2>\n<ul>\n{items}</ul>')
+
+
 def write(rel: str, content: str):
     if "<!--langmenu-->" in content and 'id="lm-css"' not in content:
         content = content.replace("</head>", i18n.MENU_CSS + "\n</head>", 1)
     GENERATED[rel] = content
     path = ROOT / rel
     path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text(fill_pro_amount(rel, content))  # GENERATED keeps the token: the translations are made from it
+    path.write_text(fill_pro_amount(rel, fill_toc(rel, content)))  # GENERATED keeps the token: the translations are made from it
     print("wrote", path.relative_to(ROOT.parent))
 
 
