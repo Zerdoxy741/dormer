@@ -1364,5 +1364,18 @@
  "site.home.250c0e26cd": "Nacht · <time>22:30</time>",
  "site.home.b2c351afe3": "Platz schaffen vor dem Schlafen. <span class=\"pro\">Pro</span>",
  "site.home.3fbd2b4016": "Caches, alte Downloads und große Dateien, die größten zuerst. Alles kommt in den Papierkorb, und du kannst es 30 Tage lang widerrufen.",
- "site.home.6b2c90ac5c": "Nacht · <time>23:10</time>"
+ "site.home.6b2c90ac5c": "Nacht · <time>23:10</time>",
+ "site.home.64646c26a3": "<b>Mittagessen mit Shayma</b><small>Mensa</small>",
+ "site.home.d0cac90973": "<b>Shayma</b><time>Nachrichten · 10:41</time>",
+ "site.home.02d34310ee": "<b>Shayma</b><small>Eingehender Anruf</small><small class=\"n\">Mobil</small>",
+ "site.home.cb58ae8b32": "<b>Shayma</b><time>10:41</time>",
+ "site.home.417237776f": "Shayma",
+ "site.home.b4afb8d531": "<b>Codes</b><span class=\"gap\"></span><span class=\"rb tf-lk\"><i class=\"sf i-lock\"></i><i class=\"sf i-unlock\"></i></span><span class=\"rb\"><i class=\"sf i-qr\"></i></span><span class=\"rb\"><i class=\"sf i-plus\"></i></span>",
+ "site.home.4196255fe2": "<i class=\"sf i-tid\"></i>Entsperren, um die Codes zu sehen",
+ "site.home.af0dfe578e": "<b>GitHub</b><small>shayma</small>",
+ "site.home.c211638afb": "<b>Bank</b><small>Girokonto</small>",
+ "site.home.d2e8f5548a": "<b>Cloud</b><small>Backups</small>",
+ "site.home.f2550046fd": "<b>Secure Enclave</b><small>Der Schlüssel verlässt diesen Mac nie</small>",
+ "site.home.5f048cf8ba": "Alle Codes in der Notch.",
+ "site.home.ce1c46ccb4": "Ein Code aus einer SMS oder E-Mail erscheint, und ein Klick kopiert ihn. Mit Pro bekommen deine Zwei-Faktor-Codes einen eigenen Tab, verschlüsselt mit einem Schlüssel, der die Secure Enclave deines Mac nie verlässt."
 }

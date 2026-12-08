@@ -1364,5 +1364,18 @@
  "site.home.250c0e26cd": "夜里 · <time>22:30</time>",
  "site.home.b2c351afe3": "睡前腾出空间。 <span class=\"pro\">Pro</span>",
  "site.home.3fbd2b4016": "缓存、旧下载和大文件，从大到小排列。全部移到废纸篓，30 天内可撤销。",
- "site.home.6b2c90ac5c": "夜里 · <time>23:10</time>"
+ "site.home.6b2c90ac5c": "夜里 · <time>23:10</time>",
+ "site.home.64646c26a3": "<b>和 Shayma 吃午饭</b><small>食堂</small>",
+ "site.home.d0cac90973": "<b>Shayma</b><time>信息 · 10:41</time>",
+ "site.home.02d34310ee": "<b>Shayma</b><small>来电</small><small class=\"n\">手机</small>",
+ "site.home.cb58ae8b32": "<b>Shayma</b><time>10:41</time>",
+ "site.home.417237776f": "Shayma",
+ "site.home.b4afb8d531": "<b>验证码</b><span class=\"gap\"></span><span class=\"rb tf-lk\"><i class=\"sf i-lock\"></i><i class=\"sf i-unlock\"></i></span><span class=\"rb\"><i class=\"sf i-qr\"></i></span><span class=\"rb\"><i class=\"sf i-plus\"></i></span>",
+ "site.home.4196255fe2": "<i class=\"sf i-tid\"></i>解锁以查看验证码",
+ "site.home.af0dfe578e": "<b>GitHub</b><small>shayma</small>",
+ "site.home.c211638afb": "<b>银行</b><small>活期账户</small>",
+ "site.home.d2e8f5548a": "<b>云盘</b><small>备份</small>",
+ "site.home.f2550046fd": "<b>Secure Enclave</b><small>密钥永不离开这台 Mac</small>",
+ "site.home.5f048cf8ba": "所有验证码，都在刘海里。",
+ "site.home.ce1c46ccb4": "短信或邮件里的验证码一出现，点一下就拷贝。有了 Pro，双重认证码有自己的标签页，并由永不离开 Mac 的 Secure Enclave 的密钥加密。"
 }

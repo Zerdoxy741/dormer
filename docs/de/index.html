@@ -114,7 +114,7 @@ nav .links a:hover{color:var(--ink)}
 .house .roof .glow{opacity:0;transition:opacity .7s ease-out}
 .house.lit .roof .glow{opacity:1}
 .screen{position:absolute;inset:0;border-radius:0 0 34px 34px;overflow:hidden;background:linear-gradient(180deg,#2c3577 0%,#232a62 45%,#1a1f4a 100%);
-  border:12px solid #0b0d1d;border-top:0;box-shadow:0 60px 110px -40px rgba(4,6,20,.85);text-align:left;user-select:none;-webkit-user-select:none}
+  border:12px solid #0b0d1d;border-top:0;box-shadow:0 60px 110px -40px rgba(4,6,20,.85);text-align:start;user-select:none;-webkit-user-select:none}
 .screen{isolation:isolate}
 .screen::before,.screen::after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;opacity:0;transition:opacity 1.2s ease}
 .screen::before{background:linear-gradient(180deg,#2a1f55 0%,#4a2a4e 60%,#6a3446 100%)}
@@ -164,7 +164,7 @@ nav .links a:hover{color:var(--ink)}
 .nv.on{opacity:1;visibility:visible;transform:none;filter:none;transition:opacity .38s ease .17s,transform .5s cubic-bezier(.2,.9,.25,1) .17s,filter .38s ease .17s,visibility 0s}
 /* the app's own SF Symbols, from one sheet (8 × 11 cells of 64 px, each drawn at 44 pt): font-size = the symbol's point size */
 .sf{display:inline-block;flex:none;width:1.4545em;height:1.4545em;margin:-.2273em;vertical-align:middle;background:currentColor;
-  -webkit-mask:url(/sym.png?v=11) no-repeat;mask:url(/sym.png?v=11) no-repeat;-webkit-mask-size:800% 1100%;mask-size:800% 1100%;
+  -webkit-mask:url(/sym.png?v=12) no-repeat;mask:url(/sym.png?v=12) no-repeat;-webkit-mask-size:800% 1100%;mask-size:800% 1100%;
   -webkit-mask-position:calc(var(--x,0) * 100% / 7) calc(var(--y,0) * 100% / 10);mask-position:calc(var(--x,0) * 100% / 7) calc(var(--y,0) * 100% / 10)}
 .i-house{--x:0;--y:0}.i-tray{--x:1;--y:0}.i-clip{--x:2;--y:0}.i-spark{--x:3;--y:0}.i-more{--x:4;--y:0}.i-gear{--x:5;--y:0}.i-wx{--x:6;--y:0}.i-cal{--x:7;--y:0}
 .i-back{--x:0;--y:1}.i-pause{--x:1;--y:1}.i-play{--x:2;--y:1}.i-fwd{--x:3;--y:1}.i-shuf{--x:4;--y:1}.i-mac{--x:5;--y:1}.i-video{--x:6;--y:1}.i-sun{--x:7;--y:1}
@@ -172,7 +172,7 @@ nav .links a:hover{color:var(--ink)}
 .i-photo{--x:0;--y:3}.i-playr{--x:1;--y:3}.i-doc{--x:2;--y:3}.i-paste{--x:3;--y:3}.i-share{--x:4;--y:3}.i-trash{--x:5;--y:3}.i-air{--x:6;--y:3}.i-comp{--x:7;--y:3}
 .i-conv{--x:0;--y:4}.i-arch{--x:1;--y:4}.i-bg{--x:2;--y:4}.i-plus{--x:3;--y:4}.i-ball{--x:4;--y:4}.i-chl{--x:5;--y:4}.i-chr{--x:6;--y:4}.i-rich{--x:7;--y:4}
 .i-phone{--x:0;--y:5}.i-zz{--x:1;--y:5}.i-note{--x:2;--y:5}.i-quote{--x:3;--y:5}.i-list{--x:4;--y:5}.i-heart{--x:5;--y:5}.i-search{--x:6;--y:5}.i-split{--x:7;--y:5}
-.i-court{--x:0;--y:6}.i-bell{--x:1;--y:6}.i-msg{--x:2;--y:6}.i-hang{--x:3;--y:6}.i-copy{--x:4;--y:6}.i-eq{--x:5;--y:6}.i-pin{--x:6;--y:6}.i-drop{--x:7;--y:6}.i-ocr{--x:0;--y:7}.i-moon{--x:1;--y:7}.i-kbd{--x:2;--y:7}.i-undo{--x:3;--y:7}.i-game{--x:4;--y:7}.i-spk{--x:5;--y:7}.i-head{--x:6;--y:7}.i-link{--x:7;--y:7}.i-pal{--x:0;--y:8}.i-grid{--x:1;--y:8}.i-lock{--x:2;--y:8}.i-imp{--x:3;--y:8}.i-disk{--x:4;--y:8}.i-fold{--x:5;--y:8}.i-up{--x:6;--y:8}.i-clipf{--x:7;--y:8}.i-mail{--x:0;--y:9}.i-globe{--x:1;--y:9}.i-updn{--x:2;--y:9}.i-cmd{--x:3;--y:9}.i-mute{--x:4;--y:9}.i-mic{--x:5;--y:9}.i-term{--x:6;--y:9}.i-redo{--x:7;--y:9}.i-star{--x:0;--y:10}.i-clock{--x:1;--y:10}
+.i-court{--x:0;--y:6}.i-bell{--x:1;--y:6}.i-msg{--x:2;--y:6}.i-hang{--x:3;--y:6}.i-copy{--x:4;--y:6}.i-eq{--x:5;--y:6}.i-pin{--x:6;--y:6}.i-drop{--x:7;--y:6}.i-ocr{--x:0;--y:7}.i-moon{--x:1;--y:7}.i-kbd{--x:2;--y:7}.i-undo{--x:3;--y:7}.i-game{--x:4;--y:7}.i-spk{--x:5;--y:7}.i-head{--x:6;--y:7}.i-link{--x:7;--y:7}.i-pal{--x:0;--y:8}.i-grid{--x:1;--y:8}.i-lock{--x:2;--y:8}.i-imp{--x:3;--y:8}.i-disk{--x:4;--y:8}.i-fold{--x:5;--y:8}.i-up{--x:6;--y:8}.i-clipf{--x:7;--y:8}.i-mail{--x:0;--y:9}.i-globe{--x:1;--y:9}.i-updn{--x:2;--y:9}.i-cmd{--x:3;--y:9}.i-mute{--x:4;--y:9}.i-mic{--x:5;--y:9}.i-term{--x:6;--y:9}.i-redo{--x:7;--y:9}.i-star{--x:0;--y:10}.i-clock{--x:1;--y:10}.i-tid{--x:2;--y:10}.i-shield{--x:3;--y:10}.i-qr{--x:4;--y:10}.i-cpu{--x:5;--y:10}.i-key{--x:6;--y:10}.i-unlock{--x:7;--y:10}
 
 /* the bar in the camera row: tabs on the left, status on the right (11 pt symbols, as in the app) */
 .nbar{position:absolute;left:18px;right:18px;top:0;height:34px;display:flex;align-items:center;color:rgba(255,255,255,.55);font-size:12px}
@@ -529,7 +529,6 @@ nav .links a:hover{color:var(--ink)}
 @container (max-width:560px){.ib-rail{display:none}}
 
 /* a verification code: the message banner; its blue button copies the code and turns green */
-.nv.vcode{padding:32px 16px 0}
 .cd-ic{width:30px;height:30px;border-radius:8px;flex:none;display:grid;place-items:center;background:linear-gradient(160deg,#5ee27a,#26b24a);color:#fff;font-size:14px}
 .cd-b{position:relative;display:inline-flex;align-items:center;gap:6px;height:26px;padding:0 10px;border-radius:13px;background:#0a84ff;color:#fff;flex:none;overflow:hidden;transition:transform .15s}
 .cd-b .sf{font-size:10px}
@@ -537,6 +536,68 @@ nav .links a:hover{color:var(--ink)}
 .cd-ok{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;gap:5px;background:#30d158;font-size:12px;font-weight:600;opacity:0;transition:opacity .25s}
 .vcode.press .cd-b{transform:scale(.94)}
 .vcode.copied .cd-ok{opacity:1}
+
+/* then the two-factor codes tab: locked rows; unlocking wakes the Secure Enclave key, which opens each code */
+.nv.vcode{padding:0}
+.cd-ban{position:absolute;inset:0;padding:32px 16px 0;transition:opacity .3s ease,filter .3s ease}
+.cd-tab{position:absolute;inset:0;padding:38px 18px 14px;display:flex;flex-direction:column;gap:9px;opacity:0;visibility:hidden;transition:opacity .4s ease .12s,visibility 0s .5s}
+.vcode.tab .cd-ban{opacity:0;filter:blur(4px)}
+.vcode.tab .cd-tab{opacity:1;visibility:visible;transition:opacity .45s ease .18s,visibility 0s}
+.tf-head{display:flex;align-items:center;gap:7px;height:26px;flex:none}
+.tf-head>b{font-size:14px;font-weight:600}
+.tf-head .gap{flex:1}
+.tf-lk{position:relative}
+.tf-lk .sf{position:absolute;transition:opacity .25s}
+.tf-lk .i-unlock{opacity:0}
+.vcode.open .tf-lk .i-lock{opacity:0}.vcode.open .tf-lk .i-unlock{opacity:1}
+.tf-body{flex:1;min-height:0;display:flex;gap:12px}
+.tf-list{flex:1;min-width:0;display:flex;flex-direction:column;gap:6px;position:relative}
+.tf-unlock{position:absolute;z-index:2;inset-inline-end:8px;top:50%;transform:translateY(-50%);display:flex;align-items:center;gap:7px;height:30px;padding:0 14px;border-radius:15px;background:var(--lamp);color:#3a2a06;font-size:12.5px;font-weight:600;white-space:nowrap;box-shadow:0 6px 20px rgba(0,0,0,.35);transition:transform .15s,opacity .3s}
+.tf-unlock .sf{font-size:14px}
+.vcode.press .tf-unlock{transform:translateY(-50%) scale(.94)}
+.vcode.open .tf-unlock{opacity:0;transform:translateY(-50%) scale(.9)}
+.tf-row{display:flex;align-items:center;gap:10px;height:50px;padding:0 12px;border-radius:13px;background:rgba(255,255,255,.06);flex:none}
+.tf-row .ava{border-radius:8px;width:30px;height:30px}
+.tf-n{flex:1;min-width:0;display:flex;flex-direction:column;white-space:nowrap}
+.tf-n b{font-size:13px;font-weight:600;line-height:17px;overflow:hidden;text-overflow:ellipsis}
+.tf-n small{font-size:11px;line-height:14px;color:rgba(255,255,255,.5);overflow:hidden;text-overflow:ellipsis}
+.tf-c{position:relative;font:600 19px/1 ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.04em;min-width:88px;text-align:end;font-variant-numeric:tabular-nums}
+.tf-c .dig{position:absolute;inset-inline-end:0;top:0;opacity:0;filter:blur(6px);transition:opacity .35s ease,filter .35s ease}
+.tf-c .mask{color:rgba(255,255,255,.3);transition:opacity .25s}
+.tf-k{width:18px;display:grid;place-items:center;font-size:11px;color:var(--lamp);opacity:0}
+.tf-ring{width:18px;height:18px;border-radius:50%;flex:none;--f:.6;background:conic-gradient(var(--lamp) calc(var(--f)*360deg),rgba(255,255,255,.15) 0);-webkit-mask:radial-gradient(circle,transparent 6.5px,#000 7px);mask:radial-gradient(circle,transparent 6.5px,#000 7px);opacity:.35;transition:opacity .3s}
+.vcode.open .tf-row .tf-k{animation:tfkey .7s cubic-bezier(.2,.9,.25,1) var(--d) both}
+.vcode.open .tf-row .mask{opacity:0;transition-delay:calc(var(--d) + .45s)}
+.vcode.open .tf-row .dig{opacity:1;filter:none;transition-delay:calc(var(--d) + .45s)}
+.vcode.open .tf-row .tf-ring{opacity:1;transition-delay:calc(var(--d) + .45s)}
+.tf-row.r1{--d:.5s}.tf-row.r2{--d:.75s}.tf-row.r3{--d:1s}
+@keyframes tfkey{0%{opacity:0;transform:translateX(150px) scale(.6)}55%{opacity:1;transform:none}100%{opacity:0;transform:scale(1.4)}}
+[dir=rtl] .vcode .tf-row .tf-k{animation-name:tfkeyr}
+@keyframes tfkeyr{0%{opacity:0;transform:translateX(-150px) scale(.6)}55%{opacity:1;transform:none}100%{opacity:0;transform:scale(1.4)}}
+.tf-se{width:200px;flex:none;border-radius:16px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.07);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;text-align:center;padding:12px}
+.se-chip{position:relative;width:74px;height:74px;display:grid;place-items:center}
+.se-die{position:relative;width:58px;height:58px;border-radius:13px;display:grid;place-items:center;font-size:22px;color:rgba(255,255,255,.45);
+  background:linear-gradient(160deg,#2a2f45,#151827);border:1.5px solid rgba(255,255,255,.18);transition:color .4s,border-color .4s,box-shadow .4s}
+.se-die::before,.se-die::after{content:"";position:absolute;background:repeating-linear-gradient(90deg,rgba(255,255,255,.28) 0 3px,transparent 3px 9px)}
+.se-die::before{left:10px;right:10px;top:-7px;bottom:-7px;-webkit-mask:linear-gradient(#000 0 5px,transparent 5px calc(100% - 5px),#000 0);mask:linear-gradient(#000 0 5px,transparent 5px calc(100% - 5px),#000 0)}
+.se-die::after{top:10px;bottom:10px;left:-7px;right:-7px;background:repeating-linear-gradient(0deg,rgba(255,255,255,.28) 0 3px,transparent 3px 9px);-webkit-mask:linear-gradient(90deg,#000 0 5px,transparent 5px calc(100% - 5px),#000 0);mask:linear-gradient(90deg,#000 0 5px,transparent 5px calc(100% - 5px),#000 0)}
+.se-ring{position:absolute;inset:8px;border-radius:18px;border:1.5px solid var(--lamp);opacity:0}
+.vcode.open .se-die{color:var(--lamp);border-color:rgba(255,207,112,.7);box-shadow:0 0 22px rgba(255,207,112,.35)}
+.vcode.open .se-ring{animation:sering 1.6s ease-out .1s 2}
+.vcode.open .se-ring.b{animation-delay:.6s}
+@keyframes sering{0%{opacity:.8;transform:scale(.85)}100%{opacity:0;transform:scale(1.7)}}
+.se-tx{display:flex;flex-direction:column;gap:3px}
+.se-tx b{font-size:12.5px;font-weight:600}
+.se-tx small{font-size:11px;line-height:14px;color:rgba(255,255,255,.5)}
+@container (max-width:560px){
+  .tf-body{flex-direction:column;gap:8px}.tf-list{flex:none}.tf-row.s-hide{display:none}
+  .tf-se{width:auto;flex-direction:row;justify-content:flex-start;gap:12px;padding:8px 12px;text-align:start}
+  .se-chip{width:50px;height:50px}.se-die{width:38px;height:38px;border-radius:10px;font-size:15px}
+  .se-die::before{left:7px;right:7px;top:-5px;bottom:-5px}.se-die::after{top:7px;bottom:7px;left:-5px;right:-5px}
+  .se-ring{inset:4px;border-radius:13px}
+  .tabs .tb:nth-child(3):not(.on){display:none}.nbar .s-hide{display:none}
+}
+@media (prefers-reduced-motion:reduce){.vcode.open .tf-row .tf-k,.vcode.open .se-ring{animation:none}}
 
 /* the palette: the field, the results with their shortcut, a preview, the hints */
 .nv.pal{padding:38px 16px 10px;display:flex;flex-direction:column;gap:8px}
@@ -1176,7 +1237,7 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
                     <div class="lab"><i class="sf i-cal"></i>Heute<span class="gap"></span><small>Di., 15. Dez. · 3 Termine</small></div>
                     <div class="ev"><time>09:00</time><i></i><div><b>Designkurs</b><small>Raum 4 · endet um 9:50</small><span class="now"><em>9:41</em></span></div></div>
                     <div class="ev meet"><time>10:00</time><i></i><div><b>Team-Check-in</b><small><i class="sf i-video"></i>Videoanruf</small></div><span class="join">Teilnehmen</span></div>
-                    <div class="ev lu"><time>12:30</time><i></i><div><b>Mittagessen mit Inès</b><small>Mensa</small></div></div>
+                    <div class="ev lu"><time>12:30</time><i></i><div><b>Mittagessen mit Shayma</b><small>Mensa</small></div></div>
                   </div>
                 </div>
               </div>
@@ -1221,15 +1282,15 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
                 <div class="ib-body">
                   <div class="ib-rail">
                     <h6><i class="sf i-imp"></i>Wichtig</h6>
-                    <div class="ib-row on"><span class="ava" style="--t:176,106,82">I</span><div><p><b>Inès</b><time>10:41</time></p><small>Bleibt es bei 12:30?</small></div><i class="ib-dot"></i></div>
+                    <div class="ib-row on"><span class="ava" style="--t:176,106,82">S</span><div><p><b>Shayma</b><time>10:41</time></p><small>Bleibt es bei 12:30?</small></div><i class="ib-dot"></i></div>
                     <div class="ib-row"><span class="ava" style="--t:91,127,184">L</span><div><p><b>Projekt Mond</b><time>10:12</time></p><small>Hugo: Mockup ist raus</small></div><em class="ib-n">3</em></div>
                     <h6>Der Rest</h6>
                     <div class="ib-row"><span class="ava" style="--t:112,134,92">C</span><div><p><b>Paket</b><time>9:12</time></p><small>Kommt morgen vor 13 Uhr</small></div></div>
                   </div>
                   <div class="ib-pane">
-                    <div class="ib-ph"><b>Inès</b><time>Nachrichten · 10:41</time></div>
+                    <div class="ib-ph"><b>Shayma</b><time>Nachrichten · 10:41</time></div>
                     <div class="ib-msgs">
-                      <p class="ib-au">Inès</p>
+                      <p class="ib-au">Shayma</p>
                       <p class="ib-m">Bleibt es bei 12:30?</p>
                       <p class="ib-m">Ich hab einen Tisch in der Kantine reserviert.</p>
                       <p class="ib-me">Ja, bis gleich!</p>
@@ -1239,15 +1300,33 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
                 </div>
               </div>
 
-              <!-- a verification code: the message banner with its copy button -->
+              <!-- codes: a code from a text first, then the two-factor codes tab, locked; the Secure Enclave key opens them -->
               <div class="nv vcode" data-v="7">
-                <div class="bn">
-                  <span class="cd-ic"><i class="sf i-msg"></i></span>
-                  <div class="bn-tx">
-                    <div class="kick"><span>Nachrichten</span><span class="gap"></span><time>jetzt</time></div>
-                    <b>Bestätigungscode</b> <small>Dein Anmeldecode für deine Bank</small>
+                <div class="cd-ban">
+                  <div class="bn">
+                    <span class="cd-ic"><i class="sf i-msg"></i></span>
+                    <div class="bn-tx">
+                      <div class="kick"><span>Nachrichten</span><span class="gap"></span><time>jetzt</time></div>
+                      <b>Bestätigungscode</b> <small>Dein Anmeldecode für deine Bank</small>
+                    </div>
+                    <span class="cd-b"><i class="sf i-copy"></i><b>482913</b><span class="cd-ok"><i class="sf i-check"></i>Kopiert</span></span>
                   </div>
-                  <span class="cd-b"><i class="sf i-copy"></i><b>482913</b><span class="cd-ok"><i class="sf i-check"></i>Kopiert</span></span>
+                </div>
+                <div class="cd-tab">
+                  <div class="nbar"><span class="tabs"><span class="tb"><i class="sf i-house"></i></span><span class="tb"><i class="sf i-tray"></i></span><span class="tb"><i class="sf i-clip"></i></span><span class="tb on"><i class="sf i-shield"></i></span><span class="tb"><i class="sf i-spark"></i></span><span class="tb"><i class="sf i-more"></i></span></span><span class="gap"></span><span class="st"><span class="wx"><i class="sf i-wx"></i>12°</span><span class="batt"></span><i class="sf i-gear"></i></span></div>
+                  <div class="tf-head"><b>Codes</b><span class="gap"></span><span class="rb tf-lk"><i class="sf i-lock"></i><i class="sf i-unlock"></i></span><span class="rb"><i class="sf i-qr"></i></span><span class="rb"><i class="sf i-plus"></i></span></div>
+                  <div class="tf-body">
+                    <div class="tf-list">
+                      <div class="tf-unlock"><i class="sf i-tid"></i>Entsperren, um die Codes zu sehen</div>
+                      <div class="tf-row r1"><span class="ava" style="--t:60,64,72">G</span><div class="tf-n"><b>GitHub</b><small>shayma</small></div><span class="tf-k"><i class="sf i-key"></i></span><b class="tf-c"><span class="mask">••• •••</span><span class="dig">193 482</span></b><i class="tf-ring" style="--f:0.7"></i></div>
+                      <div class="tf-row r2"><span class="ava" style="--t:62,112,196">B</span><div class="tf-n"><b>Bank</b><small>Girokonto</small></div><span class="tf-k"><i class="sf i-key"></i></span><b class="tf-c"><span class="mask">••• •••</span><span class="dig">570 216</span></b><i class="tf-ring" style="--f:0.45"></i></div>
+                      <div class="tf-row r3 s-hide"><span class="ava" style="--t:176,106,82">C</span><div class="tf-n"><b>Cloud</b><small>Backups</small></div><span class="tf-k"><i class="sf i-key"></i></span><b class="tf-c"><span class="mask">••• •••</span><span class="dig">804 375</span></b><i class="tf-ring" style="--f:0.85"></i></div>
+                    </div>
+                    <div class="tf-se">
+                      <div class="se-chip"><i class="se-ring"></i><i class="se-ring b"></i><span class="se-die"><i class="sf i-key"></i></span></div>
+                      <div class="se-tx"><b>Secure Enclave</b><small>Der Schlüssel verlässt diesen Mac nie</small></div>
+                    </div>
+                  </div>
                 </div>
               </div>
 
@@ -1310,7 +1389,7 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
               <div class="nv call" data-v="11">
                 <div class="cl-wrap">
                   <div class="cl-id">
-                    <div class="cl-top"><span class="cl-av"><i></i><i></i><b>IR</b></span><div><b>Inès</b><small>Eingehender Anruf</small><small class="n">Mobil</small></div></div>
+                    <div class="cl-top"><span class="cl-av"><i></i><i></i><b>S</b></span><div><b>Shayma</b><small>Eingehender Anruf</small><small class="n">Mobil</small></div></div>
                     <div class="cl-mid s-hide"><h6>Während es klingelt</h6><div><span class="tg"><i class="sf i-note"></i>Musik pausiert</span><span class="tg"><i class="sf i-bell"></i>Klingelt · <b id="stRing">0:03</b></span></div></div>
                     <div class="cl-kb s-hide">↩ annehmen · Esc ablehnen · M Nachricht</div>
                   </div>
@@ -1482,8 +1561,8 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
         <p>Zehn Minuten vor einem Meeting kommt ein Banner aus der Notch, mit einer Taste „Teilnehmen“. Das Licht rundherum wird kürzer, bis das Banner verschwindet.</p></li>
       <li class="cap" data-c="6" data-t="10:41"><p class="when">Morgen · <time>10:41</time></p><h3>Nachrichten, nach Gespräch sortiert. <span class="pro">Pro</span></h3>
         <p>Wichtiges kommt zuerst. Antworte aus der Notch oder wähl eine vorgeschlagene Antwort.</p></li>
-      <li class="cap" data-c="7" data-t="10:52"><p class="when">Morgen · <time>10:52</time></p><h3>Ein Code? Ein Klick.</h3>
-        <p>Ein Bestätigungscode aus einer SMS oder E-Mail erscheint in der Notch. Ein Klick, und er ist kopiert.</p></li>
+      <li class="cap" data-c="7" data-t="10:52"><p class="when">Morgen · <time>10:52</time></p><h3>Alle Codes in der Notch.</h3>
+        <p>Ein Code aus einer SMS oder E-Mail erscheint, und ein Klick kopiert ihn. Mit Pro bekommen deine Zwei-Faktor-Codes einen eigenen Tab, verschlüsselt mit einem Schlüssel, der die Secure Enclave deines Mac nie verlässt.</p></li>
       <li class="cap" data-c="8" data-t="11:05"><p class="when">Morgen · <time>11:05</time></p><h3>Alles unter ⌃⌥Leertaste.</h3>
         <p>Öffne eine App, führ einen Befehl aus, rechne oder finde eine Datei, alles aus einem Feld.</p></li>
       <li class="cap" data-c="9" data-t="11:20"><p class="when">Morgen · <time>11:20</time></p><h3>Alles, was du kopiert hast, als Karten.</h3>
@@ -1910,7 +1989,7 @@ function drawCat(cv, eyes){ // eyes: 'open' | 'left' | 'right' | 'closed' | 'hap
     { k:'edit', d:[780,330,34], m:[450,330,30], fw:.62, fwm:.94, glow:'lamp', night:1, lit:1 },
     { k:'banner', d:[420,88,22], m:[420,88,22], fw:.54, fwm:.94, halo:1 },
     { k:'inbox', d:[780,320,34], m:[450,320,30], fw:.62, fwm:.94, night:1, lit:1 },
-    { k:'code', d:[460,88,22], m:[440,88,22], fw:.56, fwm:.94 },
+    { k:'code', d:[460,88,22], m:[440,88,22], fw:.56, fwm:.94, d2:[780,264,34], m2:[450,276,30], fw2:.62 },
     { k:'palette', d:[780,290,32], m:[450,290,30], fw:.62, fwm:.94, night:1, lit:1 },
     { k:'clip', d:[780,306,34], m:[450,306,30], fw:.62, fwm:.94, night:1, lit:1 },
     { k:'calc', d:[780,276,34], m:[450,384,30], fw:.62, fwm:.94, night:1, lit:1 },
@@ -1928,7 +2007,7 @@ function drawCat(cv, eyes){ // eyes: 'open' | 'left' | 'right' | 'closed' | 'hap
   // springs: x follows its target; response in seconds, damping 1 = no overshoot
   const spring = (x, response, damping) => ({ x, v:0, t:x, k:Math.pow(2*Math.PI/response, 2), c:4*Math.PI*damping/response });
   const S = { w:spring(330,.42,.86), h:spring(32,.42,.86), r:spring(12,.42,1), s:spring(1,.62,1), tx:spring(0,.62,1), ty:spring(0,.62,1) };
-  let cur = -1, raf = 0, last = 0, visible = true, timers = [];
+  let cur = -1, raf = 0, last = 0, visible = true, timers = [], grown = false;
   nt.querySelectorAll('.nbar .comp').forEach(c => { try { drawCat(c, 'open'); } catch (e) {} });
 
   function layout(c){
@@ -1940,13 +2019,13 @@ function drawCat(cv, eyes){ // eyes: 'open' | 'left' | 'right' | 'closed' | 'hap
       const area = m ? VH : H, s = Math.min(W * .94 / HW, (area - top - 24) / HH);
       return { s, fx:640, fy:(800 - ROOF) / 2, tx:W/2, ty:top + (area - top) / 2 + 6 };
     }
-    const [w, h] = phone ? m.m : m.d, fw = phone ? m.fwm : m.fw;
+    const big = grown && m.d2, [w, h] = big ? (phone ? m.m2 : m.d2) : (phone ? m.m : m.d), fw = phone ? m.fwm : (big ? m.fw2 : m.fw);
     const s = Math.min(W * fw / w, (VH - top - 30) * .9 / h, 2.4);
     return { s, fx:640, fy:h / 2, tx:W/2, ty:top + (VH - top) * .5 };
   }
 
   function target(c){
-    const phone = view.clientWidth < 700, m = M[c] || M[1], [w, h, r] = phone ? m.m : m.d, L = layout(c);
+    const phone = view.clientWidth < 700, m = M[c] || M[1], big = grown && m.d2, [w, h, r] = big ? (phone ? m.m2 : m.d2) : (phone ? m.m : m.d), L = layout(c);
     S.w.t = w; S.h.t = h; S.r.t = r;
     S.s.t = L.s; S.tx.t = L.tx - L.fx * L.s; S.ty.t = L.ty - L.fy * L.s;
   }
@@ -1957,9 +2036,9 @@ function drawCat(cv, eyes){ // eyes: 'open' | 'left' | 'right' | 'closed' | 'hap
   const clock = t => { if (!en) return t; let [h, mi] = t.split(':').map(Number); const ap = h < 12 ? 'AM' : 'PM'; h = h % 12 || 12; return h + ':' + String(mi).padStart(2, '0') + ' ' + ap; };
   caps.forEach(p => { const t = p.querySelector('.when time'); if (t && p.dataset.t) t.textContent = clock(p.dataset.t); });
   const mbar = [...document.querySelectorAll('.menubar .r span')].filter(x => /\d:\d\d/.test(x.textContent));
-  const STATES = ['allowed', 'goal', 'vol', 'pure', 'acc2', 'added', 'press', 'sent', 'copied', 'typed', 'done', 'go', 'swap'];
+  const STATES = ['allowed', 'goal', 'vol', 'pure', 'acc2', 'added', 'press', 'sent', 'copied', 'typed', 'done', 'go', 'swap', 'tab', 'open'];
   function enter(c){
-    clearTimers();
+    clearTimers(); grown = false;
     views.forEach(v => { v.classList.toggle('on', +v.dataset.v === (c || 1)); v.classList.remove(...STATES); });
     caps.forEach(p => p.classList.toggle('on', +p.dataset.c === c));
     dots.forEach((d, i) => d.classList.toggle('on', i === c - 1));
@@ -1998,7 +2077,13 @@ function drawCat(cv, eyes){ // eyes: 'open' | 'left' | 'right' | 'closed' | 'hap
       set(); timers.push(setInterval(() => { f = Math.max(.12, f - .02); set(); }, 250));
     }
     if (k === 'inbox') { later(1400, () => v.classList.add('press')); later(1620, () => { v.classList.remove('press'); v.classList.add('sent'); }); }
-    if (k === 'code') { later(1300, () => v.classList.add('press')); later(1500, () => { v.classList.remove('press'); v.classList.add('copied'); }); }
+    if (k === 'code') {
+      // the text's code is copied; then the notch opens on the codes tab, locked, and the Secure Enclave key opens each code
+      later(1300, () => v.classList.add('press')); later(1500, () => { v.classList.remove('press'); v.classList.add('copied'); });
+      later(2700, () => { grown = true; v.classList.add('tab'); nt.classList.add('night'); house.classList.add('lit'); target(c); kick(); });
+      later(4100, () => v.classList.add('press'));
+      later(4300, () => { v.classList.remove('press'); v.classList.add('open'); });
+    }
     if (k === 'palette') {
       const q = v.querySelector('.pl-t'), full = q.dataset.full || (q.dataset.full = q.innerText.trim());
       q.textContent = '';

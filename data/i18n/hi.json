@@ -27,7 +27,7 @@
  "site.home.af5b531c2f": "दोस्त आपका गाना सीधे अपने नॉच में देखते हैं और Spotify या Apple Music से साथ-साथ सुनते हैं। सीधे Mac से Mac: न सर्वर, न खाता।",
  "site.home.570ba392d4": "उन Mac पर चलता है जिन पर Dormer भी हो (Pro या मुफ़्त ट्रायल)। सेटिंग्ज़ › संगीत और Shazam › पास में साझा करें में चालू करें।",
  "site.home.a915ad3c16": "<i></i><span><b>Neon Nocturne</b>The Fireflies</span>",
- "site.home.6bfdbe19d5": "आपका Mac",
+ "site.home.6bfdbe19d5": "तुम्हारा Mac",
  "site.home.3b512c614a": "<i></i><span><b>Neon Nocturne</b>Sam के Mac से</span>",
  "site.home.59e8e8217b": "दोस्त का Mac",
  "site.home.eb5090989b": "1:12 पर सिंक में",
@@ -1364,5 +1364,18 @@
  "site.home.250c0e26cd": "रात · <time>22:30</time>",
  "site.home.b2c351afe3": "सोने से पहले जगह खाली करें। <span class=\"pro\">Pro</span>",
  "site.home.3fbd2b4016": "कैश, पुराने डाउनलोड और बड़ी फ़ाइलें, सबसे बड़ी से शुरू। सब ट्रैश में जाता है और 30 दिन तक पूर्ववत कर सकते हैं।",
- "site.home.6b2c90ac5c": "रात · <time>23:10</time>"
+ "site.home.6b2c90ac5c": "रात · <time>23:10</time>",
+ "site.home.64646c26a3": "<b>Shayma के साथ लंच</b><small>कैफ़ेटेरिया</small>",
+ "site.home.d0cac90973": "<b>Shayma</b><time>मैसेज · 10:41</time>",
+ "site.home.02d34310ee": "<b>Shayma</b><small>आने वाली कॉल</small><small class=\"n\">मोबाइल</small>",
+ "site.home.cb58ae8b32": "<b>शैमा</b><time>10:41</time>",
+ "site.home.417237776f": "शैमा",
+ "site.home.b4afb8d531": "<b>कोड</b><span class=\"gap\"></span><span class=\"rb tf-lk\"><i class=\"sf i-lock\"></i><i class=\"sf i-unlock\"></i></span><span class=\"rb\"><i class=\"sf i-qr\"></i></span><span class=\"rb\"><i class=\"sf i-plus\"></i></span>",
+ "site.home.4196255fe2": "<i class=\"sf i-tid\"></i>कोड देखने के लिए अनलॉक करें",
+ "site.home.af0dfe578e": "<b>GitHub</b><small>shayma</small>",
+ "site.home.c211638afb": "<b>बैंक</b><small>चालू खाता</small>",
+ "site.home.d2e8f5548a": "<b>क्लाउड</b><small>बैकअप</small>",
+ "site.home.f2550046fd": "<b>Secure Enclave</b><small>कुंजी इस Mac से बाहर नहीं जाती</small>",
+ "site.home.5f048cf8ba": "हर कोड, नॉच में।",
+ "site.home.ce1c46ccb4": "SMS या ईमेल का कोड दिखता है और एक क्लिक उसे कॉपी कर देता है। Pro के साथ आपके टू-फ़ैक्टर कोड का अपना टैब होता है, जो ऐसी कुंजी से एन्क्रिप्ट होते हैं जो आपके Mac के Secure Enclave से कभी बाहर नहीं जाती।"
 }

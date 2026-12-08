@@ -15,7 +15,7 @@ The home page follows one day of a MacBook notch, from 9:38 in the morning to 23
 - The home editor: pick and move widgets, switch between the Dormer and Pure styles, choose an accent color.
 - A meeting reminder drops down as a banner and counts down (Pro).
 - Notifications sorted by conversation, important ones first, with suggested replies (Pro).
-- A verification code from a text or an email, copied in one click.
+- A verification code from a text or an email, copied in one click. Two-factor codes get their own tab, encrypted by a key that never leaves the Mac's Secure Enclave (Pro).
 - The palette under ⌃⌥Space: open apps, run commands, do calculations, find files, search the web.
 - Clipboard history in cards: text, links, code, colors and screenshots (last 25 copies for free).
 - A calculator that reads percentages, units, currencies and times, with a tape of results.

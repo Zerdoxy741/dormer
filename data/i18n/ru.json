@@ -1364,5 +1364,18 @@
  "site.home.250c0e26cd": "Ночь · <time>22:30</time>",
  "site.home.b2c351afe3": "Освободи место перед сном. <span class=\"pro\">Pro</span>",
  "site.home.3fbd2b4016": "Кэши, старые загрузки и большие файлы, от самых крупных. Всё уходит в Корзину, отменить можно в течение 30 дней.",
- "site.home.6b2c90ac5c": "Ночь · <time>23:10</time>"
+ "site.home.6b2c90ac5c": "Ночь · <time>23:10</time>",
+ "site.home.64646c26a3": "<b>Обед с Шаймой</b><small>Столовая</small>",
+ "site.home.d0cac90973": "<b>Shayma</b><time>Сообщения · 10:41</time>",
+ "site.home.02d34310ee": "<b>Shayma</b><small>Входящий звонок</small><small class=\"n\">Мобильный</small>",
+ "site.home.cb58ae8b32": "<b>Шайма</b><time>10:41</time>",
+ "site.home.417237776f": "Шайма",
+ "site.home.b4afb8d531": "<b>Коды</b><span class=\"gap\"></span><span class=\"rb tf-lk\"><i class=\"sf i-lock\"></i><i class=\"sf i-unlock\"></i></span><span class=\"rb\"><i class=\"sf i-qr\"></i></span><span class=\"rb\"><i class=\"sf i-plus\"></i></span>",
+ "site.home.4196255fe2": "<i class=\"sf i-tid\"></i>Разблокируй, чтобы увидеть коды",
+ "site.home.af0dfe578e": "<b>GitHub</b><small>shayma</small>",
+ "site.home.c211638afb": "<b>Банк</b><small>Текущий счёт</small>",
+ "site.home.d2e8f5548a": "<b>Облако</b><small>Резервные копии</small>",
+ "site.home.f2550046fd": "<b>Secure Enclave</b><small>Ключ никогда не покидает этот Mac</small>",
+ "site.home.5f048cf8ba": "Все коды в чёлке.",
+ "site.home.ce1c46ccb4": "Появляется код из SMS или письма, и один клик его копирует. С Pro у кодов двухфакторной защиты своя вкладка, они зашифрованы ключом, который не покидает Secure Enclave твоего Mac."
 }

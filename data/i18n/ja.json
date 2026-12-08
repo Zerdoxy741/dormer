@@ -27,7 +27,7 @@
  "site.home.af5b531c2f": "友だちのノッチにあなたの曲がそのまま表示され、SpotifyやApple Musicで同期して一緒に聴けます。Mac同士で直接：サーバもアカウントも不要。",
  "site.home.570ba392d4": "Dormerを入れた（ProまたはProの無料体験中の）Macで使えます。「設定 › ミュージックとShazam › 近くで共有」でオンにします。",
  "site.home.a915ad3c16": "<i></i><span><b>Neon Nocturne</b>The Fireflies</span>",
- "site.home.6bfdbe19d5": "あなたのMac",
+ "site.home.6bfdbe19d5": "あなたの Mac",
  "site.home.3b512c614a": "<i></i><span><b>Neon Nocturne</b>SamさんのMacから</span>",
  "site.home.59e8e8217b": "友だちのMac",
  "site.home.eb5090989b": "1:12で同期中",
@@ -1364,5 +1364,18 @@
  "site.home.250c0e26cd": "夜 · <time>22:30</time>",
  "site.home.b2c351afe3": "寝る前に空き容量を。 <span class=\"pro\">Pro</span>",
  "site.home.3fbd2b4016": "キャッシュ、古いダウンロード、大きなファイルを大きい順に。すべてゴミ箱に入り、30日間は取り消せます。",
- "site.home.6b2c90ac5c": "夜 · <time>23:10</time>"
+ "site.home.6b2c90ac5c": "夜 · <time>23:10</time>",
+ "site.home.64646c26a3": "<b>シャイマとランチ</b><small>学食</small>",
+ "site.home.d0cac90973": "<b>Shayma</b><time>メッセージ · 10:41</time>",
+ "site.home.02d34310ee": "<b>Shayma</b><small>着信</small><small class=\"n\">携帯</small>",
+ "site.home.cb58ae8b32": "<b>シャイマ</b><time>10:41</time>",
+ "site.home.417237776f": "シャイマ",
+ "site.home.b4afb8d531": "<b>コード</b><span class=\"gap\"></span><span class=\"rb tf-lk\"><i class=\"sf i-lock\"></i><i class=\"sf i-unlock\"></i></span><span class=\"rb\"><i class=\"sf i-qr\"></i></span><span class=\"rb\"><i class=\"sf i-plus\"></i></span>",
+ "site.home.4196255fe2": "<i class=\"sf i-tid\"></i>ロックを解除してコードを表示",
+ "site.home.af0dfe578e": "<b>GitHub</b><small>shayma</small>",
+ "site.home.c211638afb": "<b>銀行</b><small>普通預金</small>",
+ "site.home.d2e8f5548a": "<b>クラウド</b><small>バックアップ</small>",
+ "site.home.f2550046fd": "<b>Secure Enclave</b><small>鍵はこの Mac から出ません</small>",
+ "site.home.5f048cf8ba": "すべてのコードを、ノッチに。",
+ "site.home.ce1c46ccb4": "SMS やメールのコードが表示され、ワンクリックでコピー。Pro なら2要素認証のコードに専用のタブがあり、Mac の Secure Enclave から出ない鍵で暗号化されます。"
 }

@@ -27,7 +27,7 @@
  "site.home.af5b531c2f": "يرى أصدقاؤك أغنيتك مباشرة في نوتشهم ويستمعون بتزامن، مع Spotify أو Apple Music. من Mac إلى Mac مباشرة: دون خادم ودون حساب.",
  "site.home.570ba392d4": "يعمل مع أجهزة Mac التي عليها Dormer أيضًا (Pro أو الفترة التجريبية). فعّله من الإعدادات › الموسيقى وShazam › المشاركة القريبة.",
  "site.home.a915ad3c16": "<i></i><span><b>Neon Nocturne</b>The Fireflies</span>",
- "site.home.6bfdbe19d5": "جهاز Mac الخاص بك",
+ "site.home.6bfdbe19d5": "جهاز Mac",
  "site.home.3b512c614a": "<i></i><span><b>Neon Nocturne</b>من Mac الخاص بـ Sam</span>",
  "site.home.59e8e8217b": "Mac صديق",
  "site.home.eb5090989b": "متزامن عند 1:12",
@@ -1364,5 +1364,18 @@
  "site.home.250c0e26cd": "الليل · <time>22:30</time>",
  "site.home.b2c351afe3": "حرّر المساحة قبل النوم. <span class=\"pro\">Pro</span>",
  "site.home.3fbd2b4016": "الذاكرة المؤقتة والتنزيلات القديمة والملفات الكبيرة، من الأكبر إلى الأصغر. يذهب كل شيء إلى سلة المهملات ويمكنك التراجع خلال 30 يومًا.",
- "site.home.6b2c90ac5c": "الليل · <time>23:10</time>"
+ "site.home.6b2c90ac5c": "الليل · <time>23:10</time>",
+ "site.home.64646c26a3": "<b>غداء مع شيماء</b><small>الكافتيريا</small>",
+ "site.home.d0cac90973": "<b>Shayma</b><time>الرسائل · 10:41</time>",
+ "site.home.02d34310ee": "<b>Shayma</b><small>مكالمة واردة</small><small class=\"n\">الجوال</small>",
+ "site.home.cb58ae8b32": "<b>شيماء</b><time>10:41</time>",
+ "site.home.417237776f": "شيماء",
+ "site.home.b4afb8d531": "<b>الرموز</b><span class=\"gap\"></span><span class=\"rb tf-lk\"><i class=\"sf i-lock\"></i><i class=\"sf i-unlock\"></i></span><span class=\"rb\"><i class=\"sf i-qr\"></i></span><span class=\"rb\"><i class=\"sf i-plus\"></i></span>",
+ "site.home.4196255fe2": "<i class=\"sf i-tid\"></i>افتح القفل لرؤية الرموز",
+ "site.home.af0dfe578e": "<b>GitHub</b><small>shayma</small>",
+ "site.home.c211638afb": "<b>المصرف</b><small>الحساب الجاري</small>",
+ "site.home.d2e8f5548a": "<b>السحابة</b><small>النسخ الاحتياطية</small>",
+ "site.home.f2550046fd": "<b>Secure Enclave</b><small>لا يغادر المفتاح هذا الـ Mac أبدًا</small>",
+ "site.home.5f048cf8ba": "كل الرموز، في النوتش.",
+ "site.home.ce1c46ccb4": "يظهر رمز من رسالة نصية أو بريد، وتنسخه نقرة واحدة. مع Pro، تحصل رموز المصادقة الثنائية على تبويب خاص بها، مشفّرة بمفتاح لا يغادر أبدًا الـ Secure Enclave في جهاز Mac."
 }
