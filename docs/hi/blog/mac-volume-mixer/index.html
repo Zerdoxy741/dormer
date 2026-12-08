@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Mac वॉल्यूम मिक्सर: हर ऐप का वॉल्यूम · Dormer</title>
-<meta name="description" content="macOS में हर ऐप का अलग मिक्सर नहीं है। जानिए Apple की Sound सेटिंग क्या करती है, हर ऐप की आवाज़ कैसे मिलाएँ और Dormer नॉच में स्लाइडर कैसे लाता है।">
+<title>Mac वॉल्यूम मिक्सर: हर ऐप की आवाज़ के लिए 4 ऐप · Dormer</title>
+<meta name="description" content="macOS में वॉल्यूम मिक्सर नहीं है। Mac के चार साउंड मिक्सर ऐप, मुफ़्त और पेड, की तुलना करें और हर ऐप की आवाज़ अलग रखें।">
 <meta name="theme-color" content="#1b2147">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" href="/favicon-96.png?v=3" type="image/png" sizes="96x96">
@@ -24,14 +24,14 @@
 <link rel="alternate" hreflang="x-default" href="https://dormernotch.com/blog/mac-volume-mixer/">
 <link rel="alternate" type="application/rss+xml" title="Dormer ब्लॉग" href="https://dormernotch.com/blog/feed.xml">
 <meta property="og:type" content="article">
-<meta property="og:title" content="Mac वॉल्यूम मिक्सर: नॉच से हर ऐप की आवाज़ नियंत्रित करें">
-<meta property="og:description" content="macOS में हर ऐप के लिए अलग वॉल्यूम मिक्सर नहीं है। यहाँ बताया गया है कि Apple की साउंड सेटिंग क्या करती हैं, ऐप-दर-ऐप आवाज़ कैसे संतुलित करें और Dormer तुम्हारे MacBook के नॉच में स्लाइडर कैसे लाता है।">
+<meta property="og:title" content="Mac वॉल्यूम मिक्सर: हर ऐप की आवाज़ सेट करें">
+<meta property="og:description" content="macOS में वॉल्यूम मिक्सर नहीं है। Mac के चार साउंड मिक्सर ऐप, मुफ़्त और पेड, की तुलना करें और हर ऐप की आवाज़ अलग रखें।">
 <meta property="og:image" content="https://dormernotch.com/blog/mac-volume-mixer/cover.jpg">
 <meta property="og:url" content="https://dormernotch.com/hi/blog/mac-volume-mixer/">
 <meta property="og:site_name" content="Dormer">
 <meta property="article:published_time" content="2026-11-27">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Mac वॉल्यूम मिक्सर: नॉच से हर ऐप की आवाज़ नियंत्रित करें", "description": "macOS में हर ऐप के लिए अलग वॉल्यूम मिक्सर नहीं है। यहाँ बताया गया है कि Apple की साउंड सेटिंग क्या करती हैं, ऐप-दर-ऐप आवाज़ कैसे संतुलित करें और Dormer तुम्हारे MacBook के नॉच में स्लाइडर कैसे लाता है।", "image": "https://dormernotch.com/blog/mac-volume-mixer/cover.jpg", "datePublished": "2026-11-27", "dateModified": "2026-11-27", "inLanguage": "hi", "mainEntityOfPage": "https://dormernotch.com/blog/mac-volume-mixer/", "author": {"@type": "Organization", "name": "Dormer", "url": "https://dormernotch.com/hi/"}, "publisher": {"@type": "Organization", "name": "Dormer", "logo": {"@type": "ImageObject", "url": "https://dormernotch.com/icon.png"}}}]</script>
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Mac वॉल्यूम मिक्सर: हर ऐप की आवाज़ सेट करें", "description": "macOS में वॉल्यूम मिक्सर नहीं है। Mac के चार साउंड मिक्सर ऐप, मुफ़्त और पेड, की तुलना करें और हर ऐप की आवाज़ अलग रखें।", "image": "https://dormernotch.com/blog/mac-volume-mixer/cover.jpg", "datePublished": "2026-11-27", "dateModified": "2026-11-27", "inLanguage": "hi", "mainEntityOfPage": "https://dormernotch.com/blog/mac-volume-mixer/", "author": {"@type": "Organization", "name": "Dormer", "url": "https://dormernotch.com/hi/"}, "publisher": {"@type": "Organization", "name": "Dormer", "logo": {"@type": "ImageObject", "url": "https://dormernotch.com/icon.png"}}}]</script>
 <link rel="preload" href="/fonts/young-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/figtree-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/figtree-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
@@ -114,36 +114,28 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
   <a class="brand" href="/hi/" aria-label="Dormer"><img src="/icon-64.png?v=2" alt="Dormer logo" width="32" height="32"><span>Dormer</span></a> <span class="sp"></span> <a class="navlink" href="/hi/blog/">ब्लॉग</a> <a class="navlink" href="/hi/">होम</a>
 </div></nav>
 <header><div class="wrap narrow">
-  <h1>Mac वॉल्यूम मिक्सर: नॉच से हर ऐप की आवाज़ नियंत्रित करें</h1>
+  <h1>Mac वॉल्यूम मिक्सर: हर ऐप की आवाज़ सेट करें</h1>
   <p class="byline">Dormer टीम की ओर से · <time datetime="2026-11-27">27 नवंबर 2026</time></p>
   <figure class="cover"><img src="/blog/mac-volume-mixer/cover.jpg" alt="MacBook के नॉच के चारों ओर सजे अमूर्त वॉल्यूम स्लाइडर" width="1260" height="720" fetchpriority="high"></figure>
 </div></header>
 <main class="wrap narrow doc">
 <section>
-<p>Mac में अंतर्निहित वॉल्यूम मिक्सर नहीं होता। Apple के नियंत्रण पूरी मशीन के लिए एक ही स्तर तय करते हैं, इसलिए ज़ोरदार वीडियो कॉल तुम्हारे संगीत को दबा सकती है और ब्राउज़र का शांत टैब किसी गेम के नीचे खो सकता है। Windows जैसे हर ऐप के स्लाइडर पाने के लिए एक छोटी उपयोगिता चाहिए। अगर तुम्हारे MacBook में नॉच है, तो Dormer ऐप-दर-ऐप वॉल्यूम नियंत्रण वहीं रखता है, संगीत, कैलेंडर, क्लिपबोर्ड इतिहास और काम करते समय इस्तेमाल होने वाले बाकी औज़ारों के बगल में।</p>
-<p>यह गाइड बताती है कि macOS डिफ़ॉल्ट रूप से क्या देता है, वह कहाँ रुक जाता है, ऐप्स के बीच आवाज़ कैसे संतुलित करें और जब कोई ऐप बात न माने तो क्या जाँचें।</p>
+<p>macOS में वॉल्यूम मिक्सर नहीं है। वॉल्यूम बटन पूरे Mac का एक ही स्तर बदलते हैं, इसलिए तेज़ वीडियो कॉल आपके संगीत को दबा देती है। हर ऐप की अलग आवाज़ रखने के लिए एक छोटा साउंड मिक्सर ऐप चाहिए। यहाँ चार ऐप हैं, जिनमें दो मुफ़्त हैं।</p>
 
-<h2 id="tl-dr">संक्षेप में</h2>
+<h2 id="mac-volume-mixer-apps">Mac वॉल्यूम मिक्सर ऐप की तुलना</h2>
+<div class="tbl"><table>
+<thead><tr><th>ऐप</th><th>कीमत</th><th>ज़रूरत</th><th>धीमे ऐप को बूस्ट</th><th>हर ऐप का आउटपुट</th><th>कहाँ रहता है</th></tr></thead>
+<tbody>
+<tr><td><a href="https://github.com/kyleneideck/BackgroundMusic">Background Music</a></td><td>मुफ़्त, ओपन सोर्स</td><td>macOS 10.13+</td><td>हाँ</td><td>उल्लेख नहीं</td><td>मेन्यू बार</td></tr>
+<tr><td><a href="https://github.com/ronitsingh10/FineTune">FineTune</a></td><td>मुफ़्त, ओपन सोर्स</td><td>macOS 15+</td><td>4 गुना तक</td><td>हाँ</td><td>मेन्यू बार</td></tr>
+<tr><td><a href="https://rogueamoeba.com/soundsource/">SoundSource</a></td><td>$49</td><td>macOS 15+</td><td>हाँ</td><td>हाँ</td><td>मेन्यू बार</td></tr>
+<tr><td><a href="https://dormernotch.com/">Dormer</a> (MixVol)</td><td>€10.99 एक बार, 14 दिन का ट्रायल</td><td>macOS 14.2+, Apple silicon, नॉच</td><td>200% तक</td><td>हाँ</td><td>नॉच या मेन्यू बार</td></tr>
+</tbody></table></div>
+<p style="margin-top:14px">Dormer हमारा ऐप है, इसलिए हमारी राय को उसी हिसाब से लें। जानकारी हर प्रोजेक्ट के अपने पेज से है, 8 दिसंबर 2026 को जाँची गई।</p>
 <ul>
-<li>macOS कुल आउटपुट वॉल्यूम नियंत्रित करता है, <a href="https://support.apple.com/guide/mac-help/change-the-sound-output-settings-mchlp2256/mac">और ऐप-स्तर के नियंत्रण उस आउटपुट स्तर के बराबर या उससे नीचे ही हो सकते हैं</a>। अलग-अलग स्लाइडर वाले ऐप्स की कोई सूची नहीं है।</li>
-<li>Apple के अंतर्निहित औज़ार हैं: वॉल्यूम कुंजियाँ, कंट्रोल सेंटर में साउंड नियंत्रण और साउंड सेटिंग पैनल। सब मुख्य स्तर को ही हिलाते हैं।</li>
-<li>ऐप-दर-ऐप मिक्सर इस कमी को भरता है। Dormer का मिक्सर MixVol नॉच में रहता है: हर ऐप के लिए एक स्लाइडर, हर ऐप का अलग म्यूट, धीमे ऐप्स के लिए 200% तक बूस्ट और, चाहो तो, हर ऐप के लिए अलग आउटपुट डिवाइस।</li>
-<li>Dormer मुफ़्त में डाउनलोड होता है और इसके लिए खाता नहीं चाहिए। MixVol Dormer Pro का हिस्सा है, जो हर Mac के लिए €10.99 का एक बार का लाइसेंस है, और 14 दिन का मुफ़्त Pro ट्रायल तब शुरू होता है जब तुम Dormer पहली बार खोलते हो।</li>
-</ul>
-
-<h2 id="table-of-contents">विषय-सूची</h2>
-<ul>
-<li><a href="#what-macos-gives-you-for-volume">वॉल्यूम के लिए macOS क्या देता है</a></li>
-<li><a href="#why-there-is-no-real-mixer-on-a-mac">Mac में असली मिक्सर क्यों नहीं है</a></li>
-<li><a href="#what-a-good-mac-volume-mixer-should-do">अच्छे Mac वॉल्यूम मिक्सर को क्या करना चाहिए</a></li>
-<li><a href="#per-app-volume-in-the-notch-with-dormer">Dormer के साथ नॉच में ऐप-दर-ऐप वॉल्यूम</a></li>
-<li><a href="#how-to-set-up-per-app-volume-control">ऐप-दर-ऐप वॉल्यूम नियंत्रण कैसे सेट करें</a></li>
-<li><a href="#how-to-get-louder-sound-and-a-better-balance">ज़्यादा तेज़ आवाज़ और बेहतर संतुलन कैसे पाएँ</a></li>
-<li><a href="#when-an-app-is-missing-or-will-not-change">जब कोई ऐप दिखे नहीं या बदले नहीं</a></li>
-<li><a href="#dormer-pro-and-what-it-costs">Dormer Pro और उसकी कीमत</a></li>
-<li><a href="#making-the-notch-work-for-different-routines">अलग-अलग दिनचर्या के लिए नॉच को काम का बनाना</a></li>
-<li><a href="#faq">अक्सर पूछे जाने वाले सवाल</a></li>
-<li><a href="#sources">स्रोत</a></li>
+<li><strong>आपको मुफ़्त चाहिए।</strong> macOS 15 या उसके बाद FineTune आज़माएँ। इसमें 10-बैंड इक्वलाइज़र भी है। पुराने Mac पर Background Music अब भी चलता है और दूसरी आवाज़ शुरू होने पर संगीत रोक सकता है।</li>
+<li><strong>आपको ऑडियो इफ़ेक्ट चाहिए।</strong> SoundSource में इक्वलाइज़र, Audio Unit प्लगइन और अलग-अलग ऐप के लिए AirPlay राउटिंग है।</li>
+<li><strong>आपके Mac में नॉच है।</strong> Dormer स्लाइडर नॉच में रखता है, संगीत, कैलेंडर और क्लिपबोर्ड इतिहास के साथ। यह macOS 14.2 पर भी चलता है।</li>
 </ul>
 
 <h2 id="what-macos-gives-you-for-volume">वॉल्यूम के लिए macOS क्या देता है</h2>
@@ -168,16 +160,6 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
 </ul>
 <p>ज़्यादातर लोग यह उपाय करते हैं कि मुख्य आवाज़ घटाकर हर ऐप के भीतर के नियंत्रण से छेड़छाड़ करते हैं, जब ऐप में वह हो। कुछ ऐप्स के लिए यह चलता है। ब्राउज़र टैब, चैट ऐप्स और हर उस चीज़ के लिए यह टूट जाता है जिसका अपना स्लाइडर नहीं है।</p>
 
-<h2 id="what-a-good-mac-volume-mixer-should-do">अच्छे Mac वॉल्यूम मिक्सर को क्या करना चाहिए</h2>
-<p>चाहे तुम लेक्चर रिकॉर्डिंग और पढ़ाई के संगीत के बीच बदलता छात्र हो, या दिनभर कॉल पर रहने वाला पेशेवर, यही कुछ बातें मायने रखती हैं:</p>
-<ol>
-<li><strong>आवाज़ करने वाले हर ऐप के लिए एक स्लाइडर।</strong> तुम्हें सिर्फ़ वही दिखना चाहिए जो बज रहा है, निष्क्रिय ऐप्स की लंबी सूची नहीं।</li>
-<li><strong>तेज़ पहुँच।</strong> अगर मिक्सर सेटिंग विंडो में तीन क्लिक भीतर है, तो कॉल के बीच तुम उसे इस्तेमाल नहीं करोगे। वह ऐसी जगह होना चाहिए जहाँ तुरंत पहुँचा जा सके।</li>
-<li><strong>न खाता, न झंझट।</strong> वॉल्यूम के औज़ार को साइन अप करने को नहीं कहना चाहिए।</li>
-<li><strong>तुम्हारी बाकी दिनचर्या में फ़िट बैठे।</strong> वॉल्यूम तुम एक बार में कुछ सेकंड के लिए छूते हो। यह उन चीज़ों के बगल में सबसे अच्छा काम करता है जिन्हें तुम लगातार देखते हो: क्या बज रहा है, कैलेंडर में क्या है, अभी क्या कॉपी किया।</li>
-</ol>
-<p>नॉच दूसरे और चौथे बिंदु पर अच्छा बैठता है। वह हमेशा स्क्रीन पर, सबसे ऊपर रहता है, और वरना बेकार जगह है।</p>
-
 <h2 id="per-app-volume-in-the-notch-with-dormer">Dormer के साथ नॉच में ऐप-दर-ऐप वॉल्यूम</h2>
 <p>Dormer नॉच वाले MacBook के लिए बना है। वह उस कटाव को एक छोटी नियंत्रण सतह बना देता है, और उसका ऐप-दर-ऐप मिक्सर MixVol उसके औज़ारों में से एक है। सिस्टम सेटिंग खोलने या मेनू में खोजने की जगह तुम हर ऐप का स्तर नॉच से ही बदलते हो।</p>
 <p>MixVol क्या करता है:</p>
@@ -189,18 +171,6 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
 <li><strong>प्रोफ़ाइल।</strong> “मीटिंग” या “फ़ोकस” जैसी कोई सेटिंग सहेजो और एक क्लिक में उस पर लौट आओ।</li>
 <li><strong>मेनू बार से पहुँच।</strong> अगर तुम चाहो, तो मिक्सर मेनू बार में भी रह सकता है।</li>
 </ul>
-<p>बात स्लाइडर की उतनी नहीं है जितनी उसके आसपास की चीज़ों की। उसी जगह Dormer तुम्हें देता है:</p>
-<ul>
-<li>Spotify और Apple Music के लिए कवर, नियंत्रण और सिंक किए बोल के साथ संगीत प्लेबैक, साथ में Shazam से मुफ़्त गाना पहचान।</li>
-<li>पास के Mac के साथ साथ सुनना (Pro)। दोस्त तुम्हारा गाना अपने नॉच में देखते हैं और सिंक में सुनते हैं, सीधे Mac से Mac, बिना सर्वर या खाते के।</li>
-<li>AirDrop से भेजने, macOS के शेयर मेनू और डाउनलोड ट्रैकिंग वाली मुफ़्त फ़ाइल शेल्फ़, साथ में कैलेंडर, मौसम और टाइमर विजेट।</li>
-<li>संदेशों के जवाब और SMS व ईमेल से सत्यापन कोड एक क्लिक में कॉपी करना।</li>
-<li>मुफ़्त क्लिपबोर्ड इतिहास, और Pro में डिवाइस पर बने तस्वीरों के शीर्षक।</li>
-<li>नॉच से Claude और ChatGPT (Pro), तुम्हारी अपनी सदस्यता से। सवाल के साथ स्क्रीनशॉट जा सकता है ताकि सहायक जाने कि तुम क्या देख रहे हो, और एक क्लिक से यह बंद हो जाता है।</li>
-<li>मुफ़्त AirPods और बैटरी अलर्ट, कॉल और आने वाले कार्यक्रमों के अलर्ट (Pro), और नॉच में रहने वाला पिक्सेल साथी (बिल्ली, कुत्ता, खरगोश, रोबोट या भूत) (Pro)।</li>
-</ul>
-<p>ख़ास तौर पर वॉल्यूम के लिए इस मेल का मतलब है कि तुम वीडियो कॉल का स्तर घटा सकते हो, संगीत बढ़ा सकते हो, SMS से कोड कॉपी कर सकते हो और संदेश का जवाब दे सकते हो, जिस ऐप में हो उसे छोड़े बिना।</p>
-
 <h3>एक काम का उदाहरण</h3>
 <p>मान लो तुम आराम की आवाज़ पर पढ़ाई की प्लेलिस्ट के साथ पेपर लिख रहे हो, और ब्राउज़र टैब में लेक्चर का वीडियो खुला है।</p>
 <ol>
@@ -249,15 +219,9 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
 <figure><img src="/blog/mac-volume-mixer/dormer-home.jpg" alt="Dormer का होम पेज: MacBook का नॉच छत की खिड़की की तरह बना हुआ, भीतर एक पिक्सेल बिल्ली" width="1600" height="900" loading="lazy" decoding="async"></figure>
 <p>मुफ़्त ऐप और Dormer Pro दोनों तुम <a href="https://dormernotch.com/">dormernotch.com</a> पर पा सकते हो।</p>
 
-<h2 id="making-the-notch-work-for-different-routines">अलग-अलग दिनचर्या के लिए नॉच को काम का बनाना</h2>
-<p><strong>छात्र।</strong> लेक्चर का ऑडियो और पढ़ाई का संगीत अलग स्तरों पर रखो, कैंपस लॉगिन के सत्यापन कोड कॉपी करो, और विंडो बदले बिना AI सहायक से अपनी स्क्रीन की चीज़ों के बारे में पूछो।</p>
-<p><strong>पेशेवर।</strong> जब रिकॉर्डिंग सुननी हो तो कॉल ऐप की आवाज़ घटाओ, कॉल को हेडफ़ोन पर भेजो, नॉच से संदेश का जवाब दो, और अगली मीटिंग के लिए टाइमर और कैलेंडर को दिखता रखो।</p>
-<p><strong>संगीत प्रेमी।</strong> प्लेलिस्ट का स्तर बाकी जो भी बज रहा है उससे मिलाओ, सिंक किए बोल के साथ चलो, और Dormer की सीधी साझेदारी से पास के Mac के साथ साथ सुनो।</p>
-<p><strong>नॉच वाले सभी।</strong> नॉच को स्क्रीन का वह हिस्सा मानो जिस पर तुम नज़र डालते हो, वह नहीं जिसमें काम करते हो। वहाँ के छोटे बदलाव सिस्टम सेटिंग के बार-बार के चक्कर बचाते हैं।</p>
-
-<figure><img src="/blog/mac-volume-mixer/routines.jpg" alt="अलग-अलग दिनचर्या के लिए Dormer: छात्र, पेशेवर, संगीत प्रेमी और नॉच उपयोगकर्ता" width="1280" height="720" loading="lazy" decoding="async"></figure>
-
 <h2 id="faq">अक्सर पूछे जाने वाले सवाल</h2>
+<h3>क्या Mac के लिए कोई मुफ़्त वॉल्यूम मिक्सर है?</h3>
+<p>हाँ। FineTune और Background Music दोनों मुफ़्त और ओपन सोर्स हैं। FineTune को macOS 15 या बाद का चाहिए, और Background Music macOS 10.13 या बाद पर चलता है।</p>
 <h3>क्या macOS में वॉल्यूम मिक्सर है?</h3>
 <p>नहीं। macOS में साउंड सेटिंग में एक आउटपुट वॉल्यूम, एक म्यूट स्विच और एक बैलेंस स्लाइडर है। ऐप-स्तर के नियंत्रण उस आउटपुट स्तर से ऊपर नहीं जा सकते। ऐप-दर-ऐप स्लाइडर Dormer जैसी किसी उपयोगिता से आते हैं।</p>
 <h3>Mac पर वॉल्यूम नियंत्रण तक कैसे पहुँचूँ?</h3>
@@ -277,6 +241,9 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
 <li><a href="https://support.apple.com/guide/mac-help/adjust-brightness-and-volume-mchlgtd_bright01/mac">Adjust brightness and volume on your Mac - Apple Support</a></li>
 <li><a href="https://support.apple.com/guide/mac-help/change-sound-settings-on-mac-mchl9777ee30/mac">Change Sound settings on Mac - Apple Support</a></li>
 <li><a href="https://support.apple.com/guide/mac-help/quickly-change-settings-with-control-center-mchlc9d0e1f2/mac">Quickly change settings with Control Center on Mac - Apple Support</a></li>
+<li><a href="https://github.com/kyleneideck/BackgroundMusic">Background Music - GitHub</a></li>
+<li><a href="https://github.com/ronitsingh10/FineTune">FineTune - GitHub</a></li>
+<li><a href="https://rogueamoeba.com/soundsource/">SoundSource - Rogue Amoeba</a></li>
 <li><a href="https://www.forbes.com/sites/barrycollins/2026/05/06/apple-still-hasnt-built-a-mac-volume-mixer-these-apps-fill-the-gap/">Apple still hasn't built a Mac volume mixer - Forbes</a></li>
 </ul>
 

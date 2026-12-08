@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Mac-Lautstärkemixer: Jede App einzeln regeln · Dormer</title>
-<meta name="description" content="macOS hat keinen Mixer pro App. Was Apples Toneinstellungen können, wie du jede App einzeln regelst und wie Dormer Regler in die Notch setzt.">
+<title>Mac-Lautstärkemixer: 4 Apps für Lautstärke pro App · Dormer</title>
+<meta name="description" content="macOS hat keinen Lautstärkemixer. Vergleiche vier Mixer-Apps für den Mac, kostenlos und kostenpflichtig, und stelle jede App einzeln ein.">
 <meta name="theme-color" content="#1b2147">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" href="/favicon-96.png?v=3" type="image/png" sizes="96x96">
@@ -24,14 +24,14 @@
 <link rel="alternate" hreflang="x-default" href="https://dormernotch.com/blog/mac-volume-mixer/">
 <link rel="alternate" type="application/rss+xml" title="Dormer-Blog" href="https://dormernotch.com/blog/feed.xml">
 <meta property="og:type" content="article">
-<meta property="og:title" content="Mac-Lautstärkemixer: Die Lautstärke jeder App aus der Notch steuern">
-<meta property="og:description" content="macOS hat keinen Lautstärkemixer pro App. Hier steht, was Apples Toneinstellungen leisten, wie du den Ton App für App ausbalancierst und wie Dormer Regler in die Notch deines MacBook bringt.">
+<meta property="og:title" content="Mac-Lautstärkemixer: die Lautstärke jeder App einstellen">
+<meta property="og:description" content="macOS hat keinen Lautstärkemixer. Vergleiche vier Mixer-Apps für den Mac, kostenlos und kostenpflichtig, und stelle jede App einzeln ein.">
 <meta property="og:image" content="https://dormernotch.com/blog/mac-volume-mixer/cover.jpg">
 <meta property="og:url" content="https://dormernotch.com/de/blog/mac-volume-mixer/">
 <meta property="og:site_name" content="Dormer">
 <meta property="article:published_time" content="2026-11-27">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Mac-Lautstärkemixer: Die Lautstärke jeder App aus der Notch steuern", "description": "macOS hat keinen Lautstärkemixer pro App. Hier steht, was Apples Toneinstellungen leisten, wie du den Ton App für App ausbalancierst und wie Dormer Regler in die Notch deines MacBook bringt.", "image": "https://dormernotch.com/blog/mac-volume-mixer/cover.jpg", "datePublished": "2026-11-27", "dateModified": "2026-11-27", "inLanguage": "de", "mainEntityOfPage": "https://dormernotch.com/blog/mac-volume-mixer/", "author": {"@type": "Organization", "name": "Dormer", "url": "https://dormernotch.com/de/"}, "publisher": {"@type": "Organization", "name": "Dormer", "logo": {"@type": "ImageObject", "url": "https://dormernotch.com/icon.png"}}}]</script>
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Mac-Lautstärkemixer: die Lautstärke jeder App einstellen", "description": "macOS hat keinen Lautstärkemixer. Vergleiche vier Mixer-Apps für den Mac, kostenlos und kostenpflichtig, und stelle jede App einzeln ein.", "image": "https://dormernotch.com/blog/mac-volume-mixer/cover.jpg", "datePublished": "2026-11-27", "dateModified": "2026-11-27", "inLanguage": "de", "mainEntityOfPage": "https://dormernotch.com/blog/mac-volume-mixer/", "author": {"@type": "Organization", "name": "Dormer", "url": "https://dormernotch.com/de/"}, "publisher": {"@type": "Organization", "name": "Dormer", "logo": {"@type": "ImageObject", "url": "https://dormernotch.com/icon.png"}}}]</script>
 <link rel="preload" href="/fonts/young-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/figtree-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/figtree-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
@@ -114,36 +114,28 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
   <a class="brand" href="/de/" aria-label="Dormer"><img src="/icon-64.png?v=2" alt="Dormer logo" width="32" height="32"><span>Dormer</span></a> <span class="sp"></span> <a class="navlink" href="/de/blog/">Blog</a> <a class="navlink" href="/de/">Start</a>
 </div></nav>
 <header><div class="wrap narrow">
-  <h1>Mac-Lautstärkemixer: Die Lautstärke jeder App aus der Notch steuern</h1>
+  <h1>Mac-Lautstärkemixer: die Lautstärke jeder App einstellen</h1>
   <p class="byline">Vom Dormer-Team · <time datetime="2026-11-27">27. November 2026</time></p>
   <figure class="cover"><img src="/blog/mac-volume-mixer/cover.jpg" alt="Abstrakte Lautstärkeregler rund um die Notch eines MacBook" width="1260" height="720" fetchpriority="high"></figure>
 </div></header>
 <main class="wrap narrow doc">
 <section>
-<p>Ein Mac hat keinen eingebauten Lautstärkemixer. Apples Bedienelemente legen einen einzigen Pegel für das ganze Gerät fest, sodass ein lauter Videoanruf deine Musik übertönen kann und ein leiser Browser-Tab unter einem Spiel verschwindet. Für Regler pro App wie unter Windows brauchst du ein kleines Hilfsprogramm. Wenn dein MacBook eine Notch hat, bringt Dormer die Lautstärke pro App dorthin, neben Musik, Kalender, Zwischenablage-Verlauf und die übrigen Werkzeuge, nach denen du bei der Arbeit greifst.</p>
-<p>Diese Anleitung zeigt, was macOS von Haus aus bietet, wo es aufhört, wie du den Ton zwischen Apps ausbalancierst und was du prüfst, wenn eine App sich nicht fügt.</p>
+<p>macOS hat keinen Lautstärkemixer. Die Lautstärketasten regeln einen einzigen Pegel für den ganzen Mac, also übertönt ein lauter Videoanruf deine Musik. Um jede App einzeln einzustellen, brauchst du eine kleine Mixer-App. Hier sind vier, zwei davon kostenlos.</p>
 
-<h2 id="tl-dr">Kurz gesagt</h2>
+<h2 id="mac-volume-mixer-apps">Lautstärkemixer für den Mac im Vergleich</h2>
+<div class="tbl"><table>
+<thead><tr><th>App</th><th>Preis</th><th>Benötigt</th><th>Leise Apps verstärken</th><th>Ausgabe pro App</th><th>Wo er sitzt</th></tr></thead>
+<tbody>
+<tr><td><a href="https://github.com/kyleneideck/BackgroundMusic">Background Music</a></td><td>Kostenlos, Open Source</td><td>macOS 10.13+</td><td>Ja</td><td>Nicht angegeben</td><td>Menüleiste</td></tr>
+<tr><td><a href="https://github.com/ronitsingh10/FineTune">FineTune</a></td><td>Kostenlos, Open Source</td><td>macOS 15+</td><td>Bis 4×</td><td>Ja</td><td>Menüleiste</td></tr>
+<tr><td><a href="https://rogueamoeba.com/soundsource/">SoundSource</a></td><td>$49</td><td>macOS 15+</td><td>Ja</td><td>Ja</td><td>Menüleiste</td></tr>
+<tr><td><a href="https://dormernotch.com/">Dormer</a> (MixVol)</td><td>10,99 € einmalig, 14 Tage Test</td><td>macOS 14.2+, Apple Chip, Notch</td><td>Bis 200 %</td><td>Ja</td><td>Notch oder Menüleiste</td></tr>
+</tbody></table></div>
+<p style="margin-top:14px">Dormer ist unsere App, also gewichte unsere Meinung entsprechend. Die Angaben stammen von den Seiten der Projekte selbst, geprüft am 8. Dezember 2026.</p>
 <ul>
-<li>macOS steuert die Gesamtlautstärke der Ausgabe, <a href="https://support.apple.com/guide/mac-help/change-the-sound-output-settings-mchlp2256/mac">und Regler auf App-Ebene können nur gleich oder niedriger als dieser Ausgabepegel sein</a>. Es gibt keine Liste von Apps mit eigenen Reglern.</li>
-<li>Apples eingebaute Werkzeuge sind die Lautstärketasten, die Tonsteuerung im Kontrollzentrum und der Bereich „Ton“ in den Einstellungen. Alle verändern den Gesamtpegel.</li>
-<li>Ein Mixer pro App schließt die Lücke. Dormers Mixer, MixVol, sitzt in der Notch: ein Regler pro App, Stummschaltung pro App, eine Verstärkung bis 200 % für leise Apps und, wenn du magst, ein anderes Ausgabegerät pro App.</li>
-<li>Dormer ist kostenlos und braucht kein Konto. MixVol gehört zu Dormer Pro, einer einmaligen Lizenz von 10,99 € pro Mac; die 14-tägige kostenlose Pro-Testphase beginnt, wenn du Dormer zum ersten Mal öffnest.</li>
-</ul>
-
-<h2 id="table-of-contents">Inhaltsverzeichnis</h2>
-<ul>
-<li><a href="#what-macos-gives-you-for-volume">Was macOS für die Lautstärke bietet</a></li>
-<li><a href="#why-there-is-no-real-mixer-on-a-mac">Warum es auf dem Mac keinen echten Mixer gibt</a></li>
-<li><a href="#what-a-good-mac-volume-mixer-should-do">Was ein guter Mac-Lautstärkemixer können sollte</a></li>
-<li><a href="#per-app-volume-in-the-notch-with-dormer">Lautstärke pro App in der Notch mit Dormer</a></li>
-<li><a href="#how-to-set-up-per-app-volume-control">So richtest du die Lautstärkeregelung pro App ein</a></li>
-<li><a href="#how-to-get-louder-sound-and-a-better-balance">So bekommst du mehr Lautstärke und eine bessere Balance</a></li>
-<li><a href="#when-an-app-is-missing-or-will-not-change">Wenn eine App fehlt oder sich nicht ändern lässt</a></li>
-<li><a href="#dormer-pro-and-what-it-costs">Dormer Pro und was es kostet</a></li>
-<li><a href="#making-the-notch-work-for-different-routines">Die Notch für verschiedene Routinen nutzen</a></li>
-<li><a href="#faq">FAQ</a></li>
-<li><a href="#sources">Quellen</a></li>
+<li><strong>Du willst es kostenlos.</strong> Probiere FineTune ab macOS 15. Es hat auch einen 10-Band-Equalizer. Auf einem älteren Mac läuft Background Music noch und kann deine Musik pausieren, wenn ein anderer Ton startet.</li>
+<li><strong>Du willst Audioeffekte.</strong> SoundSource bietet zusätzlich einen Equalizer, Audio-Unit-Plugins und AirPlay-Routing für einzelne Apps.</li>
+<li><strong>Dein Mac hat eine Notch.</strong> Dormer legt die Regler in die Notch, neben Musik, Kalender und Zwischenablage-Verlauf. Es läuft auch unter macOS 14.2.</li>
 </ul>
 
 <h2 id="what-macos-gives-you-for-volume">Was macOS für die Lautstärke bietet</h2>
@@ -168,16 +160,6 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
 </ul>
 <p>Die meisten behelfen sich, indem sie die Gesamtlautstärke senken und dann an den Reglern in den einzelnen Apps herumdrehen, sofern die App einen hat. Das klappt bei ein paar Apps. Bei Browser-Tabs, Chat-Apps und allem ohne eigenen Regler versagt es.</p>
 
-<h2 id="what-a-good-mac-volume-mixer-should-do">Was ein guter Mac-Lautstärkemixer können sollte</h2>
-<p>Ob du Student bist und Vorlesungsaufnahmen mit Lernmusik jonglierst oder den ganzen Tag telefonierst: Dieselben wenigen Dinge zählen:</p>
-<ol>
-<li><strong>Ein Regler pro App, die Ton macht.</strong> Du solltest nur sehen, was gerade spielt, keine lange Liste untätiger Apps.</li>
-<li><strong>Schneller Zugriff.</strong> Liegt ein Mixer drei Klicks tief in einem Einstellungsfenster, nutzt du ihn mitten im Anruf nicht. Er sollte dort sein, wo du sofort hinkommst.</li>
-<li><strong>Kein Konto und kein Aufwand.</strong> Ein Lautstärkewerkzeug sollte dich nicht zur Anmeldung auffordern.</li>
-<li><strong>Passt zum Rest deiner Routine.</strong> Die Lautstärke regelst du nur sekundenlang. Am besten funktioniert das neben den anderen Dingen, die du ständig prüfst: was läuft, was im Kalender steht, was du gerade kopiert hast.</li>
-</ol>
-<p>Der zweite und der vierte Punkt passen gut zur Notch. Sie ist immer auf dem Bildschirm, ganz oben, und sonst toter Raum.</p>
-
 <h2 id="per-app-volume-in-the-notch-with-dormer">Lautstärke pro App in der Notch mit Dormer</h2>
 <p>Dormer ist für MacBooks mit Notch gebaut. Es macht aus dieser Aussparung eine kleine Bedienfläche, und der Mixer pro App, MixVol, ist eines seiner Werkzeuge. Statt die Systemeinstellungen zu öffnen oder durch Menüs zu suchen, stellst du den Pegel jeder App in der Notch ein.</p>
 <p>Was MixVol kann:</p>
@@ -189,18 +171,6 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
 <li><strong>Profile.</strong> Speichere eine Einstellung wie „Meeting“ oder „Fokus“ und wechsle mit einem Klick zurück.</li>
 <li><strong>Zugriff über die Menüleiste.</strong> Wenn du magst, kann der Mixer auch in der Menüleiste sitzen.</li>
 </ul>
-<p>Es geht weniger um den Regler selbst als um das, was ihn umgibt. Am selben Ort bietet dir Dormer:</p>
-<ul>
-<li>Musikwiedergabe mit Cover, Bedienung und synchronisierten Songtexten für Spotify und Apple Music, dazu kostenlose Songerkennung mit Shazam.</li>
-<li>Gemeinsam hören mit Macs in der Nähe (Pro). Freunde sehen deinen Song in ihrer Notch und hören synchron mit, direkt von Mac zu Mac, ohne Server oder Konto.</li>
-<li>Eine kostenlose Dateiablage mit AirDrop-Versand, dem macOS-Teilen-Menü und Download-Verfolgung, dazu Kalender-, Wetter- und Timer-Widgets.</li>
-<li>Nachrichten beantworten und Bestätigungscodes aus SMS und E-Mails mit einem Klick kopieren.</li>
-<li>Kostenloser Zwischenablage-Verlauf, mit Bildtiteln auf dem Gerät in Pro.</li>
-<li>Claude und ChatGPT aus der Notch (Pro), mit deinem eigenen Abo. Ein Screenshot kann deine Frage begleiten, damit der Assistent weiß, was du siehst, und mit einem Klick schaltest du das ab.</li>
-<li>Kostenlose AirPods- und Akku-Hinweise, Hinweise zu Anrufen und anstehenden Terminen (Pro) und ein Pixel-Begleiter (Katze, Hund, Hase, Roboter oder Geist), der in der Notch lebt (Pro).</li>
-</ul>
-<p>Bei der Lautstärke heißt diese Kombination: Du kannst den Pegel eines Videoanrufs senken, die Musik anheben, den Code aus einer SMS kopieren und eine Nachricht beantworten, ohne die App zu verlassen, in der du bist.</p>
-
 <h3>Ein durchgespieltes Beispiel</h3>
 <p>Angenommen, du schreibst eine Arbeit, mit einer Lern-Playlist in angenehmer Lautstärke und einem Vorlesungsvideo in einem Browser-Tab.</p>
 <ol>
@@ -249,15 +219,9 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
 <figure><img src="/blog/mac-volume-mixer/dormer-home.jpg" alt="Die Startseite von Dormer: die MacBook-Notch als Dachgaube gezeichnet, mit einer Pixel-Katze darin" width="1600" height="900" loading="lazy" decoding="async"></figure>
 <p>Die kostenlose App und Dormer Pro bekommst du bei <a href="https://dormernotch.com/">dormernotch.com</a>.</p>
 
-<h2 id="making-the-notch-work-for-different-routines">Die Notch für verschiedene Routinen nutzen</h2>
-<p><strong>Studierende.</strong> Halte Vorlesungston und Lernmusik auf verschiedenen Pegeln, kopiere Bestätigungscodes für Campus-Logins und frage den KI-Assistenten nach dem, was auf deinem Bildschirm ist, ohne das Fenster zu wechseln.</p>
-<p><strong>Berufstätige.</strong> Senke die Lautstärke der Anruf-App, wenn du eine Aufnahme hören musst, schicke den Anruf an deine Kopfhörer, antworte aus der Notch auf eine Nachricht und halte Timer und Kalender für das nächste Meeting im Blick.</p>
-<p><strong>Musikfans.</strong> Gleiche den Pegel einer Playlist an alles andere an, das gerade läuft, folge synchronisierten Songtexten und höre mit einem Mac in der Nähe über Dormers direktes Teilen gemeinsam.</p>
-<p><strong>Alle mit einer Notch.</strong> Sieh die Notch als den Teil des Bildschirms, auf den du blickst, nicht als den, in dem du arbeitest. Kleine Anpassungen dort ersparen dir die ständigen Ausflüge in die Systemeinstellungen.</p>
-
-<figure><img src="/blog/mac-volume-mixer/routines.jpg" alt="Dormer für verschiedene Routinen: Studierende, Berufstätige, Musikfans und Notch-Nutzer" width="1280" height="720" loading="lazy" decoding="async"></figure>
-
 <h2 id="faq">FAQ</h2>
+<h3>Gibt es einen kostenlosen Lautstärkemixer für den Mac?</h3>
+<p>Ja. FineTune und Background Music sind beide kostenlos und Open Source. FineTune braucht macOS 15 oder neuer, Background Music läuft ab macOS 10.13.</p>
 <h3>Hat macOS einen Lautstärkemixer?</h3>
 <p>Nein. macOS hat eine einzige Ausgabelautstärke, einen Stummschalter und einen Balance-Regler in den Toneinstellungen. Regler auf App-Ebene können nicht über diesen Ausgabepegel hinausgehen. Regler pro App kommen von einem Hilfsprogramm wie Dormer.</p>
 <h3>Wie komme ich auf einem Mac an die Lautstärkeregelung?</h3>
@@ -277,6 +241,9 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
 <li><a href="https://support.apple.com/guide/mac-help/adjust-brightness-and-volume-mchlgtd_bright01/mac">Adjust brightness and volume on your Mac - Apple Support</a></li>
 <li><a href="https://support.apple.com/guide/mac-help/change-sound-settings-on-mac-mchl9777ee30/mac">Change Sound settings on Mac - Apple Support</a></li>
 <li><a href="https://support.apple.com/guide/mac-help/quickly-change-settings-with-control-center-mchlc9d0e1f2/mac">Quickly change settings with Control Center on Mac - Apple Support</a></li>
+<li><a href="https://github.com/kyleneideck/BackgroundMusic">Background Music - GitHub</a></li>
+<li><a href="https://github.com/ronitsingh10/FineTune">FineTune - GitHub</a></li>
+<li><a href="https://rogueamoeba.com/soundsource/">SoundSource - Rogue Amoeba</a></li>
 <li><a href="https://www.forbes.com/sites/barrycollins/2026/05/06/apple-still-hasnt-built-a-mac-volume-mixer-these-apps-fill-the-gap/">Apple still hasn't built a Mac volume mixer - Forbes</a></li>
 </ul>
 

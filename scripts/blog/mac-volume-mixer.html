@@ -1,27 +1,19 @@
-<p>A Mac has no built-in volume mixer. Apple's controls set one level for the whole machine, so a loud video call can drown out your music and a quiet browser tab can vanish under a game. To get Windows-style sliders for each app, you need a small utility. If your MacBook has a notch, Dormer puts per-app volume control there, next to music, calendar, clipboard history and the rest of the tools you reach for while working.</p>
-<p>This guide covers what macOS gives you out of the box, where it stops, how to balance sound across apps, and what to check when an app will not behave.</p>
+<p>macOS has no volume mixer. The volume keys move one level for the whole Mac, so a loud video call drowns out your music. To set a different volume for each app, you need a small sound mixer app. Here are four that do it, two of them free.</p>
 
-<h2 id="tl-dr">TL;DR</h2>
+<h2 id="mac-volume-mixer-apps">Mac volume mixer apps compared</h2>
+<div class="tbl"><table>
+<thead><tr><th>App</th><th>Price</th><th>Needs</th><th>Boost quiet apps</th><th>Output per app</th><th>Where it lives</th></tr></thead>
+<tbody>
+<tr><td><a href="https://github.com/kyleneideck/BackgroundMusic">Background Music</a></td><td>Free, open source</td><td>macOS 10.13+</td><td>Yes</td><td>Not listed</td><td>Menu bar</td></tr>
+<tr><td><a href="https://github.com/ronitsingh10/FineTune">FineTune</a></td><td>Free, open source</td><td>macOS 15+</td><td>Up to 4x</td><td>Yes</td><td>Menu bar</td></tr>
+<tr><td><a href="https://rogueamoeba.com/soundsource/">SoundSource</a></td><td>$49</td><td>macOS 15+</td><td>Yes</td><td>Yes</td><td>Menu bar</td></tr>
+<tr><td><a href="https://dormernotch.com/">Dormer</a> (MixVol)</td><td>€10.99 once, 14-day trial</td><td>macOS 14.2+, Apple silicon, notch</td><td>Up to 200%</td><td>Yes</td><td>Notch or menu bar</td></tr>
+</tbody></table></div>
+<p style="margin-top:14px">Dormer is our app, so weigh our view accordingly. Details come from each project's own page, checked on December 8, 2026.</p>
 <ul>
-<li>macOS controls overall output volume, <a href="https://support.apple.com/guide/mac-help/change-the-sound-output-settings-mchlp2256/mac">and app-level controls can only be equal to or lower than that output level</a>. There is no list of apps with separate sliders.</li>
-<li>Apple's built-in tools are the volume keys, the Sound control in Control Center and the Sound settings pane. All of them move the master level.</li>
-<li>A per-app mixer fills the gap. Dormer's mixer, MixVol, lives in the notch: one slider per app, per-app mute, a boost up to 200% for quiet apps, and a different output device per app if you want one.</li>
-<li>Dormer is free to download and needs no account. MixVol is part of Dormer Pro, a one-time €10.99 license per Mac, and the 14-day free Pro trial starts when you first open Dormer.</li>
-</ul>
-
-<h2 id="table-of-contents">Table of Contents</h2>
-<ul>
-<li><a href="#what-macos-gives-you-for-volume">What macOS gives you for volume</a></li>
-<li><a href="#why-there-is-no-real-mixer-on-a-mac">Why there is no real mixer on a Mac</a></li>
-<li><a href="#what-a-good-mac-volume-mixer-should-do">What a good Mac volume mixer should do</a></li>
-<li><a href="#per-app-volume-in-the-notch-with-dormer">Per-app volume in the notch with Dormer</a></li>
-<li><a href="#how-to-set-up-per-app-volume-control">How to set up per-app volume control</a></li>
-<li><a href="#how-to-get-louder-sound-and-a-better-balance">How to get louder sound and a better balance</a></li>
-<li><a href="#when-an-app-is-missing-or-will-not-change">When an app is missing or will not change</a></li>
-<li><a href="#dormer-pro-and-what-it-costs">Dormer Pro and what it costs</a></li>
-<li><a href="#making-the-notch-work-for-different-routines">Making the notch work for different routines</a></li>
-<li><a href="#faq">FAQ</a></li>
-<li><a href="#sources">Sources</a></li>
+<li><strong>You want free.</strong> Try FineTune on macOS 15 or later. It also has a 10-band equalizer. On an older Mac, Background Music still runs, and it can pause your music when another sound starts.</li>
+<li><strong>You want audio effects.</strong> SoundSource adds an equalizer, Audio Unit plugins and AirPlay routing for single apps.</li>
+<li><strong>You have a notch.</strong> Dormer puts the sliders in the notch, next to your music, calendar and clipboard history. It also runs on macOS 14.2.</li>
 </ul>
 
 <h2 id="what-macos-gives-you-for-volume">What macOS gives you for volume</h2>
@@ -46,16 +38,6 @@
 </ul>
 <p>The workaround most people use is lowering the master volume and then fiddling with volume controls inside each app, when the app has one. That works for a few apps. It breaks down for browser tabs, chat apps and anything without its own slider.</p>
 
-<h2 id="what-a-good-mac-volume-mixer-should-do">What a good Mac volume mixer should do</h2>
-<p>Whether you are a student juggling lecture recordings and study music, or a professional on calls all day, the same few things matter:</p>
-<ol>
-<li><strong>One slider per app that is making sound.</strong> You should see only what is playing, not a long list of idle apps.</li>
-<li><strong>Fast access.</strong> If a mixer sits three clicks deep in a settings window, you will not use it mid-call. It should live somewhere you can reach instantly.</li>
-<li><strong>No account and no fuss.</strong> A volume tool should not ask you to sign up.</li>
-<li><strong>Fits the rest of your routine.</strong> Volume control is something you use for seconds at a time. It works best next to the other things you check constantly: what is playing, what is on the calendar, what you just copied.</li>
-</ol>
-<p>The notch fits the second and fourth points well. It is always on screen, at the top, and it is otherwise dead space.</p>
-
 <h2 id="per-app-volume-in-the-notch-with-dormer">Per-app volume in the notch with Dormer</h2>
 <p>Dormer is built for MacBooks with a notch. It turns that cutout into a small control surface, and its per-app mixer, MixVol, is one of its tools. Instead of opening System Settings or hunting through menus, you adjust each app's level from the notch.</p>
 <p>What MixVol does:</p>
@@ -67,18 +49,6 @@
 <li><strong>Profiles.</strong> Save a setup, such as "Meeting" or "Focus", and switch back to it in one click.</li>
 <li><strong>Menu bar access.</strong> If you prefer, the mixer can also sit in the menu bar.</li>
 </ul>
-<p>The point is less about the slider itself and more about what surrounds it. In the same place, Dormer gives you:</p>
-<ul>
-<li>Music playback with artwork, controls and synced lyrics for Spotify and Apple Music, plus free song recognition with Shazam.</li>
-<li>Listening together with nearby Macs (Pro). Friends see your song in their notch and listen in sync, directly from Mac to Mac, without a server or account.</li>
-<li>A free file shelf with AirDrop sending, the macOS Share menu and download tracking, plus calendar, weather and timer widgets.</li>
-<li>Message replies and one-click copying of verification codes from texts and emails.</li>
-<li>Free clipboard history, with on-device image titles in Pro.</li>
-<li>Claude and ChatGPT from the notch (Pro), using your own subscription. A screenshot can go with your question so the assistant knows what you are looking at, and one click turns that off.</li>
-<li>Free AirPods and battery alerts, alerts for calls and upcoming events (Pro), and a pixel companion (cat, dog, bunny, robot or ghost) that lives in the notch (Pro).</li>
-</ul>
-<p>For volume specifically, that combination means you can drop a video call's level, raise the music, copy the code from a text and reply to a message, all without leaving the app you are in.</p>
-
 <h3>A worked example</h3>
 <p>Say you are writing a paper with a study playlist at a comfortable level, and a lecture video open in a browser tab.</p>
 <ol>
@@ -127,15 +97,9 @@
 <figure><img src="/blog/mac-volume-mixer/dormer-home.jpg" alt="Dormer's home page: the MacBook notch drawn as a dormer window, with a pixel cat inside" width="1600" height="900" loading="lazy" decoding="async"></figure>
 <p>You can get both the free app and Dormer Pro at <a href="https://dormernotch.com/">dormernotch.com</a>.</p>
 
-<h2 id="making-the-notch-work-for-different-routines">Making the notch work for different routines</h2>
-<p><strong>Students.</strong> Keep lecture audio and study music at different levels, copy verification codes for campus logins, and ask the AI assistant about what is on your screen without switching windows.</p>
-<p><strong>Professionals.</strong> Pull the call app's volume down when you need to listen to a recording, send the call to your headphones, reply to a message from the notch, and keep the timer and calendar visible for the next meeting.</p>
-<p><strong>Music lovers.</strong> Match a playlist's level to whatever else is playing, follow synced lyrics, and listen together with a nearby Mac using Dormer's direct sharing.</p>
-<p><strong>Everyone with a notch.</strong> Treat the notch as the part of the screen you glance at, not the part you work in. Small adjustments there save the repeated trips to System Settings.</p>
-
-<figure><img src="/blog/mac-volume-mixer/routines.jpg" alt="Dormer for different routines: students, professionals, music lovers and notch users" width="1280" height="720" loading="lazy" decoding="async"></figure>
-
 <h2 id="faq">FAQ</h2>
+<h3>Is there a free volume mixer for Mac?</h3>
+<p>Yes. FineTune and Background Music are both free and open source. FineTune needs macOS 15 or later, and Background Music runs on macOS 10.13 or later.</p>
 <h3>Does macOS have a volume mixer?</h3>
 <p>No. macOS has one output volume, a mute switch and a balance slider in Sound settings. App-level controls cannot go above that output level. Per-app sliders come from a utility such as Dormer.</p>
 <h3>How do I access the volume controls on a Mac?</h3>
@@ -155,5 +119,8 @@
 <li><a href="https://support.apple.com/guide/mac-help/adjust-brightness-and-volume-mchlgtd_bright01/mac">Adjust brightness and volume on your Mac - Apple Support</a></li>
 <li><a href="https://support.apple.com/guide/mac-help/change-sound-settings-on-mac-mchl9777ee30/mac">Change Sound settings on Mac - Apple Support</a></li>
 <li><a href="https://support.apple.com/guide/mac-help/quickly-change-settings-with-control-center-mchlc9d0e1f2/mac">Quickly change settings with Control Center on Mac - Apple Support</a></li>
+<li><a href="https://github.com/kyleneideck/BackgroundMusic">Background Music - GitHub</a></li>
+<li><a href="https://github.com/ronitsingh10/FineTune">FineTune - GitHub</a></li>
+<li><a href="https://rogueamoeba.com/soundsource/">SoundSource - Rogue Amoeba</a></li>
 <li><a href="https://www.forbes.com/sites/barrycollins/2026/05/06/apple-still-hasnt-built-a-mac-volume-mixer-these-apps-fill-the-gap/">Apple still hasn't built a Mac volume mixer - Forbes</a></li>
 </ul>
