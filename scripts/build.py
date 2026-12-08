@@ -597,7 +597,9 @@ def finish_blog():
             page = page.replace(blog.RELATED, f'<h2 id="related">{RELATED_TITLE[lang]}</h2>\n<ul>\n{items}</ul>')
             faq = re.search(r'<h2 id="faq">.*?(?=<h2 |<div class="cta">)', page, re.S)
             qa = re.findall(r"<h3[^>]*>(.*?)</h3>\s*((?:<p>.*?</p>\s*)+)", faq.group(0), re.S) if faq else []
-            assert qa, f"{folder} {slug}: no FAQ found"
+            if not qa:  # a synced article may have no FAQ: keep the links, add no FAQ data
+                (base / slug / "index.html").write_text(page)
+                continue
             ld = {"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": i18n.LANGS[lang][1] if lang != "en" else "en",
                   "mainEntity": [{"@type": "Question", "name": plain(q),
                                   "acceptedAnswer": {"@type": "Answer", "text": plain(a)}} for q, a in qa]}
