@@ -910,5 +910,8 @@
  "site.blog.c07983baf3": "<a href=\"/blog/mac-volume-mixer/\">Mac音量ミキサー：アプリごとに音量を設定する</a>",
  "site.blog.57badb50fc": "macOSには音量ミキサーがありません。無料と有料の4本を比較して、アプリごとに音量を設定しましょう。",
  "site.blog-mac-volume-mixer.6a31e99433": "最大4倍",
- "site.blog-mac-volume-mixer.9867689185": "最大200%"
+ "site.blog-mac-volume-mixer.9867689185": "最大200%",
+  "site.blog-mac-volume-mixer.e79850dddb": "macOS にはアプリごとの音量ミキサーがありません。音量キーは Mac 全体の音量を変えます。",
+  "site.blog-mac-volume-mixer.c8d94e9ac3": "Background Music と FineTune なら無料でできます。SoundSource は49ドルです。",
+  "site.blog-mac-volume-mixer.beb674f9e8": "私たちのアプリ Dormer は、ミキサーをノッチに置きます。€10.99 の買い切りで、14日間の試用があります。"
 }

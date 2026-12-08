@@ -910,5 +910,8 @@
  "site.blog.c07983baf3": "<a href=\"/blog/mac-volume-mixer/\">Mac वॉल्यूम मिक्सर: हर ऐप की आवाज़ सेट करें</a>",
  "site.blog.57badb50fc": "macOS में वॉल्यूम मिक्सर नहीं है। Mac के चार साउंड मिक्सर ऐप, मुफ़्त और पेड, की तुलना करें और हर ऐप की आवाज़ अलग रखें।",
  "site.blog-mac-volume-mixer.6a31e99433": "4 गुना तक",
- "site.blog-mac-volume-mixer.9867689185": "200% तक"
+ "site.blog-mac-volume-mixer.9867689185": "200% तक",
+  "site.blog-mac-volume-mixer.e79850dddb": "macOS में हर ऐप के लिए अलग वॉल्यूम मिक्सर नहीं है। वॉल्यूम कुंजियाँ पूरे Mac की आवाज़ एक साथ बदलती हैं।",
+  "site.blog-mac-volume-mixer.c8d94e9ac3": "Background Music और FineTune यह काम मुफ़्त में करते हैं। SoundSource की कीमत $49 है।",
+  "site.blog-mac-volume-mixer.beb674f9e8": "हमारा ऐप Dormer मिक्सर को नॉच में रखता है, एक बार के €10.99 में, 14 दिन के ट्रायल के साथ।"
 }

@@ -910,5 +910,8 @@
  "site.blog.c07983baf3": "<a href=\"/blog/mac-volume-mixer/\">Mac-Lautstärkemixer: die Lautstärke jeder App einstellen</a>",
  "site.blog.57badb50fc": "macOS hat keinen Lautstärkemixer. Vergleiche vier Mixer-Apps für den Mac, kostenlos und kostenpflichtig, und stelle jede App einzeln ein.",
  "site.blog-mac-volume-mixer.6a31e99433": "Bis 4×",
- "site.blog-mac-volume-mixer.9867689185": "Bis 200 %"
+ "site.blog-mac-volume-mixer.9867689185": "Bis 200 %",
+  "site.blog-mac-volume-mixer.e79850dddb": "macOS hat keinen Lautstärkemixer pro App. Die Lautstärketasten ändern den ganzen Mac auf einmal.",
+  "site.blog-mac-volume-mixer.c8d94e9ac3": "Background Music und FineTune können das kostenlos. SoundSource kostet 49 $.",
+  "site.blog-mac-volume-mixer.beb674f9e8": "Dormer, unsere App, bringt den Mixer für einmalig 10,99 € in die Notch, mit 14 Tagen Testphase."
 }

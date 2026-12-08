@@ -910,5 +910,8 @@
  "site.blog.c07983baf3": "<a href=\"/blog/mac-volume-mixer/\">Mixer volume per Mac: regola il volume di ogni app</a>",
  "site.blog.57badb50fc": "macOS non ha un mixer del volume. Confronta quattro mixer audio per Mac, gratis e a pagamento, e regola il volume di ogni app.",
  "site.blog-mac-volume-mixer.6a31e99433": "Fino a 4x",
- "site.blog-mac-volume-mixer.9867689185": "Fino al 200%"
+ "site.blog-mac-volume-mixer.9867689185": "Fino al 200%",
+  "site.blog-mac-volume-mixer.e79850dddb": "macOS non ha un mixer del volume per app. I tasti del volume cambiano tutto il Mac insieme.",
+  "site.blog-mac-volume-mixer.c8d94e9ac3": "Background Music e FineTune lo fanno gratis. SoundSource costa 49 $.",
+  "site.blog-mac-volume-mixer.beb674f9e8": "Dormer, la nostra app, mette il mixer nel notch per 10,99 € una tantum, con 14 giorni di prova."
 }

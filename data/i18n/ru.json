@@ -910,5 +910,8 @@
  "site.blog.c07983baf3": "<a href=\"/blog/mac-volume-mixer/\">Микшер громкости для Mac: громкость каждого приложения</a>",
  "site.blog.57badb50fc": "В macOS нет микшера громкости. Сравните четыре микшера для Mac, бесплатных и платных, и задайте громкость каждому приложению.",
  "site.blog-mac-volume-mixer.6a31e99433": "До 4×",
- "site.blog-mac-volume-mixer.9867689185": "До 200 %"
+ "site.blog-mac-volume-mixer.9867689185": "До 200 %",
+  "site.blog-mac-volume-mixer.e79850dddb": "В macOS нет микшера громкости по программам. Клавиши громкости меняют звук сразу на всём Mac.",
+  "site.blog-mac-volume-mixer.c8d94e9ac3": "Background Music и FineTune делают это бесплатно. SoundSource стоит 49 $.",
+  "site.blog-mac-volume-mixer.beb674f9e8": "Dormer, наше приложение, помещает микшер в чёлку за 10,99 € разово, с 14-дневным пробным периодом."
 }

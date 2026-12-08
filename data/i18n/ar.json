@@ -910,5 +910,8 @@
  "site.blog.c07983baf3": "<a href=\"/blog/mac-volume-mixer/\">خالط الصوت على Mac: اضبط صوت كل تطبيق</a>",
  "site.blog.57badb50fc": "لا يتضمن macOS خالط صوت. قارن بين أربعة تطبيقات لمزج الصوت على Mac، مجانية ومدفوعة، واضبط صوت كل تطبيق على حدة.",
  "site.blog-mac-volume-mixer.6a31e99433": "حتى 4 أضعاف",
- "site.blog-mac-volume-mixer.9867689185": "حتى 200%"
+ "site.blog-mac-volume-mixer.9867689185": "حتى 200%",
+  "site.blog-mac-volume-mixer.e79850dddb": "لا يوفّر macOS خلّاط صوت لكل تطبيق. مفاتيح الصوت تغيّر صوت الجهاز كله دفعة واحدة.",
+  "site.blog-mac-volume-mixer.c8d94e9ac3": "يقوم Background Music وFineTune بذلك مجانًا. أما SoundSource فسعره 49 $.",
+  "site.blog-mac-volume-mixer.beb674f9e8": "تطبيقنا Dormer يضع الخلّاط في النوتش مقابل 10.99 € تُدفع مرة واحدة، مع تجربة 14 يومًا."
 }

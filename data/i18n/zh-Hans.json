@@ -910,5 +910,8 @@
  "site.blog.c07983baf3": "<a href=\"/blog/mac-volume-mixer/\">Mac 音量合成器：单独设置每个应用的音量</a>",
  "site.blog.57badb50fc": "macOS 没有音量合成器。比较四款免费和付费的 Mac 混音软件，为每个应用单独设置音量。",
  "site.blog-mac-volume-mixer.6a31e99433": "最高 4 倍",
- "site.blog-mac-volume-mixer.9867689185": "最高 200%"
+ "site.blog-mac-volume-mixer.9867689185": "最高 200%",
+  "site.blog-mac-volume-mixer.e79850dddb": "macOS 没有分应用的音量混合器。音量键调节的是整台 Mac。",
+  "site.blog-mac-volume-mixer.c8d94e9ac3": "Background Music 和 FineTune 可以免费做到。SoundSource 售价 49 美元。",
+  "site.blog-mac-volume-mixer.beb674f9e8": "我们的应用 Dormer 把混音器放进刘海，一次性 €10.99，可试用 14 天。"
 }
