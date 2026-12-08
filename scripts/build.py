@@ -84,8 +84,7 @@ PAGES = {  # language -> URL path
 TEXT = {
     "en": {
         "title": "Dormer — Dynamic Island for your MacBook notch | Free app",
-        "desc": ("Dormer turns your MacBook notch into a Dynamic Island: free music player, file shelf and clipboard history. "
-                 "Pro adds AI, per-app volume and live scores."),
+        "desc": ("Dormer fills your MacBook notch with a pixel cat, your music, your windows, message replies, security codes, live scores and AI. Free to start."),
         "keywords": ("MacBook notch app, Dynamic Island Mac, notch music player, macOS notch, AirDrop shelf, "
                      "clipboard history Mac, per-app volume, NotchNook alternative"),
         "og_title": "Dormer — your notch, wide awake",
@@ -98,8 +97,7 @@ TEXT = {
     },
     "fr": {
         "title": "Dormer : une Dynamic Island pour ton MacBook | Gratuit",
-        "desc": ("Dormer transforme l'encoche de ton MacBook en Dynamic Island : lecteur, étagère et presse-papiers gratuits. "
-                 "Pro ajoute l’IA, le volume par app et les scores."),
+        "desc": ("Dormer remplit l’encoche de ton MacBook : chat en pixels, musique, fenêtres, réponses aux messages, codes, scores en direct et IA. Gratuit au départ."),
         "keywords": ("app encoche MacBook, Dynamic Island Mac, notch Mac, encoche Mac musique, étagère AirDrop, "
                      "presse-papiers Mac, volume par application, alternative à NotchNook"),
         "og_title": "Dormer — ta notch, enfin réveillée",
@@ -258,9 +256,8 @@ MATRIX = [
 ALT = {
     "en": {
         "nav": "Compare", "nav_home": "Home",
-        "title": "Mac notch apps compared: Dormer vs NotchNook, Alcove",
-        "desc": ("Dormer, NotchNook, Alcove, DynamicLake, DynamicHorizon, Boring Notch and Atoll side by side: "
-                 "features, free versions, trials and highlights from Dormer."),
+        "title": "Dormer vs other Mac notch apps: features and price",
+        "desc": ("Dormer next to the other notch apps for Mac, feature by feature: music, live sports scores, Dormer highlights, what you find elsewhere, price and setup."),
         "h1": "Dormer next to the other notch apps.",
         "lead": ("Every notch app plays your music. Here's how the best-known ones compare, feature by feature, "
                  "including live sports scores and highlights from Dormer."),
@@ -315,9 +312,8 @@ ALT = {
     },
     "fr": {
         "nav": "Comparatif", "nav_home": "Accueil",
-        "title": "Apps de notch pour Mac : Dormer, NotchNook, Alcove comparés",
-        "desc": ("Dormer, NotchNook, Alcove, DynamicLake, DynamicHorizon, Boring Notch et Atoll comparés : "
-                 "fonctions, versions gratuites, essais et prix."),
+        "title": "Dormer face aux apps de notch Mac : fonctions et prix",
+        "desc": ("Dormer face aux autres apps de notch pour Mac, fonction par fonction : musique, scores en direct, points forts de Dormer, prix et installation."),
         "h1": "Dormer face aux autres apps de notch.",
         "lead": ("Toutes les apps de notch jouent ta musique. Voici comment les plus connues se comparent, fonction par fonction, "
                  "y compris les scores en direct et les points forts de Dormer."),

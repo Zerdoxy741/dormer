@@ -866,5 +866,10 @@
  "site.privacy.9f2c7e2bb3": "<a class=\"brand\" href=\"/\" aria-label=\"Dormer\"><img src=\"/icon-64.png?v=2\" alt=\"Dormer\" width=\"32\" height=\"32\"><span>Dormer</span></a> <span class=\"sp\"></span> <a class=\"lang\" href=\"/fr/confidentialite/\" hreflang=\"fr\" onclick=\"try{localStorage.setItem('lang','fr')}catch(e){}\">中文</a> <a class=\"navlink\" href=\"/\">首页</a>",
  "site.legal.5a2b214f7c": "<a class=\"brand\" href=\"/\" aria-label=\"Dormer\"><img src=\"/icon-64.png?v=2\" alt=\"Dormer\" width=\"32\" height=\"32\"><span>Dormer</span></a> <span class=\"sp\"></span> <a class=\"lang\" href=\"/fr/mentions-legales/\" hreflang=\"fr\" onclick=\"try{localStorage.setItem('lang','fr')}catch(e){}\">中文</a> <a class=\"navlink\" href=\"/\">首页</a>",
  "site.terms.739d6ae64f": "<a class=\"brand\" href=\"/\" aria-label=\"Dormer\"><img src=\"/icon-64.png?v=2\" alt=\"Dormer\" width=\"32\" height=\"32\"><span>Dormer</span></a> <span class=\"sp\"></span> <a class=\"lang\" href=\"/fr/conditions/\" hreflang=\"fr\" onclick=\"try{localStorage.setItem('lang','fr')}catch(e){}\">中文</a> <a class=\"navlink\" href=\"/\">首页</a>",
- "site.changelog.0ab38595db": "<a class=\"brand\" href=\"/\" aria-label=\"Dormer\"><img src=\"/icon-64.png?v=2\" alt=\"Dormer\" width=\"32\" height=\"32\"><span>Dormer</span></a> <span class=\"sp\"></span> <a class=\"lang\" href=\"/fr/versions/\" hreflang=\"fr\" onclick=\"try{localStorage.setItem('lang','fr')}catch(e){}\">中文</a> <a class=\"navlink\" href=\"/\">首页</a>"
+ "site.changelog.0ab38595db": "<a class=\"brand\" href=\"/\" aria-label=\"Dormer\"><img src=\"/icon-64.png?v=2\" alt=\"Dormer\" width=\"32\" height=\"32\"><span>Dormer</span></a> <span class=\"sp\"></span> <a class=\"lang\" href=\"/fr/versions/\" hreflang=\"fr\" onclick=\"try{localStorage.setItem('lang','fr')}catch(e){}\">中文</a> <a class=\"navlink\" href=\"/\">首页</a>",
+ "site.home.1670aee5f5": "Dormer 让 MacBook 的刘海热闹起来：像素小猫、音乐控制、窗口切换、直接回复消息、验证码自动送达、实时体育比分和 AI 助手都在这里。可以先免费使用，想要更多再升级 Pro。",
+ "site.compare.8192be75d5": "Dormer 与其他 Mac 刘海应用对比：功能与价格",
+ "site.compare.ab99ff49d7": "Dormer 与其他 Mac 刘海应用对比：功能与价格",
+ "site.compare.f17add3961": "逐项对比 Dormer 与其他 Mac 刘海应用：音乐控制、实时体育比分、Dormer 独有的亮点、其他应用也有的功能，以及价格和安装方式，帮你一眼看清哪一款更适合自己。",
+ "site.compare.37e76d57c2": "逐项对比 Dormer 与其他 Mac 刘海应用：音乐控制、实时体育比分、Dormer 独有的亮点、其他应用也有的功能，以及价格和安装方式，帮你一眼看清哪一款更适合自己。"
 }

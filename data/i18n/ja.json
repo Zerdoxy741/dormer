@@ -866,5 +866,10 @@
  "site.privacy.9f2c7e2bb3": "<a class=\"brand\" href=\"/\" aria-label=\"Dormer\"><img src=\"/icon-64.png?v=2\" alt=\"Dormer\" width=\"32\" height=\"32\"><span>Dormer</span></a> <span class=\"sp\"></span> <a class=\"lang\" href=\"/fr/confidentialite/\" hreflang=\"fr\" onclick=\"try{localStorage.setItem('lang','fr')}catch(e){}\">JA</a> <a class=\"navlink\" href=\"/\">ホーム</a>",
  "site.legal.5a2b214f7c": "<a class=\"brand\" href=\"/\" aria-label=\"Dormer\"><img src=\"/icon-64.png?v=2\" alt=\"Dormer\" width=\"32\" height=\"32\"><span>Dormer</span></a> <span class=\"sp\"></span> <a class=\"lang\" href=\"/fr/mentions-legales/\" hreflang=\"fr\" onclick=\"try{localStorage.setItem('lang','fr')}catch(e){}\">JA</a> <a class=\"navlink\" href=\"/\">ホーム</a>",
  "site.terms.739d6ae64f": "<a class=\"brand\" href=\"/\" aria-label=\"Dormer\"><img src=\"/icon-64.png?v=2\" alt=\"Dormer\" width=\"32\" height=\"32\"><span>Dormer</span></a> <span class=\"sp\"></span> <a class=\"lang\" href=\"/fr/conditions/\" hreflang=\"fr\" onclick=\"try{localStorage.setItem('lang','fr')}catch(e){}\">JA</a> <a class=\"navlink\" href=\"/\">ホーム</a>",
- "site.changelog.0ab38595db": "<a class=\"brand\" href=\"/\" aria-label=\"Dormer\"><img src=\"/icon-64.png?v=2\" alt=\"Dormer\" width=\"32\" height=\"32\"><span>Dormer</span></a> <span class=\"sp\"></span> <a class=\"lang\" href=\"/fr/versions/\" hreflang=\"fr\" onclick=\"try{localStorage.setItem('lang','fr')}catch(e){}\">JA</a> <a class=\"navlink\" href=\"/\">ホーム</a>"
+ "site.changelog.0ab38595db": "<a class=\"brand\" href=\"/\" aria-label=\"Dormer\"><img src=\"/icon-64.png?v=2\" alt=\"Dormer\" width=\"32\" height=\"32\"><span>Dormer</span></a> <span class=\"sp\"></span> <a class=\"lang\" href=\"/fr/versions/\" hreflang=\"fr\" onclick=\"try{localStorage.setItem('lang','fr')}catch(e){}\">JA</a> <a class=\"navlink\" href=\"/\">ホーム</a>",
+ "site.home.1670aee5f5": "DormerはMacBookのノッチに、ドット絵の猫、音楽、ウインドウ切り替え、メッセージへの返信、認証コード、試合の速報、AIをまとめます。まずは無料で始められます。",
+ "site.compare.8192be75d5": "Dormerと他のMac用ノッチアプリ比較：機能と価格",
+ "site.compare.ab99ff49d7": "Dormerと他のMac用ノッチアプリ比較：機能と価格",
+ "site.compare.f17add3961": "Dormerと他のMac用ノッチアプリを機能ごとに比較します。音楽、スポーツの速報、Dormerならではの機能、他のアプリにもある機能、価格と導入方法を一覧で確認できます。",
+ "site.compare.37e76d57c2": "Dormerと他のMac用ノッチアプリを機能ごとに比較します。音楽、スポーツの速報、Dormerならではの機能、他のアプリにもある機能、価格と導入方法を一覧で確認できます。"
 }
