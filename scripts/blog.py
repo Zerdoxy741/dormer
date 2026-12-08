@@ -123,7 +123,7 @@ def _index() -> str:
         f'<li><a href="/blog/{p["slug"]}/">{html.escape(p["title"], quote=False)}</a>'
         f'<p>{html.escape(p["desc"], quote=False)}</p><p class="when">{_day(p["date"])}</p></li>' for p in POSTS)
     header = ('  <h1>Blog</h1>\n  <p class="lead">Guides for getting more out of your Mac and its notch.</p>')
-    title = "Mac and notch guides: the Dormer blog"
+    title = "Mac and notch guides: volume, clipboard and more · Dormer"
     desc = ("Guides from the makers of Dormer to get more out of your Mac and its notch: volume for each app, "
             "copy and paste history and more.")
     return _shell("blog", "/blog/", title, desc,

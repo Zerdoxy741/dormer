@@ -153,7 +153,8 @@ class Segmenter(HTMLParser):
                     self.attr_seg(html.unescape(a["content"]), f"{key}={val}", "content", "meta")
             return
         if tag == "title":
-            self.flush(); self.in_title = True; return
+            self.flush(); self.in_title = True
+            self.title_start = self.off() + len(self.get_starttag_text()); return
         for k in ATTRS:
             if a.get(k) and LETTER.search(a[k]) and not (tag == "a" and k == "title" and False):
                 self.attr_seg(html.unescape(a[k]), f"{tag} {k}", k)
@@ -203,6 +204,12 @@ class Segmenter(HTMLParser):
             return
         if tag == "title":
             self.in_title = False
+            raw = self.src[self.title_start:self.off()]   # entier, même coupé par un « & »
+            if raw.strip():
+                sg = Seg(html.unescape(raw).strip(), {}, "title", "title")
+                sg.start = self.title_start + len(raw) - len(raw.lstrip())
+                sg.end = self.title_start + len(raw.rstrip())
+                self.segs.append(sg)
             return
         if tag in KEEP_TAGS:
             self.flush(); self.in_pre = max(0, self.in_pre - 1)
@@ -224,20 +231,15 @@ class Segmenter(HTMLParser):
         if self.drop or self.skip_depth:
             return
         if self.in_title:
-            t = html.unescape(data).strip()
-            if t:
-                sg = Seg(t, {}, "title", "title")
-                o = self.off(); sg.start, sg.end = o + len(data) - len(data.lstrip()), o + len(data.rstrip())
-                self.segs.append(sg)
             return
         o = self.off(); self.add(data, o, o + len(data), True)
 
     def handle_entityref(self, name):
-        if not self.drop and not self.skip_depth:
+        if not self.drop and not self.skip_depth and not self.in_title:
             m = re.match(r"&#?\w+;?", self.src[self.off():]); self.add(f"&{name};", self.off(), self.off() + len(m.group(0)))
 
     def handle_charref(self, name):
-        if not self.drop and not self.skip_depth:
+        if not self.drop and not self.skip_depth and not self.in_title:
             m = re.match(r"&#?\w+;?", self.src[self.off():]); self.add(f"&#{name};", self.off(), self.off() + len(m.group(0)))
 
     def close(self):
