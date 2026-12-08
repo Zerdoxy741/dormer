@@ -1647,5 +1647,12 @@
   "site.blog-mac-alt-tab.d75ac97287": "<a class=\"btn\" href=\"/\">احصل على Dormer</a>",
   "site.blog-mac-alt-tab.40a74e1a2f": "<span>© 2026 Dormer</span> <a href=\"/\">العودة إلى Dormer</a> <a href=\"/blog/\">المدونة</a> <a href=\"/compare/\">قارن تطبيقات النوتش</a> <a href=\"/changelog/\">الإصدارات</a> <a href=\"/privacy/\">الخصوصية</a> <a href=\"https://github.com/Zerdoxy741/dormer\">GitHub</a>",
   "site.blog.5bbad15c6c": "<a href=\"/blog/mac-alt-tab/\">‏Alt Tab على Mac: بدّل بين النوافذ كما في Windows</a>",
-  "site.blog.ec0e36592f": "اختصار Command-Tab يبدّل بين التطبيقات فقط. إليك كيف تحصل على alt tab حقيقي على Mac، باختصارات مدمجة أو بمبدّل نوافذ يعرض كل نافذة."
+  "site.blog.ec0e36592f": "اختصار Command-Tab يبدّل بين التطبيقات فقط. إليك كيف تحصل على alt tab حقيقي على Mac، باختصارات مدمجة أو بمبدّل نوافذ يعرض كل نافذة.",
+  "site.blog-mac-volume-mixer.e79850dddb": "لا يوفّر macOS خلّاط صوت لكل تطبيق. مفاتيح الصوت تغيّر صوت الجهاز كله دفعة واحدة.",
+  "site.blog-mac-volume-mixer.c8d94e9ac3": "يقوم Background Music وFineTune بذلك مجانًا. أما SoundSource فسعره 49 $.",
+  "site.blog-mac-volume-mixer.684812da4c": "تطبيقنا Dormer يضع الخلّاط في النوتش مقابل @PRO@ € تُدفع مرة واحدة، مع تجربة 14 يومًا.",
+  "site.blog-mac-alt-tab.324ec3f365": "باختصار",
+  "site.blog-mac-alt-tab.1943258177": "‏Command–Tab يبدّل بين التطبيقات لا النوافذ. أما Command–علامة النبرة فينتقل بين نوافذ التطبيق الواحد.",
+  "site.blog-mac-alt-tab.9363c7e125": "لرؤية كل النوافذ في قائمة واحدة، أضف مبدّل نوافذ. AltTab مجاني.",
+  "site.blog-mac-alt-tab.b3eed553e9": "تطبيقنا Dormer يعرضها في نوتش MacBook عبر Option–Tab. سعره @PRO@ € مرة واحدة، بعد تجربة 14 يومًا."
 }

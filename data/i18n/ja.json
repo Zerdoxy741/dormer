@@ -1647,5 +1647,12 @@
   "site.blog-mac-alt-tab.d75ac97287": "<a class=\"btn\" href=\"/\">Dormer を入手</a>",
   "site.blog-mac-alt-tab.40a74e1a2f": "<span>© 2026 Dormer</span> <a href=\"/\">Dormer に戻る</a> <a href=\"/blog/\">ブログ</a> <a href=\"/compare/\">ノッチ App を比較</a> <a href=\"/changelog/\">バージョン</a> <a href=\"/privacy/\">プライバシー</a> <a href=\"https://github.com/Zerdoxy741/dormer\">GitHub</a>",
   "site.blog.5bbad15c6c": "<a href=\"/blog/mac-alt-tab/\">Mac の Alt Tab：Windows のようにウインドウを切り替える</a>",
-  "site.blog.ec0e36592f": "Command-Tab で切り替わるのはアプリだけです。標準のショートカットか、全ウインドウを表示する切り替えツールで、Mac でも本当の Alt Tab を使う方法を紹介します。"
+  "site.blog.ec0e36592f": "Command-Tab で切り替わるのはアプリだけです。標準のショートカットか、全ウインドウを表示する切り替えツールで、Mac でも本当の Alt Tab を使う方法を紹介します。",
+  "site.blog-mac-volume-mixer.e79850dddb": "macOS にはアプリごとの音量ミキサーがありません。音量キーは Mac 全体の音量を変えます。",
+  "site.blog-mac-volume-mixer.c8d94e9ac3": "Background Music と FineTune なら無料でできます。SoundSource は49ドルです。",
+  "site.blog-mac-volume-mixer.684812da4c": "私たちのアプリ Dormer は、ミキサーをノッチに置きます。€@PRO@ の買い切りで、14日間の試用があります。",
+  "site.blog-mac-alt-tab.324ec3f365": "要点",
+  "site.blog-mac-alt-tab.1943258177": "Command–Tab で切り替わるのはアプリで、ウインドウではありません。同じアプリのウインドウは Command–バッククォートで切り替えます。",
+  "site.blog-mac-alt-tab.9363c7e125": "全ウインドウを1つの一覧で見るには、切り替えツールを追加します。AltTab は無料です。",
+  "site.blog-mac-alt-tab.b3eed553e9": "私たちのアプリ Dormer は、Option–Tab で MacBook のノッチに表示します。14日間の試用後、€@PRO@ の買い切りです。"
 }

@@ -1647,5 +1647,12 @@
   "site.blog-mac-alt-tab.d75ac97287": "<a class=\"btn\" href=\"/\">Получить Dormer</a>",
   "site.blog-mac-alt-tab.40a74e1a2f": "<span>© 2026 Dormer</span> <a href=\"/\">Назад к Dormer</a> <a href=\"/blog/\">Блог</a> <a href=\"/compare/\">Сравнить приложения для выреза</a> <a href=\"/changelog/\">Версии</a> <a href=\"/privacy/\">Конфиденциальность</a> <a href=\"https://github.com/Zerdoxy741/dormer\">GitHub</a>",
   "site.blog.5bbad15c6c": "<a href=\"/blog/mac-alt-tab/\">Alt Tab на Mac: переключайте окна как в Windows</a>",
-  "site.blog.ec0e36592f": "Command-Tab переключает только программы. Как получить настоящий Alt Tab на Mac: встроенные сочетания клавиш или переключатель, который показывает каждое окно."
+  "site.blog.ec0e36592f": "Command-Tab переключает только программы. Как получить настоящий Alt Tab на Mac: встроенные сочетания клавиш или переключатель, который показывает каждое окно.",
+  "site.blog-mac-volume-mixer.e79850dddb": "В macOS нет микшера громкости по программам. Клавиши громкости меняют звук сразу на всём Mac.",
+  "site.blog-mac-volume-mixer.c8d94e9ac3": "Background Music и FineTune делают это бесплатно. SoundSource стоит 49 $.",
+  "site.blog-mac-volume-mixer.684812da4c": "Dormer, наше приложение, помещает микшер в чёлку за @PRO@ € разово, с 14-дневным пробным периодом.",
+  "site.blog-mac-alt-tab.324ec3f365": "Коротко",
+  "site.blog-mac-alt-tab.1943258177": "Command–Tab переключает программы, а не окна. Command–обратный апостроф переключает окна одной программы.",
+  "site.blog-mac-alt-tab.9363c7e125": "Чтобы видеть все окна одним списком, установите переключатель окон. AltTab бесплатен.",
+  "site.blog-mac-alt-tab.b3eed553e9": "Dormer, наше приложение, показывает их в чёлке MacBook по Option–Tab. Это стоит @PRO@ € разово, после 14 дней пробного периода."
 }
