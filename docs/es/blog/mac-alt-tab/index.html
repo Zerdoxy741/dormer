@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Mac Alt Tab: Get Windows-Style Window Switching · Dormer</title>
-<meta name="description" content="Command-Tab only switches apps. Here is how to get a real alt tab on Mac, with built-in shortcuts or a window switcher that shows every window.">
+<title>Alt Tab en Mac: cambia de ventana como en Windows · Dormer</title>
+<meta name="description" content="Command-Tab solo cambia de app. Así consigues un alt tab de verdad en Mac, con atajos incluidos o con un selector de ventanas que muestra cada ventana.">
 <meta name="theme-color" content="#1b2147">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" href="/favicon-96.png?v=3" type="image/png" sizes="96x96">
@@ -22,16 +22,16 @@
 <link rel="alternate" hreflang="hi" href="https://dormernotch.com/hi/blog/mac-alt-tab/">
 <link rel="alternate" hreflang="ar" href="https://dormernotch.com/ar/blog/mac-alt-tab/">
 <link rel="alternate" hreflang="x-default" href="https://dormernotch.com/blog/mac-alt-tab/">
-<link rel="alternate" type="application/rss+xml" title="Dormer blog" href="https://dormernotch.com/blog/feed.xml">
+<link rel="alternate" type="application/rss+xml" title="Blog de Dormer" href="https://dormernotch.com/blog/feed.xml">
 <meta property="og:type" content="article">
-<meta property="og:title" content="Mac Alt Tab: Switch Windows Like on Windows">
-<meta property="og:description" content="Command-Tab only switches apps. Here is how to get a real alt tab on Mac, with built-in shortcuts or a window switcher that shows every window.">
+<meta property="og:title" content="Alt Tab en Mac: cambia de ventana como en Windows">
+<meta property="og:description" content="Command-Tab solo cambia de app. Así consigues un alt tab de verdad en Mac, con atajos incluidos o con un selector de ventanas que muestra cada ventana.">
 <meta property="og:image" content="https://dormernotch.com/blog/mac-alt-tab/cover.jpg">
 <meta property="og:url" content="https://dormernotch.com/es/blog/mac-alt-tab/">
 <meta property="og:site_name" content="Dormer">
 <meta property="article:published_time" content="2026-12-08">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Mac Alt Tab: Switch Windows Like on Windows", "description": "Command-Tab only switches apps. Here is how to get a real alt tab on Mac, with built-in shortcuts or a window switcher that shows every window.", "image": "https://dormernotch.com/blog/mac-alt-tab/cover.jpg", "datePublished": "2026-12-08", "dateModified": "2026-12-08", "inLanguage": "es", "mainEntityOfPage": "https://dormernotch.com/blog/mac-alt-tab/", "author": {"@type": "Organization", "name": "Dormer", "url": "https://dormernotch.com/es/"}, "publisher": {"@type": "Organization", "name": "Dormer", "logo": {"@type": "ImageObject", "url": "https://dormernotch.com/icon.png"}}}]</script>
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Alt Tab en Mac: cambia de ventana como en Windows", "description": "Command-Tab solo cambia de app. Así consigues un alt tab de verdad en Mac, con atajos incluidos o con un selector de ventanas que muestra cada ventana.", "image": "https://dormernotch.com/blog/mac-alt-tab/cover.jpg", "datePublished": "2026-12-08", "dateModified": "2026-12-08", "inLanguage": "es", "mainEntityOfPage": "https://dormernotch.com/blog/mac-alt-tab/", "author": {"@type": "Organization", "name": "Dormer", "url": "https://dormernotch.com/es/"}, "publisher": {"@type": "Organization", "name": "Dormer", "logo": {"@type": "ImageObject", "url": "https://dormernotch.com/icon.png"}}}]</script>
 <link rel="preload" href="/fonts/young-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/figtree-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/figtree-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
@@ -111,122 +111,112 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
 </head>
 <body>
 <nav><div class="wrap">
-  <a class="brand" href="/es/" aria-label="Dormer"><img src="/icon-64.png?v=2" alt="Dormer logo" width="32" height="32"><span>Dormer</span></a>
-  <span class="sp"></span>
-  <!--langmenu--><details class="lm"><summary aria-label="Idioma: Español">ES</summary><ul><li><a href="/es/blog/mac-alt-tab/" lang="en" hreflang="en" onclick="try{localStorage.setItem('lang','en')}catch(e){}">English</a></li><li><a href="/de/blog/mac-alt-tab/" lang="de" hreflang="de" onclick="try{localStorage.setItem('lang','de')}catch(e){}">Deutsch</a></li><li><a href="/es/blog/mac-alt-tab/" lang="es" hreflang="es" aria-current="true" onclick="try{localStorage.setItem('lang','es')}catch(e){}">Español</a></li><li><a href="/it/blog/mac-alt-tab/" lang="it" hreflang="it" onclick="try{localStorage.setItem('lang','it')}catch(e){}">Italiano</a></li><li><a href="/pt-br/blog/mac-alt-tab/" lang="pt-BR" hreflang="pt-BR" onclick="try{localStorage.setItem('lang','pt-BR')}catch(e){}">Português (Brasil)</a></li><li><a href="/ru/blog/mac-alt-tab/" lang="ru" hreflang="ru" onclick="try{localStorage.setItem('lang','ru')}catch(e){}">Русский</a></li><li><a href="/ja/blog/mac-alt-tab/" lang="ja" hreflang="ja" onclick="try{localStorage.setItem('lang','ja')}catch(e){}">日本語</a></li><li><a href="/zh/blog/mac-alt-tab/" lang="zh-Hans" hreflang="zh-Hans" onclick="try{localStorage.setItem('lang','zh-Hans')}catch(e){}">简体中文</a></li><li><a href="/hi/blog/mac-alt-tab/" lang="hi" hreflang="hi" onclick="try{localStorage.setItem('lang','hi')}catch(e){}">हिन्दी</a></li><li><a href="/ar/blog/mac-alt-tab/" lang="ar" hreflang="ar" onclick="try{localStorage.setItem('lang','ar')}catch(e){}">العربية</a></li></ul></details><!--/langmenu-->
-  <a class="navlink" href="/es/blog/">Blog</a>
-  <a class="navlink" href="/es/">Home</a>
+  <a class="brand" href="/es/" aria-label="Dormer"><img src="/icon-64.png?v=2" alt="Dormer logo" width="32" height="32"><span>Dormer</span></a> <span class="sp"></span> <a class="navlink" href="/es/blog/">Blog</a> <a class="navlink" href="/es/">Inicio</a>
 </div></nav>
 <header><div class="wrap narrow">
-  <h1>Mac Alt Tab: Switch Windows Like on Windows</h1>
-  <p class="byline">By the Dormer team · <time datetime="2026-12-08">December 8, 2026</time></p>
-  <figure class="cover"><img src="/blog/mac-alt-tab/cover.jpg" alt="Five app windows standing in a row under a MacBook notch, next to Option and Tab keys" width="1260" height="720" fetchpriority="high"></figure>
+  <h1>Alt Tab en Mac: cambia de ventana como en Windows</h1>
+  <p class="byline">Por el equipo de Dormer · <time datetime="2026-12-08">8 de diciembre de 2026</time></p>
+  <figure class="cover"><img src="/blog/mac-alt-tab/cover.jpg" alt="Cinco ventanas de apps en fila bajo el notch de un MacBook, junto a las teclas Opción y Tab" width="1260" height="720" fetchpriority="high"></figure>
 </div></header>
 <main class="wrap narrow doc">
 <section>
-<p>On Windows, Alt+Tab shows every open window. On a Mac, Command–Tab only switches between apps, so three browser windows hide behind one icon. To get a real alt tab on Mac, you can learn two built-in shortcuts or add a small window switcher. Here is how both work.</p>
+<p>En Windows, Alt+Tab muestra todas las ventanas abiertas. En un Mac, Command–Tab solo cambia entre apps, así que tres ventanas del navegador se esconden tras un solo icono. Para tener un alt tab de verdad en Mac, puedes aprender dos atajos incluidos o añadir un pequeño selector de ventanas. Así funcionan los dos.</p>
 
-<figure><img src="/blog/mac-alt-tab/apps-vs-windows.jpg" alt="Command-Tab shows one icon per app, while Option-Tab shows each window on its own" width="1600" height="900" loading="lazy" decoding="async"></figure>
+<figure><img src="/blog/mac-alt-tab/apps-vs-windows.jpg" alt="Command-Tab muestra un icono por app, mientras que Opción-Tab muestra cada ventana por separado" width="1600" height="900" loading="lazy" decoding="async"></figure>
 
-<h2 id="mac-window-switchers">Ways to switch windows on a Mac, compared</h2>
+<h2 id="mac-window-switchers">Formas de cambiar de ventana en un Mac, comparadas</h2>
 <div class="tbl"><table>
-<thead><tr><th>Option</th><th>Price</th><th>Needs</th><th>What you see</th><th>Search by typing</th></tr></thead>
+<thead><tr><th>Opción</th><th>Precio</th><th>Requiere</th><th>Qué ves</th><th>Buscar escribiendo</th></tr></thead>
 <tbody>
-<tr><td>Command–Tab (built in)</td><td>Free</td><td>Any Mac</td><td>One icon per app</td><td>No</td></tr>
-<tr><td><a href="https://alt-tab.app/">AltTab</a></td><td>Free, optional Pro</td><td>macOS 12+</td><td>Every window, with previews</td><td>Pro</td></tr>
-<tr><td><a href="https://dormernotch.com/">Dormer</a></td><td>€10,99 once, 14-day trial</td><td>macOS 14.2+, Apple silicon, notch</td><td>Every window, in the notch</td><td>Yes</td></tr>
+<tr><td>Command–Tab (incluido)</td><td>Gratis</td><td>Cualquier Mac</td><td>Un icono por app</td><td>No</td></tr>
+<tr><td><a href="https://alt-tab.app/">AltTab</a></td><td>Gratis, Pro opcional</td><td>macOS 12+</td><td>Cada ventana, con vista previa</td><td>Pro</td></tr>
+<tr><td><a href="https://dormernotch.com/">Dormer</a></td><td>10,99 € una vez, prueba de 14 días</td><td>macOS 14.2+, chip de Apple, notch</td><td>Cada ventana, en el notch</td><td>Sí</td></tr>
 </tbody></table></div>
-<p style="margin-top:14px">Dormer is our app, so weigh our view accordingly. Details about AltTab come from its own website, checked on December 8, 2026.</p>
+<p style="margin-top:14px">Dormer es nuestra app, así que ten eso en cuenta al leer nuestra opinión. Los datos sobre AltTab vienen de su propia web, consultada el 8 de diciembre de 2026.</p>
 <ul>
-<li><strong>You want free.</strong> Learn the shortcuts below, or try AltTab. It is open source and also runs on Intel Macs.</li>
-<li><strong>You have a notch.</strong> Dormer opens the switcher in the notch, next to your music, calendar and clipboard history.</li>
+<li><strong>Lo quieres gratis.</strong> Aprende los atajos de abajo o prueba AltTab. Es de código abierto y también funciona en Mac con Intel.</li>
+<li><strong>Tienes un notch.</strong> Dormer abre el selector en el notch, junto a tu música, tu calendario y el historial del portapapeles.</li>
 </ul>
 
-<h2 id="what-macos-gives-you">What macOS already does</h2>
-<p>Before adding anything, try the system shortcuts. Apple lists them on its <a href="https://support.apple.com/en-us/102650">keyboard shortcuts page</a>.</p>
+<h2 id="what-macos-gives-you">Lo que macOS ya hace</h2>
+<p>Antes de añadir nada, prueba los atajos del sistema. Apple los enumera en su <a href="https://support.apple.com/en-us/102650">página de atajos de teclado</a>.</p>
 <ul>
-<li><strong>Command–Tab.</strong> Switches to the next most recently used app among your open apps.</li>
-<li><strong>Command–Grave accent (`).</strong> Switches between the windows of the app you are using. The key varies by keyboard. It is generally the one above Tab.</li>
-<li><strong>Control–Up Arrow.</strong> Opens Mission Control, which spreads your windows across the screen.</li>
-<li><strong>Control–Down Arrow.</strong> Shows all windows of the front app.</li>
+<li><strong>Command–Tab.</strong> Pasa a la app abierta que usaste más recientemente.</li>
+<li><strong>Command–Acento grave (`).</strong> Cambia entre las ventanas de la app que estás usando. La tecla varía según el teclado. Suele ser la que está encima de Tab.</li>
+<li><strong>Control–Flecha arriba.</strong> Abre Mission Control, que reparte tus ventanas por la pantalla.</li>
+<li><strong>Control–Flecha abajo.</strong> Muestra todas las ventanas de la app en primer plano.</li>
 </ul>
-<p>The catch is that you need two different shortcuts. First you pick the app, then you pick the window. Windows does both in one gesture.</p>
+<p>La pega es que necesitas dos atajos distintos. Primero eliges la app y luego la ventana. Windows hace las dos cosas en un solo gesto.</p>
 
-<h2 id="alt-tab-in-the-notch-with-dormer">Alt tab in the notch with Dormer</h2>
-<p>Dormer is built for MacBooks with a notch. Its window switcher lists every window under Option–Tab, the most recent first.</p>
-<figure><img src="/blog/mac-alt-tab/switcher-in-the-notch.jpg" alt="Six numbered windows shown in a MacBook notch, the second one selected" width="1600" height="900" loading="lazy" decoding="async"></figure>
+<h2 id="alt-tab-in-the-notch-with-dormer">Alt tab en el notch con Dormer</h2>
+<p>Dormer está hecho para los MacBook con notch. Su selector de ventanas muestra con Opción–Tab todas las ventanas, la más reciente primero.</p>
+<figure><img src="/blog/mac-alt-tab/switcher-in-the-notch.jpg" alt="Seis ventanas numeradas en el notch de un MacBook, con la segunda seleccionada" width="1600" height="900" loading="lazy" decoding="async"></figure>
 <ol>
-<li>Hold Option and press Tab. The notch opens with your windows.</li>
-<li>Press Tab again to move forward, or Shift–Tab to go back. Arrow keys and the numbers 1 to 9 work too.</li>
-<li>Release Option to switch to the selected window. Esc closes the switcher.</li>
+<li>Mantén Opción y pulsa Tab. El notch se abre con tus ventanas.</li>
+<li>Pulsa Tab otra vez para avanzar, o Mayús–Tab para retroceder. También sirven las flechas y los números del 1 al 9.</li>
+<li>Suelta Opción para pasar a la ventana seleccionada. Esc cierra el selector.</li>
 </ol>
-<p>If you prefer to take your time, set the switcher to stay open when you release the keys. You can then type part of a title or an app name to find a window, and press Return.</p>
+<p>Si prefieres tomarte tu tiempo, haz que el selector siga abierto al soltar las teclas. Entonces puedes escribir parte de un título o del nombre de una app para encontrar una ventana y pulsar Retorno.</p>
 
-<h3>Close, hide or move a window without leaving</h3>
-<p>While you hold the shortcut, one letter acts on the selected window.</p>
-<figure><img src="/blog/mac-alt-tab/window-actions.jpg" alt="Six keys: W closes, M minimizes, H hides the app, Q quits it, F goes full screen, S sends to the next display" width="1600" height="900" loading="lazy" decoding="async"></figure>
+<h3>Cierra, oculta o mueve una ventana sin salir</h3>
+<p>Mientras mantienes el atajo, una letra actúa sobre la ventana seleccionada.</p>
+<figure><img src="/blog/mac-alt-tab/window-actions.jpg" alt="Seis teclas: W cierra, M minimiza, H oculta la app, Q sale de ella, F activa la pantalla completa, S envía a la siguiente pantalla" width="1600" height="900" loading="lazy" decoding="async"></figure>
 <ul>
-<li><strong>W</strong> closes the window.</li>
-<li><strong>M</strong> minimizes it.</li>
-<li><strong>H</strong> hides the app.</li>
-<li><strong>Q</strong> quits the app.</li>
-<li><strong>F</strong> switches to full screen.</li>
-<li><strong>S</strong> sends the window to the next display.</li>
+<li><strong>W</strong> cierra la ventana.</li>
+<li><strong>M</strong> la minimiza.</li>
+<li><strong>H</strong> oculta la app.</li>
+<li><strong>Q</strong> sale de la app.</li>
+<li><strong>F</strong> pasa a pantalla completa.</li>
+<li><strong>S</strong> envía la ventana a la siguiente pantalla.</li>
 </ul>
 
-<h2 id="how-to-turn-it-on">How to turn it on</h2>
+<h2 id="how-to-turn-it-on">Cómo activarlo</h2>
 <ol>
-<li><strong>Check your Mac.</strong> Dormer is made for MacBooks with Apple silicon and a notch running macOS 14.2 (Sonoma) or later.</li>
-<li><strong>Download Dormer</strong> from <a href="https://dormernotch.com/">dormernotch.com</a>. You do not need an account, and the 14-day Dormer Pro trial starts when you first open it.</li>
-<li><strong>Turn on the switcher.</strong> It is off by default. Open Dormer's settings, go to Windows and turn on "Switch windows in the notch".</li>
-<li><strong>Allow Accessibility.</strong> macOS requires it for Dormer to read and open your windows. Without it, the switcher only lists apps, and you pick with the mouse.</li>
-<li><strong>Add previews if you want them.</strong> Turn on "Window previews". macOS then asks for screen recording access. The images stay on your Mac, in memory, while you choose.</li>
+<li><strong>Revisa tu Mac.</strong> Dormer está hecho para MacBook con chip de Apple y notch, con macOS 14.2 (Sonoma) o posterior.</li>
+<li><strong>Descarga Dormer</strong> en <a href="https://dormernotch.com/">dormernotch.com</a>. No necesitas cuenta, y la prueba de 14 días de Dormer Pro empieza la primera vez que lo abres.</li>
+<li><strong>Activa el selector.</strong> Viene desactivado. Abre los ajustes de Dormer, ve a «Ventanas» y activa «Cambiar de ventana en el notch».</li>
+<li><strong>Permite Accesibilidad.</strong> macOS lo exige para que Dormer lea y abra tus ventanas. Sin ese permiso, el selector solo muestra apps y eliges con el ratón.</li>
+<li><strong>Añade vistas previas si quieres.</strong> Activa «Vistas previas de ventanas». macOS pedirá entonces acceso a la grabación de pantalla. Las imágenes se quedan en tu Mac, en memoria, mientras eliges.</li>
 </ol>
 
-<h2 id="make-it-yours">Make it behave your way</h2>
+<h2 id="make-it-yours">Hazlo funcionar a tu manera</h2>
 <ul>
-<li><strong>Another shortcut.</strong> Pick Control–Option–Tab, Control–Tab, Option–Space or Control–Option–Space instead.</li>
-<li><strong>Fewer windows.</strong> Show only the active app, the current display or the current desktop.</li>
-<li><strong>Groups.</strong> Sort windows by app, by desktop or by display.</li>
-<li><strong>Trackpad.</strong> Open the switcher with a four-finger tap.</li>
+<li><strong>Otro atajo.</strong> Elige en su lugar Control–Opción–Tab, Control–Tab, Opción–Espacio o Control–Opción–Espacio.</li>
+<li><strong>Menos ventanas.</strong> Muestra solo la app activa, la pantalla actual o el escritorio actual.</li>
+<li><strong>Grupos.</strong> Ordena las ventanas por app, por escritorio o por pantalla.</li>
+<li><strong>Trackpad.</strong> Abre el selector con un toque de cuatro dedos.</li>
 </ul>
 
-<h2 id="when-a-window-is-missing">When a window is missing</h2>
+<h2 id="when-a-window-is-missing">Cuando falta una ventana</h2>
 <ul>
-<li><strong>It is minimized, hidden or on another desktop.</strong> Turn on the option that shows these windows.</li>
-<li><strong>It is on a desktop you have not visited since Dormer started.</strong> Choosing it opens the app, because macOS does not allow a direct jump.</li>
-<li><strong>Only app icons appear.</strong> Check that Accessibility is allowed for Dormer.</li>
-<li><strong>Two switchers open at once.</strong> Another app uses the same shortcut. Change it in one of them.</li>
+<li><strong>Está minimizada, oculta o en otro escritorio.</strong> Activa la opción que muestra esas ventanas.</li>
+<li><strong>Está en un escritorio que no has visitado desde que arrancó Dormer.</strong> Al elegirla se abre la app, porque macOS no permite saltar directamente.</li>
+<li><strong>Solo aparecen iconos de apps.</strong> Comprueba que Dormer tenga permiso de Accesibilidad.</li>
+<li><strong>Se abren dos selectores a la vez.</strong> Otra app usa el mismo atajo. Cámbialo en una de las dos.</li>
 </ul>
 
-<h2 id="faq">FAQ</h2>
-<h3>Is there an alt tab on Mac?</h3>
-<p>Yes. Command–Tab switches between apps. To switch between the windows of one app, use Command–Grave accent. To see every window in one list, you need a window switcher app.</p>
-<h3>How do I switch between windows of the same app on a Mac?</h3>
-<p>Press Command–Grave accent, usually the key above Tab. Control–Down Arrow also shows all windows of the front app.</p>
-<h3>Is there a free alt tab app for Mac?</h3>
-<p>Yes. AltTab is free and open source, and it offers a paid Pro version with extras such as search.</p>
-<h3>Is Dormer's window switcher free?</h3>
-<p>Dormer is free to download. The window switcher is part of Dormer Pro, a one-time €10,99 license for two Macs, with a 14-day free trial starting when you first open Dormer.</p>
+<h2 id="faq">Preguntas frecuentes</h2>
+<h3>¿Existe alt tab en Mac?</h3>
+<p>Sí. Command–Tab cambia entre apps. Para cambiar entre las ventanas de una app, usa Command–Acento grave. Para ver todas las ventanas en una sola lista, necesitas una app selectora de ventanas.</p>
+<h3>¿Cómo cambio entre ventanas de la misma app en un Mac?</h3>
+<p>Pulsa Command–Acento grave, normalmente la tecla encima de Tab. Control–Flecha abajo también muestra todas las ventanas de la app en primer plano.</p>
+<h3>¿Hay una app de alt tab gratis para Mac?</h3>
+<p>Sí. AltTab es gratis y de código abierto, y ofrece una versión Pro de pago con extras como la búsqueda.</p>
+<h3>¿El selector de ventanas de Dormer es gratis?</h3>
+<p>Dormer se descarga gratis. El selector de ventanas forma parte de Dormer Pro, una licencia de pago único de 10,99 € para dos Mac, con una prueba gratuita de 14 días desde que abres Dormer por primera vez.</p>
 
-<h2 id="sources">Sources</h2>
+<h2 id="sources">Fuentes</h2>
 <ul>
 <li><a href="https://support.apple.com/en-us/102650">Mac keyboard shortcuts - Apple Support</a></li>
-<li><a href="https://alt-tab.app/">AltTab - official website</a></li>
+<li><a href="https://alt-tab.app/">AltTab - web oficial</a></li>
 <li><a href="https://github.com/lwouis/alt-tab-macos">AltTab - GitHub</a></li>
 </ul>
 
-<div class="cta"><p><strong>Try Dormer free.</strong> For MacBooks with Apple silicon and a notch, on macOS 14.2 or later. The 14-day Dormer Pro trial starts when you first open Dormer. No account, no card.</p><a class="btn" href="/es/">Get Dormer</a></div>
+<div class="cta"><p><strong>Prueba Dormer gratis.</strong> Para MacBook con chip de Apple y notch, con macOS 14.2 o posterior. La prueba de 14 días de Dormer Pro empieza al abrir Dormer por primera vez. Sin cuenta, sin tarjeta.</p><a class="btn" href="/es/">Consigue Dormer</a></div>
 </section>
 </main>
 <footer><div class="wrap">
-  <span>© 2026 Dormer</span>
-  <a href="/es/">Back to Dormer</a>
-  <a href="/es/blog/">Blog</a>
-  <a href="/es/compare/">Compare notch apps</a>
-  <a href="/es/changelog/">Versions</a>
-  <a href="/es/privacy/">Privacy</a>
-  <a href="https://github.com/Zerdoxy741/dormer">GitHub</a>
+  <span>© 2026 Dormer</span> <a href="/es/">Volver a Dormer</a> <a href="/es/blog/">Blog</a> <a href="/es/compare/">Comparar apps para el notch</a> <a href="/es/changelog/">Versiones</a> <a href="/es/privacy/">Privacidad</a> <a href="https://github.com/Zerdoxy741/dormer">GitHub</a>
 </div></footer>
 </body>
 </html>
