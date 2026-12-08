@@ -1224,5 +1224,14 @@
  "site.home.2f8e113206": "選択したテキストの翻訳と AI への質問、スクロールスクリーンショット、翻訳や要約つきのキャプチャ",
  "site.home.02ec3fd9ae": "App ごとの音量、5 つの音量スタイル、Caps Lock とマイクの表示、進み具合を示す光",
  "site.home.fea13a1b47": "会議メモ、音声入力、アクションリング、画面収録",
- "site.home.a82c9ce889": "はい。相手のMacにもDormer（Proまたは無料体験中）が入っていて、近くにいればWi-FiかBluetoothで共有できます。両方のMacで「設定 › ミュージックとShazam › 近くで共有」をオンにし、曲名の横のボタンを使います。送られるのは曲名、アーティスト、曲のリンクと、Mac の名前だけです。"
+ "site.home.a82c9ce889": "はい。相手のMacにもDormer（Proまたは無料体験中）が入っていて、近くにいればWi-FiかBluetoothで共有できます。両方のMacで「設定 › ミュージックとShazam › 近くで共有」をオンにし、曲名の横のボタンを使います。送られるのは曲名、アーティスト、曲のリンクと、Mac の名前だけです。",
+ "site.home.39d91a2052": "<b>Nuit claire</b><span>Rivière</span>",
+ "site.home.c22c64f7a6": "<span>カレンダー · 10分後</span><span class=\"gap\"></span><time>たった今</time>",
+ "site.home.ed9b8fdfa5": "<b>チームの定例</b> <small>10:00 · ビデオ通話</small>",
+ "site.home.c949dbf720": "<span class=\"cap1\">参加</span>",
+ "site.home.44ba05973e": "ポインタを重ねると、のぞけます。",
+ "site.home.b226e3a2bc": "曲がカメラの下に降りてきて、ボタンと再生バーが並びます。クリックするとノッチが開きます。",
+ "site.home.4a87abc5fd": "クリックすると、開きます。",
+ "site.home.bec8bc461c": "時間を数えるリマインダー。",
+ "site.home.61afc3aa1e": "会議の10分前、ノッチから「参加」ボタン付きのバナーが降りてきます。まわりの光はバナーが消えるまで短くなっていきます。"
 }
