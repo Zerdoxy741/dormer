@@ -105,7 +105,7 @@ nav .links a:hover{color:var(--ink)}
 .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .story{position:relative;padding:0;margin-top:-8px}
 .st-pin{position:relative;height:100vh;height:100svh;overflow:hidden}
-.js .story{height:calc(100vh + var(--steps,8.6) * 86vh)}
+.js .story{height:calc(100vh + var(--steps,10.6) * 86vh)}
 .js .st-pin{position:sticky;top:0}
 .st-view{position:absolute;left:0;right:0;top:0;bottom:var(--capH,200px)}
 .house{position:absolute;left:0;top:0;width:1280px;height:800px;transform-origin:0 0;will-change:transform}
@@ -128,7 +128,7 @@ nav .links a:hover{color:var(--ink)}
 .dfile i{display:block;width:48px;height:60px;margin:0 auto 5px;border-radius:8px;background:linear-gradient(160deg,#fff,#e2dccf);position:relative;box-shadow:0 4px 10px rgba(0,0,0,.35)}
 .dfile i:after{content:attr(data-x);position:absolute;bottom:8px;left:0;right:0;font-style:normal;font-size:10px;font-weight:800;color:var(--tile)}
 .dfile.f1{top:70px}.dfile.f2{top:180px}.dfile.f3{top:290px}
-.house[data-c="5"] .dfile.f1{opacity:.28}
+.house[data-c="7"] .dfile.f1{opacity:.28}
 
 /* the notch: black, ears at the top like the real one, a light that hugs it */
 .nt{position:absolute;left:640px;top:0;width:330px;height:32px;transform:translateX(-50%);z-index:5;
@@ -200,7 +200,7 @@ nav .links a:hover{color:var(--ink)}
   transition:transform .3s cubic-bezier(.5,0,.75,0),opacity .12s linear .18s}
 .bub.r{left:calc(100% + 6px);transform:translateX(-72px) scale(.6)}
 .bub.l{right:calc(100% + 6px);transform:translateX(72px) scale(.6)}
-.house[data-c="4"] .bub.on{opacity:1;transform:none;transition:transform .62s cubic-bezier(.3,1.45,.5,1),opacity .1s linear}
+.house[data-c="6"] .bub.on{opacity:1;transform:none;transition:transform .62s cubic-bezier(.3,1.45,.5,1),opacity .1s linear}
 .bub b{font-weight:600;margin-left:-2px;padding-right:9px;white-space:nowrap}
 .bub .ring,.bub .ast{width:24px;height:24px;display:grid;place-items:center;flex:none}
 .bub .ring svg{grid-area:1/1;width:15.5px;height:15.5px;transform:rotate(-90deg)}
@@ -213,6 +213,43 @@ nav .links a:hover{color:var(--ink)}
 @keyframes spin{to{transform:rotate(360deg)}}
 
 /* home: the line of the moment, the player and today, like a first launch */
+/* hover peek (Peek.swift): 400 × 74 under the camera; artwork 46, title 13, buttons 11 / 15 / 11, the bars, then the timeline */
+.nv.peek{padding:34px 18px 10px}
+.pk{display:flex;align-items:center;gap:12px;height:100%}
+.pk .art{width:46px;height:46px;border-radius:11px;flex:none;background:var(--art);box-shadow:0 0 16px rgba(255,140,170,.35)}
+.pk-r{flex:1;min-width:0;display:flex;flex-direction:column;gap:5px}
+.pk-top{display:flex;align-items:center;gap:6px}
+.pk-t{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px;white-space:nowrap;overflow:hidden}
+.pk-t b{font-size:13px;font-weight:600;line-height:16px;overflow:hidden;text-overflow:ellipsis}
+.pk-t span{font-size:11.5px;line-height:14px;color:rgba(255,255,255,.55);overflow:hidden;text-overflow:ellipsis}
+.pk-b{width:28px;height:28px;display:grid;place-items:center;color:rgba(255,255,255,.85);font-size:11px;margin-inline-start:-2px}
+.pk-b.pp{font-size:15px}
+.pk .weq{margin-inline-start:4px}
+.pk-scr{direction:ltr;display:flex;align-items:center;gap:7px;height:12px;font:500 9.5px/1 ui-rounded,"SF Pro Rounded",-apple-system,BlinkMacSystemFont,var(--sans);font-variant-numeric:tabular-nums;color:rgba(255,255,255,.5)}
+.pk-scr em{font-style:normal}
+.pk-scr span{flex:1;height:3px;border-radius:2px;background:rgba(255,255,255,.15);overflow:hidden}
+.pk-scr span i{display:block;height:100%;width:38%;border-radius:inherit;background:rgba(255,255,255,.9);transition:width 1s linear}
+
+/* the Banner (BannerTemplates.swift, mockup 63): 420 wide at the Important level, 56 under the camera; chip 30, kicker, title, detail, a capsule */
+.nv.banner{padding:32px 16px 0}
+.bn{display:flex;align-items:center;gap:11px;height:54px}
+.chipb{position:relative;width:30px;height:30px;border-radius:50%;flex:none;display:grid;place-items:center;background:rgba(255,159,10,.16);color:#ff9f0a;
+  font:600 12px/1 ui-rounded,"SF Pro Rounded",-apple-system,BlinkMacSystemFont,var(--sans);font-variant-numeric:tabular-nums}
+.chipb::after{content:"";position:absolute;inset:-3.5px;border-radius:50%;border:1.6px solid var(--lamp)}
+.bn-tx{flex:1;min-width:0;display:flex;flex-direction:column;white-space:nowrap}
+.kick{display:flex;align-items:center;font-size:9.5px;font-weight:700;letter-spacing:.5px;text-transform:uppercase;color:rgba(255,255,255,.45);line-height:13px}
+.kick .gap{flex:1}
+.kick time{font-size:10.5px;font-weight:500;letter-spacing:0;text-transform:none;margin-inline-start:8px}
+.bn-tx b{font-size:13px;font-weight:600;line-height:17px;overflow:hidden;text-overflow:ellipsis}
+.bn-tx small{font-size:11.5px;font-weight:500;line-height:15px;color:rgba(255,255,255,.6);overflow:hidden;text-overflow:ellipsis}
+.cap1{height:24px;line-height:24px;padding:0 11px;border-radius:12px;background:#fff;color:rgba(0,0,0,.85);font-size:11px;font-weight:600;flex:none}
+/* its light counts the time: one stroke around the notch, centred on the bottom middle, shorter at both ends */
+.nt-halo{position:absolute;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none;opacity:0;transition:opacity .4s ease}
+.nt.halo .nt-halo{opacity:1;transition-delay:.35s}
+.nt-halo path{fill:none;stroke:var(--lamp);stroke-linecap:round;stroke-dasharray:var(--sp,80) 100;stroke-dashoffset:calc(var(--sp,80) / 2 - 50);transition:stroke-dasharray .25s linear,stroke-dashoffset .25s linear;vector-effect:non-scaling-stroke}
+.nt-halo path:first-child{stroke-width:14;opacity:.75;filter:blur(7px)}
+.nt-halo path:last-child{stroke-width:4}
+
 .nv.open{padding:38px 18px 16px;display:flex;flex-direction:column;gap:8px}
 .mline{display:flex;align-items:center;gap:9px;height:30px;flex:none;min-width:0}
 .mline h5{font:400 17.5px/1 var(--serif);color:#f3ead8;white-space:nowrap}
@@ -379,9 +416,9 @@ nav .links a:hover{color:var(--ink)}
 
 /* the companion who leaves the notch */
 .st-cat{position:absolute;left:0;top:0;width:72px;height:60px;image-rendering:pixelated;z-index:6;opacity:0;transition:opacity .3s;pointer-events:none}
-.house[data-c="8"] .st-cat{opacity:1}
+.house[data-c="10"] .st-cat{opacity:1}
 .st-ball{position:absolute;left:0;top:0;width:18px;height:18px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#ffd36b,#ff7a3d);z-index:6;opacity:0;transition:opacity .3s}
-.house[data-c="8"] .st-ball{opacity:1}
+.house[data-c="10"] .st-ball{opacity:1}
 
 /* captions under the screen */
 .st-caps{position:absolute;left:0;right:0;bottom:0;height:var(--capH,200px);list-style:none;margin:0;padding:0 24px;pointer-events:none}
@@ -775,6 +812,7 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
               <span class="bub l" id="stDlB"><i class="ring"><svg viewBox="0 0 20 20"><circle class="trk" cx="10" cy="10" r="9.2"/><circle class="arc" id="stDl" cx="10" cy="10" r="9.2" pathLength="100"/></svg><i class="sf i-down"></i></i><b id="stDlT">12 %</b></span>
               <span class="bub r"><i class="ast"><i class="sf i-ast"></i></i><b id="stCl">2:14</b></span>
             </div>
+            <svg class="nt-halo" viewBox="0 0 420 88" preserveAspectRatio="none" id="stHalo"><path pathLength="100" d="M0 0V66A22 22 0 0 0 22 88H398A22 22 0 0 0 420 66V0"/><path pathLength="100" d="M0 0V66A22 22 0 0 0 22 88H398A22 22 0 0 0 420 66V0"/></svg>
             <div class="nt-shape"></div>
             <div class="nt-body">
               <div class="nt-night"></div>
@@ -785,8 +823,23 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
                 <div class="wings hud"><i class="sf i-vol"></i><span class="lvl"><i id="stVol"></i></span></div>
               </div>
 
-              <!-- 2 · open: the line of the moment, the player and today -->
-              <div class="nv open" data-v="2">
+              <!-- 2 · hover: the song drops under the camera (the wings step aside) -->
+              <div class="nv peek" data-v="2">
+                <div class="pk">
+                  <span class="art"></span>
+                  <div class="pk-r">
+                    <div class="pk-top">
+                      <div class="pk-t"><b>Nuit claire</b><span>Rivière</span></div>
+                      <span class="pk-b"><i class="sf i-back"></i></span><span class="pk-b pp"><i class="sf i-pause"></i></span><span class="pk-b"><i class="sf i-fwd"></i></span>
+                      <span class="weq"><i></i><i></i><i></i><i></i><i></i></span>
+                    </div>
+                    <div class="pk-scr"><em>1:24</em><span><i id="stPkProg"></i></span><em>-2:17</em></div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- 3 · open: the line of the moment, the player and today -->
+              <div class="nv open" data-v="3">
                 <div class="nbar"><span class="tabs"><span class="tb on"><i class="sf i-house"></i></span><span class="tb"><i class="sf i-tray"></i></span><span class="tb"><i class="sf i-clip"></i></span><span class="tb"><i class="sf i-spark"></i><em>1</em></span><span class="tb"><i class="sf i-more"></i></span></span><span class="gap"></span><span class="st"><span class="wx"><i class="sf i-wx"></i>12°</span><span class="batt"></span><i class="sf i-gear"></i></span></div>
                 <div class="mline"><h5>Bom dia</h5><small>Terça-feira, 15 de dezembro</small><span class="gap"></span><span class="chipi s-hide"><i class="sf i-cal"></i>Reunião da equipe às 10:00</span><span class="chipi"><i class="sf i-sun"></i>Manhã<i class="sf i-chev"></i></span></div>
                 <div class="hgrid">
@@ -808,8 +861,20 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
                 </div>
               </div>
 
-              <!-- 3 · Claude Code asks for permission -->
-              <div class="nv ask" data-v="3">
+              <!-- 4 · a meeting reminder: the Banner template, Important level, with its countdown -->
+              <div class="nv banner" data-v="4">
+                <div class="bn">
+                  <span class="chipb"><b>10</b></span>
+                  <div class="bn-tx">
+                    <div class="kick"><span>Calendário · em 10 min</span><span class="gap"></span><time>agora</time></div>
+                    <b>Reunião da equipe</b> <small>10:00 · Chamada de vídeo</small>
+                  </div>
+                  <span class="cap1">Entrar</span>
+                </div>
+              </div>
+
+              <!-- 5 · Claude Code asks for permission -->
+              <div class="nv ask" data-v="5">
                 <div class="q">
                   <div class="top">
                     <span class="hand"><i class="sf i-hand"></i></span>
@@ -821,13 +886,13 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
                 <div class="answered"><span class="ok"><i class="sf i-check"></i></span><b>Respondido</b></div>
               </div>
 
-              <!-- 4 · closed again: Claude keeps working and a download comes in, each in a bubble -->
-              <div class="nv closed" data-v="4">
+              <!-- 6 · closed again: Claude keeps working and a download comes in, each in a bubble -->
+              <div class="nv closed" data-v="6">
                 <div class="wings music"><span class="wart"></span><span class="weq"><i></i><i></i><i></i><i></i><i></i></span></div>
               </div>
 
-              <!-- 5 · a file lands on the shelf -->
-              <div class="nv shelf" data-v="5">
+              <!-- 7 · a file lands on the shelf -->
+              <div class="nv shelf" data-v="7">
                 <div class="nbar"><span class="tabs"><span class="tb"><i class="sf i-house"></i></span><span class="tb on"><i class="sf i-tray"></i><em id="stShelfN">2</em></span><span class="tb"><i class="sf i-clip"></i></span><span class="tb"><i class="sf i-spark"></i></span><span class="tb"><i class="sf i-more"></i></span></span><span class="gap"></span><span class="st"><span class="wx"><i class="sf i-wx"></i>12°</span><span class="batt"></span><i class="sf i-gear"></i></span></div>
                 <div class="sh">
                   <div class="sh-main">
@@ -849,8 +914,8 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
                 </div>
               </div>
 
-              <!-- 6 · the match -->
-              <div class="nv match" data-v="6">
+              <!-- 8 · the match -->
+              <div class="nv match" data-v="8">
                 <div class="nbar"><span class="tabs"><span class="tb"><i class="sf i-house"></i></span><span class="tb"><i class="sf i-tray"></i></span><span class="tb"><i class="sf i-clip"></i></span><span class="tb"><i class="sf i-spark"></i></span><span class="tb on"><i class="sf i-court"></i></span><span class="tb"><i class="sf i-more"></i></span></span><span class="gap"></span><span class="st"><span class="wx"><i class="sf i-wx"></i>12°</span><span class="batt"></span><i class="sf i-gear"></i></span></div>
                 <div class="mhead"><b>Placares</b><i class="sf i-chl"></i><span class="tn">Rivière FC</span><span class="lg s-hide">Liga</span><i class="sf i-chr"></i><span class="gap"></span><span class="seg"><span class="on">Partida</span><span>Escalação</span><span class="s-hide">Classificação</span></span><span class="gb"><i class="sf i-gear"></i></span></div>
                 <div class="board">
@@ -874,8 +939,8 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
                 </div>
               </div>
 
-              <!-- 7 · ⌥Tab -->
-              <div class="nv sw" data-v="7">
+              <!-- 9 · ⌥Tab -->
+              <div class="nv sw" data-v="9">
                 <div class="grid">
                   <div class="cell"><span class="th" style="--wc:#2e3a66"><i class="mw"></i><em>1</em><span class="ai" style="--ac:linear-gradient(160deg,#5aa8ff,#2f6fe0)">●</span></span><span class="tt">Navegador</span></div>
                   <div class="cell"><span class="th" style="--wc:#5a4d2a"><i class="mw"></i><em>2</em><span class="ai" style="--ac:linear-gradient(160deg,#ffe07a,#f2b632)">≡</span></span><span class="tt">Notas</span></div>
@@ -885,8 +950,8 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
                 <div class="foot"><span id="stSwName">Notas</span><span class="gap"></span><span class="hint">↩ abrir · esc fechar</span></div>
               </div>
 
-              <!-- 8 · closed again: the cat has gone out -->
-              <div class="nv closed" data-v="8">
+              <!-- 10 · closed again: the cat has gone out -->
+              <div class="nv closed" data-v="10">
                 <div class="wings music"><span class="wart"></span><span class="weq"><i></i><i></i><i></i><i></i><i></i></span></div>
               </div>
             </div>
@@ -900,22 +965,26 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
     <ol class="st-caps" id="stCaps">
       <li class="cap" data-c="1"><h3>Fechado, ele fica na dele.</h3>
         <p>O notch continua preto. A capa da sua música e um equalizador ficam ao lado da câmera, e o volume aparece ali por um instante.</p></li>
-      <li class="cap" data-c="2"><h3>Passe o cursor, e ele abre.</h3>
+      <li class="cap" data-c="2"><h3>Passe o cursor e dê uma espiada.</h3>
+        <p>Sua música desce para baixo da câmera, com os botões e a barra de tempo. Clique para abrir o notch.</p></li>
+      <li class="cap" data-c="3"><h3>Clique e ele se abre.</h3>
         <p>Uma linha para a hora do dia, depois sua música e sua agenda. Na próxima reunião, você entra com um clique.</p></li>
-      <li class="cap" data-c="3"><h3>O Claude Code pergunta. Você responde. <span class="pro">Pro</span></h3>
+      <li class="cap" data-c="4"><h3>Um lembrete que conta o tempo.</h3>
+        <p>Dez minutos antes de uma reunião, um banner desce do notch com um botão Entrar. A luz em volta encolhe até o banner sumir.</p></li>
+      <li class="cap" data-c="5"><h3>O Claude Code pergunta. Você responde. <span class="pro">Pro</span></h3>
         <p>Permita ou negue um comando sem voltar ao Terminal. A luz em volta do notch fica laranja enquanto um agente espera.</p></li>
-      <li class="cap" data-c="4"><h3>O trabalho continua ao lado.</h3>
+      <li class="cap" data-c="6"><h3>O trabalho continua ao lado.</h3>
         <p>No estilo Puro, o Claude, o Codex, um download ou o timer aparecem como uma bolha ao lado do notch. Passe o cursor para espiar e clique para abrir a aba.</p></li>
-      <li class="cap" data-c="5"><h3>Solte um arquivo no notch.</h3>
+      <li class="cap" data-c="7"><h3>Solte um arquivo no notch.</h3>
         <p>Ele espera na prateleira até você precisar. Solte em AirDrop, na IA ou numa ferramenta que comprime, converte ou arquiva.</p></li>
-      <li class="cap" data-c="6"><h3>Lá em cima, o jogo continua. <span class="pro">Pro</span></h3>
+      <li class="cap" data-c="8"><h3>Lá em cima, o jogo continua. <span class="pro">Pro</span></h3>
         <p>Futebol, F1, NBA, tênis e rúgbi, ao vivo. Cada gol aparece na hora, com as estatísticas da partida ao lado.</p></li>
-      <li class="cap" data-c="7"><h3>Todas as suas janelas, no ⌥Tab. <span class="pro">Pro</span></h3>
+      <li class="cap" data-c="9"><h3>Todas as suas janelas, no ⌥Tab. <span class="pro">Pro</span></h3>
         <p>Segure ⌥Tab, escolha uma janela, solte. Dá para buscar pelo nome e ver prévias ao vivo.</p></li>
-      <li class="cap" data-c="8"><h3>E lá em cima mora um gato. <span class="pro">Pro</span></h3>
+      <li class="cap" data-c="10"><h3>E lá em cima mora um gato. <span class="pro">Pro</span></h3>
         <p>Ele cochila no notch, segue o cursor e pula pelas suas janelas quando você joga uma bola. Dá para desligar.</p></li>
     </ol>
-    <div class="st-dots" id="stDots" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <div class="st-dots" id="stDots" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
   </div>
 </section>
 
@@ -1388,12 +1457,14 @@ function drawCat(cv, eyes){ // eyes: 'open' | 'left' | 'right' | 'closed' | 'hap
   const views = [...nt.querySelectorAll('.nv')], cat = document.getElementById('stCat'), ball = document.getElementById('stBall');
   if (!sec || !house) return;
   const RM = matchMedia('(prefers-reduced-motion: reduce)');
-  const N = 8, ROOF = 212.5, HW = 1434, HH = 800 + ROOF;
+  const N = 10, ROOF = 212.5, HW = 1434, HH = 800 + ROOF;
   // per moment: notch [w, h, radius] on a large screen, then on a phone; how wide it should look; light; night sky
   const M = [
     null,
     { d:[330,32,12], m:[330,32,12], fw:.40, fwm:.86 },
+    { d:[400,106,22], m:[400,106,22], fw:.52, fwm:.94 },
     { d:[780,300,34], m:[450,318,30], fw:.62, fwm:.94, glow:'lamp', night:1, lit:1 },
+    { d:[420,88,22], m:[420,88,22], fw:.54, fwm:.94, halo:1 },
     { d:[660,136,30], m:[450,166,30], fw:.60, fwm:.94, glow:'claude', lit:1 },
     { d:[330,32,12], m:[330,32,12], fw:.42, fwm:.6 },
     { d:[780,262,34], m:[450,226,30], fw:.62, fwm:.94, night:1, lit:1 },
@@ -1437,7 +1508,7 @@ function drawCat(cv, eyes){ // eyes: 'open' | 'left' | 'right' | 'closed' | 'hap
     const m = M[c] || {};
     house.dataset.c = c; house.classList.toggle('lit', !!m.lit);
     if (m.glow) nt.dataset.glow = m.glow; else delete nt.dataset.glow;
-    nt.classList.toggle('night', !!m.night);
+    nt.classList.toggle('night', !!m.night); nt.classList.toggle('halo', !!m.halo);
     const $ = id => document.getElementById(id);
     const score = $('stScore'); score.textContent = '1 · 1'; $('stShots').textContent = '9';
     const dlB = $('stDlB'), clB = dlB.nextElementSibling;
@@ -1449,13 +1520,20 @@ function drawCat(cv, eyes){ // eyes: 'open' | 'left' | 'right' | 'closed' | 'hap
       [56, 62, 68].forEach((w, k) => timers.push(setTimeout(() => { vol.style.width = w + '%'; }, 1500 + k * 260)));
       timers.push(setTimeout(() => v.classList.remove('vol'), 3500));
     }
-    if (c === 2) { const p = $('stProg'); let w = 38; p.style.width = w + '%'; timers.push(setInterval(() => { w = Math.min(96, w + .5); p.style.width = w + '%'; }, 1000)); }
-    if (c === 3) {
+    if (c === 2) { const p = $('stPkProg'); let w = 38; p.style.width = w + '%'; timers.push(setInterval(() => { w = Math.min(96, w + .5); p.style.width = w + '%'; }, 1000)); }
+    if (c === 3) { const p = $('stProg'); let w = 38; p.style.width = w + '%'; timers.push(setInterval(() => { w = Math.min(96, w + .5); p.style.width = w + '%'; }, 1000)); }
+    if (c === 4) {
+      // the banner's light: one stroke centred on the bottom of the notch, shorter at both ends as its time runs out
+      const hl = $('stHalo'); let k = .8;
+      const set = () => hl.style.setProperty('--sp', k * 100);
+      set(); timers.push(setInterval(() => { k = Math.max(.12, k - .02); set(); }, 250));
+    }
+    if (c === 5) {
       const yes = v.querySelector('.btn.yes');
       timers.push(setTimeout(() => yes.classList.add('press'), 1500));
       timers.push(setTimeout(() => { yes.classList.remove('press'); v.classList.add('allowed'); }, 1720));
     }
-    if (c === 4) {
+    if (c === 6) {
       const cl = $('stCl'), arc = $('stDl'), pct = $('stDlT'); let secs = 134, p = 12;
       const fmt = n => Math.floor(n / 60) + ':' + String(n % 60).padStart(2, '0');
       cl.textContent = fmt(secs); arc.style.setProperty('--p', p); pct.textContent = p + ' %';
@@ -1470,9 +1548,9 @@ function drawCat(cv, eyes){ // eyes: 'open' | 'left' | 'right' | 'closed' | 'hap
         timers.push(t);
       }, 1300));
     }
-    if (c === 5) { const a = $('stAll'), n = $('stShelfN'), d = $('stDocs'); a.textContent = n.textContent = '2'; d.textContent = '0'; timers.push(setTimeout(() => { a.textContent = n.textContent = '3'; d.textContent = '1'; }, 1150)); }
-    if (c === 6) timers.push(setTimeout(() => { score.textContent = '2 · 1'; $('stShots').textContent = '10'; v.classList.add('goal'); }, 1100));
-    if (c === 7) {
+    if (c === 7) { const a = $('stAll'), n = $('stShelfN'), d = $('stDocs'); a.textContent = n.textContent = '2'; d.textContent = '0'; timers.push(setTimeout(() => { a.textContent = n.textContent = '3'; d.textContent = '1'; }, 1150)); }
+    if (c === 8) timers.push(setTimeout(() => { score.textContent = '2 · 1'; $('stShots').textContent = '10'; v.classList.add('goal'); }, 1100));
+    if (c === 9) {
       const ws = [...v.querySelectorAll('.cell')].filter(x => x.offsetParent !== null), name = $('stSwName'); let i = 1;
       const pick = () => { ws.forEach((x, j) => x.classList.toggle('on', j === i)); name.innerHTML = ws[i].querySelector('.tt').innerHTML; };
       pick(); timers.push(setInterval(() => { i = (i + 1) % ws.length; pick(); }, 900));
@@ -1497,7 +1575,7 @@ function drawCat(cv, eyes){ // eyes: 'open' | 'left' | 'right' | 'closed' | 'hap
   let catT0 = 0;
   const P = 3, spots = [{ x:812, y:32 }, { x:300, y:380 }, { x:790, y:470 }, { x:300, y:380 }];
   function drawCompanion(now){
-    if (!cat || house.dataset.c !== '8') return;
+    if (!cat || house.dataset.c !== '10') return;
     if (RM.matches) { drawCat(cat, 'open'); cat.style.transform = `translate(${spots[0].x - 36}px,${spots[0].y - 2}px)`; ball.style.opacity = 0; return; }
     const seg = 1.6, hop = .6, t = (Math.max(0, now - catT0) / 1000) % (seg * spots.length), k = Math.floor(t / seg), f = t - k * seg;
     const a = spots[k], b = spots[(k + 1) % spots.length];
@@ -1525,7 +1603,7 @@ function drawCat(cv, eyes){ // eyes: 'open' | 'left' | 'right' | 'closed' | 'hap
       apply();
     }
     drawCompanion(now);
-    if (visible && (moving || house.dataset.c === '8')) raf = requestAnimationFrame(frame); else last = 0;
+    if (visible && (moving || house.dataset.c === '10')) raf = requestAnimationFrame(frame); else last = 0;
   }
   const kick = () => { if (!raf) raf = requestAnimationFrame(frame); };
 

@@ -1225,5 +1225,14 @@
  "site.home.2f8e113206": "对所选文本翻译和询问 AI、滚动截屏、翻译和摘要截图",
  "site.home.02ec3fd9ae": "按 App 调音量、五种音量样式、大写锁定和麦克风指示、显示进度的灯光",
  "site.home.fea13a1b47": "会议记录、听写、操作环和屏幕录制",
- "site.home.a82c9ce889": "可以，只要对方的 Mac 也装有 Dormer（Pro 或免费试用），并且你们离得近，通过 Wi-Fi 或蓝牙。在两台 Mac 上都开启“设置 › 音乐与 Shazam › 附近分享”，然后使用歌名旁的按钮。只会发送歌名、歌手和歌曲链接，以及你的 Mac 名称。"
+ "site.home.a82c9ce889": "可以，只要对方的 Mac 也装有 Dormer（Pro 或免费试用），并且你们离得近，通过 Wi-Fi 或蓝牙。在两台 Mac 上都开启“设置 › 音乐与 Shazam › 附近分享”，然后使用歌名旁的按钮。只会发送歌名、歌手和歌曲链接，以及你的 Mac 名称。",
+ "site.home.39d91a2052": "<b>Nuit claire</b><span>Rivière</span>",
+ "site.home.c22c64f7a6": "<span>日历 · 10 分钟后</span><span class=\"gap\"></span><time>刚刚</time>",
+ "site.home.ed9b8fdfa5": "<b>团队例会</b> <small>10:00 · 视频通话</small>",
+ "site.home.c949dbf720": "<span class=\"cap1\">加入</span>",
+ "site.home.44ba05973e": "悬停一下，即可预览。",
+ "site.home.b226e3a2bc": "歌曲会降到摄像头下方，带着按钮和进度条。点按即可打开刘海。",
+ "site.home.4a87abc5fd": "点按一下，它就打开。",
+ "site.home.bec8bc461c": "会倒数的提醒。",
+ "site.home.61afc3aa1e": "会议开始前十分钟，刘海会降下一条带“加入”按钮的横幅。周围的光会逐渐缩短，直到横幅消失。"
 }
