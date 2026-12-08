@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Mac File Shelf and AirDrop: Send Files Faster · Dormer</title>
-<meta name="description" content="How to use AirDrop on a Mac, and how to add a file shelf to the MacBook notch to collect files, shrink them and send them later.">
+<title>Mac 文件暂存架与 AirDrop：发送更快 · Dormer</title>
+<meta name="description" content="如何在 Mac 上使用 AirDrop，以及如何给 MacBook 刘海添加暂存架，收集文件、压缩后稍后发送。">
 <meta name="theme-color" content="#1b2147">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" href="/favicon-96.png?v=3" type="image/png" sizes="96x96">
@@ -22,16 +22,16 @@
 <link rel="alternate" hreflang="hi" href="https://dormernotch.com/hi/blog/mac-file-shelf-airdrop/">
 <link rel="alternate" hreflang="ar" href="https://dormernotch.com/ar/blog/mac-file-shelf-airdrop/">
 <link rel="alternate" hreflang="x-default" href="https://dormernotch.com/blog/mac-file-shelf-airdrop/">
-<link rel="alternate" type="application/rss+xml" title="Dormer blog" href="https://dormernotch.com/blog/feed.xml">
+<link rel="alternate" type="application/rss+xml" title="Dormer 博客" href="https://dormernotch.com/blog/feed.xml">
 <meta property="og:type" content="article">
-<meta property="og:title" content="Mac File Shelf: AirDrop Files From the Notch">
-<meta property="og:description" content="How to use AirDrop on a Mac, and how to add a file shelf to the MacBook notch to collect files, shrink them and send them later.">
+<meta property="og:title" content="Mac 文件暂存架：从刘海用 AirDrop 发送">
+<meta property="og:description" content="如何在 Mac 上使用 AirDrop，以及如何给 MacBook 刘海添加暂存架，收集文件、压缩后稍后发送。">
 <meta property="og:image" content="https://dormernotch.com/blog/mac-file-shelf-airdrop/cover.jpg">
 <meta property="og:url" content="https://dormernotch.com/zh/blog/mac-file-shelf-airdrop/">
 <meta property="og:site_name" content="Dormer">
 <meta property="article:published_time" content="2026-12-08">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Mac File Shelf: AirDrop Files From the Notch", "description": "How to use AirDrop on a Mac, and how to add a file shelf to the MacBook notch to collect files, shrink them and send them later.", "image": "https://dormernotch.com/blog/mac-file-shelf-airdrop/cover.jpg", "datePublished": "2026-12-08", "dateModified": "2026-12-08", "inLanguage": "zh-Hans", "mainEntityOfPage": "https://dormernotch.com/blog/mac-file-shelf-airdrop/", "author": {"@type": "Organization", "name": "Dormer", "url": "https://dormernotch.com/zh/"}, "publisher": {"@type": "Organization", "name": "Dormer", "logo": {"@type": "ImageObject", "url": "https://dormernotch.com/icon.png"}}}]</script>
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Mac 文件暂存架：从刘海用 AirDrop 发送", "description": "如何在 Mac 上使用 AirDrop，以及如何给 MacBook 刘海添加暂存架，收集文件、压缩后稍后发送。", "image": "https://dormernotch.com/blog/mac-file-shelf-airdrop/cover.jpg", "datePublished": "2026-12-08", "dateModified": "2026-12-08", "inLanguage": "zh-Hans", "mainEntityOfPage": "https://dormernotch.com/blog/mac-file-shelf-airdrop/", "author": {"@type": "Organization", "name": "Dormer", "url": "https://dormernotch.com/zh/"}, "publisher": {"@type": "Organization", "name": "Dormer", "logo": {"@type": "ImageObject", "url": "https://dormernotch.com/icon.png"}}}]</script>
 <link rel="preload" href="/fonts/young-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/figtree-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/figtree-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
@@ -111,94 +111,84 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
 </head>
 <body>
 <nav><div class="wrap">
-  <a class="brand" href="/zh/" aria-label="Dormer"><img src="/icon-64.png?v=2" alt="Dormer logo" width="32" height="32"><span>Dormer</span></a>
-  <span class="sp"></span>
-  <!--langmenu--><details class="lm"><summary aria-label="语言: 简体中文">ZH</summary><ul><li><a href="/zh/blog/mac-file-shelf-airdrop/" lang="en" hreflang="en" onclick="try{localStorage.setItem('lang','en')}catch(e){}">English</a></li><li><a href="/de/blog/mac-file-shelf-airdrop/" lang="de" hreflang="de" onclick="try{localStorage.setItem('lang','de')}catch(e){}">Deutsch</a></li><li><a href="/es/blog/mac-file-shelf-airdrop/" lang="es" hreflang="es" onclick="try{localStorage.setItem('lang','es')}catch(e){}">Español</a></li><li><a href="/it/blog/mac-file-shelf-airdrop/" lang="it" hreflang="it" onclick="try{localStorage.setItem('lang','it')}catch(e){}">Italiano</a></li><li><a href="/pt-br/blog/mac-file-shelf-airdrop/" lang="pt-BR" hreflang="pt-BR" onclick="try{localStorage.setItem('lang','pt-BR')}catch(e){}">Português (Brasil)</a></li><li><a href="/ru/blog/mac-file-shelf-airdrop/" lang="ru" hreflang="ru" onclick="try{localStorage.setItem('lang','ru')}catch(e){}">Русский</a></li><li><a href="/ja/blog/mac-file-shelf-airdrop/" lang="ja" hreflang="ja" onclick="try{localStorage.setItem('lang','ja')}catch(e){}">日本語</a></li><li><a href="/zh/blog/mac-file-shelf-airdrop/" lang="zh-Hans" hreflang="zh-Hans" aria-current="true" onclick="try{localStorage.setItem('lang','zh-Hans')}catch(e){}">简体中文</a></li><li><a href="/hi/blog/mac-file-shelf-airdrop/" lang="hi" hreflang="hi" onclick="try{localStorage.setItem('lang','hi')}catch(e){}">हिन्दी</a></li><li><a href="/ar/blog/mac-file-shelf-airdrop/" lang="ar" hreflang="ar" onclick="try{localStorage.setItem('lang','ar')}catch(e){}">العربية</a></li></ul></details><!--/langmenu-->
-  <a class="navlink" href="/zh/blog/">Blog</a>
-  <a class="navlink" href="/zh/">Home</a>
+  <a class="brand" href="/zh/" aria-label="Dormer"><img src="/icon-64.png?v=2" alt="Dormer logo" width="32" height="32"><span>Dormer</span></a> <span class="sp"></span> <a class="navlink" href="/zh/blog/">博客</a> <a class="navlink" href="/zh/">首页</a>
 </div></nav>
 <header><div class="wrap narrow">
-  <h1>Mac File Shelf: AirDrop Files From the Notch</h1>
-  <p class="byline">By the Dormer team · <time datetime="2026-12-08">December 8, 2026</time></p>
-  <figure class="cover"><img src="/blog/mac-file-shelf-airdrop/cover.jpg" alt="Files on a shelf under a MacBook notch, and a phone that receives them" width="1260" height="720" fetchpriority="high"></figure>
+  <h1>Mac 文件暂存架：从刘海用 AirDrop 发送</h1>
+  <p class="byline">Dormer 团队 · <time datetime="2026-12-08">2026年12月8日</time></p>
+  <figure class="cover"><img src="/blog/mac-file-shelf-airdrop/cover.jpg" alt="MacBook 刘海下方架子上的文件，以及接收它们的手机" width="1260" height="720" fetchpriority="high"></figure>
 </div></header>
 <main class="wrap narrow doc">
 <section>
-<p>AirDrop sends files from Mac to iPhone, from Mac to Mac, or to an iPad nearby. You still have to find each file in its folder first. A file shelf is a place where you drop files as you work, then send or drag them later. This guide covers AirDrop on Mac, then a Mac file shelf in the MacBook notch.</p>
+<p>AirDrop 可以把文件从 Mac 发到 iPhone、从 Mac 发到 Mac，或发给附近的 iPad。但得先在各自的文件夹里找到每个文件。文件暂存架是工作时随手放文件的地方，稍后再发送或拖走。本指南先讲 Mac 上的 AirDrop，再讲 MacBook 刘海里的暂存架。</p>
 
-<h2 id="tldr">TL;DR</h2>
+<h2 id="tldr">要点</h2>
 <ul>
-<li>To use AirDrop, turn on Wi-Fi and Bluetooth on both devices, click Share on the file, then AirDrop.</li>
-<li>AirDrop is built into macOS and free.</li>
-<li>Dormer, our app, adds a file shelf to the notch. It holds five files for free, and Dormer Pro (€10.99, paid once) removes the limit.</li>
+<li>使用 AirDrop：在两台设备上打开无线局域网和蓝牙，点按文件的共享按钮，再点按 AirDrop。</li>
+<li>AirDrop 是 macOS 自带的免费功能。</li>
+<li>我们的应用 Dormer 给刘海添加文件暂存架。免费可放五个文件，Dormer Pro（€10.99，一次性购买）取消上限。</li>
 </ul>
 
-<h2 id="airdrop-on-a-mac">Use AirDrop on a Mac</h2>
-<p>Apple's <a href="https://support.apple.com/guide/mac-help/use-airdrop-to-send-items-to-nearby-devices-mh35868/mac">AirDrop guide</a> lists what you need: Wi-Fi and Bluetooth on for both devices, within 30 feet (10 meters) of each other.</p>
+<h2 id="airdrop-on-a-mac">在 Mac 上使用 AirDrop</h2>
+<p>Apple 的 <a href="https://support.apple.com/guide/mac-help/use-airdrop-to-send-items-to-nearby-devices-mh35868/mac">AirDrop 指南</a>列出了条件：两台设备都打开无线局域网和蓝牙，彼此相距 10 米以内。</p>
 <ul>
-<li><strong>From a file.</strong> Open it, click the Share button, then AirDrop, and pick the person.</li>
-<li><strong>From the Finder.</strong> Click AirDrop in the sidebar, then drag the file onto the recipient.</li>
-<li><strong>From iPhone to Mac.</strong> On the iPhone, open the item, tap the Share button, then AirDrop, and pick your Mac.</li>
-<li><strong>Who can send to you.</strong> In Control Center, choose Contacts Only or Everyone.</li>
-<li><strong>Where files land.</strong> On a Mac, many received items go to the Downloads folder.</li>
+<li><strong>从文件发送。</strong>打开文件，点按共享按钮，再点按 AirDrop，然后选择对方。</li>
+<li><strong>从访达发送。</strong>点按边栏中的“隔空投送”，把文件拖到接收人上。</li>
+<li><strong>从 iPhone 到 Mac。</strong>在 iPhone 上打开项目，轻点共享按钮，再轻点“隔空投送”，选择你的 Mac。</li>
+<li><strong>谁能发给你。</strong>在控制中心选择“仅限联系人”或“所有人”。</li>
+<li><strong>文件存到哪里。</strong>在 Mac 上，许多接收的项目会进入“下载”文件夹。</li>
 </ul>
 
-<h2 id="why-a-file-shelf">Why add a file shelf</h2>
-<p>With both methods, you pick the file and the recipient at the same moment. With a shelf, you can collect files from several folders or apps first and send them together later.</p>
-<figure><img src="/blog/mac-file-shelf-airdrop/drag-keep-send.jpg" alt="Three steps: drag a file to the notch, keep it on the shelf, send it with AirDrop to a phone" width="1600" height="900" loading="lazy" decoding="async"></figure>
+<h2 id="why-a-file-shelf">为什么要用暂存架</h2>
+<p>两种方法都要同时选好文件和接收人。有了暂存架，可以先从多个文件夹或应用收集文件，稍后一起发送。</p>
+<figure><img src="/blog/mac-file-shelf-airdrop/drag-keep-send.jpg" alt="三个步骤：把文件拖到刘海、放在暂存架上、用 AirDrop 发到手机" width="1600" height="900" loading="lazy" decoding="async"></figure>
 
-<h2 id="shelf-in-the-notch">Add a shelf to the notch with Dormer</h2>
-<p>On a MacBook with a notch, Dormer puts the shelf inside the notch.</p>
+<h2 id="shelf-in-the-notch">用 Dormer 给刘海添加暂存架</h2>
+<p>在带刘海的 MacBook 上，Dormer 把暂存架放在刘海里。</p>
 <ol>
-<li><strong>Drag a file onto the notch.</strong> The shelf opens.</li>
-<li><strong>Drop it.</strong> The shelf keeps it at hand. The original stays in its folder.</li>
-<li><strong>Use it.</strong> Drag it into an email, a chat or any app, or drop it on AirDrop.</li>
+<li><strong>把文件拖到刘海上。</strong>暂存架随即打开。</li>
+<li><strong>松手放下。</strong>暂存架让它触手可及，原文件仍在原文件夹中。</li>
+<li><strong>使用文件。</strong>拖进邮件、聊天或任何应用，或放到 AirDrop 上。</li>
 </ol>
-<p>You can also turn on "Shake for the shelf". Shake the pointer while you drag a file, and a mini shelf appears.</p>
-<p>The shelf is for files. For text and links you copied, see <a href="/zh/blog/copy-paste-history-mac/">copy and paste history on Mac</a>. For widgets and colors, see <a href="/zh/blog/macbook-notch-customization/">MacBook notch customization</a>.</p>
+<p>还可以开启“Shake for the shelf”。拖动文件时晃动指针，就会出现迷你暂存架。</p>
+<p>暂存架用于文件。复制过的文字和链接请看 <a href="/zh/blog/copy-paste-history-mac/">Mac 拷贝粘贴历史记录</a>；小组件和颜色请看 <a href="/zh/blog/macbook-notch-customization/">MacBook 刘海自定</a>。</p>
 
-<h3>Shrink or convert before you send</h3>
-<p>You can make a smaller or converted copy of a file from the shelf before you send it.</p>
-<figure><img src="/blog/mac-file-shelf-airdrop/shelf-tools.jpg" alt="Four shelf tools: send with AirDrop, compress, convert and archive" width="1600" height="900" loading="lazy" decoding="async"></figure>
+<h3>发送前压缩或转换</h3>
+<p>发送前可以直接在暂存架上生成更小或转换过的副本。</p>
+<figure><img src="/blog/mac-file-shelf-airdrop/shelf-tools.jpg" alt="暂存架的四个工具：AirDrop 发送、压缩、转换和归档" width="1600" height="900" loading="lazy" decoding="async"></figure>
 <ul>
-<li><strong>Images.</strong> Shrink, change format or remove the background.</li>
-<li><strong>PDFs.</strong> Shrink them or merge several into one.</li>
-<li><strong>Video.</strong> Extract the sound for free. Compressing a video is part of Dormer Pro.</li>
-<li><strong>Archive.</strong> Put several files in one .zip.</li>
+<li><strong>图片。</strong>缩小、转换格式或去除背景。</li>
+<li><strong>PDF。</strong>缩小体积或将多个合并为一个。</li>
+<li><strong>视频。</strong>免费提取声音。压缩视频属于 Dormer Pro。</li>
+<li><strong>归档。</strong>把多个文件打包成一个 .zip。</li>
 </ul>
 
-<h2 id="receiving">Follow incoming files</h2>
-<p>Dormer can show a progress ring in the closed notch for AirDrop transfers and browser downloads, and alert you when they finish. Turn both options on or off in Settings &gt; Shelf &amp; AirDrop.</p>
+<h2 id="receiving">跟踪接收中的文件</h2>
+<p>Dormer 可以在收起的刘海中为 AirDrop 传输和浏览器下载显示进度环，并在完成时提醒你。这两项都可在“设置”>“暂存架与 AirDrop”中开关。</p>
 
-<h2 id="price">What is free</h2>
-<p>The free shelf holds five files and includes AirDrop sending and download tracking. Dormer Pro removes the file limit and adds shelf groups and video compression. It costs €10.99, paid once, for two Macs. Dormer needs a Mac with Apple silicon and macOS 14.2 or later.</p>
+<h2 id="price">免费包含什么</h2>
+<p>免费暂存架可放五个文件，包含 AirDrop 发送和下载跟踪。Dormer Pro 取消数量限制，并增加暂存架分组和视频压缩。一次性 €10.99，可用于两台 Mac。Dormer 需要搭载 Apple 芯片的 Mac 和 macOS 14.2 或更新版本。</p>
 
-<h2 id="faq">FAQ</h2>
-<h3>Is there a file shelf on Mac?</h3>
-<p>macOS does not include one in the notch. You can add one with an app such as Dormer.</p>
-<h3>Can I AirDrop several files at once?</h3>
-<p>Yes. Select them together in the Finder and share them, or gather them on the shelf and send them together.</p>
-<h3>Does the shelf move or copy my files?</h3>
-<p>Dropping a file on the Dormer shelf does not move it. The file stays in its folder.</p>
-<h3>Why is AirDrop not working from Mac to iPhone?</h3>
-<p>Turn on Wi-Fi and Bluetooth on both devices and bring them closer. Check who the iPhone accepts files from. Apple also suggests restarting.</p>
+<h2 id="faq">常见问题</h2>
+<h3>Mac 上有文件暂存架吗？</h3>
+<p>macOS 的刘海里没有。可以用 Dormer 之类的应用添加。</p>
+<h3>可以一次用 AirDrop 发送多个文件吗？</h3>
+<p>可以。在访达中一起选中后共享，或收集到暂存架后一起发送。</p>
+<h3>暂存架会移动还是拷贝我的文件？</h3>
+<p>把文件放到 Dormer 暂存架不会移动它，文件仍在原文件夹中。</p>
+<h3>为什么 Mac 到 iPhone 的 AirDrop 用不了？</h3>
+<p>在两台设备上打开无线局域网和蓝牙并靠近一些，检查 iPhone 接收谁的文件。Apple 也建议重新启动。</p>
 
-<h2 id="sources">Sources</h2>
+<h2 id="sources">来源</h2>
 <ul>
-<li><a href="https://support.apple.com/guide/mac-help/use-airdrop-to-send-items-to-nearby-devices-mh35868/mac">Use AirDrop to send items to nearby Apple devices, Apple Support</a></li>
+<li><a href="https://support.apple.com/guide/mac-help/use-airdrop-to-send-items-to-nearby-devices-mh35868/mac">使用“隔空投送”向附近的 Apple 设备发送项目（Apple 支持）</a></li>
 </ul>
 
-<div class="cta"><p><strong>Try Dormer free.</strong> For MacBooks with Apple silicon and a notch, on macOS 14.2 or later. The 14-day Dormer Pro trial starts when you first open Dormer. No account, no card.</p><a class="btn" href="/zh/">Get Dormer</a></div>
+<div class="cta"><p><strong>免费试用 Dormer。</strong>适用于搭载 Apple 芯片、带刘海并运行 macOS 14.2 或更高版本的 MacBook。14 天 Dormer Pro 试用从你首次打开 Dormer 时开始。无需账户，无需银行卡。</p><a class="btn" href="/zh/">获取 Dormer</a></div>
 </section>
 </main>
 <footer><div class="wrap">
-  <span>© 2026 Dormer</span>
-  <a href="/zh/">Back to Dormer</a>
-  <a href="/zh/blog/">Blog</a>
-  <a href="/zh/compare/">Compare notch apps</a>
-  <a href="/zh/changelog/">Versions</a>
-  <a href="/zh/privacy/">Privacy</a>
-  <a href="https://github.com/Zerdoxy741/dormer">GitHub</a>
+  <span>© 2026 Dormer</span> <a href="/zh/">返回 Dormer</a> <a href="/zh/blog/">博客</a> <a href="/zh/compare/">对比刘海应用</a> <a href="/zh/changelog/">版本</a> <a href="/zh/privacy/">隐私</a> <a href="https://github.com/Zerdoxy741/dormer">GitHub</a>
 </div></footer>
 </body>
 </html>

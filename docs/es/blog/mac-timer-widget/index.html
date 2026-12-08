@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Set a Timer on Mac: Clock, Widget and Notch · Dormer</title>
-<meta name="description" content="How to set a timer on Mac with the Clock app or Siri, and how to keep a countdown in your MacBook&#x27;s notch while you work.">
+<title>Temporizador en Mac: Reloj, widget y notch · Dormer</title>
+<meta name="description" content="Cómo poner un temporizador en el Mac con la app Reloj o Siri, y cómo tener una cuenta atrás en el notch de tu MacBook mientras trabajas.">
 <meta name="theme-color" content="#1b2147">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" href="/favicon-96.png?v=3" type="image/png" sizes="96x96">
@@ -22,16 +22,16 @@
 <link rel="alternate" hreflang="hi" href="https://dormernotch.com/hi/blog/mac-timer-widget/">
 <link rel="alternate" hreflang="ar" href="https://dormernotch.com/ar/blog/mac-timer-widget/">
 <link rel="alternate" hreflang="x-default" href="https://dormernotch.com/blog/mac-timer-widget/">
-<link rel="alternate" type="application/rss+xml" title="Dormer blog" href="https://dormernotch.com/blog/feed.xml">
+<link rel="alternate" type="application/rss+xml" title="Blog de Dormer" href="https://dormernotch.com/blog/feed.xml">
 <meta property="og:type" content="article">
-<meta property="og:title" content="Mac Timer Widget: Keep the Countdown in Sight">
-<meta property="og:description" content="How to set a timer on Mac with the Clock app or Siri, and how to keep a countdown in your MacBook&#x27;s notch while you work.">
+<meta property="og:title" content="Widget de temporizador para Mac: la cuenta atrás a la vista">
+<meta property="og:description" content="Cómo poner un temporizador en el Mac con la app Reloj o Siri, y cómo tener una cuenta atrás en el notch de tu MacBook mientras trabajas.">
 <meta property="og:image" content="https://dormernotch.com/blog/mac-timer-widget/cover.jpg">
 <meta property="og:url" content="https://dormernotch.com/es/blog/mac-timer-widget/">
 <meta property="og:site_name" content="Dormer">
 <meta property="article:published_time" content="2026-12-08">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Mac Timer Widget: Keep the Countdown in Sight", "description": "How to set a timer on Mac with the Clock app or Siri, and how to keep a countdown in your MacBook's notch while you work.", "image": "https://dormernotch.com/blog/mac-timer-widget/cover.jpg", "datePublished": "2026-12-08", "dateModified": "2026-12-08", "inLanguage": "es", "mainEntityOfPage": "https://dormernotch.com/blog/mac-timer-widget/", "author": {"@type": "Organization", "name": "Dormer", "url": "https://dormernotch.com/es/"}, "publisher": {"@type": "Organization", "name": "Dormer", "logo": {"@type": "ImageObject", "url": "https://dormernotch.com/icon.png"}}}]</script>
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Widget de temporizador para Mac: la cuenta atrás a la vista", "description": "Cómo poner un temporizador en el Mac con la app Reloj o Siri, y cómo tener una cuenta atrás en el notch de tu MacBook mientras trabajas.", "image": "https://dormernotch.com/blog/mac-timer-widget/cover.jpg", "datePublished": "2026-12-08", "dateModified": "2026-12-08", "inLanguage": "es", "mainEntityOfPage": "https://dormernotch.com/blog/mac-timer-widget/", "author": {"@type": "Organization", "name": "Dormer", "url": "https://dormernotch.com/es/"}, "publisher": {"@type": "Organization", "name": "Dormer", "logo": {"@type": "ImageObject", "url": "https://dormernotch.com/icon.png"}}}]</script>
 <link rel="preload" href="/fonts/young-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/figtree-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/figtree-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
@@ -111,105 +111,95 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
 </head>
 <body>
 <nav><div class="wrap">
-  <a class="brand" href="/es/" aria-label="Dormer"><img src="/icon-64.png?v=2" alt="Dormer logo" width="32" height="32"><span>Dormer</span></a>
-  <span class="sp"></span>
-  <!--langmenu--><details class="lm"><summary aria-label="Idioma: Español">ES</summary><ul><li><a href="/es/blog/mac-timer-widget/" lang="en" hreflang="en" onclick="try{localStorage.setItem('lang','en')}catch(e){}">English</a></li><li><a href="/de/blog/mac-timer-widget/" lang="de" hreflang="de" onclick="try{localStorage.setItem('lang','de')}catch(e){}">Deutsch</a></li><li><a href="/es/blog/mac-timer-widget/" lang="es" hreflang="es" aria-current="true" onclick="try{localStorage.setItem('lang','es')}catch(e){}">Español</a></li><li><a href="/it/blog/mac-timer-widget/" lang="it" hreflang="it" onclick="try{localStorage.setItem('lang','it')}catch(e){}">Italiano</a></li><li><a href="/pt-br/blog/mac-timer-widget/" lang="pt-BR" hreflang="pt-BR" onclick="try{localStorage.setItem('lang','pt-BR')}catch(e){}">Português (Brasil)</a></li><li><a href="/ru/blog/mac-timer-widget/" lang="ru" hreflang="ru" onclick="try{localStorage.setItem('lang','ru')}catch(e){}">Русский</a></li><li><a href="/ja/blog/mac-timer-widget/" lang="ja" hreflang="ja" onclick="try{localStorage.setItem('lang','ja')}catch(e){}">日本語</a></li><li><a href="/zh/blog/mac-timer-widget/" lang="zh-Hans" hreflang="zh-Hans" onclick="try{localStorage.setItem('lang','zh-Hans')}catch(e){}">简体中文</a></li><li><a href="/hi/blog/mac-timer-widget/" lang="hi" hreflang="hi" onclick="try{localStorage.setItem('lang','hi')}catch(e){}">हिन्दी</a></li><li><a href="/ar/blog/mac-timer-widget/" lang="ar" hreflang="ar" onclick="try{localStorage.setItem('lang','ar')}catch(e){}">العربية</a></li></ul></details><!--/langmenu-->
-  <a class="navlink" href="/es/blog/">Blog</a>
-  <a class="navlink" href="/es/">Home</a>
+  <a class="brand" href="/es/" aria-label="Dormer"><img src="/icon-64.png?v=2" alt="Dormer logo" width="32" height="32"><span>Dormer</span></a> <span class="sp"></span> <a class="navlink" href="/es/blog/">Blog</a> <a class="navlink" href="/es/">Inicio</a>
 </div></nav>
 <header><div class="wrap narrow">
-  <h1>Mac Timer Widget: Keep the Countdown in Sight</h1>
-  <p class="byline">By the Dormer team · <time datetime="2026-12-08">December 8, 2026</time></p>
-  <figure class="cover"><img src="/blog/mac-timer-widget/cover.jpg" alt="A large kitchen-style timer dial under a MacBook notch, with a sleeping cat" width="1260" height="720" fetchpriority="high"></figure>
+  <h1>Widget de temporizador para Mac: la cuenta atrás a la vista</h1>
+  <p class="byline">Por el equipo de Dormer · <time datetime="2026-12-08">8 de diciembre de 2026</time></p>
+  <figure class="cover"><img src="/blog/mac-timer-widget/cover.jpg" alt="Un gran temporizador de cocina bajo el notch de un MacBook, con un gato dormido" width="1260" height="720" fetchpriority="high"></figure>
 </div></header>
 <main class="wrap narrow doc">
 <section>
-<p>You set a timer, switch to another app, and lose sight of the countdown. A Mac timer widget should show the time left while you work. The Clock app that comes with macOS has timers. This guide shows how to set a timer on Mac with it, and how to show a countdown timer in your MacBook's notch.</p>
+<p>Pones un temporizador, cambias de app y pierdes de vista la cuenta atrás. Un widget de temporizador para Mac debería mostrar el tiempo que queda mientras trabajas. La app Reloj que viene con macOS tiene temporizadores. Esta guía explica cómo poner uno con ella y cómo mostrar una cuenta atrás en el notch de tu MacBook.</p>
 
-<h2 id="tldr">TL;DR</h2>
+<h2 id="tldr">Resumen</h2>
 <ul>
-<li>To set a timer on Mac, open Clock, click Timers, set the time and click Start.</li>
-<li>The Clock app and Siri are built in and free.</li>
-<li>Dormer, our app, shows the countdown in the MacBook notch. The timer is free, and Dormer Pro (€10,99, paid once) lights up the notch as time passes.</li>
+<li>Para poner un temporizador en el Mac, abre Reloj, haz clic en Temporizadores, ajusta el tiempo y haz clic en Iniciar.</li>
+<li>La app Reloj y Siri vienen incluidas y son gratis.</li>
+<li>Dormer, nuestra app, muestra la cuenta atrás en el notch del MacBook. El temporizador es gratis, y con Dormer Pro (10,99 €, pago único) el notch se ilumina a medida que pasa el tiempo.</li>
 </ul>
 
-<figure><img src="/blog/mac-timer-widget/ways-to-time.jpg" alt="Four ways to start a timer on a Mac: the Clock app, your voice, a widget and the notch" width="1600" height="900" loading="lazy" decoding="async"></figure>
+<figure><img src="/blog/mac-timer-widget/ways-to-time.jpg" alt="Cuatro formas de iniciar un temporizador en el Mac: la app Reloj, la voz, un widget y el notch" width="1600" height="900" loading="lazy" decoding="async"></figure>
 
-<h2 id="clock-app">Set a timer on Mac with the Clock app</h2>
-<p>These steps come from Apple's guide to <a href="https://support.apple.com/guide/clock-mac/set-timers-apdw3d5aebf9/mac">timers in Clock</a>.</p>
+<h2 id="clock-app">Poner un temporizador en Mac con la app Reloj</h2>
+<p>Estos pasos vienen de la guía de Apple sobre los <a href="https://support.apple.com/guide/clock-mac/set-timers-apdw3d5aebf9/mac">temporizadores en Reloj</a>.</p>
 <ol>
-<li>Open the Clock app.</li>
-<li>Click Timers at the top of the window.</li>
-<li>Set the hours, minutes and seconds.</li>
-<li>Click Start. The timer keeps running if you open another app or your Mac sleeps.</li>
+<li>Abre la app Reloj.</li>
+<li>Haz clic en Temporizadores en la parte superior de la ventana.</li>
+<li>Ajusta las horas, los minutos y los segundos.</li>
+<li>Haz clic en Iniciar. El temporizador sigue aunque abras otra app o el Mac entre en reposo.</li>
 </ol>
-<p>You can run several timers at once and give each a name and a sound. For a Mac sleep timer, open the "When timer ends" menu and choose Stop Playing. Your music or video stops when the time is up.</p>
+<p>Puedes tener varios temporizadores a la vez y dar a cada uno un nombre y un sonido. Como temporizador de apagado, abre el menú «Al terminar» y elige «Detener reproducción». La música o el vídeo se paran cuando se acaba el tiempo.</p>
 
-<h2 id="siri-and-widgets">Siri and the Clock widget</h2>
+<h2 id="siri-and-widgets">Siri y el widget de Reloj</h2>
 <ul>
-<li><strong>Ask Siri.</strong> With Siri turned on, say something like "Set a pizza timer for 12 minutes".</li>
-<li><strong>Click the Clock widget.</strong> Apple suggests clicking the time in the menu bar, then the Clock widget, to open Clock.</li>
-<li><strong>Put widgets on the desktop.</strong> Control-click the wallpaper and choose <a href="https://support.apple.com/guide/mac-help/add-and-customize-widgets-mchl52be5da5/mac">Edit Widgets</a>. Open windows cover desktop widgets.</li>
+<li><strong>Pídeselo a Siri.</strong> Con Siri activado, di algo como «Pon un temporizador para la pizza de 12 minutos».</li>
+<li><strong>Haz clic en el widget de Reloj.</strong> Apple propone hacer clic en la hora de la barra de menús y luego en el widget de Reloj para abrir la app.</li>
+<li><strong>Pon widgets en el escritorio.</strong> Haz Control-clic en el fondo de pantalla y elige <a href="https://support.apple.com/guide/mac-help/add-and-customize-widgets-mchl52be5da5/mac">Editar widgets</a>. Las ventanas abiertas los tapan.</li>
 </ul>
 
-<h2 id="timer-in-the-notch">A timer app for Mac, in the notch</h2>
-<p>Dormer adds a free timer to your MacBook's notch. While it runs, the closed notch shows a progress ring at the top of the screen.</p>
-<figure><img src="/blog/mac-timer-widget/dial-in-the-notch.jpg" alt="A timer dial in an open MacBook notch, and a small progress ring on the closed notch" width="1600" height="900" loading="lazy" decoding="async"></figure>
+<h2 id="timer-in-the-notch">Una app de temporizador para Mac, en el notch</h2>
+<p>Dormer añade un temporizador gratuito al notch de tu MacBook. Mientras corre, el notch cerrado muestra un anillo de progreso arriba de la pantalla.</p>
+<figure><img src="/blog/mac-timer-widget/dial-in-the-notch.jpg" alt="Un dial de temporizador en un notch de MacBook abierto y un pequeño anillo de progreso en el notch cerrado" width="1600" height="900" loading="lazy" decoding="async"></figure>
 <ul>
-<li><strong>Turn the dial or type.</strong> One turn of the dial is 60 minutes. You can also type "40", "1h20" or "1:30".</li>
-<li><strong>Run several timers.</strong> Time your tea and your laundry at once.</li>
-<li><strong>Focus sessions.</strong> Choose Pomodoro, deep work or your own lengths. Sessions have breaks, tasks and weekly stats.</li>
-<li><strong>Use the shortcut.</strong> Control–Option–Command–Space starts or pauses a focus session from any app.</li>
+<li><strong>Gira el dial o escribe.</strong> Una vuelta son 60 minutos. También puedes escribir «40», «1h20» o «1:30».</li>
+<li><strong>Varios temporizadores.</strong> Controla el té y la lavadora a la vez.</li>
+<li><strong>Sesiones de concentración.</strong> Elige Pomodoro, trabajo profundo o tus propias duraciones. Tienen pausas, tareas y estadísticas semanales.</li>
+<li><strong>Usa el atajo.</strong> Control–Opción–Comando–Espacio inicia o pausa una sesión desde cualquier app.</li>
 </ul>
-<p>With Dormer Pro, the light around the notch fills as time passes. To set up the rest of the notch, read our guide to <a href="/es/blog/macbook-notch-customization/">MacBook notch customization</a>.</p>
+<p>Con Dormer Pro, la luz alrededor del notch se llena a medida que pasa el tiempo. Para configurar el resto, lee nuestra guía para <a href="/es/blog/macbook-notch-customization/">personalizar el notch del MacBook</a>.</p>
 
-<h3>Start it from a Shortcut or a script</h3>
-<p>You can control Dormer with links. Opening <code>dormer://focus?min=25</code> starts a 25-minute focus, <code>dormer://pause</code> pauses it and <code>dormer://stop</code> stops it. Use the "Open URLs" action in Shortcuts.</p>
+<h3>Iniciarlo desde un atajo o un script</h3>
+<p>Puedes controlar Dormer con enlaces. Abrir <code>dormer://focus?min=25</code> inicia 25 minutos de concentración, <code>dormer://pause</code> lo pausa y <code>dormer://stop</code> lo detiene. Usa la acción «Abrir URL» en Atajos.</p>
 
-<h2 id="which-one">Which timer for Mac should you use?</h2>
+<h2 id="which-one">¿Qué temporizador para Mac te conviene?</h2>
 <div class="tbl"><table>
-<thead><tr><th>Way</th><th>Price</th><th>Good for</th><th>Where you see it</th></tr></thead>
+<thead><tr><th>Opción</th><th>Precio</th><th>Ideal para</th><th>Dónde lo ves</th></tr></thead>
 <tbody>
-<tr><td>Clock app (built in)</td><td>Free</td><td>Cooking, laundry, bedtime</td><td>In the Clock app</td></tr>
-<tr><td>Siri (built in)</td><td>Free</td><td>Starting without clicking</td><td>In Clock</td></tr>
-<tr><td><a href="https://dormernotch.com/">Dormer</a></td><td>Timer free</td><td>Work and focus sessions</td><td>In the notch</td></tr>
+<tr><td>App Reloj (incluida)</td><td>Gratis</td><td>Cocina, colada, hora de dormir</td><td>En la app Reloj</td></tr>
+<tr><td>Siri (incluido)</td><td>Gratis</td><td>Empezar sin hacer clic</td><td>En Reloj</td></tr>
+<tr><td><a href="https://dormernotch.com/">Dormer</a></td><td>Temporizador gratis</td><td>Trabajo y concentración</td><td>En el notch</td></tr>
 </tbody></table></div>
-<p style="margin-top:14px">Dormer is our app, so weigh our view accordingly. It needs a MacBook with Apple silicon and macOS 14.2 or later. If you only time pasta, Clock is enough.</p>
+<p style="margin-top:14px">Dormer es nuestra app, así que valora nuestra opinión en consecuencia. Necesita un MacBook con chip de Apple y macOS 14.2 o posterior. Si solo cronometras la pasta, con Reloj basta.</p>
 
-<h2 id="turn-it-on">Turn on the Dormer timer</h2>
+<h2 id="turn-it-on">Activa el temporizador de Dormer</h2>
 <ol>
-<li>Download Dormer from <a href="https://dormernotch.com/">dormernotch.com</a>.</li>
-<li>Open the notch and go to the Timer tab. If you do not see it, add it in Settings &gt; Layout, under Notch tabs.</li>
-<li>Turn the dial or type a duration, then press Return.</li>
+<li>Descarga Dormer desde <a href="https://dormernotch.com/">dormernotch.com</a>.</li>
+<li>Abre el notch y ve a la pestaña Temporizador. Si no la ves, añádela en Ajustes > Disposición, en las pestañas del notch.</li>
+<li>Gira el dial o escribe una duración y pulsa Retorno.</li>
 </ol>
 
-<h2 id="faq">FAQ</h2>
-<h3>How do I put a timer on my Mac?</h3>
-<p>Open Clock, click Timers, set the time and click Start. You can also ask Siri.</p>
-<h3>Can I run more than one timer on a Mac?</h3>
-<p>Yes. In Clock, add timers with the plus button. Dormer also runs several timers.</p>
-<h3>Does the timer keep going if my Mac sleeps?</h3>
-<p>Apple says a Clock timer continues if your Mac goes to sleep.</p>
-<h3>Is the Dormer timer free?</h3>
-<p>Yes. The timer and focus sessions are in the free version.</p>
+<h2 id="faq">Preguntas frecuentes</h2>
+<h3>¿Cómo pongo un temporizador en el Mac?</h3>
+<p>Abre Reloj, haz clic en Temporizadores, ajusta el tiempo y haz clic en Iniciar. También puedes pedírselo a Siri.</p>
+<h3>¿Puedo tener más de un temporizador en el Mac?</h3>
+<p>Sí. En Reloj, añade temporizadores con el botón de más. Dormer también admite varios.</p>
+<h3>¿Sigue el temporizador si el Mac entra en reposo?</h3>
+<p>Apple indica que un temporizador de Reloj continúa si el Mac entra en reposo.</p>
+<h3>¿El temporizador de Dormer es gratis?</h3>
+<p>Sí. El temporizador y las sesiones de concentración están en la versión gratuita.</p>
 
-<h2 id="sources">Sources</h2>
+<h2 id="sources">Fuentes</h2>
 <ul>
-<li><a href="https://support.apple.com/guide/clock-mac/set-timers-apdw3d5aebf9/mac">Set timers in Clock on Mac, Apple Support</a></li>
-<li><a href="https://support.apple.com/guide/mac-help/add-and-customize-widgets-mchl52be5da5/mac">Add and customize widgets on Mac, Apple Support</a></li>
+<li><a href="https://support.apple.com/guide/clock-mac/set-timers-apdw3d5aebf9/mac">Programar temporizadores en Reloj en el Mac, Soporte de Apple</a></li>
+<li><a href="https://support.apple.com/guide/mac-help/add-and-customize-widgets-mchl52be5da5/mac">Añadir y personalizar widgets en el Mac, Soporte de Apple</a></li>
 </ul>
 
-<div class="cta"><p><strong>Try Dormer free.</strong> For MacBooks with Apple silicon and a notch, on macOS 14.2 or later. The 14-day Dormer Pro trial starts when you first open Dormer. No account, no card.</p><a class="btn" href="/es/">Get Dormer</a></div>
+<div class="cta"><p><strong>Prueba Dormer gratis.</strong> Para MacBook con chip de Apple y notch, con macOS 14.2 o posterior. La prueba de 14 días de Dormer Pro empieza al abrir Dormer por primera vez. Sin cuenta, sin tarjeta.</p><a class="btn" href="/es/">Consigue Dormer</a></div>
 </section>
 </main>
 <footer><div class="wrap">
-  <span>© 2026 Dormer</span>
-  <a href="/es/">Back to Dormer</a>
-  <a href="/es/blog/">Blog</a>
-  <a href="/es/compare/">Compare notch apps</a>
-  <a href="/es/changelog/">Versions</a>
-  <a href="/es/privacy/">Privacy</a>
-  <a href="https://github.com/Zerdoxy741/dormer">GitHub</a>
+  <span>© 2026 Dormer</span> <a href="/es/">Volver a Dormer</a> <a href="/es/blog/">Blog</a> <a href="/es/compare/">Comparar apps para el notch</a> <a href="/es/changelog/">Versiones</a> <a href="/es/privacy/">Privacidad</a> <a href="https://github.com/Zerdoxy741/dormer">GitHub</a>
 </div></footer>
 </body>
 </html>

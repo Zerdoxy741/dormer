@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Mac File Shelf and AirDrop: Send Files Faster · Dormer</title>
-<meta name="description" content="How to use AirDrop on a Mac, and how to add a file shelf to the MacBook notch to collect files, shrink them and send them later.">
+<title>Estante de archivos y AirDrop en Mac: envía antes · Dormer</title>
+<meta name="description" content="Cómo usar AirDrop en un Mac y cómo añadir un estante de archivos al notch del MacBook para reunirlos, reducirlos y enviarlos después.">
 <meta name="theme-color" content="#1b2147">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" href="/favicon-96.png?v=3" type="image/png" sizes="96x96">
@@ -22,16 +22,16 @@
 <link rel="alternate" hreflang="hi" href="https://dormernotch.com/hi/blog/mac-file-shelf-airdrop/">
 <link rel="alternate" hreflang="ar" href="https://dormernotch.com/ar/blog/mac-file-shelf-airdrop/">
 <link rel="alternate" hreflang="x-default" href="https://dormernotch.com/blog/mac-file-shelf-airdrop/">
-<link rel="alternate" type="application/rss+xml" title="Dormer blog" href="https://dormernotch.com/blog/feed.xml">
+<link rel="alternate" type="application/rss+xml" title="Blog de Dormer" href="https://dormernotch.com/blog/feed.xml">
 <meta property="og:type" content="article">
-<meta property="og:title" content="Mac File Shelf: AirDrop Files From the Notch">
-<meta property="og:description" content="How to use AirDrop on a Mac, and how to add a file shelf to the MacBook notch to collect files, shrink them and send them later.">
+<meta property="og:title" content="Estante de archivos para Mac: AirDrop desde el notch">
+<meta property="og:description" content="Cómo usar AirDrop en un Mac y cómo añadir un estante de archivos al notch del MacBook para reunirlos, reducirlos y enviarlos después.">
 <meta property="og:image" content="https://dormernotch.com/blog/mac-file-shelf-airdrop/cover.jpg">
 <meta property="og:url" content="https://dormernotch.com/es/blog/mac-file-shelf-airdrop/">
 <meta property="og:site_name" content="Dormer">
 <meta property="article:published_time" content="2026-12-08">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Mac File Shelf: AirDrop Files From the Notch", "description": "How to use AirDrop on a Mac, and how to add a file shelf to the MacBook notch to collect files, shrink them and send them later.", "image": "https://dormernotch.com/blog/mac-file-shelf-airdrop/cover.jpg", "datePublished": "2026-12-08", "dateModified": "2026-12-08", "inLanguage": "es", "mainEntityOfPage": "https://dormernotch.com/blog/mac-file-shelf-airdrop/", "author": {"@type": "Organization", "name": "Dormer", "url": "https://dormernotch.com/es/"}, "publisher": {"@type": "Organization", "name": "Dormer", "logo": {"@type": "ImageObject", "url": "https://dormernotch.com/icon.png"}}}]</script>
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Estante de archivos para Mac: AirDrop desde el notch", "description": "Cómo usar AirDrop en un Mac y cómo añadir un estante de archivos al notch del MacBook para reunirlos, reducirlos y enviarlos después.", "image": "https://dormernotch.com/blog/mac-file-shelf-airdrop/cover.jpg", "datePublished": "2026-12-08", "dateModified": "2026-12-08", "inLanguage": "es", "mainEntityOfPage": "https://dormernotch.com/blog/mac-file-shelf-airdrop/", "author": {"@type": "Organization", "name": "Dormer", "url": "https://dormernotch.com/es/"}, "publisher": {"@type": "Organization", "name": "Dormer", "logo": {"@type": "ImageObject", "url": "https://dormernotch.com/icon.png"}}}]</script>
 <link rel="preload" href="/fonts/young-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/figtree-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/figtree-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
@@ -111,94 +111,84 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
 </head>
 <body>
 <nav><div class="wrap">
-  <a class="brand" href="/es/" aria-label="Dormer"><img src="/icon-64.png?v=2" alt="Dormer logo" width="32" height="32"><span>Dormer</span></a>
-  <span class="sp"></span>
-  <!--langmenu--><details class="lm"><summary aria-label="Idioma: Español">ES</summary><ul><li><a href="/es/blog/mac-file-shelf-airdrop/" lang="en" hreflang="en" onclick="try{localStorage.setItem('lang','en')}catch(e){}">English</a></li><li><a href="/de/blog/mac-file-shelf-airdrop/" lang="de" hreflang="de" onclick="try{localStorage.setItem('lang','de')}catch(e){}">Deutsch</a></li><li><a href="/es/blog/mac-file-shelf-airdrop/" lang="es" hreflang="es" aria-current="true" onclick="try{localStorage.setItem('lang','es')}catch(e){}">Español</a></li><li><a href="/it/blog/mac-file-shelf-airdrop/" lang="it" hreflang="it" onclick="try{localStorage.setItem('lang','it')}catch(e){}">Italiano</a></li><li><a href="/pt-br/blog/mac-file-shelf-airdrop/" lang="pt-BR" hreflang="pt-BR" onclick="try{localStorage.setItem('lang','pt-BR')}catch(e){}">Português (Brasil)</a></li><li><a href="/ru/blog/mac-file-shelf-airdrop/" lang="ru" hreflang="ru" onclick="try{localStorage.setItem('lang','ru')}catch(e){}">Русский</a></li><li><a href="/ja/blog/mac-file-shelf-airdrop/" lang="ja" hreflang="ja" onclick="try{localStorage.setItem('lang','ja')}catch(e){}">日本語</a></li><li><a href="/zh/blog/mac-file-shelf-airdrop/" lang="zh-Hans" hreflang="zh-Hans" onclick="try{localStorage.setItem('lang','zh-Hans')}catch(e){}">简体中文</a></li><li><a href="/hi/blog/mac-file-shelf-airdrop/" lang="hi" hreflang="hi" onclick="try{localStorage.setItem('lang','hi')}catch(e){}">हिन्दी</a></li><li><a href="/ar/blog/mac-file-shelf-airdrop/" lang="ar" hreflang="ar" onclick="try{localStorage.setItem('lang','ar')}catch(e){}">العربية</a></li></ul></details><!--/langmenu-->
-  <a class="navlink" href="/es/blog/">Blog</a>
-  <a class="navlink" href="/es/">Home</a>
+  <a class="brand" href="/es/" aria-label="Dormer"><img src="/icon-64.png?v=2" alt="Dormer logo" width="32" height="32"><span>Dormer</span></a> <span class="sp"></span> <a class="navlink" href="/es/blog/">Blog</a> <a class="navlink" href="/es/">Inicio</a>
 </div></nav>
 <header><div class="wrap narrow">
-  <h1>Mac File Shelf: AirDrop Files From the Notch</h1>
-  <p class="byline">By the Dormer team · <time datetime="2026-12-08">December 8, 2026</time></p>
-  <figure class="cover"><img src="/blog/mac-file-shelf-airdrop/cover.jpg" alt="Files on a shelf under a MacBook notch, and a phone that receives them" width="1260" height="720" fetchpriority="high"></figure>
+  <h1>Estante de archivos para Mac: AirDrop desde el notch</h1>
+  <p class="byline">Por el equipo de Dormer · <time datetime="2026-12-08">8 de diciembre de 2026</time></p>
+  <figure class="cover"><img src="/blog/mac-file-shelf-airdrop/cover.jpg" alt="Archivos en un estante bajo el notch de un MacBook y un teléfono que los recibe" width="1260" height="720" fetchpriority="high"></figure>
 </div></header>
 <main class="wrap narrow doc">
 <section>
-<p>AirDrop sends files from Mac to iPhone, from Mac to Mac, or to an iPad nearby. You still have to find each file in its folder first. A file shelf is a place where you drop files as you work, then send or drag them later. This guide covers AirDrop on Mac, then a Mac file shelf in the MacBook notch.</p>
+<p>AirDrop envía archivos del Mac al iPhone, de Mac a Mac o a un iPad cercano. Pero primero tienes que buscar cada archivo en su carpeta. Un estante de archivos es un sitio donde los dejas mientras trabajas para enviarlos o arrastrarlos después. Esta guía trata AirDrop en Mac y luego un estante en el notch del MacBook.</p>
 
-<h2 id="tldr">TL;DR</h2>
+<h2 id="tldr">Resumen</h2>
 <ul>
-<li>To use AirDrop, turn on Wi-Fi and Bluetooth on both devices, click Share on the file, then AirDrop.</li>
-<li>AirDrop is built into macOS and free.</li>
-<li>Dormer, our app, adds a file shelf to the notch. It holds five files for free, and Dormer Pro (€10,99, paid once) removes the limit.</li>
+<li>Para usar AirDrop, activa Wi-Fi y Bluetooth en los dos dispositivos, haz clic en Compartir en el archivo y luego en AirDrop.</li>
+<li>AirDrop viene con macOS y es gratis.</li>
+<li>Dormer, nuestra app, añade un estante de archivos al notch. Guarda cinco archivos gratis, y Dormer Pro (10,99 €, pago único) quita el límite.</li>
 </ul>
 
-<h2 id="airdrop-on-a-mac">Use AirDrop on a Mac</h2>
-<p>Apple's <a href="https://support.apple.com/guide/mac-help/use-airdrop-to-send-items-to-nearby-devices-mh35868/mac">AirDrop guide</a> lists what you need: Wi-Fi and Bluetooth on for both devices, within 30 feet (10 meters) of each other.</p>
+<h2 id="airdrop-on-a-mac">Usar AirDrop en un Mac</h2>
+<p>La <a href="https://support.apple.com/guide/mac-help/use-airdrop-to-send-items-to-nearby-devices-mh35868/mac">guía de AirDrop de Apple</a> indica lo necesario: Wi-Fi y Bluetooth activados en ambos dispositivos, a menos de 10 metros entre sí.</p>
 <ul>
-<li><strong>From a file.</strong> Open it, click the Share button, then AirDrop, and pick the person.</li>
-<li><strong>From the Finder.</strong> Click AirDrop in the sidebar, then drag the file onto the recipient.</li>
-<li><strong>From iPhone to Mac.</strong> On the iPhone, open the item, tap the Share button, then AirDrop, and pick your Mac.</li>
-<li><strong>Who can send to you.</strong> In Control Center, choose Contacts Only or Everyone.</li>
-<li><strong>Where files land.</strong> On a Mac, many received items go to the Downloads folder.</li>
+<li><strong>Desde un archivo.</strong> Ábrelo, haz clic en Compartir, luego en AirDrop, y elige a la persona.</li>
+<li><strong>Desde el Finder.</strong> Haz clic en AirDrop en la barra lateral y arrastra el archivo sobre el destinatario.</li>
+<li><strong>Del iPhone al Mac.</strong> En el iPhone, abre el elemento, toca Compartir, luego AirDrop, y elige tu Mac.</li>
+<li><strong>Quién puede enviarte.</strong> En el Centro de control, elige «Solo contactos» o «Todos».</li>
+<li><strong>Dónde llegan los archivos.</strong> En un Mac, muchos elementos recibidos van a la carpeta Descargas.</li>
 </ul>
 
-<h2 id="why-a-file-shelf">Why add a file shelf</h2>
-<p>With both methods, you pick the file and the recipient at the same moment. With a shelf, you can collect files from several folders or apps first and send them together later.</p>
-<figure><img src="/blog/mac-file-shelf-airdrop/drag-keep-send.jpg" alt="Three steps: drag a file to the notch, keep it on the shelf, send it with AirDrop to a phone" width="1600" height="900" loading="lazy" decoding="async"></figure>
+<h2 id="why-a-file-shelf">Para qué sirve un estante</h2>
+<p>Con los dos métodos eliges el archivo y el destinatario a la vez. Con un estante puedes reunir antes archivos de varias carpetas o apps y enviarlos juntos después.</p>
+<figure><img src="/blog/mac-file-shelf-airdrop/drag-keep-send.jpg" alt="Tres pasos: arrastrar un archivo al notch, guardarlo en el estante y enviarlo por AirDrop a un teléfono" width="1600" height="900" loading="lazy" decoding="async"></figure>
 
-<h2 id="shelf-in-the-notch">Add a shelf to the notch with Dormer</h2>
-<p>On a MacBook with a notch, Dormer puts the shelf inside the notch.</p>
+<h2 id="shelf-in-the-notch">Añade un estante al notch con Dormer</h2>
+<p>En un MacBook con notch, Dormer coloca el estante dentro del notch.</p>
 <ol>
-<li><strong>Drag a file onto the notch.</strong> The shelf opens.</li>
-<li><strong>Drop it.</strong> The shelf keeps it at hand. The original stays in its folder.</li>
-<li><strong>Use it.</strong> Drag it into an email, a chat or any app, or drop it on AirDrop.</li>
+<li><strong>Arrastra un archivo al notch.</strong> El estante se abre.</li>
+<li><strong>Suéltalo.</strong> El estante lo deja a mano. El original sigue en su carpeta.</li>
+<li><strong>Úsalo.</strong> Arrástralo a un correo, un chat o cualquier app, o suéltalo sobre AirDrop.</li>
 </ol>
-<p>You can also turn on "Shake for the shelf". Shake the pointer while you drag a file, and a mini shelf appears.</p>
-<p>The shelf is for files. For text and links you copied, see <a href="/es/blog/copy-paste-history-mac/">copy and paste history on Mac</a>. For widgets and colors, see <a href="/es/blog/macbook-notch-customization/">MacBook notch customization</a>.</p>
+<p>También puedes activar «Shake for the shelf». Agita el puntero mientras arrastras un archivo y aparece un miniestante.</p>
+<p>El estante es para archivos. Para textos y enlaces copiados, consulta el <a href="/es/blog/copy-paste-history-mac/">historial de copiar y pegar en Mac</a>. Para widgets y colores, <a href="/es/blog/macbook-notch-customization/">personalizar el notch del MacBook</a>.</p>
 
-<h3>Shrink or convert before you send</h3>
-<p>You can make a smaller or converted copy of a file from the shelf before you send it.</p>
-<figure><img src="/blog/mac-file-shelf-airdrop/shelf-tools.jpg" alt="Four shelf tools: send with AirDrop, compress, convert and archive" width="1600" height="900" loading="lazy" decoding="async"></figure>
+<h3>Reducir o convertir antes de enviar</h3>
+<p>Desde el estante puedes crear una copia más pequeña o convertida antes de enviarla.</p>
+<figure><img src="/blog/mac-file-shelf-airdrop/shelf-tools.jpg" alt="Cuatro herramientas del estante: enviar por AirDrop, comprimir, convertir y archivar" width="1600" height="900" loading="lazy" decoding="async"></figure>
 <ul>
-<li><strong>Images.</strong> Shrink, change format or remove the background.</li>
-<li><strong>PDFs.</strong> Shrink them or merge several into one.</li>
-<li><strong>Video.</strong> Extract the sound for free. Compressing a video is part of Dormer Pro.</li>
-<li><strong>Archive.</strong> Put several files in one .zip.</li>
+<li><strong>Imágenes.</strong> Reducir, cambiar de formato o quitar el fondo.</li>
+<li><strong>PDF.</strong> Reducirlos o unir varios en uno.</li>
+<li><strong>Vídeo.</strong> Extraer el sonido gratis. Comprimir un vídeo es parte de Dormer Pro.</li>
+<li><strong>Archivar.</strong> Meter varios archivos en un .zip.</li>
 </ul>
 
-<h2 id="receiving">Follow incoming files</h2>
-<p>Dormer can show a progress ring in the closed notch for AirDrop transfers and browser downloads, and alert you when they finish. Turn both options on or off in Settings &gt; Shelf &amp; AirDrop.</p>
+<h2 id="receiving">Sigue los archivos que llegan</h2>
+<p>Dormer puede mostrar un anillo de progreso en el notch cerrado para AirDrop y las descargas del navegador, y avisarte al terminar. Activa o desactiva ambas opciones en Ajustes > Estante y AirDrop.</p>
 
-<h2 id="price">What is free</h2>
-<p>The free shelf holds five files and includes AirDrop sending and download tracking. Dormer Pro removes the file limit and adds shelf groups and video compression. It costs €10,99, paid once, for two Macs. Dormer needs a Mac with Apple silicon and macOS 14.2 or later.</p>
+<h2 id="price">Qué es gratis</h2>
+<p>El estante gratuito guarda cinco archivos e incluye el envío por AirDrop y el seguimiento de descargas. Dormer Pro quita el límite y añade grupos de estante y compresión de vídeo. Cuesta 10,99 €, en un solo pago, para dos Mac. Dormer necesita un Mac con chip de Apple y macOS 14.2 o posterior.</p>
 
-<h2 id="faq">FAQ</h2>
-<h3>Is there a file shelf on Mac?</h3>
-<p>macOS does not include one in the notch. You can add one with an app such as Dormer.</p>
-<h3>Can I AirDrop several files at once?</h3>
-<p>Yes. Select them together in the Finder and share them, or gather them on the shelf and send them together.</p>
-<h3>Does the shelf move or copy my files?</h3>
-<p>Dropping a file on the Dormer shelf does not move it. The file stays in its folder.</p>
-<h3>Why is AirDrop not working from Mac to iPhone?</h3>
-<p>Turn on Wi-Fi and Bluetooth on both devices and bring them closer. Check who the iPhone accepts files from. Apple also suggests restarting.</p>
+<h2 id="faq">Preguntas frecuentes</h2>
+<h3>¿Hay un estante de archivos en el Mac?</h3>
+<p>macOS no incluye uno en el notch. Puedes añadirlo con una app como Dormer.</p>
+<h3>¿Puedo enviar varios archivos a la vez por AirDrop?</h3>
+<p>Sí. Selecciónalos juntos en el Finder y compártelos, o reúnelos en el estante y envíalos juntos.</p>
+<h3>¿El estante mueve o copia mis archivos?</h3>
+<p>Soltar un archivo en el estante de Dormer no lo mueve. Sigue en su carpeta.</p>
+<h3>¿Por qué no funciona AirDrop del Mac al iPhone?</h3>
+<p>Activa Wi-Fi y Bluetooth en ambos dispositivos y acércalos. Comprueba de quién acepta archivos el iPhone. Apple también sugiere reiniciar.</p>
 
-<h2 id="sources">Sources</h2>
+<h2 id="sources">Fuentes</h2>
 <ul>
-<li><a href="https://support.apple.com/guide/mac-help/use-airdrop-to-send-items-to-nearby-devices-mh35868/mac">Use AirDrop to send items to nearby Apple devices, Apple Support</a></li>
+<li><a href="https://support.apple.com/guide/mac-help/use-airdrop-to-send-items-to-nearby-devices-mh35868/mac">Usar AirDrop para enviar ítems a dispositivos Apple cercanos, Soporte de Apple</a></li>
 </ul>
 
-<div class="cta"><p><strong>Try Dormer free.</strong> For MacBooks with Apple silicon and a notch, on macOS 14.2 or later. The 14-day Dormer Pro trial starts when you first open Dormer. No account, no card.</p><a class="btn" href="/es/">Get Dormer</a></div>
+<div class="cta"><p><strong>Prueba Dormer gratis.</strong> Para MacBook con chip de Apple y notch, con macOS 14.2 o posterior. La prueba de 14 días de Dormer Pro empieza al abrir Dormer por primera vez. Sin cuenta, sin tarjeta.</p><a class="btn" href="/es/">Consigue Dormer</a></div>
 </section>
 </main>
 <footer><div class="wrap">
-  <span>© 2026 Dormer</span>
-  <a href="/es/">Back to Dormer</a>
-  <a href="/es/blog/">Blog</a>
-  <a href="/es/compare/">Compare notch apps</a>
-  <a href="/es/changelog/">Versions</a>
-  <a href="/es/privacy/">Privacy</a>
-  <a href="https://github.com/Zerdoxy741/dormer">GitHub</a>
+  <span>© 2026 Dormer</span> <a href="/es/">Volver a Dormer</a> <a href="/es/blog/">Blog</a> <a href="/es/compare/">Comparar apps para el notch</a> <a href="/es/changelog/">Versiones</a> <a href="/es/privacy/">Privacidad</a> <a href="https://github.com/Zerdoxy741/dormer">GitHub</a>
 </div></footer>
 </body>
 </html>
