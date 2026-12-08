@@ -558,13 +558,61 @@ def sitemap() -> str:
 GENERATED: dict = {}
 
 
+PATH_LANG = {"pt-br": "pt-BR", "zh": "zh-Hans", **{l: l for l in ("fr", "de", "es", "it", "ru", "ja", "hi", "ar")}}
+
+
+TOC_TITLE = {"en": "Table of Contents", "de": "Inhaltsverzeichnis", "es": "Índice", "it": "Indice", "pt-BR": "Índice",
+             "ru": "Содержание", "ja": "目次", "zh-Hans": "目录", "hi": "विषय-सूची", "ar": "المحتويات"}
+
+
+def fill_toc(rel: str, content: str) -> str:
+    if blog.TOC not in content:
+        return content
+    items = "".join(f'<li><a href="#{i}">{re.sub("<[^>]+>", "", t)}</a></li>\n'
+                    for i, t in re.findall(r'<h2 id="([^"]+)">(.*?)</h2>', content, re.S) if i != "tldr")
+    title = TOC_TITLE[PATH_LANG.get(rel.split("/")[0], "en")]
+    return content.replace(blog.TOC, f'<h2 id="table-of-contents">{title}</h2>\n<ul>\n{items}</ul>')
+
+
+RELATED_TITLE = {"en": "Related guides", "de": "Weitere Anleitungen", "es": "Guías relacionadas", "it": "Guide correlate",
+                 "pt-BR": "Guias relacionados", "ru": "Другие руководства", "ja": "関連ガイド", "zh-Hans": "相关指南",
+                 "hi": "मिलती-जुलती गाइड", "ar": "أدلة ذات صلة"}
+
+
+def finish_blog():
+    """On every written article, in each language: links to up to three other articles, and FAQPage structured data
+    made from the questions of the page, so both stay in step with the text without anything to translate."""
+    slugs = [p["slug"] for p in blog.POSTS]
+    plain = lambda s: " ".join(html.unescape(re.sub(r"<[^>]+>", "", s)).split())
+    for folder, lang in {"": "en", **{k: v for k, v in PATH_LANG.items() if k != "fr"}}.items():
+        base = ROOT / folder / "blog"
+        pages_ = {s: (base / s / "index.html").read_text() for s in slugs}
+        titles = {s: re.search(r"<h1[^>]*>(.*?)</h1>", c, re.S).group(1) for s, c in pages_.items()}
+        pre = f"/{folder}" if folder else ""
+        for n, slug in enumerate(slugs):
+            page = pages_[slug]
+            others = [slugs[(n + k) % len(slugs)] for k in range(1, min(4, len(slugs)))]  # never itself
+            items = "".join(f'<li><a href="{pre}/blog/{s}/">{titles[s]}</a></li>\n' for s in others)
+            assert blog.RELATED in page, f"{folder} {slug}: related marker lost"
+            page = page.replace(blog.RELATED, f'<h2 id="related">{RELATED_TITLE[lang]}</h2>\n<ul>\n{items}</ul>')
+            faq = re.search(r'<h2 id="faq">.*?(?=<h2 |<div class="cta">)', page, re.S)
+            qa = re.findall(r"<h3[^>]*>(.*?)</h3>\s*((?:<p>.*?</p>\s*)+)", faq.group(0), re.S) if faq else []
+            assert qa, f"{folder} {slug}: no FAQ found"
+            ld = {"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": i18n.LANGS[lang][1] if lang != "en" else "en",
+                  "mainEntity": [{"@type": "Question", "name": plain(q),
+                                  "acceptedAnswer": {"@type": "Answer", "text": plain(a)}} for q, a in qa]}
+            ld = json.dumps(ld, ensure_ascii=False).replace("</", "<\\/")
+            page = page.replace("</head>", f'<script type="application/ld+json">{ld}</script>\n</head>', 1)
+            (base / slug / "index.html").write_text(page)
+
+
 def write(rel: str, content: str):
     if "<!--langmenu-->" in content and 'id="lm-css"' not in content:
         content = content.replace("</head>", i18n.MENU_CSS + "\n</head>", 1)
     GENERATED[rel] = content
     path = ROOT / rel
     path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text(content)
+    path.write_text(fill_toc(rel, content))
     print("wrote", path.relative_to(ROOT.parent))
 
 
@@ -606,6 +654,7 @@ def main():
     pages.build(write)
     blog.build(write)
     build_languages()
+    finish_blog()
     write("llms.txt", i18n.llms(ROOT / "llms.txt"))
     write("sitemap.xml", sitemap())
     i18n.report()

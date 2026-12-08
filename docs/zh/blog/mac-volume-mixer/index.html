@@ -31,7 +31,7 @@
 <meta property="og:site_name" content="Dormer">
 <meta property="article:published_time" content="2026-11-27">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Mac 音量合成器：单独设置每个应用的音量", "description": "macOS 没有音量合成器。比较四款免费和付费的 Mac 混音软件，为每个应用单独设置音量。", "image": "https://dormernotch.com/blog/mac-volume-mixer/cover.jpg", "datePublished": "2026-11-27", "dateModified": "2026-11-27", "inLanguage": "zh-Hans", "mainEntityOfPage": "https://dormernotch.com/blog/mac-volume-mixer/", "author": {"@type": "Organization", "name": "Dormer", "url": "https://dormernotch.com/zh/"}, "publisher": {"@type": "Organization", "name": "Dormer", "logo": {"@type": "ImageObject", "url": "https://dormernotch.com/icon.png"}}}]</script>
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Mac 音量合成器：单独设置每个应用的音量", "description": "macOS 没有音量合成器。比较四款免费和付费的 Mac 混音软件，为每个应用单独设置音量。", "image": "https://dormernotch.com/blog/mac-volume-mixer/cover.jpg", "datePublished": "2026-11-27", "dateModified": "2026-11-27", "inLanguage": "zh-Hans", "mainEntityOfPage": "https://dormernotch.com/zh/blog/mac-volume-mixer/", "author": {"@type": "Organization", "name": "Dormer", "url": "https://dormernotch.com/zh/"}, "publisher": {"@type": "Organization", "name": "Dormer", "logo": {"@type": "ImageObject", "url": "https://dormernotch.com/icon.png"}}}]</script>
 <link rel="preload" href="/fonts/young-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/figtree-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/figtree-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
@@ -108,6 +108,7 @@ text-decoration:none;padding:10px 18px;border-radius:10px}.cta a.btn:hover{color
 <script>document.addEventListener('keydown',function(e){if(e.key==='Escape'){var m=document.querySelector('.lm[open]');if(m){m.open=false;m.querySelector('summary').focus()}}});
 document.addEventListener('click',function(e){var m=document.querySelector('.lm[open]');if(m&&!m.contains(e.target))m.open=false});</script>
 <style id="lx">html:lang(zh-Hans){--serif:"Songti SC","Noto Serif SC","SimSun",serif;--sans:-apple-system,"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",sans-serif}html:lang(de) body,html:lang(ru) body,html:lang(hi) body{overflow-wrap:break-word;hyphens:auto}html:lang(de) :is(h1,h2,h3,h4,.btn,.card,li,td,th),html:lang(ru) :is(h1,h2,h3,h4,.btn,.card,li,td,th),html:lang(hi) :is(h1,h2,h3,h4,.btn,.card,li,td,th){overflow-wrap:break-word;hyphens:auto;min-width:0}html:lang(de) h1,html:lang(ru) h1,html:lang(de) h2,html:lang(ru) h2{font-size-adjust:none}</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "zh-Hans", "mainEntity": [{"@type": "Question", "name": "Mac 有免费的音量合成器吗？", "acceptedAnswer": {"@type": "Answer", "text": "有。FineTune 和 Background Music 都免费且开源。FineTune 需要 macOS 15 或更高版本，Background Music 支持 macOS 10.13 及以上。"}}, {"@type": "Question", "name": "macOS 有音量混音器吗？", "acceptedAnswer": {"@type": "Answer", "text": "没有。macOS 只有一个输出音量，以及“声音”设置中的静音开关和平衡滑块。应用级的控制不能超过这个输出水平。按应用的滑块来自 Dormer 这类工具。"}}, {"@type": "Question", "name": "在 Mac 上如何访问音量控制？", "acceptedAnswer": {"@type": "Answer", "text": "使用音量键、菜单栏或控制中心里的“声音”控件，或“系统设置 > 声音”。按音量键时按住 Option 会直接跳到“声音”设置，而 Option–Shift–调高或调低音量可更小幅度调节。"}}, {"@type": "Question", "name": "如何在 Mac 上更改单个应用的音量？", "acceptedAnswer": {"@type": "Answer", "text": "使用按应用的音量控制。借助 Dormer 的 MixVol，你可以在 MacBook 的刘海里调节、静音或增益每个应用。MixVol 属于 Dormer Pro，14 天免费试用从你首次打开 Dormer 时开始，无需账户。"}}, {"@type": "Question", "name": "为什么应用滑块调到最大，Mac 仍然很小声？", "acceptedAnswer": {"@type": "Answer", "text": "在 macOS 中，应用不能超过 Mac 的输出音量。调高总音量，确认静音已关闭，检查平衡，并在“系统设置 > 声音 > 输出”中确认选中了正确的输出设备。使用 Dormer，你还可以把那个应用单独增益到最高 200%。"}}, {"@type": "Question", "name": "Dormer 免费吗？", "acceptedAnswer": {"@type": "Answer", "text": "是的，Dormer 可免费下载，其免费功能会一直可用。按应用音量属于 Dormer Pro，每台 Mac 一次性 10.99 欧元的许可证，14 天免费试用从你首次打开 Dormer 时开始。"}}]}</script>
 </head>
 <body>
 <nav><div class="wrap">
@@ -127,6 +128,19 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
 <li>macOS 没有分应用的音量混合器。音量键调节的是整台 Mac。</li>
 <li>Background Music 和 FineTune 可以免费做到。SoundSource 售价 49 美元。</li>
 <li>我们的应用 Dormer 把混音器放进刘海，一次性 €10.99，可试用 14 天。</li>
+</ul>
+<h2 id="table-of-contents">目录</h2>
+<ul>
+<li><a href="#mac-volume-mixer-apps">Mac 音量合成器软件对比</a></li>
+<li><a href="#what-macos-gives-you-for-volume">macOS 为音量提供了什么</a></li>
+<li><a href="#why-there-is-no-real-mixer-on-a-mac">为什么 Mac 上没有真正的混音器</a></li>
+<li><a href="#per-app-volume-in-the-notch-with-dormer">用 Dormer 在刘海中按应用调节音量</a></li>
+<li><a href="#how-to-set-up-per-app-volume-control">如何设置按应用的音量控制</a></li>
+<li><a href="#how-to-get-louder-sound-and-a-better-balance">如何获得更大的声音和更好的平衡</a></li>
+<li><a href="#when-an-app-is-missing-or-will-not-change">当应用缺失或无法调节时</a></li>
+<li><a href="#dormer-pro-and-what-it-costs">Dormer Pro 及其价格</a></li>
+<li><a href="#faq">常见问题</a></li>
+<li><a href="#sources">来源</a></li>
 </ul>
 
 <h2 id="mac-volume-mixer-apps">Mac 音量合成器软件对比</h2>
@@ -252,6 +266,10 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
 <li><a href="https://github.com/ronitsingh10/FineTune">FineTune - GitHub</a></li>
 <li><a href="https://rogueamoeba.com/soundsource/">SoundSource - Rogue Amoeba</a></li>
 <li><a href="https://www.forbes.com/sites/barrycollins/2026/05/06/apple-still-hasnt-built-a-mac-volume-mixer-these-apps-fill-the-gap/">Apple still hasn't built a Mac volume mixer - Forbes</a></li>
+</ul>
+<h2 id="related">相关指南</h2>
+<ul>
+<li><a href="/zh/blog/copy-paste-history-mac/">Mac 上的剪贴板历史：如何查看你复制过的内容</a></li>
 </ul>
 
 <div class="cta"><p><strong>免费试用 Dormer。</strong>适用于搭载 Apple 芯片、带刘海并运行 macOS 14.2 或更高版本的 MacBook。14 天 Dormer Pro 试用从你首次打开 Dormer 时开始。无需账户，无需银行卡。</p><a class="btn" href="/zh/">获取 Dormer</a></div>

@@ -89,11 +89,24 @@ def _shell(key: str, path: str, title: str, desc: str, head_extra: str, header: 
 """
 
 
+RELATED = "<!--related-->"  # build.py fills it once every language is written, with the translated titles
+TOC = "<!--toc-->"  # build.py fills it from the h2 titles of each written page, so every language gets its own
+
+
+def _with_toc(body: str) -> str:
+    """The marker under the TL;DR list, unless the article already writes its own table of contents."""
+    if 'id="table-of-contents"' in body:
+        return body
+    at = body.find("</ul>", body.find('<h2 id="tldr"')) + 5 if '<h2 id="tldr"' in body else body.find("<h2 ")
+    assert at > 4, "no place for the table of contents"
+    return body[:at] + "\n" + TOC + body[at:]
+
+
 def _post(p: dict) -> str:
     path = f"/blog/{p['slug']}/"
     img = f"{SITE}/blog/{p['slug']}/{p['cover']}"
     w, h = p["cover_size"]
-    body = (HERE / "blog" / f"{p['slug']}.html").read_text().strip()
+    body = _with_toc((HERE / "blog" / f"{p['slug']}.html").read_text().strip())
     ld = [{
         "@context": "https://schema.org", "@type": "BlogPosting", "headline": p["title"], "description": p["desc"],
         "image": img, "datePublished": p["date"], "dateModified": p["date"], "inLanguage": "en",
@@ -115,7 +128,7 @@ def _post(p: dict) -> str:
     title = p.get("seo_title") or p["title"]
     if len(title) <= 51:  # « · Dormer » seulement s'il tient dans les 60 caractères
         title += " · Dormer"
-    return _shell(f"blog:{p['slug']}", path, title, p["desc"], head, header, body + "\n\n" + cta)
+    return _shell(f"blog:{p['slug']}", path, title, p["desc"], head, header, body + "\n" + RELATED + "\n\n" + cta)
 
 
 def _index() -> str:
