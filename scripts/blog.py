@@ -89,6 +89,7 @@ def _shell(key: str, path: str, title: str, desc: str, head_extra: str, header: 
 """
 
 
+RELATED = "<!--related-->"  # build.py fills it once every language is written, with the translated titles
 TOC = "<!--toc-->"  # build.py fills it from the h2 titles of each written page, so every language gets its own
 
 
@@ -127,7 +128,7 @@ def _post(p: dict) -> str:
     title = p.get("seo_title") or p["title"]
     if len(title) <= 51:  # « · Dormer » seulement s'il tient dans les 60 caractères
         title += " · Dormer"
-    return _shell(f"blog:{p['slug']}", path, title, p["desc"], head, header, body + "\n\n" + cta)
+    return _shell(f"blog:{p['slug']}", path, title, p["desc"], head, header, body + "\n" + RELATED + "\n\n" + cta)
 
 
 def _index() -> str:
