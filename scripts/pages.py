@@ -75,13 +75,15 @@ def _page(key: str, lang: str, title: str, desc: str, h1: str, lead: str, body: 
     other = "fr" if lang == "en" else "en"
     home = "/" if lang == "en" else "/fr/"
     p = PATHS[key]
+    if len(title) <= 51:  # « · Dormer » seulement s'il tient dans les 60 caractères
+        title += " · Dormer"
     footer = "".join(f'\n  <a href="{PATHS[k][lang]}">{LABELS[k][lang]}</a>' for k in PATHS if k != key)
     return f"""<!doctype html>
 <html lang="{lang}">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{title} · Dormer</title>
+<title>{html.escape(title, quote=False)}</title>
 <meta name="description" content="{html.escape(desc)}">
 <meta name="theme-color" content="#1b2147">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
@@ -90,7 +92,7 @@ def _page(key: str, lang: str, title: str, desc: str, h1: str, lead: str, body: 
 <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3">
 <link rel="canonical" href="{SITE}{p[lang]}">
 {i18n.alternates(key)}
-{ld_page(f"{title} · Dormer", desc, SITE + p[lang], lang)}
+{ld_page(title, desc, SITE + p[lang], lang)}
 {FONT_HEAD}
 <style>
 {_css()}</style>
@@ -496,7 +498,7 @@ def build(write):
     for lang in ("en", "fr"):
         fr = lang == "fr"
         write(PATHS["privacy"][lang].strip("/") + "/index.html", _page(
-            "privacy", lang, "Confidentialité : ce qui reste sur ton Mac" if fr else "Privacy: what stays on your Mac",
+            "privacy", lang, "Confidentialité : ce qui reste sur ton Mac" if fr else "Dormer Mac Privacy Policy: Data, Permissions & Tracking",
             "Ce que Dormer garde sur ton Mac, ce qu'il envoie sur Internet, les autorisations demandées et le fonctionnement du diagnostic." if fr else
             "What Dormer, the Mac notch app, keeps on your Mac, what it sends online, which permissions it asks for and how diagnostics work.",
             LABELS["privacy"][lang],
@@ -504,7 +506,7 @@ def build(write):
             "Dormer keeps almost everything on your Mac. Here is exactly what leaves it, and when.",
             PRIVACY[lang]))
         write(PATHS["legal"][lang].strip("/") + "/index.html", _page(
-            "legal", lang, "Mentions légales : éditeur et hébergeur" if fr else "Legal notice: publisher and hosting",
+            "legal", lang, "Mentions légales : éditeur et hébergeur" if fr else "Legal Notice: Publisher, Hosting & Intellectual Property",
             "Mentions légales de Dormer, l'app d'encoche pour Mac : qui la publie, qui héberge dormernotch.com, qui gère les ventes et le contact." if fr else
             "Legal notice for Dormer, the Mac notch app: who publishes it, who hosts dormernotch.com, who handles sales and how to get in touch.",
             LABELS["legal"][lang],
@@ -520,7 +522,7 @@ def build(write):
             "Dormer is free; Dormer Pro is bought once. Here are the rules, in plain words.",
             TERMS[lang]))
         write(PATHS["changelog"][lang].strip("/") + "/index.html", _page(
-            "changelog", lang, "Notes de version et empreintes SHA-256" if fr else "Release notes and SHA-256 checksums",
+            "changelog", lang, "Notes de version et empreintes SHA-256" if fr else "Dormer Release Notes, SHA-256 Checksums & Verification Guide",
             "Ce qui change à chaque version de Dormer, l'app d'encoche pour Mac, avec l'empreinte SHA-256 pour vérifier ton téléchargement." if fr else
             "What changed in each version of Dormer, the Mac notch app, with the SHA-256 checksum and the steps to verify your download.",
             "Versions" if not fr else "Versions",
