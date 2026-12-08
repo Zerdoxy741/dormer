@@ -2,7 +2,7 @@
   {
     "slug": "macbook-notch-customization",
     "title": "MacBook Notch Customization: Layouts, Widgets and Colors",
-    "desc": "What macOS can do with the MacBook notch, and how to add widgets, pick a layout and set your colors with a notch app.",
+    "desc": "MacBook notch customization: what macOS can change, and how to add widgets, pick a layout and set colors with a notch app.",
     "date": "2026-12-08",
     "cover": "cover.jpg",
     "cover_alt": "An open MacBook notch filled with widgets, next to round color swatches and a sleeping cat",
@@ -15,7 +15,7 @@
   {
     "slug": "mac-timer-widget",
     "title": "Mac Timer Widget: Keep the Countdown in Sight",
-    "desc": "Set a timer on a Mac with Clock or Siri, or show a countdown in your MacBook's notch while you work.",
+    "desc": "How to set a timer on Mac with the Clock app or Siri, and how to keep a countdown in your MacBook's notch while you work.",
     "date": "2026-12-08",
     "cover": "cover.jpg",
     "cover_alt": "A large kitchen-style timer dial under a MacBook notch, with a sleeping cat",
@@ -23,12 +23,12 @@
       1260,
       720
     ],
-    "seo_title": "Mac Timer Widget: Keep a Countdown in Sight"
+    "seo_title": "Set a Timer on Mac: Clock, Widget and Notch"
   },
   {
     "slug": "mac-file-shelf-airdrop",
     "title": "Mac File Shelf: AirDrop Files From the Notch",
-    "desc": "Use AirDrop on a Mac, then add a shelf to the MacBook notch to collect files, shrink them and send them later.",
+    "desc": "How to use AirDrop on a Mac, and how to add a file shelf to the MacBook notch to collect files, shrink them and send them later.",
     "date": "2026-12-08",
     "cover": "cover.jpg",
     "cover_alt": "Files on a shelf under a MacBook notch, and a phone that receives them",
