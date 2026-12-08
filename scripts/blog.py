@@ -112,7 +112,10 @@ def _post(p: dict) -> str:
     cta = ('<div class="cta"><p><strong>Try Dormer free.</strong> For MacBooks with Apple silicon and a notch, on macOS 14.2 or later. '
            'The 14-day Dormer Pro trial starts when you first open Dormer. No account, no card.</p>'
            '<a class="btn" href="/">Get Dormer</a></div>')
-    return _shell(f"blog:{p['slug']}", path, f"{p['title']} · Dormer", p["desc"], head, header, body + "\n\n" + cta)
+    title = p.get("seo_title") or p["title"]
+    if len(title) <= 51:  # « · Dormer » seulement s'il tient dans les 60 caractères
+        title += " · Dormer"
+    return _shell(f"blog:{p['slug']}", path, title, p["desc"], head, header, body + "\n\n" + cta)
 
 
 def _index() -> str:
@@ -120,8 +123,11 @@ def _index() -> str:
         f'<li><a href="/blog/{p["slug"]}/">{html.escape(p["title"], quote=False)}</a>'
         f'<p>{html.escape(p["desc"], quote=False)}</p><p class="when">{_day(p["date"])}</p></li>' for p in POSTS)
     header = ('  <h1>Blog</h1>\n  <p class="lead">Guides for getting more out of your Mac and its notch.</p>')
-    return _shell("blog", "/blog/", "Blog · Dormer", "Guides for getting more out of your Mac and its notch, from the makers of Dormer.",
-                  "", header, f'<ul class="posts">\n{items}\n</ul>')
+    title = "Mac and notch guides: the Dormer blog"
+    desc = ("Guides from the makers of Dormer to get more out of your Mac and its notch: volume for each app, "
+            "copy and paste history and more.")
+    return _shell("blog", "/blog/", title, desc,
+                  pages.ld_page(title, desc, SITE + "/blog/", "en", "CollectionPage") + "\n", header, f'<ul class="posts">\n{items}\n</ul>')
 
 
 def _feed() -> str:

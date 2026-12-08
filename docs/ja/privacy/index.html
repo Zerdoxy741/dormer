@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>プライバシー · Dormer</title>
-<meta name="description" content="Dormer が送信するもの、Mac に残るもの、権限、診断情報について。">
+<title>プライバシー：Macに残るデータと送信されるデータ · Dormer</title>
+<meta name="description" content="Macのノッチアプリ Dormer がMacに保存するもの、インターネットに送るもの、求める権限、診断のしくみを具体的に説明します。どの機能がいつ通信するのかも分かります。">
 <meta name="theme-color" content="#1b2147">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" href="/favicon-96.png?v=3" type="image/png" sizes="96x96">
@@ -23,6 +23,7 @@
 <link rel="alternate" hreflang="hi" href="https://dormernotch.com/hi/privacy/">
 <link rel="alternate" hreflang="ar" href="https://dormernotch.com/ar/privacy/">
 <link rel="alternate" hreflang="x-default" href="https://dormernotch.com/privacy/">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "プライバシー：Macに残るデータと送信されるデータ · Dormer", "description": "Macのノッチアプリ Dormer がMacに保存するもの、インターネットに送るもの、求める権限、診断のしくみを具体的に説明します。どの機能がいつ通信するのかも分かります。", "url": "https://dormernotch.com/ja/privacy/", "inLanguage": "ja", "isPartOf": {"@type": "WebSite", "name": "Dormer", "url": "https://dormernotch.com/ja/"}, "publisher": {"@type": "Organization", "name": "Dormer", "url": "https://dormernotch.com/ja/", "logo": "https://dormernotch.com/icon.png"}}</script>
 <link rel="preload" href="/fonts/young-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/figtree-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/figtree-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
@@ -91,37 +92,44 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
 </head>
 <body>
 <nav><div class="wrap">
-  <a class="brand" href="/ja/" aria-label="Dormer"><img src="/icon-64.png?v=2" alt="" width="32" height="32"><span>Dormer</span></a> <span class="sp"></span> <!--langmenu--><details class="lm"><summary aria-label="言語: 日本語">JA</summary><ul><li><a href="/ja/privacy/" lang="en" hreflang="en" onclick="try{localStorage.setItem('lang','en')}catch(e){}">English</a></li><li><a href="/fr/confidentialite/" lang="fr" hreflang="fr" onclick="try{localStorage.setItem('lang','fr')}catch(e){}">Français</a></li><li><a href="/de/privacy/" lang="de" hreflang="de" onclick="try{localStorage.setItem('lang','de')}catch(e){}">Deutsch</a></li><li><a href="/es/privacy/" lang="es" hreflang="es" onclick="try{localStorage.setItem('lang','es')}catch(e){}">Español</a></li><li><a href="/it/privacy/" lang="it" hreflang="it" onclick="try{localStorage.setItem('lang','it')}catch(e){}">Italiano</a></li><li><a href="/pt-br/privacy/" lang="pt-BR" hreflang="pt-BR" onclick="try{localStorage.setItem('lang','pt-BR')}catch(e){}">Português (Brasil)</a></li><li><a href="/ru/privacy/" lang="ru" hreflang="ru" onclick="try{localStorage.setItem('lang','ru')}catch(e){}">Русский</a></li><li><a href="/ja/privacy/" lang="ja" hreflang="ja" aria-current="true" onclick="try{localStorage.setItem('lang','ja')}catch(e){}">日本語</a></li><li><a href="/zh/privacy/" lang="zh-Hans" hreflang="zh-Hans" onclick="try{localStorage.setItem('lang','zh-Hans')}catch(e){}">简体中文</a></li><li><a href="/hi/privacy/" lang="hi" hreflang="hi" onclick="try{localStorage.setItem('lang','hi')}catch(e){}">हिन्दी</a></li><li><a href="/ar/privacy/" lang="ar" hreflang="ar" onclick="try{localStorage.setItem('lang','ar')}catch(e){}">العربية</a></li></ul></details><!--/langmenu--> <a class="navlink" href="/ja/">ホーム</a>
+  <a class="brand" href="/ja/" aria-label="Dormer"><img src="/icon-64.png?v=2" alt="Dormer" width="32" height="32"><span>Dormer</span></a> <span class="sp"></span> <!--langmenu--><details class="lm"><summary aria-label="言語: 日本語">JA</summary><ul><li><a href="/ja/privacy/" lang="en" hreflang="en" onclick="try{localStorage.setItem('lang','en')}catch(e){}">English</a></li><li><a href="/fr/confidentialite/" lang="fr" hreflang="fr" onclick="try{localStorage.setItem('lang','fr')}catch(e){}">Français</a></li><li><a href="/de/privacy/" lang="de" hreflang="de" onclick="try{localStorage.setItem('lang','de')}catch(e){}">Deutsch</a></li><li><a href="/es/privacy/" lang="es" hreflang="es" onclick="try{localStorage.setItem('lang','es')}catch(e){}">Español</a></li><li><a href="/it/privacy/" lang="it" hreflang="it" onclick="try{localStorage.setItem('lang','it')}catch(e){}">Italiano</a></li><li><a href="/pt-br/privacy/" lang="pt-BR" hreflang="pt-BR" onclick="try{localStorage.setItem('lang','pt-BR')}catch(e){}">Português (Brasil)</a></li><li><a href="/ru/privacy/" lang="ru" hreflang="ru" onclick="try{localStorage.setItem('lang','ru')}catch(e){}">Русский</a></li><li><a href="/ja/privacy/" lang="ja" hreflang="ja" aria-current="true" onclick="try{localStorage.setItem('lang','ja')}catch(e){}">日本語</a></li><li><a href="/zh/privacy/" lang="zh-Hans" hreflang="zh-Hans" onclick="try{localStorage.setItem('lang','zh-Hans')}catch(e){}">简体中文</a></li><li><a href="/hi/privacy/" lang="hi" hreflang="hi" onclick="try{localStorage.setItem('lang','hi')}catch(e){}">हिन्दी</a></li><li><a href="/ar/privacy/" lang="ar" hreflang="ar" onclick="try{localStorage.setItem('lang','ar')}catch(e){}">العربية</a></li></ul></details><!--/langmenu--> <a class="navlink" href="/ja/">ホーム</a>
 </div></nav>
 <div class="mt" role="note" lang="ja"><p>この翻訳は機械翻訳です。内容に相違がある場合は<a href="/privacy/">英語版</a>が優先されます。</p></div>
 <header><div class="wrap narrow">
   <h1>プライバシー</h1>
   <p class="lead">Dormer はほとんどすべてを Mac の中に留めます。何がいつ外に出るのかを、ここに正確に書きます。</p>
-  <p class="updated">2026年12月5日更新</p>
+  <p class="updated">2026年12月8日更新</p>
 </div></header>
 <main class="wrap narrow doc">
 <section>
 <h2>要点</h2>
 <p>データについてのご質問: <a href="mailto:info@dormernotch.com">info@dormernotch.com</a></p>
-<p>Dormer にはアカウントも広告もありません。あなたを追跡することもありません。Dormer が自分から送るのは<a href="#statistics">匿名のカウント</a>（「インストールが 1 件増えた」「アップデートが 1 件増えた」「今日 Mac 1 台が Dormer を使った」）だけで、識別子は含まれず、オフにすることもできます。ほとんどのデータは Mac の中に残ります。機能がインターネットを必要とするときは、必要なものだけを、あなたがその機能をオンにした場合にだけ送ります。</p>
+<p>Dormerにはアカウントも広告もありません。追跡もしません。自動で送るのは、識別子を含まない<a href="#statistics">匿名のカウント</a>（「インストールが1件増えた」「アップデートが1件増えた」「今日もう1台のMacがDormerを使った」）だけで、オフにできます。ほとんどのデータはMacに残ります。インターネットが必要な機能は、必要なものだけを送ります。<a href="#internet">すべての一覧</a>は下にあります。</p>
 
 <h2>権限</h2>
 <p>macOS は、機能が必要としたときに各権限を求めます。許可しなくても構いません。その権限が必要な機能だけが使えなくなります。</p>
 <ul>
-<li><strong>アクセシビリティ:</strong> macOS 標準の表示の代わりにノッチへ音量と明るさを表示し、通話や ChatGPT を追い、ウィンドウスイッチャーを動かすために使います。Dormer は入力内容を記録しません。スイッチャーは画面に表示されている間だけキー入力を読み取ります。ブラウザでGeminiやPerplexityが回答中かどうかを知るためにも使います。読むのはタブのアドレス（またはウィンドウのタイトル）とボタンのラベルだけで、ページの内容は読みません。</li>
+<li><strong>アクセシビリティ:</strong> macOSの表示の代わりに音量と明るさをノッチに表示し、通知を表示し、通話やChatGPTの状態を追い、ウインドウを整列し、ウインドウ切り替えを動かし、選択したテキストへの操作を提示するためです。入力内容は記録しません。切り替えは表示中だけキーを読み取ります。ブラウザでGeminiやPerplexityが回答中かどうかを知るためにも使います。読み取るのはタブのアドレス（またはウインドウのタイトル）とボタンの名前だけで、ページの中身は読みません。</li>
 <li><strong>Mac のサウンド:</strong> イコライザーを音楽に合わせて動かすために使います。音はリアルタイムで解析され、録音されません。ただし、ご自身で開始した会議メモ（Dormer Pro）の間は除きます。</li>
 <li><strong>ミュージックと Spotify:</strong> 再生中の曲を表示・操作するために使います。</li>
 <li><strong>カレンダーとリマインダー:</strong> 今後の予定を表示し、ノッチからリマインダーをスヌーズするために使います。Mac の外には何も出ません。</li>
 <li><strong>マイク（任意）:</strong> Shazamで依頼したときの数秒間と、録音中の音声入力と会議メモ（Dormer Pro）に使います。音声はMac上で文字起こしされ、何も送信されません。</li>
 <li><strong>音声認識（任意）:</strong> 音声入力と会議メモのため。処理はMac上で行われます。</li>
 <li><strong>オートメーション（任意）:</strong> メッセージで返信を送るため、そしてブラウザで再生中の音楽を読み取り操作するために使います。</li>
-<li><strong>位置情報（任意）:</strong> 天気のために使い、約 1 km に丸められます。</li>
+<li><strong>位置情報（任意）:</strong> 天気と礼拝の時刻のためで、約1kmに丸めます。時刻はMacが計算します。</li>
+<li><strong>カメラ（任意）:</strong> ミラーのためで、開いている間だけオンになります。</li>
+<li><strong>連絡先（任意）:</strong> 電話をかけてきた相手の写真を、通話中だけ表示します。</li>
+<li><strong>写真（任意）:</strong> 写真ウィジェットで選んだアルバムを表示します。Macの外には出ません。</li>
+<li><strong>デスクトップと書類フォルダ（任意）:</strong> 新しいスクリーンショットを検出するためで、オプションをオンにした場合のみです。</li>
+<li><strong>フルディスクアクセス（任意）:</strong> クリーンアップ（Dormer Pro）がより多くのフォルダを確認できるようにします。読み取るのは名前とサイズだけです。</li>
 <li><strong>Bluetooth とローカルネットワーク:</strong> AirPods のアニメーションと、Dormer が動いている近くの Mac の検出（いっしょに聴く）に使います。</li>
 <li><strong>画面収録（任意）:</strong> 質問にスクリーンショットを添付するとき、ウィンドウスイッチャーとDockのウィンドウプレビュー（メモリ上）、画面の収録（動画はMacに保存されます）、または「画面を見る」を有効にしたときのペットのために限って使います。最後の場合、Apple のオンデバイス AI が Mac 上で画像を説明し、そのあと忘れます。何も送信されません。プレビューとペットが画面を見る機能は、初期設定ではオフです。</li>
 </ul>
 
 <h2>クリップボード</h2>
-<p>クリップボードの履歴はメモリ上に保持されます。ディスクには書き込まれず、送信もされず、Dormer を終了すると消えます。パスワードは対象外です。パスワードマネージャが非表示とマークしたコピーと、キーチェーンアクセス、パスワードアプリ、1Password、Bitwarden、KeePassXC、Dashlane、LastPass、Proton Pass などからのコピーはすべて除外します。設定でオフにできます。</p>
+<p>初期設定では、クリップボード履歴はメモリ内にとどまり、Dormerを終了すると消えます。Dormer Proでは「再起動後も履歴を保持」をオンにできます（最初はオフ）。履歴は暗号化してMacに保存し、鍵はキーチェーンに置き、1日、7日、30日のいずれか保持します。機密情報は保持しません。</p>
+<p>Dormerはコピーした内容を送信しません。ただしリンクについて知っておいてください。Webリンクをコピーすると、タイトル、画像、アイコンを表示するためにサイトからページを取得します。そのためサイトには、ページを開いたときと同じようにあなたのIPアドレスが伝わります。ローカルネットワークへのリンクと、機密と判定したコピーは取得しません。</p>
+<p>履歴はパスワードを除外します。パスワード管理アプリが非表示指定したコピーと、キーチェーンアクセス、パスワードアプリ、1Password、Bitwarden、KeePassXC、Dashlane、LastPass、Proton Passなどからコピーしたものすべてです。履歴は設定でオフにできます。</p>
 
 <h2>通知、ウィンドウ、AI に添付したファイル</h2>
 <ul>
@@ -140,7 +148,7 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
 </ul>
 
 <h2>診断情報</h2>
-<p><strong>設定 › 一般 › 問題を報告…</strong> をクリックしてから <strong>送信</strong> をクリックすると、Dormer は診断情報を作者に送ります。そのクリックなしには何も送られず、送信前にすべてを読むことができます。</p>
+<p><strong>設定 › 情報 › 問題を報告…</strong>をクリックしてから<strong>送信</strong>を押すと、Dormerは開発者に診断情報を送ります。この操作がなければ何も送られず、送信前に内容をすべて確認できます。</p>
 <p><strong>送信されるもの:</strong></p>
 <ul>
 <li>あなたが書いた内容と、入力した場合は名前（任意）</li>
@@ -171,8 +179,13 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
 <p>ホームページの下部にある、Dormer を紹介しているサイト（MacTools Pro など）のバッジは、それぞれのサイトから読み込まれます。他のサイトの画像と同じく、接続に使われた IP アドレスがそのサイトに見えます。</p>
 <p>ホームページでは、Dormer Pro の購入ボタンを押すとページの上に Polar の決済画面が開きます。そのスクリプトは jsDelivr（cdn.jsdelivr.net）から読み込まれ、接続に使われた IP アドレスが jsDelivr に見えます。支払いのために入力した内容は Polar に直接送られ、Dormer には届きません。</p>
 
-<h2>インターネットを使う機能</h2>
+<h2 id="internet">インターネットを使う機能</h2>
 <ul>
+<li><strong>コピーしたリンクのプレビュー:</strong> リンク先のページをそのサイトから取得します（<em>クリップボード</em>を参照）。</li>
+<li><strong>AIサービスの稼働状況:</strong> AIの使用状況ページを開いている間、AnthropicとOpenAIの公開ステータスページ（status.anthropic.comとstatus.openai.com）を最大10分ごとに読み込みます。</li>
+<li><strong>サイトのアイコン（初期設定はオフ）:</strong> Web通知や未知の2FAサービスでは、サイトにアイコンを一度だけ問い合わせ、Macに保存します。</li>
+<li><strong>Dormer Proの価格:</strong> 設定のDormer Proページは、現在の価格をdormernotch.comに問い合わせます。</li>
+<li><strong>カスタムウィジェットとアクティビティ（Dormer Pro）:</strong> 指定されたアドレスを呼び出すか、指定されたコマンドを実行します。</li>
 <li><strong>アップデート:</strong> Dormer は GitHub に新しいバージョンがあるか確認し、インストール済みのアプリと同じ証明書、または Dormer の Apple「Developer ID」証明書で署名されたアップデートだけをインストールします。</li>
 <li><strong>Pro ライセンス:</strong> ライセンスキーは、購入を扱う Polar で確認されます。</li>
 <li><strong>天気:</strong> Mac のおおよその位置（約 1 km の精度）または都市名が Open-Meteo に送られます。予報と空気質のためです。設定で入力した都市もOpen-Meteoで検索されます。</li>

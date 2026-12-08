@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>隐私 · Dormer</title>
-<meta name="description" content="Dormer 发送什么、什么留在你的 Mac 上、它的权限和诊断信息。">
+<title>隐私政策：哪些数据留在你的 Mac 上，哪些会发送 · Dormer</title>
+<meta name="description" content="详细说明 Mac 刘海应用 Dormer 在电脑上保存哪些内容、向互联网发送哪些信息、需要哪些系统权限以及诊断功能如何工作，让你清楚知道每项功能何时联网。">
 <meta name="theme-color" content="#1b2147">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" href="/favicon-96.png?v=3" type="image/png" sizes="96x96">
@@ -23,6 +23,7 @@
 <link rel="alternate" hreflang="hi" href="https://dormernotch.com/hi/privacy/">
 <link rel="alternate" hreflang="ar" href="https://dormernotch.com/ar/privacy/">
 <link rel="alternate" hreflang="x-default" href="https://dormernotch.com/privacy/">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "隐私政策：哪些数据留在你的 Mac 上，哪些会发送 · Dormer", "description": "详细说明 Mac 刘海应用 Dormer 在电脑上保存哪些内容、向互联网发送哪些信息、需要哪些系统权限以及诊断功能如何工作，让你清楚知道每项功能何时联网。", "url": "https://dormernotch.com/zh/privacy/", "inLanguage": "zh-Hans", "isPartOf": {"@type": "WebSite", "name": "Dormer", "url": "https://dormernotch.com/zh/"}, "publisher": {"@type": "Organization", "name": "Dormer", "url": "https://dormernotch.com/zh/", "logo": "https://dormernotch.com/icon.png"}}</script>
 <link rel="preload" href="/fonts/young-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/figtree-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/figtree-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
@@ -91,37 +92,44 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
 </head>
 <body>
 <nav><div class="wrap">
-  <a class="brand" href="/zh/" aria-label="Dormer"><img src="/icon-64.png?v=2" alt="" width="32" height="32"><span>Dormer</span></a> <span class="sp"></span> <!--langmenu--><details class="lm"><summary aria-label="语言: 简体中文">ZH</summary><ul><li><a href="/zh/privacy/" lang="en" hreflang="en" onclick="try{localStorage.setItem('lang','en')}catch(e){}">English</a></li><li><a href="/fr/confidentialite/" lang="fr" hreflang="fr" onclick="try{localStorage.setItem('lang','fr')}catch(e){}">Français</a></li><li><a href="/de/privacy/" lang="de" hreflang="de" onclick="try{localStorage.setItem('lang','de')}catch(e){}">Deutsch</a></li><li><a href="/es/privacy/" lang="es" hreflang="es" onclick="try{localStorage.setItem('lang','es')}catch(e){}">Español</a></li><li><a href="/it/privacy/" lang="it" hreflang="it" onclick="try{localStorage.setItem('lang','it')}catch(e){}">Italiano</a></li><li><a href="/pt-br/privacy/" lang="pt-BR" hreflang="pt-BR" onclick="try{localStorage.setItem('lang','pt-BR')}catch(e){}">Português (Brasil)</a></li><li><a href="/ru/privacy/" lang="ru" hreflang="ru" onclick="try{localStorage.setItem('lang','ru')}catch(e){}">Русский</a></li><li><a href="/ja/privacy/" lang="ja" hreflang="ja" onclick="try{localStorage.setItem('lang','ja')}catch(e){}">日本語</a></li><li><a href="/zh/privacy/" lang="zh-Hans" hreflang="zh-Hans" aria-current="true" onclick="try{localStorage.setItem('lang','zh-Hans')}catch(e){}">简体中文</a></li><li><a href="/hi/privacy/" lang="hi" hreflang="hi" onclick="try{localStorage.setItem('lang','hi')}catch(e){}">हिन्दी</a></li><li><a href="/ar/privacy/" lang="ar" hreflang="ar" onclick="try{localStorage.setItem('lang','ar')}catch(e){}">العربية</a></li></ul></details><!--/langmenu--> <a class="navlink" href="/zh/">首页</a>
+  <a class="brand" href="/zh/" aria-label="Dormer"><img src="/icon-64.png?v=2" alt="Dormer" width="32" height="32"><span>Dormer</span></a> <span class="sp"></span> <!--langmenu--><details class="lm"><summary aria-label="语言: 简体中文">ZH</summary><ul><li><a href="/zh/privacy/" lang="en" hreflang="en" onclick="try{localStorage.setItem('lang','en')}catch(e){}">English</a></li><li><a href="/fr/confidentialite/" lang="fr" hreflang="fr" onclick="try{localStorage.setItem('lang','fr')}catch(e){}">Français</a></li><li><a href="/de/privacy/" lang="de" hreflang="de" onclick="try{localStorage.setItem('lang','de')}catch(e){}">Deutsch</a></li><li><a href="/es/privacy/" lang="es" hreflang="es" onclick="try{localStorage.setItem('lang','es')}catch(e){}">Español</a></li><li><a href="/it/privacy/" lang="it" hreflang="it" onclick="try{localStorage.setItem('lang','it')}catch(e){}">Italiano</a></li><li><a href="/pt-br/privacy/" lang="pt-BR" hreflang="pt-BR" onclick="try{localStorage.setItem('lang','pt-BR')}catch(e){}">Português (Brasil)</a></li><li><a href="/ru/privacy/" lang="ru" hreflang="ru" onclick="try{localStorage.setItem('lang','ru')}catch(e){}">Русский</a></li><li><a href="/ja/privacy/" lang="ja" hreflang="ja" onclick="try{localStorage.setItem('lang','ja')}catch(e){}">日本語</a></li><li><a href="/zh/privacy/" lang="zh-Hans" hreflang="zh-Hans" aria-current="true" onclick="try{localStorage.setItem('lang','zh-Hans')}catch(e){}">简体中文</a></li><li><a href="/hi/privacy/" lang="hi" hreflang="hi" onclick="try{localStorage.setItem('lang','hi')}catch(e){}">हिन्दी</a></li><li><a href="/ar/privacy/" lang="ar" hreflang="ar" onclick="try{localStorage.setItem('lang','ar')}catch(e){}">العربية</a></li></ul></details><!--/langmenu--> <a class="navlink" href="/zh/">首页</a>
 </div></nav>
 <div class="mt" role="note" lang="zh-Hans"><p>本页为机器翻译，以<a href="/privacy/">英文版</a>为准。</p></div>
 <header><div class="wrap narrow">
   <h1>隐私</h1>
   <p class="lead">Dormer 把几乎所有内容都留在你的 Mac 上。下面准确说明哪些内容会离开，以及何时离开。</p>
-  <p class="updated">更新于 2026 年 12 月 5 日</p>
+  <p class="updated">更新于 2026年12月8日</p>
 </div></header>
 <main class="wrap narrow doc">
 <section>
 <h2>要点</h2>
 <p>关于你的数据有疑问：<a href="mailto:info@dormernotch.com">info@dormernotch.com</a>。</p>
-<p>Dormer 没有账户，也没有广告。它不追踪你：它自己发送的只有<a href="#statistics">匿名计数</a>（“多了一次安装”“多了一次更新”“今天又有一台 Mac 使用了 Dormer”），不含任何标识符，你可以关闭。几乎所有内容都留在你的 Mac 上。某项功能需要联网时，只发送它所需的内容，并且只在你开启它的情况下才发送。</p>
+<p>Dormer 没有账户，也没有广告。它不追踪你：它自行发送的只有<a href="#statistics">匿名计数</a>（“多了一次安装”“多了一次更新”“今天又有一台 Mac 使用了 Dormer”），不含任何标识符，并且可以关闭。几乎所有内容都留在你的 Mac 上。功能需要联网时，只发送必要内容。<a href="#internet">完整列表</a>见下文。</p>
 
 <h2>权限</h2>
 <p>当某项功能需要权限时，macOS 才会请求。你可以拒绝：只有需要该权限的功能无法使用。</p>
 <ul>
-<li><strong>辅助功能：</strong>用于在刘海中显示音量和亮度（而不是 macOS 自带的浮层）、跟踪通话和 ChatGPT，以及运行窗口切换器。Dormer 不会记录你输入的内容；切换器只在显示于屏幕上时读取按键。它也让 Dormer 能看到 Gemini 或 Perplexity 何时在你的浏览器中作答：只读取标签页的地址（或窗口标题）和按钮的文字，不读取页面内容。</li>
+<li><strong>辅助功能：</strong>用于在刘海中显示音量和亮度以取代 macOS 自带的提示、显示通知、跟踪通话和 ChatGPT、排列窗口、运行窗口切换器，以及对所选文字提供操作。Dormer 不记录你输入的内容；切换器仅在显示时读取按键。它也让 Dormer 知道 Gemini 或 Perplexity 何时在浏览器中回答：只读取标签页的网址（或窗口标题）和按钮文字，不读取页面内容。</li>
 <li><strong>Mac 的声音：</strong>用于让均衡器随音乐跳动。声音是实时分析的，不会被录制。你自己开始的会议记录（Dormer Pro）期间除外。</li>
 <li><strong>音乐和 Spotify：</strong>用于显示和控制当前歌曲。</li>
 <li><strong>日历和提醒事项：</strong>用于显示你即将到来的日程，以及在刘海中推迟提醒。任何内容都不会离开你的 Mac。</li>
 <li><strong>麦克风（可选）：</strong>用于 Shazam，在你要求时听几秒；也用于录音期间的听写和会议记录（Dormer Pro）。语音在你的 Mac 上转写，不会发送任何内容。</li>
 <li><strong>语音识别（可选）：</strong>用于听写和会议记录，在你的 Mac 上完成。</li>
 <li><strong>自动化（可选）：</strong>用于在“信息”中发送回复，以及读取和控制浏览器中播放的音乐。</li>
-<li><strong>位置（可选）：</strong>用于天气，精度约 1 公里。</li>
+<li><strong>位置（可选）：</strong>用于天气和礼拜时间，精确到约 1 公里。时间由你的 Mac 计算。</li>
+<li><strong>摄像头（可选）：</strong>用于镜子功能，仅在打开时启用。</li>
+<li><strong>通讯录（可选）：</strong>用于显示来电者照片，仅在通话期间。</li>
+<li><strong>照片（可选）：</strong>用于显示你在照片小组件中选择的相簿。任何内容都不会离开你的 Mac。</li>
+<li><strong>桌面和文稿文件夹（可选）：</strong>用于发现新的截屏，仅当你开启该选项时。</li>
+<li><strong>完全磁盘访问权限（可选）：</strong>让清理功能（Dormer Pro）查看更多文件夹。它只读取名称和大小。</li>
 <li><strong>蓝牙和本地网络：</strong>用于 AirPods 动画，以及查找附近运行 Dormer 的 Mac（一起听）。</li>
 <li><strong>屏幕录制（可选）：</strong>仅用于给提问附上截屏、窗口切换器和程序坞中的窗口预览（保存在内存中）、录制屏幕（视频保存在你的 Mac 上），或在“它会看你的屏幕”开启时供桌宠使用。最后这种情况下，由 Apple 的设备端 AI 在你的 Mac 上描述图像，然后忘掉它：不会发送任何内容。预览和桌宠看屏幕默认关闭。</li>
 </ul>
 
 <h2>剪贴板</h2>
-<p>剪贴板历史保存在内存中：绝不写入磁盘、绝不发送，退出 Dormer 后即消失。它会跳过密码：密码管理器标记为隐藏的拷贝，以及从“钥匙串访问”、“密码”应用、1Password、Bitwarden、KeePassXC、Dashlane、LastPass、Proton Pass 和其他一些应用拷贝的内容。你可以在设置中关闭它。</p>
+<p>默认情况下，剪贴板历史只保留在内存中，退出 Dormer 后即消失。使用 Dormer Pro 可开启“重新启动后保留历史记录”（默认关闭）。历史记录随后会加密保存在 Mac 上，密钥存于钥匙串，保留 1、7 或 30 天。敏感信息绝不保留。</p>
+<p>Dormer 不会发送你复制的内容。关于链接有一点需要知道：复制网页链接时，Dormer 会向该网站请求页面，以显示标题、图片和图标。因此网站会看到你的 IP 地址，就像你打开了该页面一样。指向本地网络的链接和被识别为敏感的内容不会请求。</p>
+<p>历史记录会跳过密码：密码管理器标记为隐藏的内容，以及从钥匙串访问、密码应用、1Password、Bitwarden、KeePassXC、Dashlane、LastPass、Proton Pass 等处复制的任何内容。你可以在设置中关闭历史记录。</p>
 
 <h2>通知、窗口以及附给 AI 的文件</h2>
 <ul>
@@ -140,7 +148,7 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
 </ul>
 
 <h2>诊断</h2>
-<p>当你点按<strong>设置 › 通用 › 报告问题…</strong>再点按<strong>发送</strong>时，Dormer 会把诊断信息发给它的开发者。没有这次点按，任何内容都不会发出，并且发送前你可以阅读全部内容。</p>
+<p>当你点按<strong>设置 › 关于 › 报告问题…</strong>，然后点按<strong>发送</strong>时，Dormer 会把诊断信息发送给开发者。没有这一步就不会发送任何内容，发送前你可以查看全部内容。</p>
 <p><strong>发送的内容：</strong></p>
 <ul>
 <li>你写的内容，以及你提供的名字（可选）；</li>
@@ -171,8 +179,13 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
 <p>首页底部展示 Dormer 的网站徽章（例如 MacTools Pro）从这些网站加载：和加载任何其他网站的图片一样，它们会看到用于连接的 IP 地址。</p>
 <p>在首页，点击 Dormer Pro 的购买按钮会在页面上方打开 Polar 的结账窗口。其脚本从 jsDelivr（cdn.jsdelivr.net）加载，jsDelivr 会看到用于连接的 IP 地址。你为付款输入的信息直接发送给 Polar，绝不会发给 Dormer。</p>
 
-<h2>使用互联网的功能</h2>
+<h2 id="internet">使用互联网的功能</h2>
 <ul>
+<li><strong>复制链接的预览：</strong>向链接所在网站请求该页面（见<em>剪贴板</em>）。</li>
+<li><strong>AI 服务状态：</strong>打开 AI 用量页面时，Dormer 读取 Anthropic 和 OpenAI 的公开状态页（status.anthropic.com 和 status.openai.com），最多每 10 分钟一次。</li>
+<li><strong>网站图标（默认关闭）：</strong>对于网页通知或未知的 2FA 服务，Dormer 向网站请求一次图标，然后保存在 Mac 上。</li>
+<li><strong>Dormer Pro 价格：</strong>设置中的 Dormer Pro 页面向 dormernotch.com 查询当前价格。</li>
+<li><strong>自定义小组件和实时活动（Dormer Pro）：</strong>Dormer 访问你指定的地址或运行你指定的命令。</li>
 <li><strong>更新：</strong>Dormer 向 GitHub 查询是否有新版本，并且只安装使用与已安装应用相同证书、或 Dormer 的 Apple“Developer ID”证书签名的更新。</li>
 <li><strong>Pro 许可证：</strong>你的许可证密钥通过负责购买事务的 Polar 校验。</li>
 <li><strong>天气：</strong>Mac 的大致位置（约 1 公里）或城市名会发送给 Open-Meteo。用于天气预报和空气质量。你在设置中输入的城市也会通过 Open-Meteo 查找。</li>

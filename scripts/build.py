@@ -100,9 +100,9 @@ PAGES = {  # language -> URL path
 
 TEXT = {
     "en": {
-        "title": "Dormer: a Dynamic Island for your MacBook notch | Free app",
-        "desc": ("Turn your MacBook notch into a Dynamic Island with free music controls, a file shelf and clipboard history. "
-                 "Dormer Pro adds per-app volume, live scores and AI."),
+        "title": "Dormer — Dynamic Island for your MacBook notch | Free app",
+        "desc": ("Dormer turns your MacBook notch into a Dynamic Island: free music player, file shelf and clipboard history. "
+                 "Pro adds AI, per-app volume and live scores."),
         "keywords": ("MacBook notch app, Dynamic Island Mac, notch music player, macOS notch, AirDrop shelf, "
                      "clipboard history Mac, per-app volume, NotchNook alternative"),
         "og_title": "Dormer: your notch, wide awake",
@@ -114,9 +114,9 @@ TEXT = {
         "film_desc": "A short film showing Dormer on a MacBook: music, AI, widgets, messages and the pixel cat that lives in the notch.",
     },
     "fr": {
-        "title": "Dormer : une Dynamic Island pour l'encoche de ton Mac | Gratuit",
-        "desc": ("Transforme ton encoche en Dynamic Island avec lecteur, étagère et presse-papiers gratuits. "
-                 "Dormer Pro ajoute le volume par app, les scores en direct et l’IA."),
+        "title": "Dormer : une Dynamic Island pour ton MacBook | Gratuit",
+        "desc": ("Dormer transforme l'encoche de ton MacBook en Dynamic Island : lecteur, étagère et presse-papiers gratuits. "
+                 "Pro ajoute l’IA, le volume par app et les scores."),
         "keywords": ("app encoche MacBook, Dynamic Island Mac, notch Mac, encoche Mac musique, étagère AirDrop, "
                      "presse-papiers Mac, volume par application, alternative à NotchNook"),
         "og_title": "Dormer : ta notch, enfin réveillée",
@@ -217,7 +217,7 @@ def french(page: str) -> str:
 # ───────────────────────── comparison page ("Comparatif") ─────────────────────────
 # Facts about other apps come from their official websites, checked on CHECKED.
 # "—" means "not mentioned on their site", never "proven missing": say so on the page.
-CHECKED = {"en": "November 27, 2026 (new Dormer features: December 1, 2026)", "fr": "27 novembre 2026 (nouveautés de Dormer : 1er décembre 2026)"}
+CHECKED = {"en": "December 8, 2026", "fr": "8 décembre 2026"}
 APPS = ["Dormer", "NotchNook", "Alcove", "DynamicLake", "DynamicHorizon", "Boring Notch", "Atoll"]
 SOURCES = {"NotchNook": "https://lo.cafe/notchnook", "Alcove": "https://tryalcove.com",
            "DynamicLake": "https://www.dynamiclake.com", "DynamicHorizon": "https://www.dynamichorizon.app",
@@ -226,54 +226,64 @@ Y, N = True, False
 # (key, values in APPS order). Text values are shown as-is.
 MATRIX = [
     ("only", [
-        ("switcher",[Y, N, N, N, N, N, N]),
-        ("light",   [Y, N, N, N, N, N, N]),
-        ("attach",  [Y, N, N, N, N, N, N]),
-        ("agents",  [Y, N, N, N, N, N, N]),
-        ("pet",     [Y, N, N, N, N, N, N]),
-        ("party",   [Y, N, N, N, N, N, N]),
-        ("reply",   [Y, N, N, N, N, N, N]),
-        ("codes",   [Y, N, N, N, N, N, N]),
-        ("aiscreen",[Y, N, N, N, N, N, N]),
-        ("shazam",  [Y, N, N, N, N, N, N]),
-        ("mixvol",  [Y, N, N, N, N, N, N]),
-        ("scores",  [Y, N, N, N, N, N, N]),
-        ("anki",    [Y, N, N, N, N, N, N]),
-        ("health",  [Y, N, N, N, N, N, N]),
-        ("pinch",   [Y, N, N, N, N, N, N]),
+        ("light",     [Y, N, N, N, N, N, N]),
+        ("agents",    [Y, N, N, N, N, N, N]),
+        ("pet",       [Y, N, N, N, N, N, N]),
+        ("party",     [Y, N, N, N, N, N, N]),
+        ("codes",     [Y, N, N, N, N, N, N]),
+        ("shazam",    [Y, N, N, N, N, N, N]),
+        ("anki",      [Y, N, N, N, N, N, N]),
+        ("health",    [Y, N, N, N, N, N, N]),
+        ("pinch",     [Y, N, N, N, N, N, N]),
+        ("snap",      [Y, N, N, N, N, N, N]),
+        ("palette",   [Y, N, N, N, N, N, N]),
+        ("twofa",     [Y, N, N, N, N, N, N]),
+        ("record",    [Y, N, N, N, N, N, N]),
+        ("cleanup",   [Y, N, N, N, N, N, N]),
+        ("prayer",    [Y, N, N, N, N, N, N]),
     ]),
     ("common", [
-        ("claude",   [Y, Y, N, N, N, N, N]),
-        ("music",    [Y, Y, Y, Y, Y, Y, Y]),
-        ("lyrics",   [Y, Y, N, N, Y, N, N]),
-        ("hud",      [Y, Y, Y, Y, Y, Y, Y]),
-        ("shelf",    [Y, Y, N, Y, N, Y, N]),
-        ("clip",     [Y, Y, N, N, N, N, Y]),
-        ("notifs",   [Y, N, Y, Y, Y, N, N]),
-        ("calls",    [Y, N, N, Y, N, N, N]),
-        ("cal",      [Y, Y, N, Y, N, Y, Y]),
-        ("weather",  [Y, Y, Y, Y, Y, N, Y]),
-        ("battery",  [Y, Y, Y, Y, Y, Y, Y]),
-        ("timer",    [Y, Y, N, Y, Y, N, Y]),
-        ("mirror",   [Y, Y, N, N, N, Y, Y]),
-        ("downloads",[Y, N, N, N, Y, N, Y]),
-        ("shortcuts",[Y, Y, N, N, N, N, N]),
-        ("perf",     [Y, N, N, N, N, N, Y]),
-        ("calc",     [Y, N, N, N, N, N, Y]),
-        ("picker",   [Y, N, N, N, N, N, Y]),
+        ("switcher",  [Y, N, N, "apps", N, N, N]),
+        ("attach",    [Y, N, N, N, N, N, Y]),
+        ("aiscreen",  [Y, N, N, N, N, N, Y]),
+        ("claude",    [Y, Y, N, N, N, N, N]),
+        ("reply",     [Y, Y, N, Y, N, N, N]),
+        ("mixvol",    [Y, N, N, N, N, N, Y]),
+        ("scores",    [Y, N, N, "iphone", N, N, N]),
+        ("private",   [Y, N, N, N, N, "hide", N]),
+        ("dictation", [Y, N, N, "audio", N, N, N]),
+        ("music",     [Y, Y, Y, Y, Y, Y, Y]),
+        ("lyrics",    [Y, Y, N, N, Y, "beta", Y]),
+        ("hud",       [Y, Y, Y, Y, Y, Y, Y]),
+        ("shelf",     [Y, Y, N, Y, N, Y, Y]),
+        ("clip",      [Y, Y, N, "plugin", Y, N, Y]),
+        ("notifs",    [Y, Y, Y, Y, Y, "beta", N]),
+        ("calls",     [Y, N, N, Y, N, N, N]),
+        ("cal",       [Y, Y, N, Y, Y, Y, Y]),
+        ("weather",   [Y, Y, Y, Y, Y, N, Y]),
+        ("battery",   [Y, Y, Y, Y, Y, Y, Y]),
+        ("timer",     [Y, Y, N, Y, Y, N, Y]),
+        ("mirror",    [Y, Y, N, N, N, Y, Y]),
+        ("downloads", [Y, Y, N, N, Y, N, Y]),
+        ("shortcuts", [Y, Y, N, N, N, N, N]),
+        ("perf",      [Y, N, N, N, N, N, Y]),
+        ("calc",      [Y, N, N, N, N, N, Y]),
+        ("picker",    [Y, N, N, N, N, N, Y]),
+        ("convert",   [Y, Y, N, Y, N, N, Y]),
+        ("lock",      [Y, Y, Y, Y, Y, N, Y]),
     ]),
     ("price", [
         ("free",    [Y, N, N, N, N, Y, Y]),
         ("price",   ["$price"] * 7),
         ("trial",   ["14 d", "48 h", "72 h", "yes", N, "—", "—"]),
-        ("macos",   ["14.2+", "14.6+", "15+", N, "14.6+", "14+", "14+"]),
+        ("macos",   ["14.2+", "14.6+", "15+", N, "14.6+", "14+", "14.6+"]),
     ]),
 ]
 
 ALT = {
     "en": {
         "nav": "Compare", "nav_home": "Home",
-        "title": "Mac notch apps compared: Dormer vs NotchNook, Alcove, DynamicLake, Boring Notch & Atoll",
+        "title": "Mac notch apps compared: Dormer vs NotchNook, Alcove",
         "desc": ("Dormer, NotchNook, Alcove, DynamicLake, DynamicHorizon, Boring Notch and Atoll side by side: "
                  "features, free versions, trials and highlights from Dormer."),
         "h1": "Dormer next to the other notch apps.",
@@ -294,11 +304,16 @@ ALT = {
                  "timer": "Timer", "mirror": "Camera mirror", "downloads": "Download progress",
                  "shortcuts": "Apple Shortcuts & quick actions", "perf": "Mac performance (CPU, GPU, RAM)",
                  "calc": "Calculator & conversions", "picker": "Color picker",
+                 "snap": "Window snapping, drag a window to the notch", "palette": "Command palette", "twofa": "2FA code generator",
+                 "private": "Private mode while screen sharing", "record": "Screen recording & scrolling capture",
+                 "dictation": "Dictation & meeting notes on your Mac", "cleanup": "Disk cleanup & app uninstaller", "prayer": "Prayer times",
+                 "convert": "Convert & compress files", "lock": "Widgets on the lock screen",
                  "free": "Free version", "price": "Price of the full version", "trial": "Free trial of the paid version", "macos": "Works from macOS"},
-        "trial_words": {"14 d": "14 days", "yes": "Yes"},
-        "tiers": {"switcher": "Pro", "attach": "Pro", "agents": "Pro", "claude": "Pro", "light": "Color: Free · Progress: Pro", "shelf": "Free shelf & AirDrop", "shazam": "Free", "calc": "Free",
-                  "pinch": "Free", "clip": "History: Free · Image titles: Pro",
-                  "hud": "Standard: Free · Custom styles: Pro"},
+        "trial_words": {"14 d": "14 days", "yes": "Yes", "beta": "Beta", "plugin": "Plugin", "apps": "Apps only", "iphone": "Via iPhone", "hide": "Hides the notch", "audio": "Audio files"},
+        "tiers": {"switcher": "Pro", "attach": "Pro", "agents": "Pro", "claude": "Pro", "pet": "Pro", "party": "Pro", "aiscreen": "Pro", "mixvol": "Pro", "scores": "Pro", "anki": "Pro", "calls": "Pro", "twofa": "Pro", "private": "Pro", "record": "Pro", "dictation": "Pro", "cleanup": "Pro",
+                  "light": "Color: Free · Progress: Pro", "shelf": "5 files free · More: Pro", "clip": "25 copies free · More: Pro",
+                  "hud": "Standard: Free · Custom styles: Pro", "calc": "Free · Sheet: Pro", "notifs": "Free · History: Pro",
+                  "convert": "Free · Video: Pro", "lock": "Timer only", "shazam": "Free", "pinch": "Free", "reply": "Free", "codes": "Free", "health": "Free", "snap": "Free", "palette": "Free", "prayer": "Free"},
         "yes": "Yes", "no": "Not mentioned",
         "note": ("Based on each app's official website, checked on {date}. A dash means the feature isn't mentioned there, "
                  "not that it can't exist. Spotted a mistake? Tell us on GitHub."),
@@ -320,7 +335,12 @@ ALT = {
                  ("A volume for every app", "Turn the browser down and keep the music up, right from the notch."),
                  ("Pinch for notes & calculator", "Pinch two fingers on the notch to send a quick note to Apple Reminders, or spread them for the scientific calculator, unit/currency conversions and world time zones."),
                  ("Anki cards in the notch", "See due flashcards (new, learning, review) at a glance with a daily review reminder."),
-                 ("Health breaks", "Reminders to drink water, stretch or rest your eyes (20-20-20). They wait while you're on a call, in full screen, in a Focus or locked.")],
+                 ("Health breaks", "Reminders to drink water, stretch or rest your eyes (20-20-20). They wait while you're on a call, in full screen, in a Focus or locked."),
+                 ("Windows, put away", "Drag a window onto the notch and pick its spot: half, third or quarter. A command palette (⌃⌥Space) runs notch actions. Both are free, and you turn them on first."),
+                 ("2FA codes", "With Pro, your two-factor codes live in the notch, encrypted on your Mac, with Touch ID if you want."),
+                 ("Private mode", "With Pro, the notch hides what you choose while you share your screen."),
+                 ("Record, dictate, take notes", "With Pro, record the screen as MP4 or GIF, dictate by holding a shortcut, or get a meeting transcribed and summarized. It all stays on your Mac."),
+                 ("Cleanup", "With Pro, find large files, space to free and apps to uninstall. Nothing goes without your confirmation.")],
         "pick_h": "Which one should you pick?",
         "pick": ("If you want something free and open source with the basics, Boring Notch and Atoll are good picks. "
                  "If you want live sports and a pixel companion in your notch, try Dormer. "
@@ -330,9 +350,9 @@ ALT = {
     },
     "fr": {
         "nav": "Comparatif", "nav_home": "Accueil",
-        "title": "Comparatif des apps de notch pour Mac : Dormer, NotchNook, Alcove, DynamicLake, Boring Notch, Atoll",
-        "desc": ("Dormer, NotchNook, Alcove, DynamicLake, DynamicHorizon, Boring Notch et Atoll côte à côte : "
-                 "fonctions, versions gratuites, essais, scores en direct et les points forts de Dormer."),
+        "title": "Apps de notch pour Mac : Dormer, NotchNook, Alcove comparés",
+        "desc": ("Dormer, NotchNook, Alcove, DynamicLake, DynamicHorizon, Boring Notch et Atoll comparés : "
+                 "fonctions, versions gratuites, essais et prix."),
         "h1": "Dormer face aux autres apps de notch.",
         "lead": ("Toutes les apps de notch jouent ta musique. Voici comment les plus connues se comparent, fonction par fonction, "
                  "y compris les scores en direct et les points forts de Dormer."),
@@ -351,11 +371,16 @@ ALT = {
                  "timer": "Minuteur", "mirror": "Miroir caméra", "downloads": "Suivi des téléchargements",
                  "shortcuts": "Raccourcis Apple et boutons rapides", "perf": "Performances du Mac (CPU, GPU, RAM)",
                  "calc": "Calculatrice et conversions", "picker": "Pipette à couleurs",
+                 "snap": "Rangement des fenêtres, glisser vers la notch", "palette": "Palette de commandes", "twofa": "Générateur de codes 2FA",
+                 "private": "Mode privé en partage d’écran", "record": "Enregistrement d’écran et capture défilante",
+                 "dictation": "Dictée et notes de réunion sur ton Mac", "cleanup": "Ménage du disque et désinstallation", "prayer": "Horaires de prière",
+                 "convert": "Convertir et compresser des fichiers", "lock": "Widgets sur l’écran verrouillé",
                  "free": "Version gratuite", "price": "Prix de la version complète", "trial": "Essai gratuit de la version payante", "macos": "Marche à partir de macOS"},
-        "trial_words": {"14 d": "14 jours", "yes": "Oui"},
-        "tiers": {"switcher": "Pro", "attach": "Pro", "agents": "Pro", "claude": "Pro", "light": "Couleur gratuite · Progression Pro", "shelf": "Étagère et AirDrop gratuits", "shazam": "Gratuit", "calc": "Gratuit",
-                  "pinch": "Gratuit", "clip": "Historique gratuit · Titres d’images Pro",
-                  "hud": "Indicateurs gratuits · Styles Pro"},
+        "trial_words": {"14 d": "14 jours", "yes": "Oui", "beta": "Bêta", "plugin": "Extension", "apps": "Apps seulement", "iphone": "Via iPhone", "hide": "Cache la notch", "audio": "Fichiers audio"},
+        "tiers": {"switcher": "Pro", "attach": "Pro", "agents": "Pro", "claude": "Pro", "pet": "Pro", "party": "Pro", "aiscreen": "Pro", "mixvol": "Pro", "scores": "Pro", "anki": "Pro", "calls": "Pro", "twofa": "Pro", "private": "Pro", "record": "Pro", "dictation": "Pro", "cleanup": "Pro",
+                  "light": "Couleur gratuite · Progression Pro", "shelf": "5 fichiers gratuits · Plus : Pro", "clip": "25 copies gratuites · Plus : Pro",
+                  "hud": "Indicateurs gratuits · Styles Pro", "calc": "Gratuit · Feuille : Pro", "notifs": "Gratuit · Historique : Pro",
+                  "convert": "Gratuit · Vidéo : Pro", "lock": "Minuteur seulement", "shazam": "Gratuit", "pinch": "Gratuit", "reply": "Gratuit", "codes": "Gratuit", "health": "Gratuit", "snap": "Gratuit", "palette": "Gratuit", "prayer": "Gratuit"},
         "yes": "Oui", "no": "Non mentionné",
         "note": ("D'après le site officiel de chaque app, consulté le {date}. Un tiret veut dire que la fonction n'y est pas mentionnée, "
                  "pas forcément qu'elle n'existe pas. Une erreur ? Dis-le-nous sur GitHub."),
@@ -377,7 +402,12 @@ ALT = {
                  ("Un volume par app", "Baisse le navigateur et garde la musique, directement depuis la notch."),
                  ("Pincement : notes et calculatrice", "Pince deux doigts sur la notch pour envoyer une note dans Rappels, ou écarte-les pour ouvrir la calculatrice scientifique, convertir unités et devises ou vérifier les fuseaux horaires."),
                  ("Cartes Anki dans la notch", "Vois tes cartes à réviser (nouvelles, en cours, révisions) d'un coup d'œil avec un rappel quotidien."),
-                 ("Pauses santé", "Des rappels pour boire, t'étirer ou reposer tes yeux (20-20-20). Ils attendent pendant un appel, en plein écran, en Concentration ou écran verrouillé.")],
+                 ("Pauses santé", "Des rappels pour boire, t'étirer ou reposer tes yeux (20-20-20). Ils attendent pendant un appel, en plein écran, en Concentration ou écran verrouillé."),
+                 ("Les fenêtres rangées", "Glisse une fenêtre sur la notch et choisis sa place : moitié, tiers ou quart. Une palette de commandes (⌃⌥Espace) lance les actions de la notch. Les deux sont gratuites, à activer."),
+                 ("Codes 2FA", "Avec Pro, tes codes à deux facteurs sont dans la notch, chiffrés sur ton Mac, avec Touch ID si tu veux."),
+                 ("Mode privé", "Avec Pro, la notch cache ce que tu choisis pendant que tu partages ton écran."),
+                 ("Enregistrer, dicter, noter", "Avec Pro, enregistre l’écran en MP4 ou en GIF, dicte en maintenant un raccourci, ou fais transcrire et résumer une réunion. Tout reste sur ton Mac."),
+                 ("Ménage", "Avec Pro, trouve les gros fichiers, la place à récupérer et les apps à désinstaller. Rien ne part sans ta confirmation.")],
         "pick_h": "Lequel choisir ?",
         "pick": ("Si tu veux du gratuit et open source avec l'essentiel, Boring Notch et Atoll sont de bons choix. "
                  "Pour avoir les scores en direct et un compagnon en pixels dans ta notch, essaie Dormer. "
@@ -525,7 +555,7 @@ def alt_page(lang: str) -> str:
 </head>
 <body>
 <nav><div class="wrap">
-  <a class="brand" href="{home}" aria-label="Dormer"><img src="/icon-64.png?v=2" alt="" width="32" height="32"><span>Dormer</span></a>
+  <a class="brand" href="{home}" aria-label="Dormer"><img src="/icon-64.png?v=2" alt="Dormer" width="32" height="32"><span>Dormer</span></a>
   <span class="sp"></span>
   {i18n.menu('compare', lang)}
   <a class="navlink" href="{home}">{e(t['nav_home'])}</a>

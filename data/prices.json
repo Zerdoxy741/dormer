@@ -12,17 +12,17 @@
     },
     "NotchNook": {
       "sync": "notchnook",
-      "lifetime": 21.0,
+      "lifetime": 19.0,
       "monthly": 3.0,
       "currency": "USD",
-      "checked": "2026-12-05",
+      "checked": "2026-12-08",
       "source": "https://lo.cafe/notchnook/"
     },
     "Alcove": {
       "sync": null,
       "lifetime": 12.99,
       "currency": "USD",
-      "checked": "2026-11-25",
+      "checked": "2026-12-08",
       "source": "https://tryalcove.com"
     },
     "DynamicLake": {
@@ -37,19 +37,19 @@
       "sync": null,
       "lifetime": 11.99,
       "currency": "USD",
-      "checked": "2026-11-25",
+      "checked": "2026-12-08",
       "source": "https://www.dynamichorizon.app"
     },
     "Boring Notch": {
       "sync": null,
       "free": true,
-      "checked": "2026-11-25",
+      "checked": "2026-12-08",
       "source": "https://github.com/TheBoredTeam/boring.notch"
     },
     "Atoll": {
       "sync": null,
       "free": true,
-      "checked": "2026-11-25",
+      "checked": "2026-12-08",
       "source": "https://github.com/Ebullioscopic/Atoll"
     }
   }

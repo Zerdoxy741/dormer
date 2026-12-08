@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Privacidad · Dormer</title>
-<meta name="description" content="Qué envía Dormer, qué se queda en tu Mac, sus permisos y diagnósticos.">
+<title>Privacidad: lo que se queda en tu Mac · Dormer</title>
+<meta name="description" content="Qué guarda Dormer, la app para la muesca del Mac, en tu equipo, qué envía por Internet, qué permisos pide y cómo funciona el diagnóstico.">
 <meta name="theme-color" content="#1b2147">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" href="/favicon-96.png?v=3" type="image/png" sizes="96x96">
@@ -23,6 +23,7 @@
 <link rel="alternate" hreflang="hi" href="https://dormernotch.com/hi/privacy/">
 <link rel="alternate" hreflang="ar" href="https://dormernotch.com/ar/privacy/">
 <link rel="alternate" hreflang="x-default" href="https://dormernotch.com/privacy/">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Privacidad: lo que se queda en tu Mac · Dormer", "description": "Qué guarda Dormer, la app para la muesca del Mac, en tu equipo, qué envía por Internet, qué permisos pide y cómo funciona el diagnóstico.", "url": "https://dormernotch.com/es/privacy/", "inLanguage": "es", "isPartOf": {"@type": "WebSite", "name": "Dormer", "url": "https://dormernotch.com/es/"}, "publisher": {"@type": "Organization", "name": "Dormer", "url": "https://dormernotch.com/es/", "logo": "https://dormernotch.com/icon.png"}}</script>
 <link rel="preload" href="/fonts/young-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/figtree-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/figtree-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
@@ -91,37 +92,44 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
 </head>
 <body>
 <nav><div class="wrap">
-  <a class="brand" href="/es/" aria-label="Dormer"><img src="/icon-64.png?v=2" alt="" width="32" height="32"><span>Dormer</span></a> <span class="sp"></span> <!--langmenu--><details class="lm"><summary aria-label="Idioma: Español">ES</summary><ul><li><a href="/es/privacy/" lang="en" hreflang="en" onclick="try{localStorage.setItem('lang','en')}catch(e){}">English</a></li><li><a href="/fr/confidentialite/" lang="fr" hreflang="fr" onclick="try{localStorage.setItem('lang','fr')}catch(e){}">Français</a></li><li><a href="/de/privacy/" lang="de" hreflang="de" onclick="try{localStorage.setItem('lang','de')}catch(e){}">Deutsch</a></li><li><a href="/es/privacy/" lang="es" hreflang="es" aria-current="true" onclick="try{localStorage.setItem('lang','es')}catch(e){}">Español</a></li><li><a href="/it/privacy/" lang="it" hreflang="it" onclick="try{localStorage.setItem('lang','it')}catch(e){}">Italiano</a></li><li><a href="/pt-br/privacy/" lang="pt-BR" hreflang="pt-BR" onclick="try{localStorage.setItem('lang','pt-BR')}catch(e){}">Português (Brasil)</a></li><li><a href="/ru/privacy/" lang="ru" hreflang="ru" onclick="try{localStorage.setItem('lang','ru')}catch(e){}">Русский</a></li><li><a href="/ja/privacy/" lang="ja" hreflang="ja" onclick="try{localStorage.setItem('lang','ja')}catch(e){}">日本語</a></li><li><a href="/zh/privacy/" lang="zh-Hans" hreflang="zh-Hans" onclick="try{localStorage.setItem('lang','zh-Hans')}catch(e){}">简体中文</a></li><li><a href="/hi/privacy/" lang="hi" hreflang="hi" onclick="try{localStorage.setItem('lang','hi')}catch(e){}">हिन्दी</a></li><li><a href="/ar/privacy/" lang="ar" hreflang="ar" onclick="try{localStorage.setItem('lang','ar')}catch(e){}">العربية</a></li></ul></details><!--/langmenu--> <a class="navlink" href="/es/">Inicio</a>
+  <a class="brand" href="/es/" aria-label="Dormer"><img src="/icon-64.png?v=2" alt="Dormer" width="32" height="32"><span>Dormer</span></a> <span class="sp"></span> <!--langmenu--><details class="lm"><summary aria-label="Idioma: Español">ES</summary><ul><li><a href="/es/privacy/" lang="en" hreflang="en" onclick="try{localStorage.setItem('lang','en')}catch(e){}">English</a></li><li><a href="/fr/confidentialite/" lang="fr" hreflang="fr" onclick="try{localStorage.setItem('lang','fr')}catch(e){}">Français</a></li><li><a href="/de/privacy/" lang="de" hreflang="de" onclick="try{localStorage.setItem('lang','de')}catch(e){}">Deutsch</a></li><li><a href="/es/privacy/" lang="es" hreflang="es" aria-current="true" onclick="try{localStorage.setItem('lang','es')}catch(e){}">Español</a></li><li><a href="/it/privacy/" lang="it" hreflang="it" onclick="try{localStorage.setItem('lang','it')}catch(e){}">Italiano</a></li><li><a href="/pt-br/privacy/" lang="pt-BR" hreflang="pt-BR" onclick="try{localStorage.setItem('lang','pt-BR')}catch(e){}">Português (Brasil)</a></li><li><a href="/ru/privacy/" lang="ru" hreflang="ru" onclick="try{localStorage.setItem('lang','ru')}catch(e){}">Русский</a></li><li><a href="/ja/privacy/" lang="ja" hreflang="ja" onclick="try{localStorage.setItem('lang','ja')}catch(e){}">日本語</a></li><li><a href="/zh/privacy/" lang="zh-Hans" hreflang="zh-Hans" onclick="try{localStorage.setItem('lang','zh-Hans')}catch(e){}">简体中文</a></li><li><a href="/hi/privacy/" lang="hi" hreflang="hi" onclick="try{localStorage.setItem('lang','hi')}catch(e){}">हिन्दी</a></li><li><a href="/ar/privacy/" lang="ar" hreflang="ar" onclick="try{localStorage.setItem('lang','ar')}catch(e){}">العربية</a></li></ul></details><!--/langmenu--> <a class="navlink" href="/es/">Inicio</a>
 </div></nav>
 <div class="mt" role="note" lang="es"><p>Traducción automática. Prevalece la <a href="/privacy/">versión en inglés</a>.</p></div>
 <header><div class="wrap narrow">
   <h1>Privacidad</h1>
   <p class="lead">Dormer guarda casi todo en tu Mac. Aquí tienes exactamente qué sale de él y cuándo.</p>
-  <p class="updated">Actualizado el 5 de diciembre de 2026</p>
+  <p class="updated">Actualizado el 8 de diciembre de 2026</p>
 </div></header>
 <main class="wrap narrow doc">
 <section>
 <h2>Lo esencial</h2>
 <p>Preguntas sobre tus datos: <a href="mailto:info@dormernotch.com">info@dormernotch.com</a>.</p>
-<p>Dormer no tiene cuenta ni publicidad. No te rastrea: lo único que envía por sí mismo son <a href="#statistics">recuentos anónimos</a> («una instalación más», «una actualización más», «un Mac más usó Dormer hoy»), sin identificador, y puedes desactivarlos. Casi todo se queda en tu Mac. Cuando una función necesita internet, envía solo lo que necesita, y solo si la has activado.</p>
+<p>Dormer no tiene cuenta ni publicidad. No te rastrea: lo único que envía por sí solo son <a href="#statistics">recuentos anónimos</a> («una instalación más», «una actualización más», «un Mac más ha usado Dormer hoy»), sin ningún identificador, y puedes desactivarlos. Casi todo se queda en tu Mac. Cuando una función necesita internet, envía solo lo necesario. La <a href="#internet">lista completa</a> está más abajo.</p>
 
 <h2>Permisos</h2>
 <p>macOS pide cada permiso cuando una función lo necesita. Puedes decir que no: solo dejarán de funcionar las funciones que lo necesitan.</p>
 <ul>
-<li><strong>Accesibilidad:</strong> para mostrar el volumen y el brillo en el notch en lugar de los indicadores propios de macOS, para seguir las llamadas y ChatGPT y para ejecutar el selector de ventanas. Dormer no graba lo que escribes; el selector solo lee teclas mientras está en pantalla. También permite a Dormer ver cuándo Gemini o Perplexity está respondiendo en tu navegador: solo lee la dirección de la pestaña (o el título de la ventana) y las etiquetas de los botones, no la página.</li>
+<li><strong>Accesibilidad:</strong> para mostrar el volumen y el brillo en el notch en lugar de los indicadores de macOS, mostrar tus notificaciones, seguir las llamadas y ChatGPT, ordenar tus ventanas, hacer funcionar el selector de ventanas y ofrecer acciones sobre el texto que selecciones. Dormer no registra lo que escribes; el selector solo lee las teclas mientras está en pantalla. También le permite ver cuándo Gemini o Perplexity están respondiendo en tu navegador: lee solo la dirección de la pestaña (o el título de la ventana) y las etiquetas de los botones, no la página.</li>
 <li><strong>Sonido del Mac:</strong> para mover el ecualizador con la música. El sonido se analiza en directo; no se graba nada. Excepto durante las notas de reunión que tú mismo inicias (Dormer Pro).</li>
 <li><strong>Música y Spotify:</strong> para mostrar y controlar la canción actual.</li>
 <li><strong>Calendario y Recordatorios:</strong> para tus próximos eventos y para posponer un recordatorio desde el notch. Nada sale de tu Mac.</li>
 <li><strong>Micrófono (opcional):</strong> para Shazam, unos segundos cuando lo pides, y para el dictado y las notas de reunión (Dormer Pro) mientras grabas. La voz se transcribe en tu Mac; no se envía nada.</li>
 <li><strong>Reconocimiento de voz (opcional):</strong> para el dictado y las notas de reunión, en tu Mac.</li>
 <li><strong>Automatización (opcional):</strong> para enviar una respuesta en Mensajes y para leer y controlar la música de un navegador.</li>
-<li><strong>Ubicación (opcional):</strong> para el tiempo, redondeada a unos 1 km.</li>
+<li><strong>Ubicación (opcional):</strong> para el tiempo y los horarios de oración, redondeada a 1 km aproximadamente. Tu Mac calcula los horarios.</li>
+<li><strong>Cámara (opcional):</strong> para el espejo, encendida solo mientras está abierto.</li>
+<li><strong>Contactos (opcional):</strong> para la foto de quien te llama, solo durante la llamada.</li>
+<li><strong>Fotos (opcional):</strong> para mostrar el álbum que elijas en el widget Foto. Nada sale de tu Mac.</li>
+<li><strong>Carpetas Escritorio y Documentos (opcional):</strong> para detectar tus nuevas capturas de pantalla, solo si activas la opción.</li>
+<li><strong>Acceso total al disco (opcional):</strong> para que Limpieza (Dormer Pro) vea más carpetas. Solo lee nombres y tamaños.</li>
 <li><strong>Bluetooth y red local:</strong> para la animación de los AirPods y para encontrar Mac cercanos que ejecuten Dormer (Escuchar juntos).</li>
 <li><strong>Grabación de pantalla (opcional):</strong> solo para adjuntar una captura a una pregunta, para las vistas previas de ventanas en el selector y en el Dock (en memoria), para grabar tu pantalla (el video se guarda en tu Mac) o, con «Mira tu pantalla», para la mascota. En este último caso, la IA de Apple en el dispositivo describe la imagen en tu Mac y luego la olvida: no se envía nada. Las vistas previas y la mirada de la mascota a la pantalla están desactivadas por defecto.</li>
 </ul>
 
 <h2>Portapapeles</h2>
-<p>El historial del portapapeles se queda en memoria: nunca se escribe en el disco, nunca se envía y desaparece al salir de Dormer. Omite las contraseñas: las copias que los gestores de contraseñas marcan como ocultas y todo lo copiado desde Acceso a Llaveros, la app Contraseñas, 1Password, Bitwarden, KeePassXC, Dashlane, LastPass, Proton Pass y algunos más. Puedes desactivarlo en los ajustes.</p>
+<p>Por defecto, el historial del portapapeles se queda en memoria: desaparece al salir de Dormer. Con Dormer Pro puedes activar «Conservar el historial tras reiniciar» (desactivado al principio). El historial se guarda entonces en tu Mac, cifrado, con la clave en el Llavero, durante 1, 7 o 30 días. La información sensible nunca se conserva.</p>
+<p>Dormer no envía lo que copias. Hay algo que conviene saber sobre los enlaces: cuando copias un enlace web, Dormer pide la página al sitio para mostrar su título, imagen e icono. El sitio ve entonces tu dirección IP, como si hubieras abierto la página. Los enlaces a tu red local y las copias detectadas como sensibles no se consultan.</p>
+<p>El historial omite las contraseñas: las copias que los gestores de contraseñas marcan como ocultas, y todo lo que se copia desde Acceso a Llaveros, la app Contraseñas, 1Password, Bitwarden, KeePassXC, Dashlane, LastPass, Proton Pass y algunos más. Puedes desactivar el historial en los ajustes.</p>
 
 <h2>Notificaciones, ventanas y archivos adjuntos a la IA</h2>
 <ul>
@@ -140,7 +148,7 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
 </ul>
 
 <h2>Diagnóstico</h2>
-<p>Cuando haces clic en <strong>Ajustes › General › Informar de un problema…</strong> y luego en <strong>Enviar</strong>, Dormer envía un diagnóstico a su creador. No sale nada sin ese clic, y puedes leerlo todo antes de enviarlo.</p>
+<p>Cuando haces clic en <strong>Ajustes › Acerca de › Informar de un problema…</strong> y después en <strong>Enviar</strong>, Dormer envía un diagnóstico a su creador. Nada sale sin ese clic, y puedes leerlo todo antes de enviarlo.</p>
 <p><strong>Qué se envía:</strong></p>
 <ul>
 <li>lo que escribes y tu nombre si lo das (opcional);</li>
@@ -171,8 +179,13 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
 <p>Al final de la página de inicio, las insignias de los sitios que presentan Dormer (como MacTools Pro) se cargan desde esos sitios: ven la dirección IP usada para conectarse, como con cualquier imagen de otro sitio.</p>
 <p>En la página de inicio, el botón de compra de Dormer Pro abre el pago de Polar encima de la página. Su script se carga desde jsDelivr (cdn.jsdelivr.net), que ve la dirección IP usada para conectarse. Lo que introduces para pagar va directamente a Polar, nunca a Dormer.</p>
 
-<h2>Funciones que usan internet</h2>
+<h2 id="internet">Funciones que usan internet</h2>
 <ul>
+<li><strong>Vista previa de enlaces copiados:</strong> la página enlazada se pide a su sitio (consulta <em>Portapapeles</em>).</li>
+<li><strong>Estado de los servicios de IA:</strong> mientras la página de uso de la IA está abierta, Dormer lee las páginas de estado públicas de Anthropic y OpenAI (status.anthropic.com y status.openai.com), como máximo cada 10 minutos.</li>
+<li><strong>Iconos de sitios (desactivado por defecto):</strong> para una notificación web o un servicio 2FA desconocido, Dormer pide una vez el icono al sitio y lo guarda en tu Mac.</li>
+<li><strong>Precio de Dormer Pro:</strong> la página Dormer Pro de los ajustes pide el precio actual a dormernotch.com.</li>
+<li><strong>Widgets y actividades personalizados (Dormer Pro):</strong> Dormer llama a la dirección o ejecuta el comando que le hayas indicado.</li>
 <li><strong>Actualizaciones:</strong> Dormer pregunta a GitHub si hay una versión nueva y solo instala una actualización firmada con el mismo certificado que la app instalada o con el certificado «Developer ID» de Apple de Dormer.</li>
 <li><strong>Licencia Pro:</strong> tu clave de licencia se comprueba con Polar, que gestiona las compras.</li>
 <li><strong>Tiempo:</strong> la ubicación aproximada del Mac (a unos 1 km) o el nombre de la ciudad se envía a Open-Meteo. Sirve para el pronóstico y la calidad del aire. La ciudad que escribes en los ajustes también se busca en Open-Meteo.</li>
