@@ -1862,5 +1862,11 @@
  "site.blog-mac-file-shelf-airdrop.6d431dc7c3": "Источники",
  "site.blog-mac-file-shelf-airdrop.c3c50213b5": "<strong>Попробуй Dormer бесплатно.</strong> Для MacBook с чипом Apple и вырезом, на macOS 14.2 или новее. 14-дневный пробный период Dormer Pro начинается при первом открытии Dormer. Без учётной записи и без карты.",
  "site.blog-mac-file-shelf-airdrop.d75ac97287": "<a class=\"btn\" href=\"/\">Получить Dormer</a>",
- "site.blog-mac-file-shelf-airdrop.40a74e1a2f": "<span>© 2026 Dormer</span> <a href=\"/\">Назад к Dormer</a> <a href=\"/blog/\">Блог</a> <a href=\"/compare/\">Сравнить приложения для выреза</a> <a href=\"/changelog/\">Версии</a> <a href=\"/privacy/\">Конфиденциальность</a> <a href=\"https://github.com/Zerdoxy741/dormer\">GitHub</a>"
+ "site.blog-mac-file-shelf-airdrop.40a74e1a2f": "<span>© 2026 Dormer</span> <a href=\"/\">Назад к Dormer</a> <a href=\"/blog/\">Блог</a> <a href=\"/compare/\">Сравнить приложения для выреза</a> <a href=\"/changelog/\">Версии</a> <a href=\"/privacy/\">Конфиденциальность</a> <a href=\"https://github.com/Zerdoxy741/dormer\">GitHub</a>",
+ "site.blog-macbook-notch-customization.4723a47152": "Чёлка MacBook: настройте её как Dynamic Island · Dormer",
+ "site.blog-macbook-notch-customization.dd4fdd7a08": "Есть ли Dynamic Island на Mac?",
+ "site.blog-macbook-notch-customization.15cf65b018": "Apple представила его в октябре 2026 года на MacBook Pro с дисплеем PROLED XDR. На MacBook с чёлкой приложение вроде Dormer даёт ей похожую роль: музыка, таймеры и живые активности.",
+ "site.blog-macbook-notch-customization.1ed6e8558b": "<a href=\"https://www.apple.com/newsroom/2026/10/apple-unveils-groundbreaking-macbook-pro-with-proled-xdr-display/\">Apple представляет MacBook Pro с дисплеем PROLED XDR, Apple Newsroom</a>",
+ "site.blog-mac-timer-widget.d93d2a43f5": "Таймер на Mac: как поставить таймер · Dormer",
+ "site.blog-mac-file-shelf-airdrop.c065852257": "AirDrop на Mac: отправка файлов с полки · Dormer"
 }

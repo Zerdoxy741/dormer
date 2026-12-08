@@ -1862,5 +1862,11 @@
  "site.blog-mac-file-shelf-airdrop.6d431dc7c3": "المصادر",
  "site.blog-mac-file-shelf-airdrop.c3c50213b5": "<strong>جرّب Dormer مجانًا.</strong> لأجهزة MacBook بشريحة Apple ونوتش، مع macOS 14.2 أو أحدث. تبدأ تجربة Dormer Pro لمدة 14 يومًا عند فتح Dormer أول مرة. بلا حساب وبلا بطاقة.",
  "site.blog-mac-file-shelf-airdrop.d75ac97287": "<a class=\"btn\" href=\"/\">احصل على Dormer</a>",
- "site.blog-mac-file-shelf-airdrop.40a74e1a2f": "<span>© 2026 Dormer</span> <a href=\"/\">العودة إلى Dormer</a> <a href=\"/blog/\">المدونة</a> <a href=\"/compare/\">قارن تطبيقات النوتش</a> <a href=\"/changelog/\">الإصدارات</a> <a href=\"/privacy/\">الخصوصية</a> <a href=\"https://github.com/Zerdoxy741/dormer\">GitHub</a>"
+ "site.blog-mac-file-shelf-airdrop.40a74e1a2f": "<span>© 2026 Dormer</span> <a href=\"/\">العودة إلى Dormer</a> <a href=\"/blog/\">المدونة</a> <a href=\"/compare/\">قارن تطبيقات النوتش</a> <a href=\"/changelog/\">الإصدارات</a> <a href=\"/privacy/\">الخصوصية</a> <a href=\"https://github.com/Zerdoxy741/dormer\">GitHub</a>",
+ "site.blog-macbook-notch-customization.4723a47152": "نوتش MacBook: خصّصه مثل Dynamic Island · Dormer",
+ "site.blog-macbook-notch-customization.dd4fdd7a08": "هل توجد Dynamic Island على Mac؟",
+ "site.blog-macbook-notch-customization.15cf65b018": "قدّمتها Apple في أكتوبر 2026 على MacBook Pro بشاشة PROLED XDR. وعلى MacBook ذي النوتش، يمنح تطبيق مثل Dormer النوتش دورًا مشابهًا، بالموسيقى والمؤقتات والأنشطة المباشرة.",
+ "site.blog-macbook-notch-customization.1ed6e8558b": "<a href=\"https://www.apple.com/newsroom/2026/10/apple-unveils-groundbreaking-macbook-pro-with-proled-xdr-display/\">Apple تكشف عن MacBook Pro بشاشة PROLED XDR، ‏Apple Newsroom</a>",
+ "site.blog-mac-timer-widget.d93d2a43f5": "مؤقت Mac: كيف تضبط مؤقتًا · Dormer",
+ "site.blog-mac-file-shelf-airdrop.c065852257": "AirDrop على Mac: أرسل الملفات من رف · Dormer"
 }

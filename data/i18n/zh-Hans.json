@@ -1862,5 +1862,11 @@
  "site.blog-mac-file-shelf-airdrop.6d431dc7c3": "来源",
  "site.blog-mac-file-shelf-airdrop.c3c50213b5": "<strong>免费试用 Dormer。</strong>适用于搭载 Apple 芯片、带刘海并运行 macOS 14.2 或更高版本的 MacBook。14 天 Dormer Pro 试用从你首次打开 Dormer 时开始。无需账户，无需银行卡。",
  "site.blog-mac-file-shelf-airdrop.d75ac97287": "<a class=\"btn\" href=\"/\">获取 Dormer</a>",
- "site.blog-mac-file-shelf-airdrop.40a74e1a2f": "<span>© 2026 Dormer</span> <a href=\"/\">返回 Dormer</a> <a href=\"/blog/\">博客</a> <a href=\"/compare/\">对比刘海应用</a> <a href=\"/changelog/\">版本</a> <a href=\"/privacy/\">隐私</a> <a href=\"https://github.com/Zerdoxy741/dormer\">GitHub</a>"
+ "site.blog-mac-file-shelf-airdrop.40a74e1a2f": "<span>© 2026 Dormer</span> <a href=\"/\">返回 Dormer</a> <a href=\"/blog/\">博客</a> <a href=\"/compare/\">对比刘海应用</a> <a href=\"/changelog/\">版本</a> <a href=\"/privacy/\">隐私</a> <a href=\"https://github.com/Zerdoxy741/dormer\">GitHub</a>",
+ "site.blog-macbook-notch-customization.4723a47152": "MacBook 刘海：像灵动岛一样自定 · Dormer",
+ "site.blog-macbook-notch-customization.dd4fdd7a08": "Mac 上有灵动岛吗？",
+ "site.blog-macbook-notch-customization.15cf65b018": "Apple 于 2026 年 10 月在配备 PROLED XDR 显示屏的 MacBook Pro 上推出了灵动岛。在带刘海的 MacBook 上，Dormer 之类的应用能让刘海发挥类似作用，显示音乐、计时器和实时活动。",
+ "site.blog-macbook-notch-customization.1ed6e8558b": "<a href=\"https://www.apple.com/newsroom/2026/10/apple-unveils-groundbreaking-macbook-pro-with-proled-xdr-display/\">Apple 发布配备 PROLED XDR 显示屏的 MacBook Pro（Apple Newsroom）</a>",
+ "site.blog-mac-timer-widget.d93d2a43f5": "Mac 计时器：如何在 Mac 上设置计时器 · Dormer",
+ "site.blog-mac-file-shelf-airdrop.c065852257": "Mac 隔空投送：从暂存架发送文件 · Dormer"
 }
