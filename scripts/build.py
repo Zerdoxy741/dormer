@@ -652,7 +652,7 @@ RELATED_TITLE = {"en": "Related guides", "de": "Weitere Anleitungen", "es": "Gu√
 
 
 def finish_blog():
-    """On every written article, in each language: links to three other articles, and FAQPage structured data
+    """On every written article, in each language: links to up to three other articles, and FAQPage structured data
     made from the questions of the page, so both stay in step with the text without anything to translate."""
     slugs = [p["slug"] for p in blog.POSTS]
     plain = lambda s: " ".join(html.unescape(re.sub(r"<[^>]+>", "", s)).split())
@@ -663,7 +663,7 @@ def finish_blog():
         pre = f"/{folder}" if folder else ""
         for n, slug in enumerate(slugs):
             page = pages_[slug]
-            others = [slugs[(n + k) % len(slugs)] for k in (1, 2, 3)]
+            others = [slugs[(n + k) % len(slugs)] for k in range(1, min(4, len(slugs)))]  # never itself
             items = "".join(f'<li><a href="{pre}/blog/{s}/">{titles[s]}</a></li>\n' for s in others)
             assert blog.RELATED in page, f"{folder} {slug}: related marker lost"
             page = page.replace(blog.RELATED, f'<h2 id="related">{RELATED_TITLE[lang]}</h2>\n<ul>\n{items}</ul>')
