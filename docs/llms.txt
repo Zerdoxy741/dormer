@@ -40,6 +40,9 @@ The home page follows one day of a MacBook notch, from 9:38 in the morning to 23
 - [Versions and checksums](https://dormernotch.com/changelog/): release notes and SHA-256 for every version
 - [Blog](https://dormernotch.com/blog/): guides for Mac and MacBook notch users
 - [Mac volume mixer guide](https://dormernotch.com/blog/mac-volume-mixer/): why macOS has no per-app volume mixer, what its Sound settings do, and how to control each app's volume from the notch with Dormer
+- [MacBook notch customization guide](https://dormernotch.com/blog/macbook-notch-customization/): what macOS can change around the notch, and the layouts, widgets and colors Dormer adds, free and Pro
+- [Mac timer guide](https://dormernotch.com/blog/mac-timer-widget/): timers with the Clock app and Siri on Mac, and a countdown shown in the MacBook notch
+- [Mac file shelf and AirDrop guide](https://dormernotch.com/blog/mac-file-shelf-airdrop/): how to use AirDrop on a Mac, and how to collect files on a shelf in the notch before sending them
 
 ## Download
 
