@@ -1,5 +1,44 @@
 [
   {
+    "slug": "macbook-notch-customization",
+    "title": "MacBook Notch Customization: Layouts, Widgets and Colors",
+    "desc": "Make the MacBook notch yours: what macOS lets you change, and how to add widgets, pick a layout and set your colors with a notch app.",
+    "date": "2026-12-08",
+    "cover": "cover.jpg",
+    "cover_alt": "An open MacBook notch filled with widgets, next to round color swatches and a sleeping cat",
+    "cover_size": [
+      1260,
+      720
+    ],
+    "seo_title": "MacBook Notch Customization: Widgets and Colors"
+  },
+  {
+    "slug": "mac-timer-widget",
+    "title": "Mac Timer Widget: Keep the Countdown in Sight",
+    "desc": "How to set a timer on a Mac with Clock or Siri, and how to keep a countdown visible in the MacBook notch while you work.",
+    "date": "2026-12-08",
+    "cover": "cover.jpg",
+    "cover_alt": "A large kitchen-style timer dial under a MacBook notch, with a sleeping cat",
+    "cover_size": [
+      1260,
+      720
+    ],
+    "seo_title": "Mac Timer Widget: Keep a Countdown in Sight"
+  },
+  {
+    "slug": "mac-file-shelf-airdrop",
+    "title": "Mac File Shelf: AirDrop Files From the Notch",
+    "desc": "Use AirDrop on a Mac, then add a file shelf in the MacBook notch to collect files, shrink them and send them when you are ready.",
+    "date": "2026-12-08",
+    "cover": "cover.jpg",
+    "cover_alt": "Files gathering on a shelf under a MacBook notch and travelling to a phone",
+    "cover_size": [
+      1260,
+      720
+    ],
+    "seo_title": "Mac File Shelf and AirDrop: Send Files Faster"
+  },
+  {
     "slug": "mac-alt-tab",
     "title": "Mac Alt Tab: Switch Windows Like on Windows",
     "desc": "Command-Tab only switches apps. Here is how to get a real alt tab on Mac, with built-in shortcuts or a window switcher that shows every window.",
