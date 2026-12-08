@@ -131,7 +131,7 @@ nav .links a:hover{color:var(--ink)}
 .house[data-c="7"] .dfile.f1{opacity:.28}
 
 /* the notch: black, ears at the top like the real one, a light that hugs it */
-.nt{position:absolute;left:640px;top:0;width:330px;height:32px;transform:translateX(-50%);z-index:5;
+.nt{position:absolute;left:50%;top:0;width:330px;height:32px;transform:translateX(-50%);z-index:5;
   font:13.5px/1.35 -apple-system,BlinkMacSystemFont,"SF Pro Text","Helvetica Neue",sans-serif;color:#fff;letter-spacing:0}
 .nt-shape{position:absolute;inset:0;background:#000;border-radius:0 0 var(--r,12px) var(--r,12px)}
 .nt-shape::before,.nt-shape::after{content:"";position:absolute;top:0;width:10px;height:10px;background:radial-gradient(circle at var(--ex) 100%,transparent 9.5px,#000 10px)}
@@ -1594,7 +1594,7 @@ function drawCat(cv, eyes){ // eyes: 'open' | 'left' | 'right' | 'closed' | 'hap
 
   // the companion: from the notch to the top of each window and back, chasing its ball
   let catT0 = 0;
-  const P = 3, spots = [{ x:812, y:32 }, { x:300, y:380 }, { x:790, y:470 }, { x:300, y:380 }];
+  const P = 3, spots = [{ x:800, y:32 }, { x:300, y:380 }, { x:790, y:470 }, { x:300, y:380 }];
   function drawCompanion(now){
     if (!cat || house.dataset.c !== '10') return;
     if (RM.matches) { drawCat(cat, 'open'); cat.style.transform = `translate(${spots[0].x - 36}px,${spots[0].y - 2}px)`; ball.style.opacity = 0; return; }
