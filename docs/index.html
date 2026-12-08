@@ -105,15 +105,22 @@ nav .links a:hover{color:var(--ink)}
 .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .story{position:relative;padding:0;margin-top:-8px}
 .st-pin{position:relative;height:100vh;height:100svh;overflow:hidden}
-.js .story{height:calc(100vh + var(--steps,10.6) * 86vh)}
+.js .story{height:calc(100vh + var(--steps,20.6) * 86vh)}
 .js .st-pin{position:sticky;top:0}
-.st-view{position:absolute;left:0;right:0;top:0;bottom:var(--capH,200px)}
+.st-view{position:absolute;left:0;right:0;top:0;bottom:var(--capH,236px)}
 .house{position:absolute;left:0;top:0;width:1280px;height:800px;transform-origin:0 0;will-change:transform}
 .house .roof{position:absolute;left:-6%;width:112%;bottom:100%;height:auto;display:block;pointer-events:none;overflow:visible}
+.house .roof image,.nest svg image{image-rendering:crisp-edges;image-rendering:pixelated}
 .house .roof .glow{opacity:0;transition:opacity .7s ease-out}
 .house.lit .roof .glow{opacity:1}
 .screen{position:absolute;inset:0;border-radius:0 0 34px 34px;overflow:hidden;background:linear-gradient(180deg,#2c3577 0%,#232a62 45%,#1a1f4a 100%);
   border:12px solid #0b0d1d;border-top:0;box-shadow:0 60px 110px -40px rgba(4,6,20,.85);text-align:left;user-select:none;-webkit-user-select:none}
+.screen{isolation:isolate}
+.screen::before,.screen::after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;opacity:0;transition:opacity 1.2s ease}
+.screen::before{background:linear-gradient(180deg,#2a1f55 0%,#4a2a4e 60%,#6a3446 100%)}
+.screen::after{background:linear-gradient(180deg,#0b0e26 0%,#0e1230 100%)}
+.house[data-tod=e] .screen::before{opacity:.7}
+.house[data-tod=n] .screen::after{opacity:.72}
 .screen .wall{position:absolute;left:0;right:0;bottom:0;width:100%;height:auto;pointer-events:none}
 .menubar{position:relative;height:32px;display:flex;align-items:center;justify-content:space-between;padding:0 18px;font:13px/1 -apple-system,BlinkMacSystemFont,"SF Pro Text",var(--sans);color:rgba(255,255,255,.82);background:rgba(8,10,30,.3)}
 .menubar .l,.menubar .r{display:flex;gap:18px}
@@ -128,7 +135,7 @@ nav .links a:hover{color:var(--ink)}
 .dfile i{display:block;width:48px;height:60px;margin:0 auto 5px;border-radius:8px;background:linear-gradient(160deg,#fff,#e2dccf);position:relative;box-shadow:0 4px 10px rgba(0,0,0,.35)}
 .dfile i:after{content:attr(data-x);position:absolute;bottom:8px;left:0;right:0;font-style:normal;font-size:10px;font-weight:800;color:var(--tile)}
 .dfile.f1{top:70px}.dfile.f2{top:180px}.dfile.f3{top:290px}
-.house[data-c="7"] .dfile.f1{opacity:.28}
+.house[data-k="shelf"] .dfile.f1{opacity:.28}
 
 /* the notch: black, ears at the top like the real one, a light that hugs it */
 .nt{position:absolute;left:50%;top:0;width:330px;height:32px;transform:translateX(-50%);z-index:5;
@@ -149,22 +156,23 @@ nav .links a:hover{color:var(--ink)}
 .nt[data-glow] .nt-glow{opacity:1}
 .nt[data-glow=claude]{--gl:#f0935f}
 .nt[data-glow=lamp]{--gl:rgba(255,207,112,.55)}
+.nt[data-glow=call]{--gl:rgba(48,209,88,.6)}
 .nt-body{position:absolute;inset:0;overflow:hidden;border-radius:0 0 var(--r,12px) var(--r,12px);container-type:inline-size}
 /* one view per moment; the shape moves first, the content follows */
 .nv{position:absolute;inset:0;opacity:0;visibility:hidden;transform:scale(.965);filter:blur(5px);
   transition:opacity .16s ease,transform .16s ease,filter .16s ease,visibility 0s linear .16s}
 .nv.on{opacity:1;visibility:visible;transform:none;filter:none;transition:opacity .38s ease .17s,transform .5s cubic-bezier(.2,.9,.25,1) .17s,filter .38s ease .17s,visibility 0s}
-/* the app's own SF Symbols, from one sheet (8 × 7 cells of 64 px, each drawn at 44 pt): font-size = the symbol's point size */
+/* the app's own SF Symbols, from one sheet (8 × 11 cells of 64 px, each drawn at 44 pt): font-size = the symbol's point size */
 .sf{display:inline-block;flex:none;width:1.4545em;height:1.4545em;margin:-.2273em;vertical-align:middle;background:currentColor;
-  -webkit-mask:url(/sym.png) no-repeat;mask:url(/sym.png) no-repeat;-webkit-mask-size:800% 700%;mask-size:800% 700%;
-  -webkit-mask-position:calc(var(--x,0) * 100% / 7) calc(var(--y,0) * 100% / 6);mask-position:calc(var(--x,0) * 100% / 7) calc(var(--y,0) * 100% / 6)}
+  -webkit-mask:url(/sym.png?v=11) no-repeat;mask:url(/sym.png?v=11) no-repeat;-webkit-mask-size:800% 1100%;mask-size:800% 1100%;
+  -webkit-mask-position:calc(var(--x,0) * 100% / 7) calc(var(--y,0) * 100% / 10);mask-position:calc(var(--x,0) * 100% / 7) calc(var(--y,0) * 100% / 10)}
 .i-house{--x:0;--y:0}.i-tray{--x:1;--y:0}.i-clip{--x:2;--y:0}.i-spark{--x:3;--y:0}.i-more{--x:4;--y:0}.i-gear{--x:5;--y:0}.i-wx{--x:6;--y:0}.i-cal{--x:7;--y:0}
 .i-back{--x:0;--y:1}.i-pause{--x:1;--y:1}.i-play{--x:2;--y:1}.i-fwd{--x:3;--y:1}.i-shuf{--x:4;--y:1}.i-mac{--x:5;--y:1}.i-video{--x:6;--y:1}.i-sun{--x:7;--y:1}
 .i-ast{--x:0;--y:2}.i-hand{--x:1;--y:2}.i-x{--x:2;--y:2}.i-down{--x:3;--y:2}.i-timer{--x:4;--y:2}.i-check{--x:5;--y:2}.i-vol{--x:6;--y:2}.i-chev{--x:7;--y:2}
 .i-photo{--x:0;--y:3}.i-playr{--x:1;--y:3}.i-doc{--x:2;--y:3}.i-paste{--x:3;--y:3}.i-share{--x:4;--y:3}.i-trash{--x:5;--y:3}.i-air{--x:6;--y:3}.i-comp{--x:7;--y:3}
 .i-conv{--x:0;--y:4}.i-arch{--x:1;--y:4}.i-bg{--x:2;--y:4}.i-plus{--x:3;--y:4}.i-ball{--x:4;--y:4}.i-chl{--x:5;--y:4}.i-chr{--x:6;--y:4}.i-rich{--x:7;--y:4}
 .i-phone{--x:0;--y:5}.i-zz{--x:1;--y:5}.i-note{--x:2;--y:5}.i-quote{--x:3;--y:5}.i-list{--x:4;--y:5}.i-heart{--x:5;--y:5}.i-search{--x:6;--y:5}.i-split{--x:7;--y:5}
-.i-court{--x:0;--y:6}
+.i-court{--x:0;--y:6}.i-bell{--x:1;--y:6}.i-msg{--x:2;--y:6}.i-hang{--x:3;--y:6}.i-copy{--x:4;--y:6}.i-eq{--x:5;--y:6}.i-pin{--x:6;--y:6}.i-drop{--x:7;--y:6}.i-ocr{--x:0;--y:7}.i-moon{--x:1;--y:7}.i-kbd{--x:2;--y:7}.i-undo{--x:3;--y:7}.i-game{--x:4;--y:7}.i-spk{--x:5;--y:7}.i-head{--x:6;--y:7}.i-link{--x:7;--y:7}.i-pal{--x:0;--y:8}.i-grid{--x:1;--y:8}.i-lock{--x:2;--y:8}.i-imp{--x:3;--y:8}.i-disk{--x:4;--y:8}.i-fold{--x:5;--y:8}.i-up{--x:6;--y:8}.i-clipf{--x:7;--y:8}.i-mail{--x:0;--y:9}.i-globe{--x:1;--y:9}.i-updn{--x:2;--y:9}.i-cmd{--x:3;--y:9}.i-mute{--x:4;--y:9}.i-mic{--x:5;--y:9}.i-term{--x:6;--y:9}.i-redo{--x:7;--y:9}.i-star{--x:0;--y:10}.i-clock{--x:1;--y:10}
 
 /* the bar in the camera row: tabs on the left, status on the right (11 pt symbols, as in the app) */
 .nbar{position:absolute;left:18px;right:18px;top:0;height:34px;display:flex;align-items:center;color:rgba(255,255,255,.55);font-size:12px}
@@ -200,7 +208,7 @@ nav .links a:hover{color:var(--ink)}
   transition:transform .3s cubic-bezier(.5,0,.75,0),opacity .12s linear .18s}
 .bub.r{left:calc(100% + 6px);transform:translateX(-72px) scale(.6)}
 .bub.l{right:calc(100% + 6px);transform:translateX(72px) scale(.6)}
-.house[data-c="6"] .bub.on{opacity:1;transform:none;transition:transform .62s cubic-bezier(.3,1.45,.5,1),opacity .1s linear}
+.house[data-k="bubbles"] .bub.on{opacity:1;transform:none;transition:transform .62s cubic-bezier(.3,1.45,.5,1),opacity .1s linear}
 .bub b{font-weight:600;margin-left:-2px;padding-right:9px;white-space:nowrap}
 .bub .ring,.bub .ast{width:24px;height:24px;display:grid;place-items:center;flex:none}
 .bub .ring svg{grid-area:1/1;width:15.5px;height:15.5px;transform:rotate(-90deg)}
@@ -289,7 +297,7 @@ nav .links a:hover{color:var(--ink)}
 .now::after{content:"";order:1;flex:1;height:2px;border-radius:2px;background:currentColor}
 .now em{order:2;font:700 11.5px/1 -apple-system,BlinkMacSystemFont,var(--sans);font-style:normal;font-variant-numeric:tabular-nums}
 .join{align-self:center;border-radius:99px;background:var(--lamp);color:#241c33;font-weight:700;font-size:12px;padding:5px 11px;white-space:nowrap}
-@container (max-width:560px){.hgrid{grid-template-columns:1fr;grid-auto-rows:auto;align-content:start}.hgrid .cal .ev:not(.meet){display:none}.mus .art{width:80px;height:80px}.nbar .s-hide,.mline .s-hide{display:none}.tabs .tb:nth-child(3){display:none}}
+@container (max-width:560px){.hgrid{grid-template-columns:1fr;grid-auto-rows:auto;align-content:start}.hgrid .cal .ev:not(.meet){display:none}.mus .art{width:80px;height:80px}.nbar .s-hide,.mline .s-hide{display:none}.tabs .tb:nth-child(3):not(.on){display:none}}
 
 /* Claude Code asks: the app's request card */
 .ask{display:flex;flex-direction:column;justify-content:center;height:100%;padding:34px 20px 12px}
@@ -352,7 +360,7 @@ nav .links a:hover{color:var(--ink)}
 .tl small{font-size:11px;color:rgba(255,255,255,.45);white-space:nowrap}
 .tl.air{border-color:rgba(64,140,255,.55);background:rgba(20,48,100,.45)}.tl.air .sf{color:#4c9bff}
 .tl.ai{border-color:rgba(214,150,70,.55);background:rgba(80,52,22,.45)}.tl.ai .sf{color:#f6b04a}
-@container (max-width:560px){.sh-head .s-hide,.fc.s-hide,.nbar .s-hide{display:none}.sh-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.sh-tools{width:96px;grid-template-columns:1fr;grid-template-rows:1fr 1fr}.tl:nth-child(n+3){display:none}.tabs .tb:nth-child(3){display:none}}
+@container (max-width:560px){.sh-head .s-hide,.fc.s-hide,.nbar .s-hide{display:none}.sh-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.sh-tools{width:96px;grid-template-columns:1fr;grid-template-rows:1fr 1fr}.tl:nth-child(n+3){display:none}.tabs .tb:nth-child(3):not(.on){display:none}}
 
 /* the match: the Scores page, header, score, key moments and stats */
 .match{padding:38px 18px 14px;display:flex;flex-direction:column;gap:9px;height:100%}
@@ -394,7 +402,7 @@ nav .links a:hover{color:var(--ink)}
 .stt .bar{display:flex;gap:2px;height:4px}
 .stt .bar::before{content:"";width:calc(var(--p) * 100%);border-radius:4px;background:rgba(255,255,255,.85)}
 .stt .bar::after{content:"";flex:1;border-radius:4px;background:rgba(255,255,255,.22)}
-@container (max-width:560px){.match .s-hide,.nbar .s-hide{display:none}.tabs .tb:nth-child(3){display:none}.nt .sc{min-width:96px}.nt .sc b{font-size:28px}.nt .side b{font-size:13px}}
+@container (max-width:560px){.match .s-hide,.nbar .s-hide{display:none}.tabs .tb:nth-child(3):not(.on){display:none}.nt .sc{min-width:96px}.nt .sc b{font-size:28px}.nt .side b{font-size:13px}}
 
 /* ⌥Tab: the switcher's preview cells, number and app icon on each, the window's name below */
 .sw{display:flex;flex-direction:column;height:100%;padding:36px 14px 8px}
@@ -414,19 +422,353 @@ nav .links a:hover{color:var(--ink)}
 .sw .hint{font-size:11px;color:rgba(255,255,255,.5)}
 @container (max-width:560px){.cell.x{display:none}.sw .grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
 
+/* shared bits of the tab pages: pills, keys, round buttons, monograms, sliders; the accent colours icons and gauges, never the background */
+.nt{--acc:var(--lamp)}
+.nt .tg{display:inline-flex;align-items:center;gap:5px;height:22px;padding:0 9px;border-radius:11px;background:rgba(255,255,255,.08);font:600 11px/1 -apple-system,BlinkMacSystemFont,var(--sans);color:rgba(255,255,255,.8);white-space:nowrap;flex:none}
+.nt .tg.on{background:var(--acc);color:rgba(0,0,0,.85)}
+.nt .tg em{font-style:normal;opacity:.55}
+.nt .tg .sf{font-size:9.5px;color:var(--acc)}
+.nt .tg.on .sf{color:inherit}
+.nt .tg .pro{font-size:8.5px;font-weight:700;line-height:1;color:var(--lamp);border:1px solid rgba(255,207,112,.45);border-radius:4px;padding:2px 3px}
+.nt .tg.pri,.nt .tg.lamp{background:rgba(255,207,112,.14);color:var(--acc)}
+.nt kbd{font:600 10px/1 ui-rounded,"SF Pro Rounded",-apple-system,BlinkMacSystemFont,var(--sans);color:rgba(255,255,255,.5);background:rgba(255,255,255,.08);border-radius:5px;padding:3px 5px}
+.nt .rb{width:26px;height:26px;border-radius:50%;background:rgba(255,255,255,.08);display:grid;place-items:center;font-size:11px;color:rgba(255,255,255,.75);flex:none}
+.nt .ava{width:28px;height:28px;border-radius:50%;flex:none;display:grid;place-items:center;background:rgb(var(--t));font:700 12px/1 ui-rounded,"SF Pro Rounded",-apple-system,BlinkMacSystemFont,var(--sans);color:#fff}
+.nt .sl{flex:1;min-width:0;height:5px;border-radius:3px;background:rgba(255,255,255,.14);overflow:hidden}
+.nt .sl i{display:block;height:100%;border-radius:inherit;background:#fff;transition:width 1s cubic-bezier(.3,.8,.3,1)}
+.nt .mx-ic{width:22px;height:22px;border-radius:6px;display:grid;place-items:center;background:var(--g);font-size:11px;color:#fff;flex:none}
+@container (max-width:560px){.nt .s-hide{display:none}}
+
+/* personalise: the home editor (mockup A), the style switch, the accent, a widget from the gallery */
+.nv.edit{padding:38px 18px 14px;display:flex;flex-direction:column;gap:10px}
+.ed-bar{gap:6px}
+.ed-for{font:500 11.5px/1 -apple-system,BlinkMacSystemFont,var(--sans);color:rgba(255,255,255,.55);margin-inline-end:3px}
+.ed-ok{height:24px;line-height:24px;padding:0 13px;border-radius:12px;background:var(--acc);color:rgba(0,0,0,.85);font-size:12px;font-weight:700}
+.ed-style{display:flex;align-items:center;gap:9px;height:28px;flex:none}
+.ed-lab{font:600 10.5px/1 -apple-system,BlinkMacSystemFont,var(--sans);letter-spacing:.07em;text-transform:uppercase;color:rgba(255,255,255,.45)}
+.ed-seg{position:relative;display:flex;padding:2px;border-radius:9px;background:rgba(255,255,255,.08);flex:none}
+.ed-seg>span{position:relative;z-index:1;width:74px;text-align:center;font-size:12px;font-weight:600;line-height:24px;color:rgba(255,255,255,.55);transition:color .3s}
+.ed-seg .a{font-family:var(--serif);font-weight:400;font-size:13.5px;color:#fff}
+.ed-seg>i{position:absolute;left:2px;top:2px;width:74px;height:24px;border-radius:7px;background:rgba(255,255,255,.18);transition:transform .45s cubic-bezier(.3,1.25,.4,1)}
+.edit.pure .ed-seg>i{transform:translateX(74px)}
+[dir=rtl] .edit.pure .ed-seg>i{transform:translateX(-74px)}
+[dir=rtl] .ed-seg>i{left:auto;right:2px}
+.edit.pure .ed-seg .a{color:rgba(255,255,255,.55)}.edit.pure .ed-seg .b{color:#fff}
+.ed-dots{display:flex;gap:7px}
+.ed-dots i{width:15px;height:15px;border-radius:50%;background:var(--c);transition:box-shadow .3s}
+.ed-dots i:first-child,.edit.acc2 .ed-dots i:nth-child(2){box-shadow:0 0 0 2px #0b0d1d,0 0 0 3.5px #fff}
+.edit.acc2 .ed-dots i:first-child{box-shadow:none}
+.edit.acc2{--acc:#6fd0ff}
+.ed-grid{flex:none;height:96px;display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:10px}
+.ew{position:relative;border-radius:15px;background:rgba(255,255,255,.07);padding:12px;min-width:0;display:flex;flex-direction:column;justify-content:center;gap:2px;animation:jig .3s ease-in-out infinite alternate}
+.ew:nth-child(2n){animation-delay:-.15s}
+@keyframes jig{from{transform:rotate(-.5deg)}to{transform:rotate(.5deg)}}
+.ew::after{content:"";position:absolute;inset:0;border-radius:inherit;border:1px dashed rgba(255,255,255,.22);pointer-events:none}
+.ed-x{position:absolute;left:-5px;top:-5px;width:18px;height:18px;border-radius:50%;background:#3a3a46;box-shadow:0 1px 3px rgba(0,0,0,.5);z-index:1}
+.ed-x::before{content:"";position:absolute;left:5px;right:5px;top:8.25px;height:1.5px;border-radius:1px;background:#fff}
+.ew.mus{flex-direction:row;align-items:center;gap:12px}
+.ew.mus .art{width:62px;height:62px;border-radius:11px;flex:none;background:var(--art)}
+.ew.mus div{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}
+.ew b{font-size:14px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ew small{font-size:11.5px;color:rgba(255,255,255,.55);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ed-prog{display:block;height:4px;border-radius:3px;background:rgba(255,255,255,.16);margin-top:7px;overflow:hidden}
+.ed-prog i{display:block;width:38%;height:100%;border-radius:inherit;background:var(--acc)}
+.ew>.sf{font-size:15px;color:var(--acc);margin-bottom:calc(4px - .2273em)}
+.ew.w2 b{font-size:21px}
+.ew.slot{animation:none;background:transparent;justify-content:center;align-items:center}
+.ew.slot::after{border-color:rgba(255,255,255,.32)}
+.ed-ph{font-size:11px;color:rgba(255,255,255,.45);text-align:center;line-height:1.3;transition:opacity .2s}
+.ed-bat{position:absolute;inset:0;border-radius:15px;background:rgba(255,255,255,.07);padding:12px;display:flex;flex-direction:column;justify-content:center;gap:2px;opacity:0;transform:translateY(110px) scale(.7)}
+.edit.added .ed-bat{animation:drop .6s cubic-bezier(.25,1.35,.45,1) forwards,jig .3s ease-in-out .6s infinite alternate}
+.edit.added .ed-ph{opacity:0}
+.ed-bat .batt,.gw .batt{display:block;width:30px;height:15px;border:1.5px solid rgba(255,255,255,.6);border-radius:4px;position:relative;margin-bottom:5px;flex:none}
+.ed-bat .batt::before,.gw .batt::before{content:"";position:absolute;left:2px;top:2px;bottom:2px;width:68%;border-radius:2px;background:#4cd97b}
+.ed-gal{flex:1;min-height:0;border-radius:15px;background:rgba(0,0,0,.3);padding:10px 12px;display:flex;flex-direction:column;gap:9px}
+.ed-gh{display:flex;align-items:center;gap:6px}
+.ed-gh b{font-size:13px;font-weight:700}
+.ed-gr{flex:1;min-height:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:9px}
+.gw{border-radius:12px;background:rgba(255,255,255,.06);padding:9px 10px;display:flex;flex-direction:column;align-items:flex-start;gap:4px;min-width:0;transition:opacity .3s}
+.gw>.sf{font-size:14px;color:var(--acc);margin-bottom:calc(3px - .2273em)}
+.gw b{font-size:12px;font-weight:600;white-space:nowrap}
+.gw .tg{margin-top:auto;height:20px;font-size:10.5px}
+.edit.added .gw.bat{opacity:.35}
+@container (max-width:560px){.ed-grid{grid-template-columns:2fr 1fr}.ed-gr{grid-template-columns:1fr 1fr}.ed-for{display:none}.ed-seg>span{width:66px}.ed-seg>i{width:66px}.edit.pure .ed-seg>i{transform:translateX(66px)}}
+
+/* the Notifications tab: segments, the rail of conversations, the open thread with suggested replies */
+.nv.inbox{padding:38px 18px 14px;display:flex;flex-direction:column;gap:10px}
+.ib-top{display:flex;align-items:center;gap:6px;height:26px;flex:none}
+.ib-top .gap{flex:1}
+.ib-body{flex:1;min-height:0;display:flex;gap:12px}
+.ib-rail{width:236px;flex:none;display:flex;flex-direction:column;gap:2px}
+.ib-rail h6{display:flex;align-items:center;gap:5px;font:600 10px/1 -apple-system,BlinkMacSystemFont,var(--sans);letter-spacing:.06em;text-transform:uppercase;color:rgba(255,255,255,.45);margin:5px 6px 3px}
+.ib-rail h6 .sf{font-size:10px;color:var(--acc)}
+.ib-row{display:flex;align-items:center;gap:9px;padding:7px 8px;border-radius:11px}
+.ib-row.on{background:rgba(255,255,255,.1)}
+.ib-row div{flex:1;min-width:0}
+.ib-row p{display:flex;align-items:baseline;gap:6px;margin:0}
+.ib-row p b{flex:1;min-width:0;font-size:12px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ib-row time{font-size:10px;font-weight:600;color:rgba(255,255,255,.55)}
+.ib-row small{display:block;font-size:10.5px;color:rgba(255,255,255,.6);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ib-dot{width:7px;height:7px;border-radius:50%;background:var(--acc);flex:none;transition:opacity .3s}
+.inbox.sent .ib-dot{opacity:0}
+.ib-n{min-width:16px;height:16px;padding:0 4px;border-radius:8px;background:rgba(255,255,255,.16);font:700 9.5px/16px -apple-system,BlinkMacSystemFont,var(--sans);font-style:normal;text-align:center;flex:none}
+.ib-pane{flex:1;min-width:0;border-radius:14px;background:rgba(255,255,255,.06);padding:11px 13px;display:flex;flex-direction:column;gap:8px}
+.ib-ph{display:flex;align-items:baseline;gap:8px}
+.ib-ph b{font-size:13px;font-weight:700}
+.ib-ph time{font-size:10.5px;color:rgba(255,255,255,.5)}
+.ib-msgs{flex:1;min-height:0;display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-end;gap:5px}
+.ib-au{margin:0;font-size:11px;font-weight:600;color:rgba(255,255,255,.55)}
+.ib-m,.ib-me{margin:0;max-width:82%;padding:6px 10px;border-radius:13px 13px 13px 4px;background:rgba(255,255,255,.1);font-size:12px;font-weight:500;line-height:1.35;color:rgba(255,255,255,.9)}
+.ib-me{align-self:flex-end;border-radius:13px 13px 4px 13px;background:var(--acc);color:rgba(0,0,0,.85);opacity:0;transform:translateY(6px) scale(.96);transition:opacity .3s,transform .45s cubic-bezier(.3,1.3,.4,1)}
+.inbox.sent .ib-me{opacity:1;transform:none}
+.ib-sug{display:flex;gap:6px;flex:none;transition:opacity .25s}
+.ib-sug .tg{transition:transform .15s,background .15s}
+.ib-sug kbd{background:none;padding:0;color:rgba(255,255,255,.45)}
+.inbox.press .ib-sug .tg:first-child{transform:scale(.94);background:rgba(255,255,255,.2)}
+.inbox.sent .ib-sug{opacity:0}
+@container (max-width:560px){.ib-rail{display:none}}
+
+/* a verification code: the message banner; its blue button copies the code and turns green */
+.nv.vcode{padding:32px 16px 0}
+.cd-ic{width:30px;height:30px;border-radius:8px;flex:none;display:grid;place-items:center;background:linear-gradient(160deg,#5ee27a,#26b24a);color:#fff;font-size:14px}
+.cd-b{position:relative;display:inline-flex;align-items:center;gap:6px;height:26px;padding:0 10px;border-radius:13px;background:#0a84ff;color:#fff;flex:none;overflow:hidden;transition:transform .15s}
+.cd-b .sf{font-size:10px}
+.cd-b>b{font:700 12px/1 ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.05em}
+.cd-ok{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;gap:5px;background:#30d158;font-size:12px;font-weight:600;opacity:0;transition:opacity .25s}
+.vcode.press .cd-b{transform:scale(.94)}
+.vcode.copied .cd-ok{opacity:1}
+
+/* the palette: the field, the results with their shortcut, a preview, the hints */
+.nv.pal{padding:38px 16px 10px;display:flex;flex-direction:column;gap:8px}
+.pl-keys{position:absolute;inset-inline-end:16px;top:7px;display:flex;gap:3px}
+.pl-search{display:flex;align-items:center;gap:9px;height:36px;padding:0 10px 0 12px;border-radius:11px;background:rgba(255,255,255,.08);flex:none}
+.pl-search .gap{flex:1}
+.pl-search>.sf{font-size:15px;color:var(--acc)}
+.pl-q{display:flex;align-items:center;font-size:15px;font-weight:500;color:#fff;white-space:nowrap}
+.pl-caret{width:1.5px;height:17px;background:var(--acc);margin-inline-start:1px;animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.pl-body{flex:1;min-height:0;display:flex;gap:12px}
+.pl-list{width:404px;flex:none;display:flex;flex-direction:column;gap:2px}
+.pl-row{display:flex;align-items:center;gap:10px;height:34px;padding:0 10px;border-radius:9px;opacity:0;transform:translateY(4px);transition:opacity .25s,transform .3s}
+.pl-row.on{background:rgba(255,255,255,.12)}
+.pal.typed .pl-row{opacity:1;transform:none}
+.pal.typed .pl-row:nth-child(2){transition-delay:.05s}.pal.typed .pl-row:nth-child(3){transition-delay:.1s}.pal.typed .pl-row:nth-child(4){transition-delay:.15s}
+.pl-ic{width:24px;height:24px;border-radius:6px;display:grid;place-items:center;flex:none;font-size:12px;color:#fff;background:var(--g)}
+.pl-ic.doc{--g:linear-gradient(160deg,#ff8a7a,#e0524a)}.pl-ic.fo{--g:linear-gradient(160deg,#6fc3ff,#2f8ee0)}.pl-ic.tm{--g:linear-gradient(160deg,#ffb35a,#f08a1c)}.pl-ic.gl{--g:linear-gradient(160deg,#7d8bff,#4a55d6)}
+.pl-row div{flex:1;min-width:0}
+.pl-row b{display:block;font-size:12.5px;font-weight:500;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pl-row small{display:block;font-size:10.5px;color:rgba(255,255,255,.5);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pl-row kbd{background:none;padding:0;font-size:10.5px;color:rgba(255,255,255,.4)}
+.pl-prev{flex:1;min-width:0;border-radius:12px;background:rgba(255,255,255,.05);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;opacity:0;transition:opacity .3s .2s}
+.pal.typed .pl-prev{opacity:1}
+.pl-doc i{display:block;position:relative;width:60px;height:76px;border-radius:6px;background:linear-gradient(160deg,#fff,#e2dccf);box-shadow:0 6px 16px rgba(0,0,0,.4);margin-bottom:9px}
+.pl-doc i::after{content:attr(data-x);position:absolute;bottom:9px;left:0;right:0;text-align:center;font:800 10px/1 -apple-system,BlinkMacSystemFont,var(--sans);font-style:normal;color:var(--tile)}
+.pl-prev b{font-size:13px;font-weight:600}
+.pl-prev small{font-size:10.5px;color:rgba(255,255,255,.5)}
+.pl-foot{display:flex;align-items:center;gap:8px;height:24px;flex:none;padding:0 4px;font-size:10.5px;color:rgba(255,255,255,.45)}
+.pl-foot .gap{flex:1}
+.pl-foot .tg kbd{background:none;padding:0}
+@container (max-width:560px){.pl-list{width:auto;flex:1}}
+
+/* the clipboard in cards: tools, filters, a row of cards that fades at both ends */
+.nv.cbv{padding:38px 0 12px;display:flex;flex-direction:column;gap:8px}
+.cb-tools,.cb-pills{display:flex;align-items:center;gap:6px;padding:0 18px;flex:none}
+.cb-tools .gap{flex:1}
+.cb-pills{overflow:hidden}
+.cbt{display:inline-flex;align-items:center;gap:6px;height:24px;padding:0 10px;border-radius:12px;background:rgba(255,255,255,.08);font:600 11px/1 -apple-system,BlinkMacSystemFont,var(--sans);color:rgba(255,255,255,.85);white-space:nowrap}
+.cbt .sf{font-size:11px;color:var(--acc)}
+.cbt.red,.cbt.red .sf{color:#ff6961}
+.cb-find{display:flex;align-items:center;gap:6px;width:240px;height:24px;padding:0 9px;border-radius:12px;background:rgba(255,255,255,.08);font-size:11px;color:rgba(255,255,255,.4);white-space:nowrap;overflow:hidden}
+.cb-find .sf{font-size:10.5px}
+.cb-row{flex:1;min-height:0;display:flex;gap:8px;padding:2px 18px;overflow:hidden;-webkit-mask:linear-gradient(90deg,transparent,#000 18px,#000 calc(100% - 48px),transparent);mask:linear-gradient(90deg,transparent,#000 18px,#000 calc(100% - 48px),transparent)}
+.cc{position:relative;width:140px;flex:none;border-radius:14px;background:rgba(255,255,255,.07);padding:7px;display:flex;flex-direction:column;gap:6px;overflow:hidden}
+.cc-p{flex:1;min-height:0;border-radius:9px;background:rgba(0,0,0,.25);padding:9px;overflow:hidden;font-size:12px;line-height:1.35;color:rgba(255,255,255,.88)}
+.cc-p.tx{padding-inline-end:28px}
+.cc-p.big{display:grid;place-items:center;font:700 20px/1 ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.06em}
+.cc-p.ln{display:flex;flex-direction:column;justify-content:flex-end;gap:6px;font-weight:600;font-size:11.5px;overflow-wrap:anywhere;background:linear-gradient(160deg,#2e3a7a,#1b2150)}
+.cc-p.ln .sf{font-size:16px;color:var(--acc)}
+.cc-p.co{font:500 10.5px/1.5 ui-monospace,SFMono-Regular,Menlo,monospace;color:#9fe2a8;background:#0b0d18}
+.cc-p.col{display:flex;flex-direction:column;justify-content:flex-end;background:#ffcf70;color:rgba(0,0,0,.8)}
+.cc-p.col b{font-size:17px;font-weight:700}
+.cc-p.col small{font:500 9.5px/1.4 ui-monospace,SFMono-Regular,Menlo,monospace}
+.cc-p.shot{position:relative;background:linear-gradient(180deg,#3a4590,#1a1f4a)}
+.cc-p.shot i{position:absolute;left:14%;right:14%;height:30%;border-radius:5px;background:rgba(255,255,255,.14)}
+.cc-p.shot i:first-child{top:16%}.cc-p.shot i:last-child{top:54%;right:40%}
+.cc>p{margin:0 2px;padding-inline-end:26px;display:flex;flex-direction:column;min-width:0}
+.cc>p b{font-size:11.5px;font-weight:600;white-space:nowrap}
+.cc>p small{font-size:10px;font-weight:500;color:rgba(255,255,255,.5);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.nt .cc>kbd{position:absolute;inset-inline-end:10px;bottom:13px;background:rgba(0,0,0,.7);color:#fff;font-size:10px;font-weight:700;border-radius:8px}
+.cc-pin{position:absolute;inset-inline-end:12px;top:12px;width:20px;height:20px;border-radius:50%;background:rgba(0,0,0,.55);display:grid;place-items:center;font-size:9.5px;color:var(--lamp)}
+.cc-ok{position:absolute;inset:0;border-radius:inherit;display:flex;align-items:center;justify-content:center;gap:6px;background:rgba(48,209,88,.92);color:#04210d;font-size:13px;font-weight:700;opacity:0;transition:opacity .25s}
+.cbv.copied .cc-ok{opacity:1}
+.cc.new{width:0;padding:7px 0;margin-inline-end:-8px;opacity:0}
+.nv.on .cc.new{animation:grow .55s cubic-bezier(.3,1.1,.4,1) .5s forwards}
+@keyframes grow{to{width:140px;padding:7px;margin-inline-end:0;opacity:1}}
+.cb-hint{padding:0 18px;font-size:10px;font-weight:500;color:rgba(255,255,255,.4);flex:none}
+@container (max-width:560px){.cbt>span{display:none}}
+
+/* the calculator: the field, the result, the chips; the tape on the right */
+.nv.calc{padding:40px 18px 14px}
+.ca-wrap{display:flex;gap:14px;height:100%}
+.ca-l{flex:1;min-width:0;display:flex;flex-direction:column}
+.ca-seg{display:flex;gap:6px;height:24px}
+.ca-f{display:flex;align-items:center;gap:10px;height:40px;padding:0 12px;margin-top:10px;border-radius:11px;background:rgba(255,255,255,.08);font:500 15px/1 ui-rounded,"SF Pro Rounded",-apple-system,BlinkMacSystemFont,var(--sans);white-space:nowrap}
+.ca-f .sf{font-size:16px;color:var(--acc)}
+.ca-pv{margin:10px 2px 0;font:400 12px/1 ui-rounded,"SF Pro Rounded",-apple-system,BlinkMacSystemFont,var(--sans);color:rgba(255,255,255,.4)}
+.ca-r{display:flex;align-items:baseline;gap:8px;margin:8px 2px 0;font-family:ui-rounded,"SF Pro Rounded",-apple-system,BlinkMacSystemFont,var(--sans);line-height:1}
+.ca-r em{font-style:normal;font-size:34px;font-weight:500;color:rgba(255,255,255,.4)}
+.ca-r b{font-size:34px;font-weight:600;font-variant-numeric:tabular-nums}
+.ca-r>span{font-size:21px;font-weight:600;color:rgba(255,255,255,.55)}
+.ca-d{margin:7px 2px 0;font-size:11px;color:rgba(255,255,255,.5)}
+.ca-chips{display:flex;gap:6px;margin-top:auto;padding-top:10px}
+.ca-chips .tg{height:26px;padding:0 11px;transition:transform .15s}
+.calc.press .ca-chips .tg.pri{transform:scale(.94)}
+.ca-tape{position:relative;width:300px;flex:none;border-radius:14px;background:rgba(255,255,255,.06);padding:12px 14px;display:flex;flex-direction:column;overflow:hidden}
+.ca-tape h6{font:600 10.5px/1 -apple-system,BlinkMacSystemFont,var(--sans);letter-spacing:.07em;text-transform:uppercase;color:rgba(255,255,255,.45);margin:0 0 4px}
+.ca-t{display:flex;align-items:baseline;gap:8px;padding:8px 0;border-bottom:1px solid rgba(255,255,255,.06);font-size:12px}
+.ca-t>span{flex:1;min-width:0;color:rgba(255,255,255,.55);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-family:ui-rounded,"SF Pro Rounded",-apple-system,BlinkMacSystemFont,var(--sans)}
+.ca-t b{font:600 13px/1 ui-rounded,"SF Pro Rounded",-apple-system,BlinkMacSystemFont,var(--sans);white-space:nowrap}
+.ca-t.new{max-height:0;padding:0;opacity:0;overflow:hidden;transition:max-height .45s,padding .45s,opacity .3s .15s}
+.calc.done .ca-t.new{max-height:40px;padding:8px 0;opacity:1}
+.ca-t.new b{color:var(--acc)}
+.ca-toast{position:absolute;left:50%;bottom:10px;transform:translate(-50%,8px);display:flex;align-items:center;gap:5px;height:24px;padding:0 10px;border-radius:12px;background:rgba(48,209,88,.16);color:#30d158;font-size:11px;font-weight:600;white-space:nowrap;opacity:0;transition:opacity .3s,transform .4s}
+.ca-toast .sf{font-size:9.5px}
+.calc.done .ca-toast{opacity:1;transform:translate(-50%,0)}
+@container (max-width:560px){.ca-wrap{flex-direction:column;gap:10px}.ca-chips{margin-top:12px;padding-top:0}.ca-tape{width:auto;flex:1;min-height:0;padding:10px 12px}.ca-toast{display:none}.ca-t:nth-of-type(n+4){display:none}}
+
+/* an incoming call: who, what happens while it rings; decline and answer */
+.nv.call{padding:40px 18px 16px}
+.cl-wrap{display:flex;gap:12px;height:100%}
+.cl-id,.cl-ctl{position:relative;border-radius:16px;background:rgba(255,255,255,.07)}
+.cl-id{width:340px;flex:none;padding:18px 20px 14px;display:flex;flex-direction:column}
+.cl-top{display:flex;align-items:center;gap:18px}
+.cl-av{position:relative;width:76px;height:76px;flex:none;display:grid;place-items:center}
+.cl-av b{position:relative;width:100%;height:100%;border-radius:50%;display:grid;place-items:center;background:rgb(176,106,82);font:600 30px/1 ui-rounded,"SF Pro Rounded",-apple-system,BlinkMacSystemFont,var(--sans);color:#fff;box-shadow:0 0 0 3px #30d158}
+.cl-av i{position:absolute;inset:0;border-radius:50%;border:2px solid rgba(48,209,88,.5);animation:ring 1.6s ease-out infinite}
+.cl-av i:nth-child(2){animation-delay:.8s}
+@keyframes ring{from{transform:scale(1);opacity:1}to{transform:scale(1.45);opacity:0}}
+.cl-top div{display:flex;flex-direction:column;gap:3px;min-width:0}
+.cl-top div b{font-size:20px;font-weight:600}
+.cl-top small{font-size:12px;font-weight:500;color:rgba(255,255,255,.55)}
+.cl-top small.n{color:rgba(255,255,255,.4)}
+.cl-mid{margin-top:auto;border-top:1px solid rgba(255,255,255,.1);padding-top:12px}
+.cl-mid h6{font:600 10px/1 -apple-system,BlinkMacSystemFont,var(--sans);letter-spacing:.05em;text-transform:uppercase;color:rgba(255,255,255,.45);margin:0 0 8px}
+.cl-mid div{display:flex;gap:6px;flex-wrap:wrap}
+.cl-mid .tg b{font-weight:600;font-variant-numeric:tabular-nums}
+.cl-kb{margin-top:10px;font-size:10.5px;color:rgba(255,255,255,.4)}
+.cl-ctl{flex:1;min-width:0;display:flex;flex-wrap:wrap;justify-content:center;align-content:center;gap:16px 60px;padding:16px}
+.cl-bt{display:flex;flex-direction:column;align-items:center;gap:8px}
+.cl-bt>span{width:68px;height:68px;border-radius:50%;display:grid;place-items:center;font-size:25px;color:#fff}
+.cl-bt .no{background:#ff3b30}
+.cl-bt .yes{background:#30d158;animation:pulse 1.4s ease-in-out infinite}
+@keyframes pulse{50%{box-shadow:0 0 0 10px rgba(48,209,88,.18)}}
+.cl-bt b{font-size:12px;font-weight:600}
+.cl-pills{flex-basis:100%;display:flex;justify-content:center;gap:8px}
+.cl-pills .tg{height:26px;padding:0 11px;font-size:11.5px}
+@container (max-width:560px){.cl-wrap{flex-direction:column;gap:10px}.cl-id{width:auto;padding:12px 16px}.cl-av{width:54px;height:54px}.cl-av b{font-size:22px}.cl-top{gap:14px}.cl-ctl{gap:10px 56px;padding:14px}.cl-bt>span{width:56px;height:56px;font-size:21px}}
+
+/* the AI tab: conversations on the left, the chat on the right */
+.nv.aiv{padding:38px 18px 14px}
+.ac-wrap{display:flex;gap:12px;height:100%}
+.ac-list{width:190px;flex:none;display:flex;flex-direction:column;gap:3px}
+.ac-new{display:flex;align-items:center;gap:6px;height:28px;padding:0 9px;border-radius:9px;border:1px dashed rgba(255,255,255,.2);font-size:11px;font-weight:600;color:rgba(255,255,255,.75);margin-bottom:5px;white-space:nowrap}
+.ac-new .sf{font-size:10px;color:var(--acc)}
+.ac-c{display:flex;align-items:center;gap:7px;height:30px;padding:0 9px;border-radius:9px}
+.ac-c.on{background:rgba(255,255,255,.1)}
+.ac-c i{width:6px;height:6px;border-radius:50%;background:var(--d);flex:none}
+.ac-c b{flex:1;min-width:0;font-size:11px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ac-c time{font-size:9.5px;color:rgba(255,255,255,.4)}
+.ac-chat{flex:1;min-width:0;border-radius:14px;background:rgba(255,255,255,.05);padding:12px 14px 10px;display:flex;flex-direction:column;gap:9px}
+.ac-me{align-self:flex-end;display:flex;flex-direction:column;align-items:flex-end;gap:5px;max-width:75%}
+.ac-att{display:inline-flex;align-items:center;gap:6px;height:24px;padding:0 9px;border-radius:8px;background:rgba(255,255,255,.1);font-size:11px;font-weight:600}
+.ac-att .sf{font-size:10.5px;color:#ff8a7a}
+.ac-me p{margin:0;padding:7px 11px;border-radius:13px 13px 4px 13px;background:rgba(255,255,255,.14);font-size:11.5px}
+.ac-ans{flex:1;min-height:0;display:flex;flex-direction:column;gap:4px}
+.ac-ans h6{display:flex;align-items:center;gap:6px;margin:0 0 2px;font:600 11px/1 -apple-system,BlinkMacSystemFont,var(--sans);color:rgba(255,255,255,.55)}
+.ac-ans h6 .sf{font-size:11px;color:#d97857}
+.ac-ans p{position:relative;margin:0;padding-inline-start:12px;font-size:12px;line-height:1.45;color:rgba(255,255,255,.88);opacity:0;transform:translateY(3px);transition:opacity .3s,transform .3s}
+.ac-ans p::before{content:"";position:absolute;inset-inline-start:2px;top:.62em;width:4px;height:4px;border-radius:50%;background:rgba(255,255,255,.5)}
+.aiv.go .ac-ans p{opacity:1;transform:none}
+.aiv.go .ac-ans p:nth-of-type(2){transition-delay:.35s}.aiv.go .ac-ans p:nth-of-type(3){transition-delay:.7s}
+.ac-acts{display:flex;gap:6px;margin-top:6px;opacity:0;transition:opacity .3s}
+.aiv.go .ac-acts{opacity:1;transition-delay:1.05s}
+.ac-in{display:flex;align-items:center;gap:8px;height:32px;padding:0 5px 0 12px;border-radius:11px;background:rgba(255,255,255,.07);font-size:11.5px;color:rgba(255,255,255,.4);flex:none;white-space:nowrap}
+.ac-in .gap{flex:1}
+.ac-in .tg .sf{font-size:8px;color:rgba(255,255,255,.5)}
+
+/* the mixer: the main volume and the output on the left, one row per app on the right */
+.nv.mix{padding:40px 18px 14px}
+.mx{display:flex;gap:16px;height:100%}
+.mx-l{width:200px;flex:none;display:flex;flex-direction:column;justify-content:center;gap:10px}
+.mx-h{display:flex;align-items:center;margin:0}
+.mx-h b{flex:1;font-size:13px;font-weight:700}
+.mx-h .sf{font-size:11px;color:rgba(255,255,255,.5)}
+.mx-m,.mx-a{display:flex;align-items:center;gap:8px}
+.mx-m>.sf{font-size:12px;color:rgba(255,255,255,.8)}
+.mx em{width:32px;flex:none;font:600 11px/1 ui-monospace,SFMono-Regular,Menlo,monospace;font-style:normal;color:rgba(255,255,255,.75);text-align:end}
+.mx-out{display:inline-flex;align-items:center;gap:6px;height:24px;padding:0 9px;border-radius:12px;background:rgba(255,255,255,.1);font-size:11px;font-weight:500;align-self:flex-start;white-space:nowrap}
+.mx-out .sf{font-size:11px}
+.mx-out .i-updn{font-size:8px;color:rgba(255,255,255,.5)}
+.mx-out .i-spk,.mx-out .b,.mix.swap .mx-out .i-head,.mix.swap .mx-out .a{display:none}
+.mix.swap .mx-out .i-spk{display:inline-block}.mix.swap .mx-out .b{display:inline}
+.mix.swap .mx-out{animation:fadein .45s ease}
+.mx-l>.tg{align-self:flex-start}
+.mx-div{width:1px;background:rgba(255,255,255,.1);flex:none}
+.mx-r{flex:1;min-width:0;display:flex;flex-direction:column;justify-content:center;gap:12px}
+.mx-a b{width:86px;flex:none;font-size:11px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mx-a>.sf{font-size:10px;color:rgba(255,255,255,.55)}
+.mix.go #stGame{width:30%!important}
+@container (max-width:560px){.mx{flex-direction:column;gap:12px}.mx-l{width:auto;flex-direction:row;align-items:center}.mx-h,.mx-div{display:none}.mx-m{flex:1}.mx-out{align-self:center}.mx-a b{width:70px}}
+
+/* Clean-up: the disk gauge, the families with their size, delete then undo */
+.nv.clean{padding:38px 18px 14px;display:flex;flex-direction:column;gap:10px}
+.mg-top{display:flex;gap:6px;flex:none}
+.mg{flex:1;min-height:0;display:flex;gap:14px}
+.mg-g{position:relative;width:170px;flex:none;border-radius:14px;background:rgba(255,255,255,.06);display:grid;place-items:center}
+.mg-g svg{width:128px;height:128px;transform:rotate(-90deg)}
+.mg-g circle{fill:none;stroke-width:10}
+.mg-g .t{stroke:rgba(255,255,255,.1)}
+.mg-g .a{stroke:var(--acc);stroke-linecap:round;stroke-dasharray:var(--u,57.1) 100;transition:stroke-dasharray 1s ease}
+.mg-gt{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+.mg-gt p{margin:0;font:600 13px/1 ui-rounded,"SF Pro Rounded",-apple-system,BlinkMacSystemFont,var(--sans);color:rgba(255,255,255,.6)}
+.mg-gt p b{font-size:25px;font-weight:700;color:#fff;font-variant-numeric:tabular-nums}
+.mg-gt small{max-width:100px;margin-top:4px;font-size:10px;line-height:1.25;color:rgba(255,255,255,.5)}
+.mg-list{flex:1;min-width:0;display:flex;flex-direction:column;gap:4px}
+.mg-r{display:flex;align-items:center;gap:10px;height:38px;padding:0 10px;border-radius:10px;background:rgba(255,255,255,.05);transition:opacity .4s}
+.mg-ck{width:16px;height:16px;border-radius:5px;border:1.5px solid rgba(255,255,255,.3);flex:none;display:grid;place-items:center;color:rgba(0,0,0,.85)}
+.mg-ck.on{background:var(--acc);border-color:var(--acc)}
+.mg-ck .sf{font-size:8px}
+.mg-r div{flex:1;min-width:0}
+.mg-r b{display:block;font-size:12px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mg-r small{display:block;font-size:10.5px;color:rgba(255,255,255,.5);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mg-r em{font:600 12px/1 ui-rounded,"SF Pro Rounded",-apple-system,BlinkMacSystemFont,var(--sans);font-style:normal;color:rgba(255,255,255,.8);white-space:nowrap}
+.clean.done .mg-r.ck{opacity:.3}
+.mg-foot{display:flex;align-items:center;gap:10px;margin-top:auto;min-height:30px}
+.mg-foot .gap{flex:1}
+.mg-hint{min-width:0;font-size:10.5px;color:rgba(255,255,255,.45);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mg-del{height:28px;line-height:28px;padding:0 13px;border-radius:14px;background:#ff453a;color:#fff;font-size:12px;font-weight:600;white-space:nowrap;flex:none;transition:transform .15s}
+.clean.press .mg-del{transform:scale(.94)}
+.mg-done{display:none;align-items:center;gap:8px;font-size:12px;font-weight:600;color:#30d158;white-space:nowrap;flex:none}
+.mg-done .sf{font-size:11px}
+.mg-done .tg{color:#fff}
+.clean.done .mg-del{display:none}.clean.done .mg-done{display:flex;animation:fadein .4s}
+@container (max-width:560px){.mg-hint{display:none}}
+
 /* the companion who leaves the notch */
 .st-cat{position:absolute;left:0;top:0;width:72px;height:60px;image-rendering:pixelated;z-index:6;opacity:0;transition:opacity .3s;pointer-events:none}
-.house[data-c="10"] .st-cat{opacity:1}
+.house[data-k="cat"] .st-cat{opacity:1}
 .st-ball{position:absolute;left:0;top:0;width:18px;height:18px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#ffd36b,#ff7a3d);z-index:6;opacity:0;transition:opacity .3s}
-.house[data-c="10"] .st-ball{opacity:1}
+.house[data-k="cat"] .st-ball{opacity:1}
 
 /* captions under the screen */
-.st-caps{position:absolute;left:0;right:0;bottom:0;height:var(--capH,200px);list-style:none;margin:0;padding:0 24px;pointer-events:none}
+.st-caps{position:absolute;left:0;right:0;bottom:0;height:var(--capH,236px);list-style:none;margin:0;padding:0 24px;pointer-events:none}
 .st-caps::before{content:"";position:absolute;left:0;right:0;bottom:0;height:calc(100% + 70px);background:linear-gradient(180deg,rgba(27,33,71,0) 0,var(--sky) 70px);opacity:0;transition:opacity .5s}
 .story.live .st-caps::before{opacity:1}
 .cap{position:absolute;left:50%;top:18px;width:min(680px,calc(100% - 48px));transform:translateX(-50%);text-align:center;opacity:0;visibility:hidden;transition:opacity .25s ease,transform .25s ease,visibility 0s .25s}
 .cap.on{opacity:1;visibility:visible;transition:opacity .5s ease .12s,transform .6s cubic-bezier(.2,.9,.25,1) .12s,visibility 0s}
 .cap:not(.on){transform:translate(-50%,10px)}
+.cap .when{margin:0 auto 9px;font:600 12.5px/1 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--lamp)}
+.cap .when time{letter-spacing:.04em}
 .cap h3{font-size:clamp(26px,2.6vw,36px);line-height:1.12}
 .cap h3 .pro{display:inline-block;margin-inline-start:8px;font-family:var(--sans);font-size:13px;font-weight:600;line-height:1.5;color:var(--lamp);border:1px solid rgba(255,207,112,.45);border-radius:6px;padding:0 7px;vertical-align:6px}
 .cap p{color:var(--mist);margin:10px auto 0;max-width:54ch;font-size:17px;text-wrap:pretty}
@@ -463,6 +805,7 @@ section{padding:110px 0}
 
 /* only on Dormer */
 .duo{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:56px}
+.duo.solo{grid-template-columns:1fr}
 .room{border-radius:22px;background:rgba(10,13,38,.42);padding:36px;display:flex;flex-direction:column}
 .room h3{font-size:30px;line-height:1.12}
 .room p{color:var(--mist);margin-top:12px;max-width:46ch}
@@ -771,31 +1114,8 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
       <div class="house" id="house" data-c="0">
         <!-- the roof of the house; its dormer window sits right above the notch -->
         <svg class="roof" viewBox="0 -96 1120 166">
-          <defs>
-            <pattern id="tiles" width="28" height="18" patternUnits="userSpaceOnUse" x="0" y="-2">
-              <rect width="28" height="18" fill="#6b4a5a"/>
-              <path d="M0 9 Q7 1 14 9 Q21 1 28 9" fill="none" stroke="#80596b" stroke-width="2"/>
-              <path d="M-14 18 Q-7 10 0 18 Q7 10 14 18 Q21 10 28 18 Q35 10 42 18" fill="none" stroke="#4f3546" stroke-width="2"/>
-            </pattern>
-            <radialGradient id="lamp" cx=".5" cy=".9" r=".75">
-              <stop offset="0" stop-color="#ffcf70" stop-opacity=".95"/>
-              <stop offset=".55" stop-color="#ffb347" stop-opacity=".35"/>
-              <stop offset="1" stop-color="#ffb347" stop-opacity="0"/>
-            </radialGradient>
-          </defs>
-          <rect x="880" y="-58" width="46" height="70" fill="#7a4b52"/>
-          <path d="M880 -40h46M880 -22h46M880 -4h46" stroke="#62393f" stroke-width="2"/>
-          <rect x="872" y="-66" width="62" height="10" rx="2" fill="#5c363d"/>
-          <path d="M78 -16 H1042 L1120 66 H0 Z" fill="url(#tiles)"/>
-          <path d="M78 -16 H1042" stroke="#80596b" stroke-width="3"/>
-          <rect x="-6" y="62" width="1132" height="8" rx="2" fill="#3e2938"/>
-          <rect x="394" y="-6" width="332" height="72" fill="#4f3546"/>
-          <rect x="410" y="-2" width="300" height="72" fill="#000"/>
-          <rect x="410" y="-2" width="300" height="72" fill="url(#lamp)" class="glow"/>
-          <path d="M372 2 L560 -86 L748 2 Z" fill="url(#tiles)"/>
-          <path d="M366 5 L560 -90 L754 5" fill="none" stroke="#3e2938" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
-          <circle cx="560" cy="-34" r="11" fill="#3e2938"/>
-          <circle cx="560" cy="-34" r="6" fill="#ffcf70" class="glow"/>
+          <image href="/roof.png" x="0" y="-96" width="1120" height="168" preserveAspectRatio="none"/>
+          <image href="/roof-lit.png" x="0" y="-96" width="1120" height="168" preserveAspectRatio="none" class="glow"/>
         </svg>
         <div class="screen">
           <svg class="wall" viewBox="0 0 1000 200" preserveAspectRatio="none">
@@ -868,8 +1188,29 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
                 </div>
               </div>
 
-              <!-- 4 · a meeting reminder: the Banner template, Important level, with its countdown -->
-              <div class="nv banner" data-v="4">
+              <!-- personalise: the home editor, the Dormer and Pure styles, the accent colour, a widget from the gallery -->
+              <div class="nv edit" data-v="4">
+                <div class="nbar ed-bar"><span class="ed-for"><span lang="en">Compose for</span><span lang="fr">Composer pour</span></span><span class="tg on"><span lang="en">Always</span><span lang="fr">Toujours</span></span><span class="tg"><span lang="en">By moment</span><span lang="fr">Selon le moment</span></span><span class="gap"></span><span class="ed-ok"><span lang="en">Done</span><span lang="fr">OK</span></span></div>
+                <div class="ed-style"><span class="ed-lab">Style</span><span class="ed-seg"><span class="a">Dormer</span><span class="b"><span lang="en">Pure</span><span lang="fr">Épuré</span></span><i></i></span><span class="ed-lab s-hide"><span lang="en">Accent</span><span lang="fr">Accent</span></span><span class="ed-dots"><i style="--c:#ffcf70"></i><i style="--c:#6fd0ff"></i><i style="--c:#ff7aa8"></i><i style="--c:#7ee0a1"></i><i style="--c:#b69bff"></i></span><span class="gap"></span><span class="tg s-hide"><span lang="en">Glass</span><span lang="fr">Verre</span><b class="pro">Pro</b></span><span class="tg s-hide"><span lang="en">Artwork</span><span lang="fr">Pochette</span><b class="pro">Pro</b></span></div>
+                <div class="ed-grid">
+                  <div class="ew mus"><i class="ed-x"></i><span class="art"></span><div><b>Nuit claire</b><small>Rivière</small><span class="ed-prog"><i></i></span></div></div>
+                  <div class="ew w2 s-hide"><i class="ed-x"></i><i class="sf i-wx"></i><b>12°</b><small><span lang="en">Cloudy</span><span lang="fr">Nuageux</span></small></div>
+                  <div class="ew ca s-hide"><i class="ed-x"></i><i class="sf i-cal"></i><b>10:00</b><small><span lang="en">Team check-in</span><span lang="fr">Point d'équipe</span></small></div>
+                  <div class="ew slot"><span class="ed-ph"><span lang="en">or drag the card onto Home</span><span lang="fr">ou glisse la carte sur l'accueil</span></span><div class="ed-bat"><i class="ed-x"></i><span class="batt"></span><b>68 %</b><small><span lang="en">Battery</span><span lang="fr">Batterie</span></small></div></div>
+                </div>
+                <div class="ed-gal">
+                  <div class="ed-gh"><b>Widgets</b><span class="gap"></span><span class="tg"><span lang="en">Small</span><span lang="fr">Petit</span></span><span class="tg on"><span lang="en">Medium</span><span lang="fr">Moyen</span></span><span class="tg s-hide"><span lang="en">Large</span><span lang="fr">Grand</span></span><span class="tg s-hide"><span lang="en">Banner</span><span lang="fr">Bandeau</span></span></div>
+                  <div class="ed-gr">
+                    <div class="gw"><i class="sf i-timer"></i><b><span lang="en">Timer</span><span lang="fr">Minuteur</span></b><span class="tg"><span lang="en">Add</span><span lang="fr">Ajouter</span></span></div>
+                    <div class="gw bat"><span class="batt"></span><b><span lang="en">Battery</span><span lang="fr">Batterie</span></b><span class="tg"><span lang="en">Add</span><span lang="fr">Ajouter</span></span></div>
+                    <div class="gw s-hide"><i class="sf i-clip"></i><b><span lang="en">Clipboard</span><span lang="fr">Presse-papiers</span></b><span class="tg"><span lang="en">Add</span><span lang="fr">Ajouter</span></span></div>
+                    <div class="gw s-hide"><i class="sf i-list"></i><b>Notes</b><span class="tg"><span lang="en">Add</span><span lang="fr">Ajouter</span></span></div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- 5 · a meeting reminder: the Banner template, Important level, with its countdown -->
+              <div class="nv banner" data-v="5">
                 <div class="bn">
                   <span class="chipb"><b>10</b></span>
                   <div class="bn-tx">
@@ -881,8 +1222,140 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
                 </div>
               </div>
 
-              <!-- 5 · Claude Code asks for permission -->
-              <div class="nv ask" data-v="5">
+              <!-- the Notifications tab: messages sorted by conversation, the important ones first, suggested replies -->
+              <div class="nv inbox" data-v="6">
+                <div class="nbar"><span class="tabs"><span class="tb"><i class="sf i-house"></i></span><span class="tb"><i class="sf i-tray"></i></span><span class="tb"><i class="sf i-clip"></i></span><span class="tb on"><i class="sf i-bell"></i><em>2</em></span><span class="tb"><i class="sf i-spark"></i></span><span class="tb"><i class="sf i-more"></i></span></span><span class="gap"></span><span class="st"><span class="wx"><i class="sf i-wx"></i>12°</span><span class="batt"></span><i class="sf i-gear"></i></span></div>
+                <div class="ib-top"><span class="tg on"><span lang="en">For you</span><span lang="fr">Pour toi</span><em>2</em></span><span class="tg"><span lang="en">Primary</span><span lang="fr">Principal</span></span><span class="tg s-hide">Transactions</span><span class="tg s-hide">Promotions</span><span class="gap"></span><span class="rb"><i class="sf i-search"></i></span><span class="rb s-hide"><i class="sf i-moon"></i></span><span class="rb s-hide"><i class="sf i-trash"></i></span></div>
+                <div class="ib-body">
+                  <div class="ib-rail">
+                    <h6><i class="sf i-imp"></i>Important</h6>
+                    <div class="ib-row on"><span class="ava" style="--t:176,106,82">I</span><div><p><b>Inès</b><time>10:41</time></p><small><span lang="en">Are we still on for 12:30?</span><span lang="fr">Tu viens toujours à 12:30 ?</span></small></div><i class="ib-dot"></i></div>
+                    <div class="ib-row"><span class="ava" style="--t:91,127,184">L</span><div><p><b><span lang="en">Moon project</span><span lang="fr">Projet Lune</span></b><time>10:12</time></p><small><span lang="en">Hugo: I sent the mockup</span><span lang="fr">Hugo : j'ai envoyé la maquette</span></small></div><em class="ib-n">3</em></div>
+                    <h6><span lang="en">The rest</span><span lang="fr">Le reste</span></h6>
+                    <div class="ib-row"><span class="ava" style="--t:112,134,92">C</span><div><p><b><span lang="en">Parcel</span><span lang="fr">Colis</span></b><time>9:12</time></p><small><span lang="en">Arriving tomorrow before 1 pm</span><span lang="fr">Livré demain avant 13 h</span></small></div></div>
+                  </div>
+                  <div class="ib-pane">
+                    <div class="ib-ph"><b>Inès</b><time>Messages · 10:41</time></div>
+                    <div class="ib-msgs">
+                      <p class="ib-au">Inès</p>
+                      <p class="ib-m"><span lang="en">Are we still on for 12:30?</span><span lang="fr">Tu viens toujours à 12:30 ?</span></p>
+                      <p class="ib-m"><span lang="en">I booked a table at the cafeteria.</span><span lang="fr">J'ai réservé une table à la cafétéria.</span></p>
+                      <p class="ib-me"><span lang="en">Yes, see you there!</span><span lang="fr">Oui, à tout à l'heure !</span></p>
+                    </div>
+                    <div class="ib-sug"><span class="tg"><kbd>⌘1</kbd><span lang="en">Yes, see you there!</span><span lang="fr">Oui, à tout à l'heure !</span></span><span class="tg"><kbd>⌘2</kbd><span lang="en">Running late</span><span lang="fr">Un peu en retard</span></span><span class="tg s-hide"><kbd>⌘3</kbd><span lang="en">Move it?</span><span lang="fr">On décale ?</span></span></div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- a verification code: the message banner with its copy button -->
+              <div class="nv vcode" data-v="7">
+                <div class="bn">
+                  <span class="cd-ic"><i class="sf i-msg"></i></span>
+                  <div class="bn-tx">
+                    <div class="kick"><span>Messages</span><span class="gap"></span><time><span lang="en">now</span><span lang="fr">maintenant</span></time></div>
+                    <b><span lang="en">Verification code</span><span lang="fr">Code de vérification</span></b>
+                    <small><span lang="en">Your sign-in code for your bank</span><span lang="fr">Ton code de connexion à ta banque</span></small>
+                  </div>
+                  <span class="cd-b"><i class="sf i-copy"></i><b>482913</b><span class="cd-ok"><i class="sf i-check"></i><span lang="en">Copied</span><span lang="fr">Copié</span></span></span>
+                </div>
+              </div>
+
+              <!-- the palette, under ⌃⌥Space: one field for files, commands, calculations and the web -->
+              <div class="nv pal" data-v="8">
+                <div class="pl-keys"><kbd>⌃</kbd><kbd>⌥</kbd><kbd><span lang="en">Space</span><span lang="fr">Espace</span></kbd></div>
+                <div class="pl-search"><i class="sf i-search"></i><span class="tg"><span lang="en">All</span><span lang="fr">Tout</span></span><span class="pl-q"><span class="pl-t"><span lang="en">re</span><span lang="fr">rap</span></span><i class="pl-caret"></i></span><span class="gap"></span><kbd><span lang="en">Esc</span><span lang="fr">Échap</span></kbd></div>
+                <div class="pl-body">
+                  <div class="pl-list">
+                    <div class="pl-row on"><span class="pl-ic doc"><i class="sf i-doc"></i></span><div><b><span lang="en">Report.pdf</span><span lang="fr">Rapport.pdf</span></b><small><span lang="en">File · Documents</span><span lang="fr">Fichier · Documents</span></small></div><kbd>⌘1</kbd></div>
+                    <div class="pl-row"><span class="pl-ic fo"><i class="sf i-fold"></i></span><div><b><span lang="en">Reports</span><span lang="fr">Rapports</span></b><small><span lang="en">Folder · Documents</span><span lang="fr">Dossier · Documents</span></small></div><kbd>⌘2</kbd></div>
+                    <div class="pl-row"><span class="pl-ic tm"><i class="sf i-timer"></i></span><div><b><span lang="en">Reminder in 10 min</span><span lang="fr">Rappel dans 10 min</span></b><small><span lang="en">Command</span><span lang="fr">Commande</span></small></div><kbd>⌘3</kbd></div>
+                    <div class="pl-row"><span class="pl-ic gl"><i class="sf i-globe"></i></span><div><b><span lang="en">Search the web for "re"</span><span lang="fr">Chercher « rap » sur le web</span></b><small>Web</small></div><kbd>⌘4</kbd></div>
+                  </div>
+                  <div class="pl-prev s-hide"><span class="pl-doc"><i data-x="PDF"></i></span><b><span lang="en">Report.pdf</span><span lang="fr">Rapport.pdf</span></b><small><span lang="en">PDF · 640 KB · edited yesterday</span><span lang="fr">PDF · 640 ko · modifié hier</span></small></div>
+                </div>
+                <div class="pl-foot"><span><span lang="en">↩ open · ⌘C copy the path</span><span lang="fr">↩ ouvrir · ⌘C copier le chemin</span></span><span class="gap"></span><span class="tg">Actions<kbd>⌘K</kbd></span></div>
+              </div>
+
+              <!-- the clipboard in cards: tools, filters, then everything you copied -->
+              <div class="nv cbv" data-v="9">
+                <div class="nbar"><span class="tabs"><span class="tb"><i class="sf i-house"></i></span><span class="tb"><i class="sf i-tray"></i></span><span class="tb on"><i class="sf i-clip"></i></span><span class="tb"><i class="sf i-spark"></i></span><span class="tb"><i class="sf i-more"></i></span></span><span class="gap"></span><span class="st"><span class="wx"><i class="sf i-wx"></i>12°</span><span class="batt"></span><i class="sf i-gear"></i></span></div>
+                <div class="cb-tools"><span class="cbt"><i class="sf i-drop"></i><span><span lang="en">Picker</span><span lang="fr">Pipette</span></span></span><span class="cbt"><i class="sf i-ocr"></i><span><span lang="en">Text on screen</span><span lang="fr">Texte à l'écran</span></span></span><span class="cbt red"><i class="sf i-trash"></i><span><span lang="en">Clear</span><span lang="fr">Effacer</span></span></span><span class="gap"></span><span class="cb-find s-hide"><i class="sf i-search"></i><span lang="en">Search history</span><span lang="fr">Chercher dans l'historique</span></span></div>
+                <div class="cb-pills"><span class="tg on"><span lang="en">Recent</span><span lang="fr">Récents</span><em>24</em></span><span class="tg"><span lang="en">Pinned</span><span lang="fr">Épinglés</span><em>3</em></span><span class="tg"><span lang="en">Text</span><span lang="fr">Texte</span></span><span class="tg">Code</span><span class="tg"><span lang="en">Links</span><span lang="fr">Liens</span></span><span class="tg"><span lang="en">Colors</span><span lang="fr">Couleurs</span></span><span class="tg"><span lang="en">Screenshots</span><span lang="fr">Captures</span></span></div>
+                <div class="cb-row">
+                  <div class="cc new"><div class="cc-p big">482913</div><p><b><span lang="en">Text</span><span lang="fr">Texte</span></b><small><span lang="en">Messages · now</span><span lang="fr">Messages · à l'instant</span></small></p><kbd>⌘1</kbd></div>
+                  <div class="cc"><div class="cc-p tx"><span lang="en">Lunch at 12:30 at the cafeteria</span><span lang="fr">Déjeuner à 12:30 à la cafétéria</span></div><p><b><span lang="en">Text</span><span lang="fr">Texte</span></b><small>Notes · 8 min</small></p><span class="cc-pin"><i class="sf i-pin"></i></span><kbd>⌘2</kbd></div>
+                  <div class="cc"><div class="cc-p ln"><i class="sf i-link"></i>dormernotch.com</div><p><b><span lang="en">Link</span><span lang="fr">Lien</span></b><small>21 min</small></p><kbd>⌘3</kbd><span class="cc-ok"><i class="sf i-check"></i><span lang="en">Copied</span><span lang="fr">Copié</span></span></div>
+                  <div class="cc"><div class="cc-p co">git commit -m<br>"fix notch"</div><p><b>Code</b><small>Terminal · 1 h</small></p><kbd>⌘4</kbd></div>
+                  <div class="cc"><div class="cc-p col"><b>#FFCF70</b><small>rgb 255 207 112</small></div><p><b><span lang="en">Color</span><span lang="fr">Couleur</span></b><small>2 h</small></p><kbd>⌘5</kbd></div>
+                  <div class="cc"><div class="cc-p shot"><i></i><i></i></div><p><b><span lang="en">Screenshot</span><span lang="fr">Capture</span></b><small>3 h</small></p></div>
+                </div>
+                <div class="cb-hint"><span lang="en">Click: copy · Right-click: more</span><span lang="fr">Clic : copier · Clic droit : plus</span></div>
+              </div>
+
+              <!-- the calculator: write it as you would say it, the result, then the tape -->
+              <div class="nv calc" data-v="10">
+                <div class="nbar"><span class="tabs"><span class="tb"><i class="sf i-house"></i></span><span class="tb"><i class="sf i-tray"></i></span><span class="tb"><i class="sf i-clip"></i></span><span class="tb on"><i class="sf i-eq"></i></span><span class="tb"><i class="sf i-spark"></i></span><span class="tb"><i class="sf i-more"></i></span></span><span class="gap"></span><span class="st"><span class="wx"><i class="sf i-wx"></i>12°</span><span class="batt"></span><i class="sf i-gear"></i></span></div>
+                <div class="ca-wrap">
+                  <div class="ca-l">
+                    <div class="ca-seg"><span class="tg on"><span lang="en">Calculate</span><span lang="fr">Calcul</span></span><span class="tg"><span lang="en">Sheet</span><span lang="fr">Feuille</span><b class="pro">Pro</b></span></div>
+                    <div class="ca-f"><i class="sf i-eq"></i><span><span lang="en">€240 − 18%</span><span lang="fr">240 € − 18 %</span></span></div>
+                    <div class="ca-pv"><span lang="en">240 × 0.82</span><span lang="fr">240 × 0,82</span></div>
+                    <div class="ca-r"><em>=</em><b><span lang="en">196.80</span><span lang="fr">196,80</span></b><span>€</span></div>
+                    <div class="ca-d"><span lang="en">About $213.90 at today's rate</span><span lang="fr">Environ 213,90 $ au taux du jour</span></div>
+                    <div class="ca-chips"><span class="tg pri"><span lang="en">Copy</span><span lang="fr">Copier</span> ↩</span><span class="tg"><span lang="en">In $</span><span lang="fr">En $</span></span><span class="tg"><i class="sf i-pin"></i></span></div>
+                  </div>
+                  <div class="ca-tape">
+                    <h6><span lang="en">Tape</span><span lang="fr">Ruban</span></h6>
+                    <div class="ca-t new"><span><span lang="en">€240 − 18%</span><span lang="fr">240 € − 18 %</span></span><b><span lang="en">€196.80</span><span lang="fr">196,80 €</span></b></div>
+                    <div class="ca-t"><span>3 h 20 + 45 min</span><b>4 h 05</b></div>
+                    <div class="ca-t"><span><span lang="en">12 km in miles</span><span lang="fr">12 km en miles</span></span><b><span lang="en">7.46 mi</span><span lang="fr">7,46 mi</span></b></div>
+                    <div class="ca-t"><span><span lang="en">1,280 / 4</span><span lang="fr">1 280 / 4</span></span><b>320</b></div>
+                    <div class="ca-toast"><i class="sf i-check"></i><span lang="en">Kept in the tape</span><span lang="fr">Gardé dans le ruban</span></div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- an incoming call: who calls, the music paused, answer or decline -->
+              <div class="nv call" data-v="11">
+                <div class="cl-wrap">
+                  <div class="cl-id">
+                    <div class="cl-top"><span class="cl-av"><i></i><i></i><b>IR</b></span><div><b>Inès</b><small><span lang="en">Incoming call</span><span lang="fr">Appel entrant</span></small><small class="n"><span lang="en">Mobile</span><span lang="fr">Portable</span></small></div></div>
+                    <div class="cl-mid s-hide"><h6><span lang="en">While it rings</span><span lang="fr">Pendant la sonnerie</span></h6><div><span class="tg"><i class="sf i-note"></i><span lang="en">Music paused</span><span lang="fr">Musique en pause</span></span><span class="tg"><i class="sf i-bell"></i><span lang="en">Ringing</span><span lang="fr">Sonne</span> · <b id="stRing">0:03</b></span></div></div>
+                    <div class="cl-kb s-hide"><span lang="en">↩ answer · Esc decline · M message</span><span lang="fr">↩ répondre · Échap refuser · M message</span></div>
+                  </div>
+                  <div class="cl-ctl">
+                    <div class="cl-bt"><span class="no"><i class="sf i-hang"></i></span><b><span lang="en">Decline</span><span lang="fr">Refuser</span></b></div>
+                    <div class="cl-bt"><span class="yes"><i class="sf i-phone"></i></span><b><span lang="en">Answer</span><span lang="fr">Répondre</span></b></div>
+                    <div class="cl-pills"><span class="tg"><i class="sf i-msg"></i><span lang="en">Reply with a message</span><span lang="fr">Répondre par message</span></span><span class="tg s-hide"><i class="sf i-bell"></i><span lang="en">Remind me</span><span lang="fr">Me le rappeler</span></span></div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- the AI tab: a file, a question, an answer you can copy or put on the shelf -->
+              <div class="nv aiv" data-v="12">
+                <div class="nbar"><span class="tabs"><span class="tb"><i class="sf i-house"></i></span><span class="tb"><i class="sf i-tray"></i></span><span class="tb"><i class="sf i-clip"></i></span><span class="tb on"><i class="sf i-spark"></i></span><span class="tb"><i class="sf i-more"></i></span></span><span class="gap"></span><span class="st"><span class="wx"><i class="sf i-wx"></i>12°</span><span class="batt"></span><i class="sf i-gear"></i></span></div>
+                <div class="ac-wrap">
+                  <div class="ac-list s-hide">
+                    <span class="ac-new"><i class="sf i-plus"></i><span lang="en">New conversation</span><span lang="fr">Nouvelle conversation</span></span>
+                    <div class="ac-c on"><i style="--d:#d97857"></i><b><span lang="en">Report summary</span><span lang="fr">Résumé du rapport</span></b><time>14:10</time></div>
+                    <div class="ac-c"><i style="--d:#4fc08d"></i><b><span lang="en">Translate an email</span><span lang="fr">Traduire un mail</span></b><time>11:02</time></div>
+                    <div class="ac-c"><i style="--d:#d97857"></i><b><span lang="en">Ideas for the site</span><span lang="fr">Idées pour le site</span></b><time><span lang="en">Yesterday</span><span lang="fr">Hier</span></time></div>
+                  </div>
+                  <div class="ac-chat">
+                    <div class="ac-me"><span class="ac-att"><i class="sf i-doc"></i><span lang="en">Report.pdf</span><span lang="fr">Rapport.pdf</span></span><p><span lang="en">Sum it up in three points.</span><span lang="fr">Résume-le en trois points.</span></p></div>
+                    <div class="ac-ans"><h6><i class="sf i-ast"></i>Claude</h6>
+                      <p><span lang="en">Sales are up 12% over the year.</span><span lang="fr">Les ventes montent de 12 % sur l'année.</span></p>
+                      <p><span lang="en">The marketing budget goes down.</span><span lang="fr">Le budget marketing baisse.</span></p>
+                      <p><span lang="en">Two new people start in March.</span><span lang="fr">Deux recrues arrivent en mars.</span></p>
+                      <div class="ac-acts"><span class="tg"><i class="sf i-copy"></i><span lang="en">Copy</span><span lang="fr">Copier</span></span><span class="tg"><i class="sf i-tray"></i><span lang="en">Shelf</span><span lang="fr">Étagère</span></span><span class="tg lamp s-hide"><i class="sf i-ast"></i><span lang="en">Hand to Claude Code</span><span lang="fr">Confier à Claude Code</span></span></div>
+                    </div>
+                    <div class="ac-in"><span><span lang="en">Ask Claude or ChatGPT…</span><span lang="fr">Demande à Claude ou à ChatGPT…</span></span><span class="gap"></span><span class="tg">Claude<i class="sf i-updn"></i></span></div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- 13 · Claude Code asks for permission -->
+              <div class="nv ask" data-v="13">
                 <div class="q">
                   <div class="top">
                     <span class="hand"><i class="sf i-hand"></i></span>
@@ -894,13 +1367,13 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
                 <div class="answered"><span class="ok"><i class="sf i-check"></i></span><b><span lang="en">Answered</span><span lang="fr">Répondu</span></b></div>
               </div>
 
-              <!-- 6 · closed again: Claude keeps working and a download comes in, each in a bubble -->
-              <div class="nv closed" data-v="6">
+              <!-- 14 · closed again: Claude keeps working and a download comes in, each in a bubble -->
+              <div class="nv closed" data-v="14">
                 <div class="wings music"><span class="wart"></span><span class="weq"><i></i><i></i><i></i><i></i><i></i></span></div>
               </div>
 
-              <!-- 7 · a file lands on the shelf -->
-              <div class="nv shelf" data-v="7">
+              <!-- 15 · a file lands on the shelf -->
+              <div class="nv shelf" data-v="15">
                 <div class="nbar"><span class="tabs"><span class="tb"><i class="sf i-house"></i></span><span class="tb on"><i class="sf i-tray"></i><em id="stShelfN">2</em></span><span class="tb"><i class="sf i-clip"></i></span><span class="tb"><i class="sf i-spark"></i></span><span class="tb"><i class="sf i-more"></i></span></span><span class="gap"></span><span class="st"><span class="wx"><i class="sf i-wx"></i>12°</span><span class="batt"></span><i class="sf i-gear"></i></span></div>
                 <div class="sh">
                   <div class="sh-main">
@@ -922,8 +1395,28 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
                 </div>
               </div>
 
-              <!-- 8 · the match -->
-              <div class="nv match" data-v="8">
+              <!-- the mixer: one volume per app, and the output a click away -->
+              <div class="nv mix" data-v="17">
+                <div class="nbar"><span class="tabs"><span class="tb"><i class="sf i-house"></i></span><span class="tb"><i class="sf i-tray"></i></span><span class="tb"><i class="sf i-clip"></i></span><span class="tb on"><i class="sf i-vol"></i></span><span class="tb"><i class="sf i-spark"></i></span><span class="tb"><i class="sf i-more"></i></span></span><span class="gap"></span><span class="st"><span class="wx"><i class="sf i-wx"></i>12°</span><span class="batt"></span><i class="sf i-gear"></i></span></div>
+                <div class="mx">
+                  <div class="mx-l">
+                    <p class="mx-h"><b>Volume</b><i class="sf i-gear"></i></p>
+                    <div class="mx-m"><i class="sf i-vol"></i><span class="sl"><i style="width:72%"></i></span><em>72%</em></div>
+                    <span class="mx-out"><i class="sf i-head"></i><i class="sf i-spk"></i><span class="a"><span lang="en">Headphones</span><span lang="fr">Casque</span></span><span class="b"><span lang="en">Speakers</span><span lang="fr">Enceintes</span></span><i class="sf i-updn"></i></span>
+                    <span class="tg s-hide"><i class="sf i-list"></i><span lang="en">Profiles</span><span lang="fr">Profils</span></span>
+                  </div>
+                  <span class="mx-div"></span>
+                  <div class="mx-r">
+                    <div class="mx-a"><span class="mx-ic" style="--g:linear-gradient(160deg,#ff7aa8,#e0457a)"><i class="sf i-note"></i></span><b><span lang="en">Music</span><span lang="fr">Musique</span></b><i class="sf i-vol"></i><span class="sl"><i style="width:80%"></i></span><em>80%</em></div>
+                    <div class="mx-a"><span class="mx-ic" style="--g:linear-gradient(160deg,#a58bff,#6b4fe0)"><i class="sf i-game"></i></span><b><span lang="en">Game</span><span lang="fr">Jeu</span></b><i class="sf i-vol"></i><span class="sl"><i id="stGame" style="width:85%"></i></span><em id="stGameT">85%</em></div>
+                    <div class="mx-a"><span class="mx-ic" style="--g:linear-gradient(160deg,#6fc3ff,#2f8ee0)"><i class="sf i-globe"></i></span><b><span lang="en">Browser</span><span lang="fr">Navigateur</span></b><i class="sf i-vol"></i><span class="sl"><i style="width:50%"></i></span><em>50%</em></div>
+                    <div class="mx-a"><span class="mx-ic" style="--g:linear-gradient(160deg,#5ee27a,#26b24a)"><i class="sf i-video"></i></span><b><span lang="en">Video call</span><span lang="fr">Visio</span></b><i class="sf i-vol"></i><span class="sl"><i style="width:100%"></i></span><em>100%</em></div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- 18 · the match -->
+              <div class="nv match" data-v="18">
                 <div class="nbar"><span class="tabs"><span class="tb"><i class="sf i-house"></i></span><span class="tb"><i class="sf i-tray"></i></span><span class="tb"><i class="sf i-clip"></i></span><span class="tb"><i class="sf i-spark"></i></span><span class="tb on"><i class="sf i-court"></i></span><span class="tb"><i class="sf i-more"></i></span></span><span class="gap"></span><span class="st"><span class="wx"><i class="sf i-wx"></i>12°</span><span class="batt"></span><i class="sf i-gear"></i></span></div>
                 <div class="mhead"><b>Scores</b><i class="sf i-chl"></i><span class="tn">Rivière FC</span><span class="lg s-hide"><span lang="en">League</span><span lang="fr">Championnat</span></span><i class="sf i-chr"></i><span class="gap"></span><span class="seg"><span class="on">Match</span><span><span lang="en">Lineup</span><span lang="fr">Compo</span></span><span class="s-hide"><span lang="en">Standings</span><span lang="fr">Classement</span></span></span><span class="gb"><i class="sf i-gear"></i></span></div>
                 <div class="board">
@@ -947,8 +1440,8 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
                 </div>
               </div>
 
-              <!-- 9 · ⌥Tab -->
-              <div class="nv sw" data-v="9">
+              <!-- 16 · ⌥Tab -->
+              <div class="nv sw" data-v="16">
                 <div class="grid">
                   <div class="cell"><span class="th" style="--wc:#2e3a66"><i class="mw"></i><em>1</em><span class="ai" style="--ac:linear-gradient(160deg,#5aa8ff,#2f6fe0)">●</span></span><span class="tt"><span lang="en">Browser</span><span lang="fr">Navigateur</span></span></div>
                   <div class="cell"><span class="th" style="--wc:#5a4d2a"><i class="mw"></i><em>2</em><span class="ai" style="--ac:linear-gradient(160deg,#ffe07a,#f2b632)">≡</span></span><span class="tt">Notes</span></div>
@@ -958,8 +1451,24 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
                 <div class="foot"><span id="stSwName"><span lang="en">Notes</span><span lang="fr">Notes</span></span><span class="gap"></span><span class="hint"><span lang="en">↩ open · esc close</span><span lang="fr">↩ ouvrir · esc fermer</span></span></div>
               </div>
 
-              <!-- 10 · closed again: the cat has gone out -->
-              <div class="nv closed" data-v="10">
+              <!-- Clean-up: what takes space, from the largest down; everything goes to the Trash -->
+              <div class="nv clean" data-v="19">
+                <div class="nbar"><span class="tabs"><span class="tb"><i class="sf i-house"></i></span><span class="tb"><i class="sf i-tray"></i></span><span class="tb"><i class="sf i-clip"></i></span><span class="tb on"><i class="sf i-disk"></i></span><span class="tb"><i class="sf i-spark"></i></span><span class="tb"><i class="sf i-more"></i></span></span><span class="gap"></span><span class="st"><span class="wx"><i class="sf i-wx"></i>12°</span><span class="batt"></span><i class="sf i-gear"></i></span></div>
+                <div class="mg-top"><span class="tg on"><span lang="en">Storage</span><span lang="fr">Espace</span></span><span class="tg"><span lang="en">Files</span><span lang="fr">Fichiers</span></span><span class="tg">Apps</span><span class="tg s-hide"><span lang="en">Memory</span><span lang="fr">Mémoire</span></span><span class="tg s-hide"><span lang="en">Login items</span><span lang="fr">Démarrage</span></span></div>
+                <div class="mg">
+                  <div class="mg-g s-hide"><svg viewBox="0 0 120 120"><circle class="t" cx="60" cy="60" r="50"/><circle class="a" id="stGauge" cx="60" cy="60" r="50" pathLength="100"/></svg><div class="mg-gt"><p><b id="stFree">212</b> <span lang="en">GB</span><span lang="fr">Go</span></p><small><span lang="en">free of 494 GB</span><span lang="fr">libres sur 494 Go</span></small></div></div>
+                  <div class="mg-list">
+                    <div class="mg-r ck"><span class="mg-ck on"><i class="sf i-check"></i></span><span class="mx-ic" style="--g:linear-gradient(160deg,#8e9bb5,#5d6a85)"><i class="sf i-arch"></i></span><div><b>Caches</b><small><span lang="en">Apps and browser</span><span lang="fr">Apps et navigateur</span></small></div><em><span lang="en">6.2 GB</span><span lang="fr">6,2 Go</span></em></div>
+                    <div class="mg-r ck"><span class="mg-ck on"><i class="sf i-check"></i></span><span class="mx-ic" style="--g:linear-gradient(160deg,#6fc3ff,#2f8ee0)"><i class="sf i-down"></i></span><div><b><span lang="en">Old downloads</span><span lang="fr">Vieux téléchargements</span></b><small><span lang="en">Older than 90 days</span><span lang="fr">Plus de 90 jours</span></small></div><em><span lang="en">4.8 GB</span><span lang="fr">4,8 Go</span></em></div>
+                    <div class="mg-r"><span class="mg-ck"></span><span class="mx-ic" style="--g:linear-gradient(160deg,#ffb35a,#f08a1c)"><i class="sf i-doc"></i></span><div><b><span lang="en">Large files</span><span lang="fr">Gros fichiers</span></b><small><span lang="en">Over 1 GB</span><span lang="fr">Plus de 1 Go</span></small></div><em><span lang="en">12.4 GB</span><span lang="fr">12,4 Go</span></em></div>
+                    <div class="mg-r ck"><span class="mg-ck on"><i class="sf i-check"></i></span><span class="mx-ic" style="--g:linear-gradient(160deg,#9aa3ad,#6a737d)"><i class="sf i-trash"></i></span><div><b><span lang="en">Trash</span><span lang="fr">Corbeille</span></b><small><span lang="en">Emptied after 30 days</span><span lang="fr">Vidée après 30 jours</span></small></div><em><span lang="en">1.1 GB</span><span lang="fr">1,1 Go</span></em></div>
+                    <div class="mg-foot"><span class="mg-hint"><span lang="en">Undo puts everything back for 30 days</span><span lang="fr">Annuler remet tout en place pendant 30 jours</span></span><span class="gap"></span><span class="mg-del"><span lang="en">Delete 12.1 GB…</span><span lang="fr">Supprimer 12,1 Go…</span></span><span class="mg-done"><i class="sf i-check"></i><span lang="en">12.1 GB in the Trash</span><span lang="fr">12,1 Go dans la Corbeille</span><span class="tg"><span lang="en">Undo</span><span lang="fr">Annuler</span></span></span></div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- 20 · closed again: the cat has gone out -->
+              <div class="nv closed" data-v="20">
                 <div class="wings music"><span class="wart"></span><span class="weq"><i></i><i></i><i></i><i></i><i></i></span></div>
               </div>
             </div>
@@ -971,28 +1480,48 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
     </div>
 
     <ol class="st-caps" id="stCaps">
-      <li class="cap" data-c="1"><h3><span lang="en">Closed, it stays out of the way.</span><span lang="fr">Fermée, elle se fait oublier.</span></h3>
+      <li class="cap" data-c="1" data-t="9:38"><p class="when"><span lang="en">Morning</span><span lang="fr">Matin</span> · <time>9:38</time></p><h3><span lang="en">Closed, it stays out of the way.</span><span lang="fr">Fermée, elle se fait oublier.</span></h3>
         <p><span lang="en">The notch stays black. Your song's artwork and an equalizer sit beside the camera, and the volume shows there for a moment.</span><span lang="fr">La notch reste noire. La pochette et un égaliseur se placent à côté de la caméra, et le volume s'y affiche un instant.</span></p></li>
-      <li class="cap" data-c="2"><h3><span lang="en">Hover, and you get a peek.</span><span lang="fr">Survole-la, tu as un aperçu.</span></h3>
+      <li class="cap" data-c="2" data-t="9:40"><p class="when"><span lang="en">Morning</span><span lang="fr">Matin</span> · <time>9:40</time></p><h3><span lang="en">Hover, and you get a peek.</span><span lang="fr">Survole-la, tu as un aperçu.</span></h3>
         <p><span lang="en">Your song drops under the camera, with its buttons and its timeline. Click to open the notch.</span><span lang="fr">Ta chanson descend sous la caméra, avec ses boutons et sa barre de lecture. Clique pour ouvrir la notch.</span></p></li>
-      <li class="cap" data-c="3"><h3><span lang="en">Click, and it opens.</span><span lang="fr">Clique, elle s'ouvre.</span></h3>
+      <li class="cap" data-c="3" data-t="9:41"><p class="when"><span lang="en">Morning</span><span lang="fr">Matin</span> · <time>9:41</time></p><h3><span lang="en">Click, and it opens.</span><span lang="fr">Clique, elle s'ouvre.</span></h3>
         <p><span lang="en">A line for the time of day, then your music and your agenda. The next meeting has a Join button.</span><span lang="fr">Une ligne pour le moment de la journée, puis ta musique et ton agenda. La prochaine réunion a son bouton Rejoindre.</span></p></li>
-      <li class="cap" data-c="4"><h3><span lang="en">A reminder that counts down.</span><span lang="fr">Un rappel qui compte le temps.</span></h3>
+      <li class="cap" data-c="4" data-t="9:45"><p class="when"><span lang="en">Morning</span><span lang="fr">Matin</span> · <time>9:45</time></p><h3><span lang="en">Make it yours.</span><span lang="fr">À ta façon.</span></h3>
+        <p><span lang="en">Pick your widgets and move them around. Switch between the Dormer and Pure styles, and choose your accent color. More widgets and the Glass and Artwork styles come with Pro.</span><span lang="fr">Choisis tes widgets et range-les où tu veux. Passe du style Dormer au style Épuré, et choisis ta couleur d'accent. Plus de widgets et les styles Verre et Pochette avec Pro.</span></p></li>
+      <li class="cap" data-c="5" data-t="9:50"><p class="when"><span lang="en">Morning</span><span lang="fr">Matin</span> · <time>9:50</time></p><h3><span lang="en">A reminder that counts down.</span><span lang="fr">Un rappel qui compte le temps.</span> <span class="pro">Pro</span></h3>
         <p><span lang="en">Ten minutes before a meeting, a banner drops from the notch with a Join button. The light around it shrinks until the banner goes away.</span><span lang="fr">Dix minutes avant une réunion, une bannière descend de la notch avec un bouton Rejoindre. La lumière autour raccourcit jusqu'à ce qu'elle disparaisse.</span></p></li>
-      <li class="cap" data-c="5"><h3><span lang="en">Claude Code asks. You answer.</span><span lang="fr">Claude Code demande. Tu réponds.</span> <span class="pro">Pro</span></h3>
+      <li class="cap" data-c="6" data-t="10:41"><p class="when"><span lang="en">Morning</span><span lang="fr">Matin</span> · <time>10:41</time></p><h3><span lang="en">Messages, sorted by conversation.</span><span lang="fr">Les messages, rangés par conversation.</span> <span class="pro">Pro</span></h3>
+        <p><span lang="en">Important ones come first. Reply from the notch, or pick a suggested reply.</span><span lang="fr">Les importants passent en premier. Réponds depuis la notch, ou choisis une réponse proposée.</span></p></li>
+      <li class="cap" data-c="7" data-t="10:52"><p class="when"><span lang="en">Morning</span><span lang="fr">Matin</span> · <time>10:52</time></p><h3><span lang="en">A code? One click.</span><span lang="fr">Un code ? Un clic.</span></h3>
+        <p><span lang="en">A verification code from a text or an email shows up in the notch. Click it and it is copied.</span><span lang="fr">Un code de vérification reçu par SMS ou par mail s'affiche dans la notch. Clique, il est copié.</span></p></li>
+      <li class="cap" data-c="8" data-t="11:05"><p class="when"><span lang="en">Morning</span><span lang="fr">Matin</span> · <time>11:05</time></p><h3><span lang="en">Everything under ⌃⌥Space.</span><span lang="fr">Tout sous ⌃⌥Espace.</span></h3>
+        <p><span lang="en">Open an app, run a command, do a calculation or find a file from one field.</span><span lang="fr">Ouvre une app, lance une commande, fais un calcul ou trouve un fichier depuis un seul champ.</span></p></li>
+      <li class="cap" data-c="9" data-t="11:20"><p class="when"><span lang="en">Morning</span><span lang="fr">Matin</span> · <time>11:20</time></p><h3><span lang="en">Everything you copied, in cards.</span><span lang="fr">Tout ce que tu as copié, en cartes.</span></h3>
+        <p><span lang="en">Text, links, code, colors and screenshots stay in the notch. Click a card to copy it again. Your last 25 copies are free.</span><span lang="fr">Texte, liens, code, couleurs et captures restent dans la notch. Clique sur une carte pour la recopier. Les 25 dernières sont gratuites.</span></p></li>
+      <li class="cap" data-c="10" data-t="11:45"><p class="when"><span lang="en">Morning</span><span lang="fr">Matin</span> · <time>11:45</time></p><h3><span lang="en">Type a calculation as you'd say it.</span><span lang="fr">Écris ton calcul comme tu le dirais.</span></h3>
+        <p><span lang="en">Percentages, units, currencies and times. Each result goes on the tape, ready to copy.</span><span lang="fr">Pourcentages, unités, devises et heures. Chaque résultat va sur le ruban, prêt à copier.</span></p></li>
+      <li class="cap" data-c="11" data-t="12:25"><p class="when"><span lang="en">Morning</span><span lang="fr">Matin</span> · <time>12:25</time></p><h3><span lang="en">A call, without leaving your work.</span><span lang="fr">Un appel, sans quitter ce que tu fais.</span> <span class="pro">Pro</span></h3>
+        <p><span lang="en">See who's calling, answer or decline, or reply with a message. Your music pauses on its own.</span><span lang="fr">Tu vois qui appelle, tu réponds, tu refuses ou tu envoies un message. Ta musique se met en pause toute seule.</span></p></li>
+      <li class="cap" data-c="12" data-t="14:10"><p class="when"><span lang="en">Afternoon</span><span lang="fr">Après-midi</span> · <time>14:10</time></p><h3><span lang="en">Ask Claude or ChatGPT.</span><span lang="fr">Demande à Claude ou à ChatGPT.</span> <span class="pro">Pro</span></h3>
+        <p><span lang="en">Drop a file on the notch and ask your question. The answer goes to the clipboard or the shelf.</span><span lang="fr">Dépose un fichier sur la notch et pose ta question. La réponse part dans le presse-papiers ou sur l'étagère.</span></p></li>
+      <li class="cap" data-c="13" data-t="14:30"><p class="when"><span lang="en">Afternoon</span><span lang="fr">Après-midi</span> · <time>14:30</time></p><h3><span lang="en">Claude Code asks. You answer.</span><span lang="fr">Claude Code demande. Tu réponds.</span> <span class="pro">Pro</span></h3>
         <p><span lang="en">Allow or deny a command without going back to the Terminal. The light around the notch turns orange while an agent waits.</span><span lang="fr">Autorise ou refuse une commande sans repasser par le Terminal. La lumière de la notch passe à l'orange quand un agent attend.</span></p></li>
-      <li class="cap" data-c="6"><h3><span lang="en">The work goes on beside it.</span><span lang="fr">Le travail continue à côté.</span></h3>
+      <li class="cap" data-c="14" data-t="14:32"><p class="when"><span lang="en">Afternoon</span><span lang="fr">Après-midi</span> · <time>14:32</time></p><h3><span lang="en">The work goes on beside it.</span><span lang="fr">Le travail continue à côté.</span></h3>
         <p><span lang="en">In the Pure style, Claude, Codex, a download or the timer shows as a bubble beside the notch. Hover it to peek, click it to open its tab.</span><span lang="fr">En style Épuré, Claude, Codex, un téléchargement ou le minuteur s'affiche en bulle à côté de la notch. Survole-la pour un aperçu, clique pour ouvrir son onglet.</span></p></li>
-      <li class="cap" data-c="7"><h3><span lang="en">Drop a file on the notch.</span><span lang="fr">Dépose un fichier sur la notch.</span></h3>
-        <p><span lang="en">It waits on the shelf until you need it. Drop it on AirDrop, on the AI, or on a tool that compresses, converts or archives it.</span><span lang="fr">Il attend sur l'étagère. Dépose-le sur AirDrop, sur l'IA, ou sur un outil qui le compresse, le convertit ou l'archive.</span></p></li>
-      <li class="cap" data-c="8"><h3><span lang="en">The match goes on up there.</span><span lang="fr">Le match continue là-haut.</span> <span class="pro">Pro</span></h3>
-        <p><span lang="en">Football, F1, NBA, tennis and rugby, live. Each goal shows up as it happens, with the match stats beside it.</span><span lang="fr">Foot, F1, NBA, tennis et rugby en direct. Chaque but s'affiche au moment où il tombe, avec les statistiques du match à côté.</span></p></li>
-      <li class="cap" data-c="9"><h3><span lang="en">All your windows, under ⌥Tab.</span><span lang="fr">Toutes tes fenêtres, sous ⌥Tab.</span> <span class="pro">Pro</span></h3>
+      <li class="cap" data-c="15" data-t="15:10"><p class="when"><span lang="en">Afternoon</span><span lang="fr">Après-midi</span> · <time>15:10</time></p><h3><span lang="en">Drop a file on the notch.</span><span lang="fr">Dépose un fichier sur la notch.</span></h3>
+        <p><span lang="en">It waits on the shelf until you need it. Drop it on AirDrop, on the AI, or on a tool that compresses, converts or archives it. Five files at a time for free.</span><span lang="fr">Il attend sur l'étagère. Dépose-le sur AirDrop, sur l'IA, ou sur un outil qui le compresse, le convertit ou l'archive. Cinq fichiers à la fois en gratuit.</span></p></li>
+      <li class="cap" data-c="16" data-t="16:20"><p class="when"><span lang="en">Afternoon</span><span lang="fr">Après-midi</span> · <time>16:20</time></p><h3><span lang="en">All your windows, under ⌥Tab.</span><span lang="fr">Toutes tes fenêtres, sous ⌥Tab.</span> <span class="pro">Pro</span></h3>
         <p><span lang="en">Hold ⌥Tab, pick a window, let go. You can search by name and see live previews.</span><span lang="fr">Maintiens ⌥Tab, choisis une fenêtre, relâche. Tu peux chercher par nom et voir des aperçus en direct.</span></p></li>
-      <li class="cap" data-c="10"><h3><span lang="en">And a cat lives up there.</span><span lang="fr">Et un chat vit là-haut.</span> <span class="pro">Pro</span></h3>
+      <li class="cap" data-c="17" data-t="18:40"><p class="when"><span lang="en">Evening</span><span lang="fr">Soir</span> · <time>18:40</time></p><h3><span lang="en">One volume per app.</span><span lang="fr">Un volume par app.</span> <span class="pro">Pro</span></h3>
+        <p><span lang="en">Turn the game down without touching the music. Switch between your headphones and speakers from the same place.</span><span lang="fr">Baisse le jeu sans toucher à la musique. Passe du casque aux enceintes au même endroit.</span></p></li>
+      <li class="cap" data-c="18" data-t="20:45"><p class="when"><span lang="en">Evening</span><span lang="fr">Soir</span> · <time>20:45</time></p><h3><span lang="en">The match goes on up there.</span><span lang="fr">Le match continue là-haut.</span> <span class="pro">Pro</span></h3>
+        <p><span lang="en">Football, F1, NBA, tennis and rugby, live. Each goal shows up as it happens, with the match stats beside it.</span><span lang="fr">Foot, F1, NBA, tennis et rugby en direct. Chaque but s'affiche au moment où il tombe, avec les statistiques du match à côté.</span></p></li>
+      <li class="cap" data-c="19" data-t="22:30"><p class="when"><span lang="en">Night</span><span lang="fr">Nuit</span> · <time>22:30</time></p><h3><span lang="en">Free up space before bed.</span><span lang="fr">Fais de la place avant de dormir.</span> <span class="pro">Pro</span></h3>
+        <p><span lang="en">Caches, old downloads and large files, from the largest down. Everything goes to the Trash, and you can undo for 30 days.</span><span lang="fr">Caches, vieux téléchargements et gros fichiers, du plus gros au plus petit. Tout va à la Corbeille, et tu peux annuler pendant 30 jours.</span></p></li>
+      <li class="cap" data-c="20" data-t="23:10"><p class="when"><span lang="en">Night</span><span lang="fr">Nuit</span> · <time>23:10</time></p><h3><span lang="en">And a cat lives up there.</span><span lang="fr">Et un chat vit là-haut.</span> <span class="pro">Pro</span></h3>
         <p><span lang="en">It naps in the notch, follows your cursor and jumps across your windows when you throw it a ball. You can turn it off.</span><span lang="fr">Il fait la sieste dans la notch, suit ta souris et saute d'une fenêtre à l'autre quand tu lui lances une balle. Tu peux le désactiver.</span></p></li>
     </ol>
-    <div class="st-dots" id="stDots" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <div class="st-dots" id="stDots" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
   </div>
 </section>
 
@@ -1017,19 +1546,7 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
       <h2><span lang="en">What you won't find elsewhere.</span><span lang="fr">Ce que tu ne trouveras pas ailleurs.</span></h2>
       <p class="lead"><span lang="en">Every notch app plays music and holds files. Dormer does that too, and then there's all this.</span><span lang="fr">Toutes les apps de notch jouent de la musique et gardent des fichiers. Dormer aussi, et il y a tout ça en plus.</span></p>
     </div>
-    <div class="duo">
-      <div class="room">
-        <h3><span lang="en">A pixel cat lives in your notch.</span><span lang="fr">Un chat en pixels vit dans ta notch.</span> <span class="pro">Pro</span></h3>
-        <p><span lang="en">It blinks, follows your cursor, dances to your music and dozes off when you leave. Feed it, help it grow and play five games with it, including a hide-and-seek you feel through the trackpad. Throw it a ball and it leaps across your windows. It remembers what you like, and it talks through Apple Intelligence (macOS 27.2 or later) or a local model in Ollama or LM Studio.</span><span lang="fr">Il cligne des yeux, suit ta souris, danse sur ta musique et s'endort quand tu t'en vas. Nourris-le, fais-le grandir et joue à cinq jeux avec lui, dont un cache-cache qu'on sent dans le trackpad. Lance-lui une balle et il saute de fenêtre en fenêtre. Il retient ce que tu aimes, et il parle grâce à Apple Intelligence (macOS 27.2 ou plus récent) ou à un modèle local dans Ollama ou LM Studio.</span></p>
-        <p class="small"><span lang="en">Cat, dog, bunny, robot or ghost. Not your thing? Turn it off in Settings › Companion.</span><span lang="fr">Chat, chien, lapin, robot ou fantôme. Pas ton truc ? Désactive-le dans Réglages › Compagnon.</span></p>
-        <div class="stage" id="catStage">
-          <div class="mini"></div>
-          <div class="win" style="left:7%;top:38%;width:38%;height:50%"></div>
-          <div class="win" style="left:52%;top:56%;width:40%;height:36%"></div>
-          <canvas id="catR" width="24" height="20"></canvas>
-          <div class="ball" id="catBall"></div>
-        </div>
-      </div>
+    <div class="duo solo">
       <div class="room">
         <h3><span lang="en">Listen together with the Macs around you.</span><span lang="fr">Écoute à plusieurs avec les Mac autour de toi.</span> <span class="pro">Pro</span></h3>
         <p><span lang="en">Friends nearby see your song in their notch and listen along in sync, with Spotify or Apple Music. It goes straight from one Mac to the other, with no server and no account.</span><span lang="fr">Tes amis à côté voient ton morceau dans leur notch et l'écoutent en même temps que toi, avec Spotify ou Musique. Ça passe directement d'un Mac à l'autre, sans serveur ni compte.</span></p>
@@ -1046,14 +1563,6 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
     </div>
 
     <div class="exlist">
-      <div class="ex">
-        <div class="eave"><div class="mn" aria-hidden="true">
-          <div style="display:flex;gap:8px"><span style="flex:1;min-width:0;border:1.5px solid rgba(255,255,255,.12);background:rgba(255,255,255,.06);border-radius:11px;padding:7px 7px 6px;text-align:center"><i style="display:block;height:34px;border-radius:6px;background:#3b4a7a"></i><span class="mut" style="margin-top:5px">Safari</span></span><span style="flex:1;min-width:0;border:1.5px solid var(--lamp);background:rgba(255,207,112,.12);border-radius:11px;padding:7px 7px 6px;text-align:center"><i style="display:block;height:34px;border-radius:6px;background:#6b4a5a"></i><span class="mut" style="margin-top:5px">Notes</span></span><span style="flex:1;min-width:0;border:1.5px solid rgba(255,255,255,.12);background:rgba(255,255,255,.06);border-radius:11px;padding:7px 7px 6px;text-align:center"><i style="display:block;height:34px;border-radius:6px;background:#2f5d50"></i><span class="mut" style="margin-top:5px">Mail</span></span></div>
-          <span class="mut" style="margin-top:9px;text-align:center">⌥ Tab</span>
-        </div></div>
-        <h3><span lang="en">Your windows, in the notch.</span><span lang="fr">Tes fenêtres, dans la notch.</span> <span class="pro">Pro</span></h3>
-        <p><span lang="en">Hold ⌥Tab and every window shows up in the notch. Let go to open one. You can close or minimize a window, search by name, turn on live previews, give a window its own shortcut, or open the switcher with a four-finger tap.</span><span lang="fr">Maintiens ⌥Tab et toutes tes fenêtres apparaissent dans la notch. Relâche pour en ouvrir une. Tu peux fermer ou réduire une fenêtre, chercher par son nom, activer les aperçus en direct, donner un raccourci à une fenêtre ou ouvrir le sélecteur d'une tape à quatre doigts.</span></p>
-      </div>
       <div class="ex">
         <div class="eave"><div class="mn" aria-hidden="true">
           <div class="mpal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span><span lang="en">prod</span><span lang="fr">prod</span></span><kbd><span lang="en">⌃⌥Space</span><span lang="fr">⌃⌥Espace</span></kbd></div>
@@ -1073,21 +1582,6 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
         </div></div>
         <h3><span lang="en">A light that tells you where things stand.</span><span lang="fr">Une lumière qui te dit où ça en est.</span></h3>
         <p><span lang="en">It follows the shape of the notch as it moves, in the color you pick. With <span class="pro">Pro</span>, it fills up during a download or a timer, shows whether Claude Code or Codex is working, waiting for you or done, and can take the color of an app or an artwork.</span><span lang="fr">Elle suit la forme de la notch quand elle bouge, dans la couleur de ton choix. Avec <span class="pro">Pro</span>, elle se remplit pendant un téléchargement ou un minuteur, montre si Claude Code ou Codex travaille, t'attend ou a fini, et peut prendre la couleur d'une app ou d'une pochette.</span></p>
-      </div>
-      <div class="ex">
-        <div class="eave"><div class="mn" aria-hidden="true">
-          <div class="mrow"><span class="av" style="background:#f2b48c">L</span><div><span class="mut">Messages</span><b>Léa</b><br><span lang="en">Are you coming tonight?</span><span lang="fr">Tu viens ce soir ?</span></div></div>
-          <div class="mfield"><span><span lang="en">Yes, on my way!</span><span lang="fr">Oui, j'arrive !</span></span><i><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M6 11l6-6 6 6"/></svg></i></div>
-        </div></div>
-        <h3><span lang="en">Reply without leaving what you're doing.</span><span lang="fr">Réponds sans lâcher ce que tu fais.</span></h3>
-        <p><span lang="en">Reply from the notch in apps that allow it. Dormer needs the Accessibility permission, and macOS may also ask for Automation for Messages.</span><span lang="fr">Réponds depuis la notch dans les apps qui le permettent. Dormer a besoin de l'autorisation Accessibilité, et macOS peut aussi demander l'Automatisation pour Messages.</span></p>
-      </div>
-      <div class="ex">
-        <div class="eave"><div class="mn">
-          <div class="mrow"><span class="mic" style="background:#30d15822;color:#30d158"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><rect x="5" y="11" width="14" height="10" rx="2.5"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg></span><div><span class="mut"><span lang="en">Code from your bank</span><span lang="fr">Code de ta banque</span></span><span class="code">482 913</span></div><button class="mbtn" id="codeBtn" type="button"><span lang="en">Copy</span><span lang="fr">Copier</span></button></div>
-        </div></div>
-        <h3><span lang="en">Codes come to you.</span><span lang="fr">Le code vient tout seul.</span></h3>
-        <p><span lang="en">A verification code from a text or an email shows up in the notch. One click and it's copied, ready to paste.</span><span lang="fr">Un code de vérification reçu par SMS ou par mail s'affiche dans la notch. Un clic et il est copié, prêt à coller.</span></p>
       </div>
       <div class="ex">
         <div class="eave"><div class="mn" aria-hidden="true">
@@ -1112,32 +1606,6 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
       </div>
       <div class="ex">
         <div class="eave"><div class="mn" aria-hidden="true">
-          <div class="mrow"><span class="mic" style="background:rgba(255,207,112,.16);color:var(--lamp)"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M10 2l2 6 6 2-6 2-2 6-2-6-6-2 6-2zM18 13l1 3 3 1-3 1-1 3-1-3-3-1 3-1z"/></svg></span><div><span class="mut"><span lang="en">Claude sees your screen</span><span lang="fr">Claude voit ton écran</span></span><span lang="en">What's column C in this sheet?</span><span lang="fr">C'est quoi la colonne C de ce tableau ?</span></div></div>
-          <div class="mans"><b>Claude</b> <span lang="en">Column C is your margin: sale price minus cost, row by row.</span><span lang="fr">La colonne C, c'est ta marge : prix de vente moins coût, ligne par ligne.</span></div>
-        </div></div>
-        <h3><span lang="en">An AI that sees your screen.</span><span lang="fr">Une IA qui voit ton écran.</span> <span class="pro">Pro</span></h3>
-        <p><span lang="en">Ask Claude or ChatGPT from the notch. With the Screen Recording permission, add a screenshot and crop it before you send. Attach files, pick a chat or a Claude Code or Codex session, and nothing leaves until you press Return. You need a compatible account with either one.</span><span lang="fr">Pose ta question à Claude ou ChatGPT depuis la notch. Avec l'autorisation d'enregistrement de l'écran, ajoute une capture et recadre-la avant l'envoi. Joins des fichiers, choisis un chat ou une session Claude Code ou Codex, et rien ne part avant que tu appuies sur Entrée. Il te faut un compte compatible chez l'un ou l'autre.</span></p>
-      </div>
-      <div class="ex">
-        <div class="eave"><div class="mn">
-          <div class="mscore" id="scoreBox">
-            <span class="tm" id="scL">RIV</span>
-            <span class="sc" id="scM">2 – 1</span>
-            <span class="tm" id="scR">NPA</span>
-            <span class="lv" id="scS">● 67'</span>
-          </div>
-          <div class="msports" id="scoreTabs">
-            <button class="mchip on" type="button" data-sp="foot"><span lang="en">Football</span><span lang="fr">Foot</span></button>
-            <button class="mchip" type="button" data-sp="f1">F1</button>
-            <button class="mchip" type="button" data-sp="nba">NBA</button>
-            <button class="mchip" type="button" data-sp="tennis">Tennis</button>
-          </div>
-        </div></div>
-        <h3><span lang="en">Live scores for matches and races.</span><span lang="fr">Les scores en direct des matchs et des courses.</span> <span class="pro">Pro</span></h3>
-        <p><span lang="en">Follow football clubs (Champions League, Premier League, LaLiga, Ligue 1, MLS and more), NBA, WNBA, NFL, NHL and MLB teams, rugby (Top 14, Six Nations), Formula 1 drivers with their position and lap, and ATP and WTA players. The score sits on either side of the camera when the notch is closed, with standings and the alerts you choose for each team. No account needed.</span><span lang="fr">Suis tes clubs de foot (Ligue des champions, Ligue 1, Premier League, MLS et d'autres), tes équipes NBA, WNBA, NFL, NHL et MLB, le rugby (Top 14, Tournoi des Six Nations), les pilotes de Formule 1 avec leur position et leur tour, et les joueurs ATP et WTA. Le score s'affiche de chaque côté de la caméra quand la notch est fermée, avec les classements et les alertes que tu choisis pour chaque équipe. Sans compte.</span></p>
-      </div>
-      <div class="ex">
-        <div class="eave"><div class="mn" aria-hidden="true">
           <div class="mwg">
             <span class="mw sky"><span class="mut"><span lang="en">Weather</span><span lang="fr">Météo</span></span><b>14°</b><small><span lang="en">Light rain</span><span lang="fr">Pluie fine</span></small></span>
             <span class="mw on"><span class="mut">Scores</span><b>2 – 1</b><small>RIV · NPA</small></span>
@@ -1147,20 +1615,6 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
         </div></div>
         <h3><span lang="en">Widgets that open up when you click.</span><span lang="fr">Des widgets qui s'ouvrent d'un clic.</span></h3>
         <p><span lang="en">Click Weather, Calendar, Battery, Perf or Tasks and its full page opens in the notch. Edit them in place. Drag a widget and it snaps into position. With <span class="pro">Pro</span>, add, remove and resize widgets, give each one a pixel-art scene, and follow Markets. Crypto comes from CoinGecko with no account, stocks and indices from your free Twelve Data key, and news from Finnhub. Your price alerts and portfolio stay on your Mac.</span><span lang="fr">Clique sur Météo, Calendrier, Batterie, Perf ou Tâches et sa page s'ouvre en grand dans la notch. Modifie-les sur place. Glisse un widget et il se cale tout seul. Avec <span class="pro">Pro</span>, ajoute, retire et redimensionne des widgets, donne à chacun une scène en pixel art et suis la Bourse. Les cryptos viennent de CoinGecko sans compte, les actions et les indices de ta clé gratuite Twelve Data, et l'actualité de Finnhub. Tes alertes de prix et ton portefeuille restent sur ton Mac.</span></p>
-      </div>
-      <div class="ex">
-        <div class="eave"><div class="mn">
-          <div class="mrow">
-            <span class="mic" style="background:rgba(255,207,112,.16);color:var(--lamp)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="4 17 10 11 4 5"/><line x1="12" y1="19" x2="20" y2="19"/></svg></span>
-            <div><span class="mut">Claude Code · <span lang="en">Permission</span><span lang="fr">Permission</span></span><code>npm test -- --watch=false</code></div>
-          </div>
-          <div class="macts" id="ccActs">
-            <button class="mbtn pri" type="button" data-cc="allow"><span lang="en">Allow</span><span lang="fr">Autoriser</span></button>
-            <button class="mbtn no" type="button" data-cc="deny"><span lang="en">Deny</span><span lang="fr">Refuser</span></button>
-          </div>
-        </div></div>
-        <h3><span lang="en">Approve Claude Code and Codex from the notch.</span><span lang="fr">Autorise Claude Code et Codex depuis la notch.</span> <span class="pro">Pro</span></h3>
-        <p><span lang="en">The closed notch shows your running Claude Code sessions, the current tool and the time spent, for free. With Pro, allow or deny a Claude Code or Codex command from the notch, and hear about it when Claude or ChatGPT is done.</span><span lang="fr">La notch fermée montre gratuitement tes sessions Claude Code en cours, l'outil utilisé et le temps passé. Avec Pro, autorise ou refuse une commande de Claude Code ou Codex depuis la notch, et sois prévenu quand Claude ou ChatGPT a fini.</span></p>
       </div>
       <div class="ex">
         <div class="eave"><div class="mn" aria-hidden="true">
@@ -1214,9 +1668,6 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
       <div class="grp">
         <h3><span lang="en">Files and text</span><span lang="fr">Fichiers et texte</span></h3>
         <dl>
-          <div><dt><span lang="en">Shelf and AirDrop</span><span lang="fr">Étagère et AirDrop</span></dt><dd><span lang="en">Drop files on the shelf, preview, rename and pin them, then send them with AirDrop or the Share menu. Five files at a time for free, as many as you want with Pro, which also adds groups. Shake a file while you drag it and the shelf opens.</span><span lang="fr">Dépose tes fichiers sur l'étagère, prévisualise-les, renomme-les, épingle-les, puis envoie-les par AirDrop ou le menu Partager. Cinq fichiers à la fois en gratuit, autant que tu veux avec Pro, qui ajoute aussi des groupes. Secoue un fichier pendant que tu le glisses et l'étagère s'ouvre.</span></dd></div>
-          <div><dt><span lang="en">Convert and rename</span><span lang="fr">Convertir et renommer</span><span class="tag new"><span lang="en">New</span><span lang="fr">Nouveau</span></span></dt><dd><span lang="en">Drop a file on Compress, Convert or Archive, or right-click it on the shelf. Remove an image's background, convert or shrink it, shrink or merge PDFs, pull the sound out of a video, or rename several files at once. Compressing a video is Pro.</span><span lang="fr">Dépose un fichier sur Compresser, Convertir ou Archiver, ou fais un clic droit dessus sur l'étagère. Retire le fond d'une image, convertis-la ou allège-la, réduis ou fusionne des PDF, récupère le son d'une vidéo ou renomme plusieurs fichiers d'un coup. Compresser une vidéo demande Pro.</span></dd></div>
-          <div><dt><span lang="en">Clipboard and color picker</span><span lang="fr">Presse-papiers et pipette</span></dt><dd><span lang="en">Your last 25 copies for free, all of them with Pro. Paste as plain text and pick a color on screen in HEX, RGB, HSL or SwiftUI. Pro also titles copied images on your Mac.</span><span lang="fr">Tes 25 dernières copies en gratuit, toutes avec Pro. Colle en texte brut et prélève une couleur à l'écran en HEX, RGB, HSL ou SwiftUI. Pro donne aussi un titre aux images copiées, sur ton Mac.</span></dd></div>
           <div><dt><span lang="en">Notes</span><span lang="fr">Notes</span><span class="tag new"><span lang="en">New</span><span lang="fr">Nouveau</span></span></dt><dd><span lang="en">A small notes app in the notch, with pins, search and export to Markdown or text. Quick notes can also go to Apple Reminders or Notes.</span><span lang="fr">Une petite app de notes dans la notch, avec épingles, recherche et export en Markdown ou en texte. Les notes rapides peuvent aussi partir dans Rappels ou Notes.</span></dd></div>
           <div><dt><span lang="en">Screenshots</span><span lang="fr">Captures d'écran</span><span class="tag new"><span lang="en">New</span><span lang="fr">Nouveau</span></span></dt><dd><span lang="en">After you capture an area, a bar offers to copy its text or a table, mark it up or keep it on the shelf. Add arrows, shapes, text, numbers, a highlighter or blur. Scrolling captures, translation and summaries are Pro.</span><span lang="fr">Après la capture d'une zone, une barre propose d'en copier le texte ou un tableau, de l'annoter ou de la garder sur l'étagère. Ajoute des flèches, des formes, du texte, des numéros, du surligneur ou du flou. Les captures défilantes, la traduction et le résumé sont dans Pro.</span></dd></div>
           <div><dt><span lang="en">Actions on selected text</span><span lang="fr">Actions sur le texte sélectionné</span><span class="tag new"><span lang="en">New</span><span lang="fr">Nouveau</span></span></dt><dd><span lang="en">Select text in any app and a small bar offers to copy, search, calculate, convert, open a link or save a note. Translate and Ask AI are Pro.</span><span lang="fr">Sélectionne du texte dans n'importe quelle app et une petite barre propose de copier, chercher, calculer, convertir, ouvrir un lien ou noter. Traduire et Demander à l'IA sont dans Pro.</span></dd></div>
@@ -1236,11 +1687,9 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
       <div class="grp">
         <h3><span lang="en">Your day</span><span lang="fr">Ta journée</span></h3>
         <dl>
-          <div><dt><span lang="en">Calendar</span><span lang="fr">Calendrier</span></dt><dd><span lang="en">Today's events, a Join button for online meetings, and a full page with your day on one side and the month on the other. Reminders before an event are Pro.</span><span lang="fr">Les événements du jour, un bouton Rejoindre pour les réunions en ligne, et une page avec ta journée d'un côté et le mois de l'autre. Les rappels avant un événement sont dans Pro.</span></dd></div>
           <div><dt><span lang="en">Weather</span><span lang="fr">Météo</span></dt><dd><span lang="en">Rain over the next hours, wind, UV and air quality, with alerts you can mute at night.</span><span lang="fr">La pluie des prochaines heures, le vent, les UV et la qualité de l'air, avec des alertes que tu peux couper la nuit.</span></dd></div>
           <div><dt><span lang="en">Prayer times</span><span lang="fr">Horaires de prière</span><span class="tag new"><span lang="en">New</span><span lang="fr">Nouveau</span></span></dt><dd><span lang="en">Turn them on to see the five daily prayers, the Qibla and the Hijri date in a widget or a tab. Dormer works them out on your Mac, offline. Alerts stay off until you want them.</span><span lang="fr">Active-les pour voir les cinq prières du jour, la Qibla et la date de l'Hégire dans un widget ou un onglet. Dormer les calcule sur ton Mac, sans connexion. Les alertes restent éteintes tant que tu ne les veux pas.</span></dd></div>
           <div><dt><span lang="en">Focus timer</span><span lang="fr">Minuteur de concentration</span></dt><dd><span lang="en">Pomodoro, deep work or your own lengths, with a ring in the notch, tasks that come back each day or week, weekly stats and live ambient sounds: rain, fire, wind or a stream.</span><span lang="fr">Pomodoro, travail profond ou tes propres durées, avec un anneau dans la notch, des tâches qui reviennent chaque jour ou chaque semaine, des stats de la semaine et des sons d'ambiance : pluie, feu, vent ou ruisseau.</span></dd></div>
-          <div><dt><span lang="en">Calls</span><span lang="fr">Appels</span><span class="pro">Pro</span></dt><dd><span lang="en">iPhone and FaceTime calls in the notch, with a live timer, mute, camera and hang up.</span><span lang="fr">Les appels iPhone et FaceTime dans la notch, avec la durée en direct, le micro, la caméra et le bouton pour raccrocher.</span></dd></div>
           <div><dt><span lang="en">Quiet hours</span><span lang="fr">Heures calmes</span></dt><dd><span lang="en">Alerts that can wait hold until your call, meeting or screen share is over. With Pro, notifications are grouped by app, with priorities, snooze and seven days of history kept on your Mac.</span><span lang="fr">Les alertes qui peuvent attendre patientent jusqu'à la fin de ton appel, de ta réunion ou de ton partage d'écran. Avec Pro, les notifications sont groupées par app, avec priorités, report et sept jours d'historique gardés sur ton Mac.</span></dd></div>
           <div><dt><span lang="en">Camera mirror</span><span lang="fr">Miroir caméra</span></dt><dd><span lang="en">Check how you look before a call. The camera only runs while the mirror is open.</span><span lang="fr">Vérifie ta tête avant un appel. La caméra ne tourne que tant que le miroir est ouvert.</span></dd></div>
         </dl>
@@ -1250,7 +1699,6 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
         <dl>
           <div><dt><span lang="en">Batteries</span><span lang="fr">Batteries</span><span class="tag new"><span lang="en">New</span><span lang="fr">Nouveau</span></span></dt><dd><span lang="en">Your Mac, AirPods, mouse and keyboard at a glance. When the battery runs low, a banner fills and pulses like the one on iPhone.</span><span lang="fr">Ton Mac, tes AirPods, ta souris et ton clavier d'un coup d'œil. Quand la batterie faiblit, une bannière se remplit et bat comme celle de l'iPhone.</span></dd></div>
           <div><dt><span lang="en">Performance</span><span lang="fr">Performances</span></dt><dd><span lang="en">A CPU gauge in the notch. Hover it for the GPU, memory, disk, network, temperature and the busiest apps.</span><span lang="fr">Une jauge du CPU dans la notch. Survole-la pour le GPU, la mémoire, le disque, le réseau, la température et les apps les plus gourmandes.</span></dd></div>
-          <div><dt><span lang="en">Clean-up</span><span lang="fr">Ménage</span><span class="pro">Pro</span></dt><dd><span lang="en">Find space to free, large files, leftovers from deleted apps, duplicates, old installers and login items. Everything goes to the Trash, and only when you say so.</span><span lang="fr">Trouve l'espace à libérer, les gros fichiers, les restes d'apps supprimées, les doublons, les vieux installeurs et les éléments au démarrage. Tout part à la Corbeille, et seulement quand tu le décides.</span></dd></div>
           <div><dt><span lang="en">Menu bar</span><span lang="fr">Barre des menus</span></dt><dd><span lang="en">Dormer tells you when the notch hides a menu bar icon. With Pro, it tucks those icons away.</span><span lang="fr">Dormer te prévient quand la notch cache une icône de la barre des menus. Avec Pro, il range ces icônes.</span></dd></div>
           <div><dt><span lang="en">Keep awake and automations</span><span lang="fr">Anti-veille et automatisations</span></dt><dd><span lang="en">Keep your Mac awake for a while, until an app quits or until downloads finish. With Pro, it also stays awake on its own while an app is in front, sound is playing or you're on a chosen Wi-Fi network. Pro also runs Shortcuts on a trigger, lets folders sort new files and shows window previews over the Dock.</span><span lang="fr">Garde ton Mac éveillé un moment, jusqu'à ce qu'une app se ferme ou jusqu'à la fin des téléchargements. Avec Pro, il reste aussi éveillé tout seul tant qu'une app est au premier plan, que du son sort ou que tu es sur un réseau Wi-Fi choisi. Pro lance aussi des Raccourcis sur un déclencheur, laisse des dossiers ranger les nouveaux fichiers et montre les fenêtres au survol du Dock.</span></dd></div>
           <div><dt><span lang="en">Quick buttons</span><span lang="fr">Boutons rapides</span></dt><dd><span lang="en">Screenshot, dark mode, screen lock and hotkeys are free. With Pro, pin the buttons you want, including Focus, display sleep, apps and Shortcuts.</span><span lang="fr">Capture d'écran, mode sombre, verrouillage et raccourcis clavier sont gratuits. Avec Pro, épingle les boutons que tu veux, dont Concentration, veille de l'écran, apps et Raccourcis.</span></dd></div>
@@ -1259,8 +1707,6 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
       <div class="grp">
         <h3><span lang="en">Make it yours</span><span lang="fr">À ton image</span></h3>
         <dl>
-          <div><dt><span lang="en">Styles</span><span lang="fr">Styles</span><span class="tag new"><span lang="en">New</span><span lang="fr">Nouveau</span></span></dt><dd><span lang="en">Night blue with stars, or Pure, a plainer style close to macOS. With Pure, Claude, Codex, downloads, the timer and calls can come out as bubbles beside the closed notch. With Pro, Glass shows what's behind the notch, and Artwork takes the colors of your song.</span><span lang="fr">Le bleu de la nuit et ses étoiles, ou Épuré, un style plus simple, proche de macOS. Avec Épuré, Claude, Codex, les téléchargements, le minuteur et les appels peuvent sortir en bulles à côté de la notch fermée. Avec Pro, Verre laisse voir ce qu'il y a derrière la notch, et Pochette prend les couleurs de ton morceau.</span></dd></div>
-          <div><dt><span lang="en">Widgets</span><span lang="fr">Widgets</span><span class="pro">Pro</span></dt><dd><span lang="en">Add and resize widgets: world clock, countdown, sun and moon, screen time, recent files, tasks from Reminders or Todoist, SSH hosts, Markets and more. Build your own from a JSON file, a command or a web address.</span><span lang="fr">Ajoute et redimensionne des widgets : horloge du monde, compte à rebours, soleil et lune, temps d'écran, fichiers récents, tâches de Rappels ou Todoist, hôtes SSH, Bourse et d'autres. Crée les tiens à partir d'un fichier JSON, d'une commande ou d'une adresse web.</span></dd></div>
           <div><dt><span lang="en">Layouts and profiles</span><span lang="fr">Présentations et profils</span></dt><dd><span lang="en">Classic, Tabs or Launcher, your accent color, notch size and tab order, all free. With Pro, save layouts as profiles, share them as a file, and let Smart Notch switch them by app.</span><span lang="fr">Classique, Onglets ou Lanceur, ta couleur d'accent, la taille de la notch et l'ordre des onglets, tout gratuit. Avec Pro, enregistre des dispositions en profils, partage-les dans un fichier, et laisse Smart Notch en changer selon l'app.</span></dd></div>
           <div><dt><span lang="en">No notch? No problem.</span><span lang="fr">Pas d'encoche ? Pas de souci.</span></dt><dd><span lang="en">On a screen without a notch, Dormer draws one, or a pill.</span><span lang="fr">Sur un écran sans encoche, Dormer en dessine une, ou une pilule.</span></dd></div>
           <div><dt><span lang="en">11 languages and a welcome tour</span><span lang="fr">11 langues et une visite d'accueil</span><span class="tag new"><span lang="en">New</span><span lang="fr">Nouveau</span></span></dt><dd><span lang="en">Dormer speaks English, French, German, Spanish, Italian, Brazilian Portuguese, Russian, Japanese, Simplified Chinese, Hindi and Arabic. A welcome tour sets it up with you, and Help checks your setup when something's off.</span><span lang="fr">Dormer parle français, anglais, allemand, espagnol, italien, portugais du Brésil, russe, japonais, chinois simplifié, hindi et arabe. Une visite d'accueil le règle avec toi, et l'Aide vérifie ton installation quand quelque chose cloche.</span></dd></div>
@@ -1403,11 +1849,7 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
   <div class="wrap">
     <div class="nest" aria-hidden="true">
       <svg viewBox="0 0 240 150">
-        <defs><pattern id="tiles2" width="28" height="18" patternUnits="userSpaceOnUse"><rect width="28" height="18" fill="#6b4a5a"/><path d="M0 9 Q7 1 14 9 Q21 1 28 9" fill="none" stroke="#80596b" stroke-width="2"/><path d="M-14 18 Q-7 10 0 18 Q7 10 14 18 Q21 10 28 18 Q35 10 42 18" fill="none" stroke="#4f3546" stroke-width="2"/></pattern></defs>
-        <rect x="34" y="58" width="172" height="92" fill="#4f3546"/>
-        <rect x="50" y="64" width="140" height="86" fill="#0b0d1d"/>
-        <path d="M14 66 L120 4 L226 66 Z" fill="url(#tiles2)"/>
-        <path d="M8 69 L120 2 L232 69" fill="none" stroke="#3e2938" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+        <image href="/nest.png" x="0" y="0" width="240" height="152" preserveAspectRatio="none"/>
       </svg>
       <canvas id="sleepCat" width="24" height="20"></canvas>
     </div>
@@ -1478,20 +1920,30 @@ function drawCat(cv, eyes){ // eyes: 'open' | 'left' | 'right' | 'closed' | 'hap
   const views = [...nt.querySelectorAll('.nv')], cat = document.getElementById('stCat'), ball = document.getElementById('stBall');
   if (!sec || !house) return;
   const RM = matchMedia('(prefers-reduced-motion: reduce)');
-  const N = 10, ROOF = 212.5, HW = 1434, HH = 800 + ROOF;
+  const N = 20, ROOF = 212.5, HW = 1434, HH = 800 + ROOF;
   // per moment: notch [w, h, radius] on a large screen, then on a phone; how wide it should look; light; night sky
   const M = [
     null,
-    { d:[330,32,12], m:[330,32,12], fw:.40, fwm:.86 },
-    { d:[400,106,22], m:[400,106,22], fw:.52, fwm:.94 },
-    { d:[780,300,34], m:[450,318,30], fw:.62, fwm:.94, glow:'lamp', night:1, lit:1 },
-    { d:[420,88,22], m:[420,88,22], fw:.54, fwm:.94, halo:1 },
-    { d:[660,136,30], m:[450,166,30], fw:.60, fwm:.94, glow:'claude', lit:1 },
-    { d:[330,32,12], m:[330,32,12], fw:.42, fwm:.6 },
-    { d:[780,262,34], m:[450,226,30], fw:.62, fwm:.94, night:1, lit:1 },
-    { d:[780,284,34], m:[450,250,30], fw:.62, fwm:.94, lit:1 },
-    { d:[720,206,32], m:[450,188,30], fw:.62, fwm:.94, night:1, lit:1 },
-    { d:[330,32,12], m:[330,32,12], wide:1 },
+    { k:'closed', d:[330,32,12], m:[330,32,12], fw:.40, fwm:.86 },
+    { k:'peek', d:[400,106,22], m:[400,106,22], fw:.52, fwm:.94 },
+    { k:'open', d:[780,300,34], m:[450,318,30], fw:.62, fwm:.94, glow:'lamp', night:1, lit:1 },
+    { k:'edit', d:[780,330,34], m:[450,330,30], fw:.62, fwm:.94, glow:'lamp', night:1, lit:1 },
+    { k:'banner', d:[420,88,22], m:[420,88,22], fw:.54, fwm:.94, halo:1 },
+    { k:'inbox', d:[780,320,34], m:[450,320,30], fw:.62, fwm:.94, night:1, lit:1 },
+    { k:'code', d:[460,88,22], m:[440,88,22], fw:.56, fwm:.94 },
+    { k:'palette', d:[780,290,32], m:[450,290,30], fw:.62, fwm:.94, night:1, lit:1 },
+    { k:'clip', d:[780,306,34], m:[450,306,30], fw:.62, fwm:.94, night:1, lit:1 },
+    { k:'calc', d:[780,276,34], m:[450,384,30], fw:.62, fwm:.94, night:1, lit:1 },
+    { k:'call', d:[780,272,34], m:[450,306,30], fw:.62, fwm:.94, glow:'call', night:1, lit:1 },
+    { k:'ai', d:[780,292,34], m:[450,300,30], fw:.62, fwm:.94, night:1, lit:1, tod:'a' },
+    { k:'ask', d:[660,136,30], m:[450,166,30], fw:.60, fwm:.94, glow:'claude', lit:1, tod:'a' },
+    { k:'bubbles', d:[330,32,12], m:[330,32,12], fw:.42, fwm:.6, tod:'a' },
+    { k:'shelf', d:[780,262,34], m:[450,226,30], fw:.62, fwm:.94, night:1, lit:1, tod:'a' },
+    { k:'sw', d:[720,206,32], m:[450,188,30], fw:.62, fwm:.94, night:1, lit:1, tod:'a' },
+    { k:'mixer', d:[780,198,34], m:[450,224,30], fw:.62, fwm:.94, night:1, lit:1, tod:'e' },
+    { k:'match', d:[780,284,34], m:[450,250,30], fw:.62, fwm:.94, lit:1, tod:'e' },
+    { k:'clean', d:[780,292,34], m:[450,300,30], fw:.62, fwm:.94, night:1, lit:1, tod:'n' },
+    { k:'cat', d:[330,32,12], m:[330,32,12], wide:1, tod:'n' },
   ];
   // springs: x follows its target; response in seconds, damping 1 = no overshoot
   const spring = (x, response, damping) => ({ x, v:0, t:x, k:Math.pow(2*Math.PI/response, 2), c:4*Math.PI*damping/response });
@@ -1520,61 +1972,98 @@ function drawCat(cv, eyes){ // eyes: 'open' | 'left' | 'right' | 'closed' | 'hap
   }
 
   function clearTimers(){ timers.forEach(clearTimeout); timers.forEach(clearInterval); timers = []; }
+  // the time of each moment: in the captions and in the menu bar (12-hour clock in English)
+  const en = /^en/.test(document.documentElement.lang || 'en');
+  const clock = t => { if (!en) return t; let [h, mi] = t.split(':').map(Number); const ap = h < 12 ? 'AM' : 'PM'; h = h % 12 || 12; return h + ':' + String(mi).padStart(2, '0') + ' ' + ap; };
+  caps.forEach(p => { const t = p.querySelector('.when time'); if (t && p.dataset.t) t.textContent = clock(p.dataset.t); });
+  const mbar = [...document.querySelectorAll('.menubar .r span')].filter(x => /\d:\d\d/.test(x.textContent));
+  const STATES = ['allowed', 'goal', 'vol', 'pure', 'acc2', 'added', 'press', 'sent', 'copied', 'typed', 'done', 'go', 'swap'];
   function enter(c){
     clearTimers();
-    views.forEach(v => { v.classList.toggle('on', +v.dataset.v === (c || 1)); v.classList.remove('allowed', 'goal', 'vol'); });
+    views.forEach(v => { v.classList.toggle('on', +v.dataset.v === (c || 1)); v.classList.remove(...STATES); });
     caps.forEach(p => p.classList.toggle('on', +p.dataset.c === c));
     dots.forEach((d, i) => d.classList.toggle('on', i === c - 1));
     sec.classList.toggle('live', c > 0);
-    const m = M[c] || {};
-    house.dataset.c = c; house.classList.toggle('lit', !!m.lit);
+    const m = M[c] || {}, k = m.k || '';
+    house.dataset.c = c; house.dataset.k = k; house.dataset.tod = m.tod || 'm'; house.classList.toggle('lit', !!m.lit);
     if (m.glow) nt.dataset.glow = m.glow; else delete nt.dataset.glow;
     nt.classList.toggle('night', !!m.night); nt.classList.toggle('halo', !!m.halo);
+    const cp = caps.find(p => +p.dataset.c === c) || caps[0];
+    if (cp && cp.dataset.t) mbar.forEach(x => { x.textContent = x.textContent.replace(/\d{1,2}:\d{2}( ?[AP]M)?/, clock(cp.dataset.t)); });
     const $ = id => document.getElementById(id);
+    const later = (ms, f) => timers.push(setTimeout(f, ms));
+    const count = (el, from, to, ms, fmt) => { const t0 = performance.now(); const t = setInterval(() => { const u = Math.min(1, (performance.now() - t0) / ms); el.textContent = fmt(Math.round(from + (to - from) * u)); if (u === 1) clearInterval(t); }, 40); timers.push(t); };
     const score = $('stScore'); score.textContent = '1 · 1'; $('stShots').textContent = '9';
     const dlB = $('stDlB'), clB = dlB.nextElementSibling;
     dlB.classList.remove('on', 'fin'); clB.classList.remove('on');
     const v = views.find(x => +x.dataset.v === c);
-    if (c === 1) {
+    if (k === 'closed') {
       const vol = $('stVol'); vol.style.width = '50%';
-      timers.push(setTimeout(() => v.classList.add('vol'), 1300));
-      [56, 62, 68].forEach((w, k) => timers.push(setTimeout(() => { vol.style.width = w + '%'; }, 1500 + k * 260)));
-      timers.push(setTimeout(() => v.classList.remove('vol'), 3500));
+      later(1300, () => v.classList.add('vol'));
+      [56, 62, 68].forEach((w, i) => later(1500 + i * 260, () => { vol.style.width = w + '%'; }));
+      later(3500, () => v.classList.remove('vol'));
     }
-    if (c === 2) { const p = $('stPkProg'); let w = 38; p.style.width = w + '%'; timers.push(setInterval(() => { w = Math.min(96, w + .5); p.style.width = w + '%'; }, 1000)); }
-    if (c === 3) { const p = $('stProg'); let w = 38; p.style.width = w + '%'; timers.push(setInterval(() => { w = Math.min(96, w + .5); p.style.width = w + '%'; }, 1000)); }
-    if (c === 4) {
+    if (k === 'peek') { const p = $('stPkProg'); let w = 38; p.style.width = w + '%'; timers.push(setInterval(() => { w = Math.min(96, w + .5); p.style.width = w + '%'; }, 1000)); }
+    if (k === 'open') { const p = $('stProg'); let w = 38; p.style.width = w + '%'; timers.push(setInterval(() => { w = Math.min(96, w + .5); p.style.width = w + '%'; }, 1000)); }
+    if (k === 'edit') {
+      // Dormer, then Pure (pure black, no light), then another accent, then a widget from the gallery
+      later(1300, () => { v.classList.add('pure'); nt.classList.remove('night'); delete nt.dataset.glow; });
+      later(2600, () => v.classList.add('acc2'));
+      later(3700, () => v.classList.add('added'));
+    }
+    if (k === 'banner') {
       // the banner's light: one stroke centred on the bottom of the notch, shorter at both ends as its time runs out
-      const hl = $('stHalo'); let k = .8;
-      const set = () => hl.style.setProperty('--sp', k * 100);
-      set(); timers.push(setInterval(() => { k = Math.max(.12, k - .02); set(); }, 250));
+      const hl = $('stHalo'); let f = .8;
+      const set = () => hl.style.setProperty('--sp', f * 100);
+      set(); timers.push(setInterval(() => { f = Math.max(.12, f - .02); set(); }, 250));
     }
-    if (c === 5) {
+    if (k === 'inbox') { later(1400, () => v.classList.add('press')); later(1620, () => { v.classList.remove('press'); v.classList.add('sent'); }); }
+    if (k === 'code') { later(1300, () => v.classList.add('press')); later(1500, () => { v.classList.remove('press'); v.classList.add('copied'); }); }
+    if (k === 'palette') {
+      const q = v.querySelector('.pl-t'), full = q.dataset.full || (q.dataset.full = q.innerText.trim());
+      q.textContent = '';
+      [...full].forEach((ch, i) => later(500 + i * 150, () => { q.textContent = full.slice(0, i + 1); if (i === full.length - 1) v.classList.add('typed'); }));
+    }
+    if (k === 'clip') { later(1900, () => v.classList.add('copied')); later(3100, () => v.classList.remove('copied')); }
+    if (k === 'calc') { later(1300, () => v.classList.add('press')); later(1500, () => { v.classList.remove('press'); v.classList.add('done'); }); }
+    if (k === 'call') { const r = $('stRing'); let n = 3; r.textContent = '0:03'; timers.push(setInterval(() => { n++; r.textContent = '0:' + String(n).padStart(2, '0'); }, 1000)); }
+    if (k === 'ai') later(700, () => v.classList.add('go'));
+    if (k === 'ask') {
       const yes = v.querySelector('.btn.yes');
-      timers.push(setTimeout(() => yes.classList.add('press'), 1500));
-      timers.push(setTimeout(() => { yes.classList.remove('press'); v.classList.add('allowed'); }, 1720));
+      later(1500, () => yes.classList.add('press'));
+      later(1720, () => { yes.classList.remove('press'); v.classList.add('allowed'); });
     }
-    if (c === 6) {
+    if (k === 'bubbles') {
       const cl = $('stCl'), arc = $('stDl'), pct = $('stDlT'); let secs = 134, p = 12;
       const fmt = n => Math.floor(n / 60) + ':' + String(n % 60).padStart(2, '0');
       cl.textContent = fmt(secs); arc.style.setProperty('--p', p); pct.textContent = p + ' %';
-      timers.push(setTimeout(() => clB.classList.add('on'), 350));
+      later(350, () => clB.classList.add('on'));
       timers.push(setInterval(() => { cl.textContent = fmt(++secs); }, 1000));
-      timers.push(setTimeout(() => {
+      later(1300, () => {
         dlB.classList.add('on');
         const t = setInterval(() => {
           p = Math.min(100, p + 4); arc.style.setProperty('--p', p); pct.textContent = p + ' %';
-          if (p === 100) { clearInterval(t); dlB.classList.add('fin'); timers.push(setTimeout(() => dlB.classList.remove('on'), 1500)); }
+          if (p === 100) { clearInterval(t); dlB.classList.add('fin'); later(1500, () => dlB.classList.remove('on')); }
         }, 130);
         timers.push(t);
-      }, 1300));
+      });
     }
-    if (c === 7) { const a = $('stAll'), n = $('stShelfN'), d = $('stDocs'); a.textContent = n.textContent = '2'; d.textContent = '0'; timers.push(setTimeout(() => { a.textContent = n.textContent = '3'; d.textContent = '1'; }, 1150)); }
-    if (c === 8) timers.push(setTimeout(() => { score.textContent = '2 · 1'; $('stShots').textContent = '10'; v.classList.add('goal'); }, 1100));
-    if (c === 9) {
+    if (k === 'shelf') { const a = $('stAll'), n = $('stShelfN'), d = $('stDocs'); a.textContent = n.textContent = '2'; d.textContent = '0'; later(1150, () => { a.textContent = n.textContent = '3'; d.textContent = '1'; }); }
+    if (k === 'sw') {
       const ws = [...v.querySelectorAll('.cell')].filter(x => x.offsetParent !== null), name = $('stSwName'); let i = 1;
       const pick = () => { ws.forEach((x, j) => x.classList.toggle('on', j === i)); name.innerHTML = ws[i].querySelector('.tt').innerHTML; };
       pick(); timers.push(setInterval(() => { i = (i + 1) % ws.length; pick(); }, 900));
+    }
+    if (k === 'mixer') {
+      const g = $('stGame'), gt = $('stGameT'); gt.textContent = '85%';
+      later(900, () => { v.classList.add('go'); count(gt, 85, 30, 1000, n => n + '%'); });
+      later(2600, () => v.classList.add('swap'));
+    }
+    if (k === 'match') later(1100, () => { score.textContent = '2 · 1'; $('stShots').textContent = '10'; v.classList.add('goal'); });
+    if (k === 'clean') {
+      const fr = $('stFree'), g = $('stGauge'); fr.textContent = '212'; g.style.setProperty('--u', 57.1);
+      later(1400, () => v.classList.add('press'));
+      later(1600, () => { v.classList.remove('press'); v.classList.add('done'); g.style.setProperty('--u', 54.7); count(fr, 212, 224, 900, n => n); });
     }
     catT0 = performance.now();
   }
@@ -1596,7 +2085,7 @@ function drawCat(cv, eyes){ // eyes: 'open' | 'left' | 'right' | 'closed' | 'hap
   let catT0 = 0;
   const P = 3, spots = [{ x:800, y:32 }, { x:300, y:380 }, { x:790, y:470 }, { x:300, y:380 }];
   function drawCompanion(now){
-    if (!cat || house.dataset.c !== '10') return;
+    if (!cat || house.dataset.k !== 'cat') return;
     if (RM.matches) { drawCat(cat, 'open'); cat.style.transform = `translate(${spots[0].x - 36}px,${spots[0].y - 2}px)`; ball.style.opacity = 0; return; }
     const seg = 1.6, hop = .6, t = (Math.max(0, now - catT0) / 1000) % (seg * spots.length), k = Math.floor(t / seg), f = t - k * seg;
     const a = spots[k], b = spots[(k + 1) % spots.length];
@@ -1624,7 +2113,7 @@ function drawCat(cv, eyes){ // eyes: 'open' | 'left' | 'right' | 'closed' | 'hap
       apply();
     }
     drawCompanion(now);
-    if (visible && (moving || house.dataset.c === '10')) raf = requestAnimationFrame(frame); else last = 0;
+    if (visible && (moving || house.dataset.k === 'cat')) raf = requestAnimationFrame(frame); else last = 0;
   }
   const kick = () => { if (!raf) raf = requestAnimationFrame(frame); };
 
@@ -1641,34 +2130,6 @@ function drawCat(cv, eyes){ // eyes: 'open' | 'left' | 'right' | 'closed' | 'hap
   sky();
   if (window.IntersectionObserver) new IntersectionObserver(es => { visible = es[0].isIntersecting; if (visible) kick(); }).observe(sec);
   cur = moment(); enter(cur); target(cur); snap(); kick();
-})();
-
-// companion stage: the cat hops from window to window chasing the ball
-(function(){
-  const st=document.getElementById('catStage'), cv=document.getElementById('catR'), ball=document.getElementById('catBall');
-  const P=3; cv.style.width=24*P+'px'; cv.style.height=20*P+'px';
-  const spots=()=>{ const W=st.clientWidth,H=st.clientHeight; return [
-    {x:W*.5, y:24},             // notch
-    {x:W*.26, y:H*.38},         // window 1 top
-    {x:W*.72, y:H*.56},         // window 2 top
-  ];};
-  const path=[0,1,2,1,0], seg=1.5, hop=.55;
-  const t0=performance.now();
-  function frame(now){
-    const S=spots(), t=(Math.max(0,now-t0)/1000)%(seg*(path.length-1)), k=Math.floor(t/seg), f=t-k*seg;
-    const a=S[path[k]], b=S[path[k+1]];
-    let x,y,eyes='open',sq=1;
-    if (f<seg-hop){ x=a.x; y=a.y; eyes=(f%1.2<.1)?'closed':(b.x<a.x?'left':'right'); sq=1+.04*Math.sin(f*8); }
-    else { const u=(f-(seg-hop))/hop, e=u<.5?2*u*u:1-Math.pow(-2*u+2,2)/2; x=a.x+(b.x-a.x)*e; y=a.y+(b.y-a.y)*e-Math.sin(Math.PI*u)*70; eyes='happy'; sq=u<.15?.85:u>.9?.9:1.06; }
-    drawCat(cv,eyes);
-    const w=24*P, h=20*P*sq;
-    cv.style.left=(x-w/2)+'px'; cv.style.top=(y-h)+'px'; cv.style.height=h+'px';
-    // the ball always flies ahead to the next spot
-    const nb=S[path[(k+1)%path.length]], bu=Math.min(1,f/seg);
-    ball.style.left=(nb.x+30-7)+'px'; ball.style.top=(nb.y-14-Math.abs(Math.sin(bu*Math.PI*3))*18)+'px';
-    requestAnimationFrame(frame);
-  }
-  requestAnimationFrame(frame);
 })();
 
 // the 2FA code seals itself into the chip once, when the security section comes into view; the button replays it
@@ -1704,7 +2165,7 @@ function drawCat(cv, eyes){ // eyes: 'open' | 'left' | 'right' | 'closed' | 'hap
 (function(){
   const fr = () => document.documentElement.lang === 'fr';
   const c = document.getElementById('codeBtn');
-  c.addEventListener('click', () => {
+  if (c) c.addEventListener('click', () => {
     try { navigator.clipboard.writeText('482913'); } catch(e) {}
     const keep = c.innerHTML;
     c.classList.add('ok'); c.textContent = fr() ? 'Copié' : (window.DT && window.DT['Copied']) || 'Copied';
