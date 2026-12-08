@@ -83,7 +83,7 @@ PAGES = {  # language -> URL path
 
 TEXT = {
     "en": {
-        "title": "Dormer: Free MacBook Notch App, a Dynamic Island for Mac",
+        "title": "Dormer: Free Mac Notch App, a Dynamic Island for Mac",
         "desc": ("Dormer fills your MacBook notch with a pixel cat, your music, your windows, message replies, security codes, live scores and AI. Free to start."),
         "keywords": ("MacBook notch app, Dynamic Island Mac, notch music player, macOS notch, AirDrop shelf, "
                      "clipboard history Mac, per-app volume, NotchNook alternative"),
