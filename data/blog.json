@@ -1,5 +1,18 @@
 [
   {
+    "slug": "mac-alt-tab",
+    "title": "Mac Alt Tab: Switch Windows Like on Windows",
+    "desc": "Command-Tab only switches apps. Here is how to get a real alt tab on Mac, with built-in shortcuts or a window switcher that shows every window.",
+    "date": "2026-12-08",
+    "cover": "cover.jpg",
+    "cover_alt": "Five app windows standing in a row under a MacBook notch, next to Option and Tab keys",
+    "cover_size": [
+      1260,
+      720
+    ],
+    "seo_title": "Mac Alt Tab: Get Windows-Style Window Switching"
+  },
+  {
     "slug": "mac-volume-mixer",
     "title": "Mac Volume Mixer: Set the Volume of Each App",
     "desc": "macOS has no volume mixer. Compare four Mac sound mixer apps, free and paid, and set a different volume for each app.",
