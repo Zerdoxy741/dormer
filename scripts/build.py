@@ -84,8 +84,8 @@ PAGES = {  # language -> URL path
 TEXT = {
     "en": {
         "title": "Dormer — Dynamic Island for your MacBook notch | Free app",
-        "desc": ("Turn your MacBook notch into a Dynamic Island with free music controls, a file shelf and clipboard history. "
-                 "Dormer Pro adds per-app volume, live scores and AI."),
+        "desc": ("Dormer turns your MacBook notch into a Dynamic Island: free music player, file shelf and clipboard history. "
+                 "Pro adds AI, per-app volume and live scores."),
         "keywords": ("MacBook notch app, Dynamic Island Mac, notch music player, macOS notch, AirDrop shelf, "
                      "clipboard history Mac, per-app volume, NotchNook alternative"),
         "og_title": "Dormer — your notch, wide awake",
@@ -97,9 +97,9 @@ TEXT = {
         "film_desc": "A 2-minute film showing Dormer on a MacBook: music, AI, widgets, messages and the pixel cat that lives in the notch.",
     },
     "fr": {
-        "title": "Dormer — Dynamic Island pour l'encoche de ton Mac | Gratuit",
-        "desc": ("Transforme ton encoche en Dynamic Island avec lecteur, étagère et presse-papiers gratuits. "
-                 "Dormer Pro ajoute le volume par app, les scores en direct et l’IA."),
+        "title": "Dormer : une Dynamic Island pour ton MacBook | Gratuit",
+        "desc": ("Dormer transforme l'encoche de ton MacBook en Dynamic Island : lecteur, étagère et presse-papiers gratuits. "
+                 "Pro ajoute l’IA, le volume par app et les scores."),
         "keywords": ("app encoche MacBook, Dynamic Island Mac, notch Mac, encoche Mac musique, étagère AirDrop, "
                      "presse-papiers Mac, volume par application, alternative à NotchNook"),
         "og_title": "Dormer — ta notch, enfin réveillée",
@@ -258,7 +258,7 @@ MATRIX = [
 ALT = {
     "en": {
         "nav": "Compare", "nav_home": "Home",
-        "title": "Mac notch apps compared: Dormer vs NotchNook, Alcove, DynamicLake, Boring Notch & Atoll",
+        "title": "Mac notch apps compared: Dormer vs NotchNook, Alcove",
         "desc": ("Dormer, NotchNook, Alcove, DynamicLake, DynamicHorizon, Boring Notch and Atoll side by side: "
                  "features, free versions, trials and highlights from Dormer."),
         "h1": "Dormer next to the other notch apps.",
@@ -315,9 +315,9 @@ ALT = {
     },
     "fr": {
         "nav": "Comparatif", "nav_home": "Accueil",
-        "title": "Comparatif des apps de notch pour Mac : Dormer, NotchNook, Alcove, DynamicLake, Boring Notch, Atoll",
-        "desc": ("Dormer, NotchNook, Alcove, DynamicLake, DynamicHorizon, Boring Notch et Atoll côte à côte : "
-                 "fonctions, versions gratuites, essais, scores en direct et les points forts de Dormer."),
+        "title": "Apps de notch pour Mac : Dormer, NotchNook, Alcove comparés",
+        "desc": ("Dormer, NotchNook, Alcove, DynamicLake, DynamicHorizon, Boring Notch et Atoll comparés : "
+                 "fonctions, versions gratuites, essais et prix."),
         "h1": "Dormer face aux autres apps de notch.",
         "lead": ("Toutes les apps de notch jouent ta musique. Voici comment les plus connues se comparent, fonction par fonction, "
                  "y compris les scores en direct et les points forts de Dormer."),
@@ -510,7 +510,7 @@ def alt_page(lang: str) -> str:
 </head>
 <body>
 <nav><div class="wrap">
-  <a class="brand" href="{home}" aria-label="Dormer"><img src="/icon-64.png?v=2" alt="" width="32" height="32"><span>Dormer</span></a>
+  <a class="brand" href="{home}" aria-label="Dormer"><img src="/icon-64.png?v=2" alt="Dormer" width="32" height="32"><span>Dormer</span></a>
   <span class="sp"></span>
   {i18n.menu('compare', lang)}
   <a class="navlink" href="{home}">{e(t['nav_home'])}</a>

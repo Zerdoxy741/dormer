@@ -61,6 +61,16 @@ def _css() -> str:
 """
 
 
+ORG = {"@type": "Organization", "name": "Dormer", "url": SITE + "/", "logo": SITE + "/icon.png"}
+
+
+def ld_page(name: str, desc: str, url: str, lang: str, kind: str = "WebPage", **more) -> str:
+    """Données structurées d'une page ; i18n._ld traduit name, description, url et inLanguage."""
+    d = {"@context": "https://schema.org", "@type": kind, "name": name, "description": desc, "url": url, "inLanguage": lang,
+         "isPartOf": {"@type": "WebSite", "name": "Dormer", "url": SITE + "/"}, "publisher": ORG, **more}
+    return f'<script type="application/ld+json">{json.dumps(d, ensure_ascii=False)}</script>'
+
+
 def _page(key: str, lang: str, title: str, desc: str, h1: str, lead: str, body: str) -> str:
     other = "fr" if lang == "en" else "en"
     home = "/" if lang == "en" else "/fr/"
@@ -80,13 +90,14 @@ def _page(key: str, lang: str, title: str, desc: str, h1: str, lead: str, body: 
 <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3">
 <link rel="canonical" href="{SITE}{p[lang]}">
 {i18n.alternates(key)}
+{ld_page(f"{title} · Dormer", desc, SITE + p[lang], lang)}
 {FONT_HEAD}
 <style>
 {_css()}</style>
 </head>
 <body>
 <nav><div class="wrap">
-  <a class="brand" href="{home}" aria-label="Dormer"><img src="/icon-64.png?v=2" alt="" width="32" height="32"><span>Dormer</span></a>
+  <a class="brand" href="{home}" aria-label="Dormer"><img src="/icon-64.png?v=2" alt="Dormer" width="32" height="32"><span>Dormer</span></a>
   <span class="sp"></span>
   {i18n.menu(key, lang)}
   <a class="navlink" href="{home}">{"Home" if lang == "en" else "Accueil"}</a>
@@ -485,32 +496,33 @@ def build(write):
     for lang in ("en", "fr"):
         fr = lang == "fr"
         write(PATHS["privacy"][lang].strip("/") + "/index.html", _page(
-            "privacy", lang, LABELS["privacy"][lang],
-            "Ce que Dormer envoie, ce qu'il garde sur ton Mac, ses autorisations et le diagnostic." if fr else
-            "What Dormer sends, what stays on your Mac, its permissions and diagnostics.",
+            "privacy", lang, "Confidentialité : ce qui reste sur ton Mac" if fr else "Privacy: what stays on your Mac",
+            "Ce que Dormer garde sur ton Mac, ce qu'il envoie sur Internet, les autorisations demandées et le fonctionnement du diagnostic." if fr else
+            "What Dormer, the Mac notch app, keeps on your Mac, what it sends online, which permissions it asks for and how diagnostics work.",
             LABELS["privacy"][lang],
             "Dormer garde presque tout sur ton Mac. Voici exactement ce qui en sort, et quand." if fr else
             "Dormer keeps almost everything on your Mac. Here is exactly what leaves it, and when.",
             PRIVACY[lang]))
         write(PATHS["legal"][lang].strip("/") + "/index.html", _page(
-            "legal", lang, LABELS["legal"][lang],
-            "Éditeur, hébergement et ventes de Dormer." if fr else "Dormer's publisher, hosting and sales.",
+            "legal", lang, "Mentions légales : éditeur et hébergeur" if fr else "Legal notice: publisher and hosting",
+            "Mentions légales de Dormer, l'app d'encoche pour Mac : qui la publie, qui héberge dormernotch.com, qui gère les ventes et le contact." if fr else
+            "Legal notice for Dormer, the Mac notch app: who publishes it, who hosts dormernotch.com, who handles sales and how to get in touch.",
             LABELS["legal"][lang],
             "Qui publie Dormer, où il est hébergé et qui gère les ventes." if fr else
             "Who publishes Dormer, where it's hosted and who handles sales.",
             LEGAL[lang]))
         write(PATHS["terms"][lang].strip("/") + "/index.html", _page(
-            "terms", lang, LABELS["terms"][lang],
-            "Les règles d'utilisation de Dormer et de Dormer Pro : essai, achat, licence, garantie." if fr else
-            "The rules for using Dormer and Dormer Pro: trial, purchase, license, warranty.",
+            "terms", lang, "Conditions d'utilisation : essai et licence" if fr else "Terms of use: trial, purchase, license",
+            "Les règles de Dormer et Dormer Pro sur ton Mac : version gratuite, essai de 14 jours, achat en une fois, licence et garantie." if fr else
+            "The rules for using Dormer and Dormer Pro on your Mac: free version, 14-day trial, one-time purchase, license and warranty.",
             LABELS["terms"][lang],
             "Dormer est gratuit ; Dormer Pro s'achète une fois. Voici les règles, en clair." if fr else
             "Dormer is free; Dormer Pro is bought once. Here are the rules, in plain words.",
             TERMS[lang]))
         write(PATHS["changelog"][lang].strip("/") + "/index.html", _page(
-            "changelog", lang, "Versions et empreintes" if fr else "Versions and checksums",
-            "Ce qui change dans chaque version de Dormer, avec l'empreinte SHA-256 pour vérifier ton téléchargement." if fr else
-            "What changed in each Dormer version, with the SHA-256 to check your download.",
+            "changelog", lang, "Notes de version et empreintes SHA-256" if fr else "Release notes and SHA-256 checksums",
+            "Ce qui change à chaque version de Dormer, l'app d'encoche pour Mac, avec l'empreinte SHA-256 pour vérifier ton téléchargement." if fr else
+            "What changed in each version of Dormer, the Mac notch app, with the SHA-256 checksum and the steps to verify your download.",
             "Versions" if not fr else "Versions",
             "Ce qui change à chaque version, et comment vérifier ton téléchargement." if fr else
             "What changed in each version, and how to check your download.",

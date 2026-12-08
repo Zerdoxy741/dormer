@@ -254,7 +254,7 @@ def _ld(s: str, lang: str, mapping: dict) -> str:
                     if k == "inLanguage":
                         o[k] = LANGS[lang][1]
                     elif k in ("name", "headline", "description", "text") and isinstance(v, str):
-                        o[k] = mapping.get(v) or mapping.get(html.escape(v, quote=False)) or v
+                        o[k] = mapping.get(v) or mapping.get(html.escape(v, quote=False)) or mapping.get(html.escape(v)) or v
                     elif k == "url" and isinstance(v, str) and v.startswith(SITE):
                         k2 = key_of(v[len(SITE):]); o[k] = SITE + (path(k2, lang) or v[len(SITE):]) if k2 else v
                     else:
