@@ -105,15 +105,22 @@ nav .links a:hover{color:var(--ink)}
 .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .story{position:relative;padding:0;margin-top:-8px}
 .st-pin{position:relative;height:100vh;height:100svh;overflow:hidden}
-.js .story{height:calc(100vh + var(--steps,10.6) * 86vh)}
+.js .story{height:calc(100vh + var(--steps,20.6) * 86vh)}
 .js .st-pin{position:sticky;top:0}
-.st-view{position:absolute;left:0;right:0;top:0;bottom:var(--capH,200px)}
+.st-view{position:absolute;left:0;right:0;top:0;bottom:var(--capH,236px)}
 .house{position:absolute;left:0;top:0;width:1280px;height:800px;transform-origin:0 0;will-change:transform}
 .house .roof{position:absolute;left:-6%;width:112%;bottom:100%;height:auto;display:block;pointer-events:none;overflow:visible}
+.house .roof image,.nest svg image{image-rendering:crisp-edges;image-rendering:pixelated}
 .house .roof .glow{opacity:0;transition:opacity .7s ease-out}
 .house.lit .roof .glow{opacity:1}
 .screen{position:absolute;inset:0;border-radius:0 0 34px 34px;overflow:hidden;background:linear-gradient(180deg,#2c3577 0%,#232a62 45%,#1a1f4a 100%);
   border:12px solid #0b0d1d;border-top:0;box-shadow:0 60px 110px -40px rgba(4,6,20,.85);text-align:left;user-select:none;-webkit-user-select:none}
+.screen{isolation:isolate}
+.screen::before,.screen::after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;opacity:0;transition:opacity 1.2s ease}
+.screen::before{background:linear-gradient(180deg,#2a1f55 0%,#4a2a4e 60%,#6a3446 100%)}
+.screen::after{background:linear-gradient(180deg,#0b0e26 0%,#0e1230 100%)}
+.house[data-tod=e] .screen::before{opacity:.7}
+.house[data-tod=n] .screen::after{opacity:.72}
 .screen .wall{position:absolute;left:0;right:0;bottom:0;width:100%;height:auto;pointer-events:none}
 .menubar{position:relative;height:32px;display:flex;align-items:center;justify-content:space-between;padding:0 18px;font:13px/1 -apple-system,BlinkMacSystemFont,"SF Pro Text",var(--sans);color:rgba(255,255,255,.82);background:rgba(8,10,30,.3)}
 .menubar .l,.menubar .r{display:flex;gap:18px}
@@ -128,7 +135,7 @@ nav .links a:hover{color:var(--ink)}
 .dfile i{display:block;width:48px;height:60px;margin:0 auto 5px;border-radius:8px;background:linear-gradient(160deg,#fff,#e2dccf);position:relative;box-shadow:0 4px 10px rgba(0,0,0,.35)}
 .dfile i:after{content:attr(data-x);position:absolute;bottom:8px;left:0;right:0;font-style:normal;font-size:10px;font-weight:800;color:var(--tile)}
 .dfile.f1{top:70px}.dfile.f2{top:180px}.dfile.f3{top:290px}
-.house[data-c="7"] .dfile.f1{opacity:.28}
+.house[data-k="shelf"] .dfile.f1{opacity:.28}
 
 /* the notch: black, ears at the top like the real one, a light that hugs it */
 .nt{position:absolute;left:50%;top:0;width:330px;height:32px;transform:translateX(-50%);z-index:5;
@@ -149,22 +156,23 @@ nav .links a:hover{color:var(--ink)}
 .nt[data-glow] .nt-glow{opacity:1}
 .nt[data-glow=claude]{--gl:#f0935f}
 .nt[data-glow=lamp]{--gl:rgba(255,207,112,.55)}
+.nt[data-glow=call]{--gl:rgba(48,209,88,.6)}
 .nt-body{position:absolute;inset:0;overflow:hidden;border-radius:0 0 var(--r,12px) var(--r,12px);container-type:inline-size}
 /* one view per moment; the shape moves first, the content follows */
 .nv{position:absolute;inset:0;opacity:0;visibility:hidden;transform:scale(.965);filter:blur(5px);
   transition:opacity .16s ease,transform .16s ease,filter .16s ease,visibility 0s linear .16s}
 .nv.on{opacity:1;visibility:visible;transform:none;filter:none;transition:opacity .38s ease .17s,transform .5s cubic-bezier(.2,.9,.25,1) .17s,filter .38s ease .17s,visibility 0s}
-/* the app's own SF Symbols, from one sheet (8 × 7 cells of 64 px, each drawn at 44 pt): font-size = the symbol's point size */
+/* the app's own SF Symbols, from one sheet (8 × 11 cells of 64 px, each drawn at 44 pt): font-size = the symbol's point size */
 .sf{display:inline-block;flex:none;width:1.4545em;height:1.4545em;margin:-.2273em;vertical-align:middle;background:currentColor;
-  -webkit-mask:url(/sym.png) no-repeat;mask:url(/sym.png) no-repeat;-webkit-mask-size:800% 700%;mask-size:800% 700%;
-  -webkit-mask-position:calc(var(--x,0) * 100% / 7) calc(var(--y,0) * 100% / 6);mask-position:calc(var(--x,0) * 100% / 7) calc(var(--y,0) * 100% / 6)}
+  -webkit-mask:url(/sym.png?v=11) no-repeat;mask:url(/sym.png?v=11) no-repeat;-webkit-mask-size:800% 1100%;mask-size:800% 1100%;
+  -webkit-mask-position:calc(var(--x,0) * 100% / 7) calc(var(--y,0) * 100% / 10);mask-position:calc(var(--x,0) * 100% / 7) calc(var(--y,0) * 100% / 10)}
 .i-house{--x:0;--y:0}.i-tray{--x:1;--y:0}.i-clip{--x:2;--y:0}.i-spark{--x:3;--y:0}.i-more{--x:4;--y:0}.i-gear{--x:5;--y:0}.i-wx{--x:6;--y:0}.i-cal{--x:7;--y:0}
 .i-back{--x:0;--y:1}.i-pause{--x:1;--y:1}.i-play{--x:2;--y:1}.i-fwd{--x:3;--y:1}.i-shuf{--x:4;--y:1}.i-mac{--x:5;--y:1}.i-video{--x:6;--y:1}.i-sun{--x:7;--y:1}
 .i-ast{--x:0;--y:2}.i-hand{--x:1;--y:2}.i-x{--x:2;--y:2}.i-down{--x:3;--y:2}.i-timer{--x:4;--y:2}.i-check{--x:5;--y:2}.i-vol{--x:6;--y:2}.i-chev{--x:7;--y:2}
 .i-photo{--x:0;--y:3}.i-playr{--x:1;--y:3}.i-doc{--x:2;--y:3}.i-paste{--x:3;--y:3}.i-share{--x:4;--y:3}.i-trash{--x:5;--y:3}.i-air{--x:6;--y:3}.i-comp{--x:7;--y:3}
 .i-conv{--x:0;--y:4}.i-arch{--x:1;--y:4}.i-bg{--x:2;--y:4}.i-plus{--x:3;--y:4}.i-ball{--x:4;--y:4}.i-chl{--x:5;--y:4}.i-chr{--x:6;--y:4}.i-rich{--x:7;--y:4}
 .i-phone{--x:0;--y:5}.i-zz{--x:1;--y:5}.i-note{--x:2;--y:5}.i-quote{--x:3;--y:5}.i-list{--x:4;--y:5}.i-heart{--x:5;--y:5}.i-search{--x:6;--y:5}.i-split{--x:7;--y:5}
-.i-court{--x:0;--y:6}
+.i-court{--x:0;--y:6}.i-bell{--x:1;--y:6}.i-msg{--x:2;--y:6}.i-hang{--x:3;--y:6}.i-copy{--x:4;--y:6}.i-eq{--x:5;--y:6}.i-pin{--x:6;--y:6}.i-drop{--x:7;--y:6}.i-ocr{--x:0;--y:7}.i-moon{--x:1;--y:7}.i-kbd{--x:2;--y:7}.i-undo{--x:3;--y:7}.i-game{--x:4;--y:7}.i-spk{--x:5;--y:7}.i-head{--x:6;--y:7}.i-link{--x:7;--y:7}.i-pal{--x:0;--y:8}.i-grid{--x:1;--y:8}.i-lock{--x:2;--y:8}.i-imp{--x:3;--y:8}.i-disk{--x:4;--y:8}.i-fold{--x:5;--y:8}.i-up{--x:6;--y:8}.i-clipf{--x:7;--y:8}.i-mail{--x:0;--y:9}.i-globe{--x:1;--y:9}.i-updn{--x:2;--y:9}.i-cmd{--x:3;--y:9}.i-mute{--x:4;--y:9}.i-mic{--x:5;--y:9}.i-term{--x:6;--y:9}.i-redo{--x:7;--y:9}.i-star{--x:0;--y:10}.i-clock{--x:1;--y:10}
 
 /* the bar in the camera row: tabs on the left, status on the right (11 pt symbols, as in the app) */
 .nbar{position:absolute;left:18px;right:18px;top:0;height:34px;display:flex;align-items:center;color:rgba(255,255,255,.55);font-size:12px}
@@ -200,7 +208,7 @@ nav .links a:hover{color:var(--ink)}
   transition:transform .3s cubic-bezier(.5,0,.75,0),opacity .12s linear .18s}
 .bub.r{left:calc(100% + 6px);transform:translateX(-72px) scale(.6)}
 .bub.l{right:calc(100% + 6px);transform:translateX(72px) scale(.6)}
-.house[data-c="6"] .bub.on{opacity:1;transform:none;transition:transform .62s cubic-bezier(.3,1.45,.5,1),opacity .1s linear}
+.house[data-k="bubbles"] .bub.on{opacity:1;transform:none;transition:transform .62s cubic-bezier(.3,1.45,.5,1),opacity .1s linear}
 .bub b{font-weight:600;margin-left:-2px;padding-right:9px;white-space:nowrap}
 .bub .ring,.bub .ast{width:24px;height:24px;display:grid;place-items:center;flex:none}
 .bub .ring svg{grid-area:1/1;width:15.5px;height:15.5px;transform:rotate(-90deg)}
@@ -289,7 +297,7 @@ nav .links a:hover{color:var(--ink)}
 .now::after{content:"";order:1;flex:1;height:2px;border-radius:2px;background:currentColor}
 .now em{order:2;font:700 11.5px/1 -apple-system,BlinkMacSystemFont,var(--sans);font-style:normal;font-variant-numeric:tabular-nums}
 .join{align-self:center;border-radius:99px;background:var(--lamp);color:#241c33;font-weight:700;font-size:12px;padding:5px 11px;white-space:nowrap}
-@container (max-width:560px){.hgrid{grid-template-columns:1fr;grid-auto-rows:auto;align-content:start}.hgrid .cal .ev:not(.meet){display:none}.mus .art{width:80px;height:80px}.nbar .s-hide,.mline .s-hide{display:none}.tabs .tb:nth-child(3){display:none}}
+@container (max-width:560px){.hgrid{grid-template-columns:1fr;grid-auto-rows:auto;align-content:start}.hgrid .cal .ev:not(.meet){display:none}.mus .art{width:80px;height:80px}.nbar .s-hide,.mline .s-hide{display:none}.tabs .tb:nth-child(3):not(.on){display:none}}
 
 /* Claude Code asks: the app's request card */
 .ask{display:flex;flex-direction:column;justify-content:center;height:100%;padding:34px 20px 12px}
@@ -352,7 +360,7 @@ nav .links a:hover{color:var(--ink)}
 .tl small{font-size:11px;color:rgba(255,255,255,.45);white-space:nowrap}
 .tl.air{border-color:rgba(64,140,255,.55);background:rgba(20,48,100,.45)}.tl.air .sf{color:#4c9bff}
 .tl.ai{border-color:rgba(214,150,70,.55);background:rgba(80,52,22,.45)}.tl.ai .sf{color:#f6b04a}
-@container (max-width:560px){.sh-head .s-hide,.fc.s-hide,.nbar .s-hide{display:none}.sh-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.sh-tools{width:96px;grid-template-columns:1fr;grid-template-rows:1fr 1fr}.tl:nth-child(n+3){display:none}.tabs .tb:nth-child(3){display:none}}
+@container (max-width:560px){.sh-head .s-hide,.fc.s-hide,.nbar .s-hide{display:none}.sh-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.sh-tools{width:96px;grid-template-columns:1fr;grid-template-rows:1fr 1fr}.tl:nth-child(n+3){display:none}.tabs .tb:nth-child(3):not(.on){display:none}}
 
 /* the match: the Scores page, header, score, key moments and stats */
 .match{padding:38px 18px 14px;display:flex;flex-direction:column;gap:9px;height:100%}
@@ -394,7 +402,7 @@ nav .links a:hover{color:var(--ink)}
 .stt .bar{display:flex;gap:2px;height:4px}
 .stt .bar::before{content:"";width:calc(var(--p) * 100%);border-radius:4px;background:rgba(255,255,255,.85)}
 .stt .bar::after{content:"";flex:1;border-radius:4px;background:rgba(255,255,255,.22)}
-@container (max-width:560px){.match .s-hide,.nbar .s-hide{display:none}.tabs .tb:nth-child(3){display:none}.nt .sc{min-width:96px}.nt .sc b{font-size:28px}.nt .side b{font-size:13px}}
+@container (max-width:560px){.match .s-hide,.nbar .s-hide{display:none}.tabs .tb:nth-child(3):not(.on){display:none}.nt .sc{min-width:96px}.nt .sc b{font-size:28px}.nt .side b{font-size:13px}}
 
 /* ⌥Tab: the switcher's preview cells, number and app icon on each, the window's name below */
 .sw{display:flex;flex-direction:column;height:100%;padding:36px 14px 8px}
@@ -414,19 +422,353 @@ nav .links a:hover{color:var(--ink)}
 .sw .hint{font-size:11px;color:rgba(255,255,255,.5)}
 @container (max-width:560px){.cell.x{display:none}.sw .grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
 
+/* shared bits of the tab pages: pills, keys, round buttons, monograms, sliders; the accent colours icons and gauges, never the background */
+.nt{--acc:var(--lamp)}
+.nt .tg{display:inline-flex;align-items:center;gap:5px;height:22px;padding:0 9px;border-radius:11px;background:rgba(255,255,255,.08);font:600 11px/1 -apple-system,BlinkMacSystemFont,var(--sans);color:rgba(255,255,255,.8);white-space:nowrap;flex:none}
+.nt .tg.on{background:var(--acc);color:rgba(0,0,0,.85)}
+.nt .tg em{font-style:normal;opacity:.55}
+.nt .tg .sf{font-size:9.5px;color:var(--acc)}
+.nt .tg.on .sf{color:inherit}
+.nt .tg .pro{font-size:8.5px;font-weight:700;line-height:1;color:var(--lamp);border:1px solid rgba(255,207,112,.45);border-radius:4px;padding:2px 3px}
+.nt .tg.pri,.nt .tg.lamp{background:rgba(255,207,112,.14);color:var(--acc)}
+.nt kbd{font:600 10px/1 ui-rounded,"SF Pro Rounded",-apple-system,BlinkMacSystemFont,var(--sans);color:rgba(255,255,255,.5);background:rgba(255,255,255,.08);border-radius:5px;padding:3px 5px}
+.nt .rb{width:26px;height:26px;border-radius:50%;background:rgba(255,255,255,.08);display:grid;place-items:center;font-size:11px;color:rgba(255,255,255,.75);flex:none}
+.nt .ava{width:28px;height:28px;border-radius:50%;flex:none;display:grid;place-items:center;background:rgb(var(--t));font:700 12px/1 ui-rounded,"SF Pro Rounded",-apple-system,BlinkMacSystemFont,var(--sans);color:#fff}
+.nt .sl{flex:1;min-width:0;height:5px;border-radius:3px;background:rgba(255,255,255,.14);overflow:hidden}
+.nt .sl i{display:block;height:100%;border-radius:inherit;background:#fff;transition:width 1s cubic-bezier(.3,.8,.3,1)}
+.nt .mx-ic{width:22px;height:22px;border-radius:6px;display:grid;place-items:center;background:var(--g);font-size:11px;color:#fff;flex:none}
+@container (max-width:560px){.nt .s-hide{display:none}}
+
+/* personalise: the home editor (mockup A), the style switch, the accent, a widget from the gallery */
+.nv.edit{padding:38px 18px 14px;display:flex;flex-direction:column;gap:10px}
+.ed-bar{gap:6px}
+.ed-for{font:500 11.5px/1 -apple-system,BlinkMacSystemFont,var(--sans);color:rgba(255,255,255,.55);margin-inline-end:3px}
+.ed-ok{height:24px;line-height:24px;padding:0 13px;border-radius:12px;background:var(--acc);color:rgba(0,0,0,.85);font-size:12px;font-weight:700}
+.ed-style{display:flex;align-items:center;gap:9px;height:28px;flex:none}
+.ed-lab{font:600 10.5px/1 -apple-system,BlinkMacSystemFont,var(--sans);letter-spacing:.07em;text-transform:uppercase;color:rgba(255,255,255,.45)}
+.ed-seg{position:relative;display:flex;padding:2px;border-radius:9px;background:rgba(255,255,255,.08);flex:none}
+.ed-seg>span{position:relative;z-index:1;width:74px;text-align:center;font-size:12px;font-weight:600;line-height:24px;color:rgba(255,255,255,.55);transition:color .3s}
+.ed-seg .a{font-family:var(--serif);font-weight:400;font-size:13.5px;color:#fff}
+.ed-seg>i{position:absolute;left:2px;top:2px;width:74px;height:24px;border-radius:7px;background:rgba(255,255,255,.18);transition:transform .45s cubic-bezier(.3,1.25,.4,1)}
+.edit.pure .ed-seg>i{transform:translateX(74px)}
+[dir=rtl] .edit.pure .ed-seg>i{transform:translateX(-74px)}
+[dir=rtl] .ed-seg>i{left:auto;right:2px}
+.edit.pure .ed-seg .a{color:rgba(255,255,255,.55)}.edit.pure .ed-seg .b{color:#fff}
+.ed-dots{display:flex;gap:7px}
+.ed-dots i{width:15px;height:15px;border-radius:50%;background:var(--c);transition:box-shadow .3s}
+.ed-dots i:first-child,.edit.acc2 .ed-dots i:nth-child(2){box-shadow:0 0 0 2px #0b0d1d,0 0 0 3.5px #fff}
+.edit.acc2 .ed-dots i:first-child{box-shadow:none}
+.edit.acc2{--acc:#6fd0ff}
+.ed-grid{flex:none;height:96px;display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:10px}
+.ew{position:relative;border-radius:15px;background:rgba(255,255,255,.07);padding:12px;min-width:0;display:flex;flex-direction:column;justify-content:center;gap:2px;animation:jig .3s ease-in-out infinite alternate}
+.ew:nth-child(2n){animation-delay:-.15s}
+@keyframes jig{from{transform:rotate(-.5deg)}to{transform:rotate(.5deg)}}
+.ew::after{content:"";position:absolute;inset:0;border-radius:inherit;border:1px dashed rgba(255,255,255,.22);pointer-events:none}
+.ed-x{position:absolute;left:-5px;top:-5px;width:18px;height:18px;border-radius:50%;background:#3a3a46;box-shadow:0 1px 3px rgba(0,0,0,.5);z-index:1}
+.ed-x::before{content:"";position:absolute;left:5px;right:5px;top:8.25px;height:1.5px;border-radius:1px;background:#fff}
+.ew.mus{flex-direction:row;align-items:center;gap:12px}
+.ew.mus .art{width:62px;height:62px;border-radius:11px;flex:none;background:var(--art)}
+.ew.mus div{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}
+.ew b{font-size:14px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ew small{font-size:11.5px;color:rgba(255,255,255,.55);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ed-prog{display:block;height:4px;border-radius:3px;background:rgba(255,255,255,.16);margin-top:7px;overflow:hidden}
+.ed-prog i{display:block;width:38%;height:100%;border-radius:inherit;background:var(--acc)}
+.ew>.sf{font-size:15px;color:var(--acc);margin-bottom:calc(4px - .2273em)}
+.ew.w2 b{font-size:21px}
+.ew.slot{animation:none;background:transparent;justify-content:center;align-items:center}
+.ew.slot::after{border-color:rgba(255,255,255,.32)}
+.ed-ph{font-size:11px;color:rgba(255,255,255,.45);text-align:center;line-height:1.3;transition:opacity .2s}
+.ed-bat{position:absolute;inset:0;border-radius:15px;background:rgba(255,255,255,.07);padding:12px;display:flex;flex-direction:column;justify-content:center;gap:2px;opacity:0;transform:translateY(110px) scale(.7)}
+.edit.added .ed-bat{animation:drop .6s cubic-bezier(.25,1.35,.45,1) forwards,jig .3s ease-in-out .6s infinite alternate}
+.edit.added .ed-ph{opacity:0}
+.ed-bat .batt,.gw .batt{display:block;width:30px;height:15px;border:1.5px solid rgba(255,255,255,.6);border-radius:4px;position:relative;margin-bottom:5px;flex:none}
+.ed-bat .batt::before,.gw .batt::before{content:"";position:absolute;left:2px;top:2px;bottom:2px;width:68%;border-radius:2px;background:#4cd97b}
+.ed-gal{flex:1;min-height:0;border-radius:15px;background:rgba(0,0,0,.3);padding:10px 12px;display:flex;flex-direction:column;gap:9px}
+.ed-gh{display:flex;align-items:center;gap:6px}
+.ed-gh b{font-size:13px;font-weight:700}
+.ed-gr{flex:1;min-height:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:9px}
+.gw{border-radius:12px;background:rgba(255,255,255,.06);padding:9px 10px;display:flex;flex-direction:column;align-items:flex-start;gap:4px;min-width:0;transition:opacity .3s}
+.gw>.sf{font-size:14px;color:var(--acc);margin-bottom:calc(3px - .2273em)}
+.gw b{font-size:12px;font-weight:600;white-space:nowrap}
+.gw .tg{margin-top:auto;height:20px;font-size:10.5px}
+.edit.added .gw.bat{opacity:.35}
+@container (max-width:560px){.ed-grid{grid-template-columns:2fr 1fr}.ed-gr{grid-template-columns:1fr 1fr}.ed-for{display:none}.ed-seg>span{width:66px}.ed-seg>i{width:66px}.edit.pure .ed-seg>i{transform:translateX(66px)}}
+
+/* the Notifications tab: segments, the rail of conversations, the open thread with suggested replies */
+.nv.inbox{padding:38px 18px 14px;display:flex;flex-direction:column;gap:10px}
+.ib-top{display:flex;align-items:center;gap:6px;height:26px;flex:none}
+.ib-top .gap{flex:1}
+.ib-body{flex:1;min-height:0;display:flex;gap:12px}
+.ib-rail{width:236px;flex:none;display:flex;flex-direction:column;gap:2px}
+.ib-rail h6{display:flex;align-items:center;gap:5px;font:600 10px/1 -apple-system,BlinkMacSystemFont,var(--sans);letter-spacing:.06em;text-transform:uppercase;color:rgba(255,255,255,.45);margin:5px 6px 3px}
+.ib-rail h6 .sf{font-size:10px;color:var(--acc)}
+.ib-row{display:flex;align-items:center;gap:9px;padding:7px 8px;border-radius:11px}
+.ib-row.on{background:rgba(255,255,255,.1)}
+.ib-row div{flex:1;min-width:0}
+.ib-row p{display:flex;align-items:baseline;gap:6px;margin:0}
+.ib-row p b{flex:1;min-width:0;font-size:12px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ib-row time{font-size:10px;font-weight:600;color:rgba(255,255,255,.55)}
+.ib-row small{display:block;font-size:10.5px;color:rgba(255,255,255,.6);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ib-dot{width:7px;height:7px;border-radius:50%;background:var(--acc);flex:none;transition:opacity .3s}
+.inbox.sent .ib-dot{opacity:0}
+.ib-n{min-width:16px;height:16px;padding:0 4px;border-radius:8px;background:rgba(255,255,255,.16);font:700 9.5px/16px -apple-system,BlinkMacSystemFont,var(--sans);font-style:normal;text-align:center;flex:none}
+.ib-pane{flex:1;min-width:0;border-radius:14px;background:rgba(255,255,255,.06);padding:11px 13px;display:flex;flex-direction:column;gap:8px}
+.ib-ph{display:flex;align-items:baseline;gap:8px}
+.ib-ph b{font-size:13px;font-weight:700}
+.ib-ph time{font-size:10.5px;color:rgba(255,255,255,.5)}
+.ib-msgs{flex:1;min-height:0;display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-end;gap:5px}
+.ib-au{margin:0;font-size:11px;font-weight:600;color:rgba(255,255,255,.55)}
+.ib-m,.ib-me{margin:0;max-width:82%;padding:6px 10px;border-radius:13px 13px 13px 4px;background:rgba(255,255,255,.1);font-size:12px;font-weight:500;line-height:1.35;color:rgba(255,255,255,.9)}
+.ib-me{align-self:flex-end;border-radius:13px 13px 4px 13px;background:var(--acc);color:rgba(0,0,0,.85);opacity:0;transform:translateY(6px) scale(.96);transition:opacity .3s,transform .45s cubic-bezier(.3,1.3,.4,1)}
+.inbox.sent .ib-me{opacity:1;transform:none}
+.ib-sug{display:flex;gap:6px;flex:none;transition:opacity .25s}
+.ib-sug .tg{transition:transform .15s,background .15s}
+.ib-sug kbd{background:none;padding:0;color:rgba(255,255,255,.45)}
+.inbox.press .ib-sug .tg:first-child{transform:scale(.94);background:rgba(255,255,255,.2)}
+.inbox.sent .ib-sug{opacity:0}
+@container (max-width:560px){.ib-rail{display:none}}
+
+/* a verification code: the message banner; its blue button copies the code and turns green */
+.nv.vcode{padding:32px 16px 0}
+.cd-ic{width:30px;height:30px;border-radius:8px;flex:none;display:grid;place-items:center;background:linear-gradient(160deg,#5ee27a,#26b24a);color:#fff;font-size:14px}
+.cd-b{position:relative;display:inline-flex;align-items:center;gap:6px;height:26px;padding:0 10px;border-radius:13px;background:#0a84ff;color:#fff;flex:none;overflow:hidden;transition:transform .15s}
+.cd-b .sf{font-size:10px}
+.cd-b>b{font:700 12px/1 ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.05em}
+.cd-ok{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;gap:5px;background:#30d158;font-size:12px;font-weight:600;opacity:0;transition:opacity .25s}
+.vcode.press .cd-b{transform:scale(.94)}
+.vcode.copied .cd-ok{opacity:1}
+
+/* the palette: the field, the results with their shortcut, a preview, the hints */
+.nv.pal{padding:38px 16px 10px;display:flex;flex-direction:column;gap:8px}
+.pl-keys{position:absolute;inset-inline-end:16px;top:7px;display:flex;gap:3px}
+.pl-search{display:flex;align-items:center;gap:9px;height:36px;padding:0 10px 0 12px;border-radius:11px;background:rgba(255,255,255,.08);flex:none}
+.pl-search .gap{flex:1}
+.pl-search>.sf{font-size:15px;color:var(--acc)}
+.pl-q{display:flex;align-items:center;font-size:15px;font-weight:500;color:#fff;white-space:nowrap}
+.pl-caret{width:1.5px;height:17px;background:var(--acc);margin-inline-start:1px;animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.pl-body{flex:1;min-height:0;display:flex;gap:12px}
+.pl-list{width:404px;flex:none;display:flex;flex-direction:column;gap:2px}
+.pl-row{display:flex;align-items:center;gap:10px;height:34px;padding:0 10px;border-radius:9px;opacity:0;transform:translateY(4px);transition:opacity .25s,transform .3s}
+.pl-row.on{background:rgba(255,255,255,.12)}
+.pal.typed .pl-row{opacity:1;transform:none}
+.pal.typed .pl-row:nth-child(2){transition-delay:.05s}.pal.typed .pl-row:nth-child(3){transition-delay:.1s}.pal.typed .pl-row:nth-child(4){transition-delay:.15s}
+.pl-ic{width:24px;height:24px;border-radius:6px;display:grid;place-items:center;flex:none;font-size:12px;color:#fff;background:var(--g)}
+.pl-ic.doc{--g:linear-gradient(160deg,#ff8a7a,#e0524a)}.pl-ic.fo{--g:linear-gradient(160deg,#6fc3ff,#2f8ee0)}.pl-ic.tm{--g:linear-gradient(160deg,#ffb35a,#f08a1c)}.pl-ic.gl{--g:linear-gradient(160deg,#7d8bff,#4a55d6)}
+.pl-row div{flex:1;min-width:0}
+.pl-row b{display:block;font-size:12.5px;font-weight:500;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pl-row small{display:block;font-size:10.5px;color:rgba(255,255,255,.5);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pl-row kbd{background:none;padding:0;font-size:10.5px;color:rgba(255,255,255,.4)}
+.pl-prev{flex:1;min-width:0;border-radius:12px;background:rgba(255,255,255,.05);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;opacity:0;transition:opacity .3s .2s}
+.pal.typed .pl-prev{opacity:1}
+.pl-doc i{display:block;position:relative;width:60px;height:76px;border-radius:6px;background:linear-gradient(160deg,#fff,#e2dccf);box-shadow:0 6px 16px rgba(0,0,0,.4);margin-bottom:9px}
+.pl-doc i::after{content:attr(data-x);position:absolute;bottom:9px;left:0;right:0;text-align:center;font:800 10px/1 -apple-system,BlinkMacSystemFont,var(--sans);font-style:normal;color:var(--tile)}
+.pl-prev b{font-size:13px;font-weight:600}
+.pl-prev small{font-size:10.5px;color:rgba(255,255,255,.5)}
+.pl-foot{display:flex;align-items:center;gap:8px;height:24px;flex:none;padding:0 4px;font-size:10.5px;color:rgba(255,255,255,.45)}
+.pl-foot .gap{flex:1}
+.pl-foot .tg kbd{background:none;padding:0}
+@container (max-width:560px){.pl-list{width:auto;flex:1}}
+
+/* the clipboard in cards: tools, filters, a row of cards that fades at both ends */
+.nv.cbv{padding:38px 0 12px;display:flex;flex-direction:column;gap:8px}
+.cb-tools,.cb-pills{display:flex;align-items:center;gap:6px;padding:0 18px;flex:none}
+.cb-tools .gap{flex:1}
+.cb-pills{overflow:hidden}
+.cbt{display:inline-flex;align-items:center;gap:6px;height:24px;padding:0 10px;border-radius:12px;background:rgba(255,255,255,.08);font:600 11px/1 -apple-system,BlinkMacSystemFont,var(--sans);color:rgba(255,255,255,.85);white-space:nowrap}
+.cbt .sf{font-size:11px;color:var(--acc)}
+.cbt.red,.cbt.red .sf{color:#ff6961}
+.cb-find{display:flex;align-items:center;gap:6px;width:240px;height:24px;padding:0 9px;border-radius:12px;background:rgba(255,255,255,.08);font-size:11px;color:rgba(255,255,255,.4);white-space:nowrap;overflow:hidden}
+.cb-find .sf{font-size:10.5px}
+.cb-row{flex:1;min-height:0;display:flex;gap:8px;padding:2px 18px;overflow:hidden;-webkit-mask:linear-gradient(90deg,transparent,#000 18px,#000 calc(100% - 48px),transparent);mask:linear-gradient(90deg,transparent,#000 18px,#000 calc(100% - 48px),transparent)}
+.cc{position:relative;width:140px;flex:none;border-radius:14px;background:rgba(255,255,255,.07);padding:7px;display:flex;flex-direction:column;gap:6px;overflow:hidden}
+.cc-p{flex:1;min-height:0;border-radius:9px;background:rgba(0,0,0,.25);padding:9px;overflow:hidden;font-size:12px;line-height:1.35;color:rgba(255,255,255,.88)}
+.cc-p.tx{padding-inline-end:28px}
+.cc-p.big{display:grid;place-items:center;font:700 20px/1 ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.06em}
+.cc-p.ln{display:flex;flex-direction:column;justify-content:flex-end;gap:6px;font-weight:600;font-size:11.5px;overflow-wrap:anywhere;background:linear-gradient(160deg,#2e3a7a,#1b2150)}
+.cc-p.ln .sf{font-size:16px;color:var(--acc)}
+.cc-p.co{font:500 10.5px/1.5 ui-monospace,SFMono-Regular,Menlo,monospace;color:#9fe2a8;background:#0b0d18}
+.cc-p.col{display:flex;flex-direction:column;justify-content:flex-end;background:#ffcf70;color:rgba(0,0,0,.8)}
+.cc-p.col b{font-size:17px;font-weight:700}
+.cc-p.col small{font:500 9.5px/1.4 ui-monospace,SFMono-Regular,Menlo,monospace}
+.cc-p.shot{position:relative;background:linear-gradient(180deg,#3a4590,#1a1f4a)}
+.cc-p.shot i{position:absolute;left:14%;right:14%;height:30%;border-radius:5px;background:rgba(255,255,255,.14)}
+.cc-p.shot i:first-child{top:16%}.cc-p.shot i:last-child{top:54%;right:40%}
+.cc>p{margin:0 2px;padding-inline-end:26px;display:flex;flex-direction:column;min-width:0}
+.cc>p b{font-size:11.5px;font-weight:600;white-space:nowrap}
+.cc>p small{font-size:10px;font-weight:500;color:rgba(255,255,255,.5);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.nt .cc>kbd{position:absolute;inset-inline-end:10px;bottom:13px;background:rgba(0,0,0,.7);color:#fff;font-size:10px;font-weight:700;border-radius:8px}
+.cc-pin{position:absolute;inset-inline-end:12px;top:12px;width:20px;height:20px;border-radius:50%;background:rgba(0,0,0,.55);display:grid;place-items:center;font-size:9.5px;color:var(--lamp)}
+.cc-ok{position:absolute;inset:0;border-radius:inherit;display:flex;align-items:center;justify-content:center;gap:6px;background:rgba(48,209,88,.92);color:#04210d;font-size:13px;font-weight:700;opacity:0;transition:opacity .25s}
+.cbv.copied .cc-ok{opacity:1}
+.cc.new{width:0;padding:7px 0;margin-inline-end:-8px;opacity:0}
+.nv.on .cc.new{animation:grow .55s cubic-bezier(.3,1.1,.4,1) .5s forwards}
+@keyframes grow{to{width:140px;padding:7px;margin-inline-end:0;opacity:1}}
+.cb-hint{padding:0 18px;font-size:10px;font-weight:500;color:rgba(255,255,255,.4);flex:none}
+@container (max-width:560px){.cbt>span{display:none}}
+
+/* the calculator: the field, the result, the chips; the tape on the right */
+.nv.calc{padding:40px 18px 14px}
+.ca-wrap{display:flex;gap:14px;height:100%}
+.ca-l{flex:1;min-width:0;display:flex;flex-direction:column}
+.ca-seg{display:flex;gap:6px;height:24px}
+.ca-f{display:flex;align-items:center;gap:10px;height:40px;padding:0 12px;margin-top:10px;border-radius:11px;background:rgba(255,255,255,.08);font:500 15px/1 ui-rounded,"SF Pro Rounded",-apple-system,BlinkMacSystemFont,var(--sans);white-space:nowrap}
+.ca-f .sf{font-size:16px;color:var(--acc)}
+.ca-pv{margin:10px 2px 0;font:400 12px/1 ui-rounded,"SF Pro Rounded",-apple-system,BlinkMacSystemFont,var(--sans);color:rgba(255,255,255,.4)}
+.ca-r{display:flex;align-items:baseline;gap:8px;margin:8px 2px 0;font-family:ui-rounded,"SF Pro Rounded",-apple-system,BlinkMacSystemFont,var(--sans);line-height:1}
+.ca-r em{font-style:normal;font-size:34px;font-weight:500;color:rgba(255,255,255,.4)}
+.ca-r b{font-size:34px;font-weight:600;font-variant-numeric:tabular-nums}
+.ca-r>span{font-size:21px;font-weight:600;color:rgba(255,255,255,.55)}
+.ca-d{margin:7px 2px 0;font-size:11px;color:rgba(255,255,255,.5)}
+.ca-chips{display:flex;gap:6px;margin-top:auto;padding-top:10px}
+.ca-chips .tg{height:26px;padding:0 11px;transition:transform .15s}
+.calc.press .ca-chips .tg.pri{transform:scale(.94)}
+.ca-tape{position:relative;width:300px;flex:none;border-radius:14px;background:rgba(255,255,255,.06);padding:12px 14px;display:flex;flex-direction:column;overflow:hidden}
+.ca-tape h6{font:600 10.5px/1 -apple-system,BlinkMacSystemFont,var(--sans);letter-spacing:.07em;text-transform:uppercase;color:rgba(255,255,255,.45);margin:0 0 4px}
+.ca-t{display:flex;align-items:baseline;gap:8px;padding:8px 0;border-bottom:1px solid rgba(255,255,255,.06);font-size:12px}
+.ca-t>span{flex:1;min-width:0;color:rgba(255,255,255,.55);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-family:ui-rounded,"SF Pro Rounded",-apple-system,BlinkMacSystemFont,var(--sans)}
+.ca-t b{font:600 13px/1 ui-rounded,"SF Pro Rounded",-apple-system,BlinkMacSystemFont,var(--sans);white-space:nowrap}
+.ca-t.new{max-height:0;padding:0;opacity:0;overflow:hidden;transition:max-height .45s,padding .45s,opacity .3s .15s}
+.calc.done .ca-t.new{max-height:40px;padding:8px 0;opacity:1}
+.ca-t.new b{color:var(--acc)}
+.ca-toast{position:absolute;left:50%;bottom:10px;transform:translate(-50%,8px);display:flex;align-items:center;gap:5px;height:24px;padding:0 10px;border-radius:12px;background:rgba(48,209,88,.16);color:#30d158;font-size:11px;font-weight:600;white-space:nowrap;opacity:0;transition:opacity .3s,transform .4s}
+.ca-toast .sf{font-size:9.5px}
+.calc.done .ca-toast{opacity:1;transform:translate(-50%,0)}
+@container (max-width:560px){.ca-wrap{flex-direction:column;gap:10px}.ca-chips{margin-top:12px;padding-top:0}.ca-tape{width:auto;flex:1;min-height:0;padding:10px 12px}.ca-toast{display:none}.ca-t:nth-of-type(n+4){display:none}}
+
+/* an incoming call: who, what happens while it rings; decline and answer */
+.nv.call{padding:40px 18px 16px}
+.cl-wrap{display:flex;gap:12px;height:100%}
+.cl-id,.cl-ctl{position:relative;border-radius:16px;background:rgba(255,255,255,.07)}
+.cl-id{width:340px;flex:none;padding:18px 20px 14px;display:flex;flex-direction:column}
+.cl-top{display:flex;align-items:center;gap:18px}
+.cl-av{position:relative;width:76px;height:76px;flex:none;display:grid;place-items:center}
+.cl-av b{position:relative;width:100%;height:100%;border-radius:50%;display:grid;place-items:center;background:rgb(176,106,82);font:600 30px/1 ui-rounded,"SF Pro Rounded",-apple-system,BlinkMacSystemFont,var(--sans);color:#fff;box-shadow:0 0 0 3px #30d158}
+.cl-av i{position:absolute;inset:0;border-radius:50%;border:2px solid rgba(48,209,88,.5);animation:ring 1.6s ease-out infinite}
+.cl-av i:nth-child(2){animation-delay:.8s}
+@keyframes ring{from{transform:scale(1);opacity:1}to{transform:scale(1.45);opacity:0}}
+.cl-top div{display:flex;flex-direction:column;gap:3px;min-width:0}
+.cl-top div b{font-size:20px;font-weight:600}
+.cl-top small{font-size:12px;font-weight:500;color:rgba(255,255,255,.55)}
+.cl-top small.n{color:rgba(255,255,255,.4)}
+.cl-mid{margin-top:auto;border-top:1px solid rgba(255,255,255,.1);padding-top:12px}
+.cl-mid h6{font:600 10px/1 -apple-system,BlinkMacSystemFont,var(--sans);letter-spacing:.05em;text-transform:uppercase;color:rgba(255,255,255,.45);margin:0 0 8px}
+.cl-mid div{display:flex;gap:6px;flex-wrap:wrap}
+.cl-mid .tg b{font-weight:600;font-variant-numeric:tabular-nums}
+.cl-kb{margin-top:10px;font-size:10.5px;color:rgba(255,255,255,.4)}
+.cl-ctl{flex:1;min-width:0;display:flex;flex-wrap:wrap;justify-content:center;align-content:center;gap:16px 60px;padding:16px}
+.cl-bt{display:flex;flex-direction:column;align-items:center;gap:8px}
+.cl-bt>span{width:68px;height:68px;border-radius:50%;display:grid;place-items:center;font-size:25px;color:#fff}
+.cl-bt .no{background:#ff3b30}
+.cl-bt .yes{background:#30d158;animation:pulse 1.4s ease-in-out infinite}
+@keyframes pulse{50%{box-shadow:0 0 0 10px rgba(48,209,88,.18)}}
+.cl-bt b{font-size:12px;font-weight:600}
+.cl-pills{flex-basis:100%;display:flex;justify-content:center;gap:8px}
+.cl-pills .tg{height:26px;padding:0 11px;font-size:11.5px}
+@container (max-width:560px){.cl-wrap{flex-direction:column;gap:10px}.cl-id{width:auto;padding:12px 16px}.cl-av{width:54px;height:54px}.cl-av b{font-size:22px}.cl-top{gap:14px}.cl-ctl{gap:10px 56px;padding:14px}.cl-bt>span{width:56px;height:56px;font-size:21px}}
+
+/* the AI tab: conversations on the left, the chat on the right */
+.nv.aiv{padding:38px 18px 14px}
+.ac-wrap{display:flex;gap:12px;height:100%}
+.ac-list{width:190px;flex:none;display:flex;flex-direction:column;gap:3px}
+.ac-new{display:flex;align-items:center;gap:6px;height:28px;padding:0 9px;border-radius:9px;border:1px dashed rgba(255,255,255,.2);font-size:11px;font-weight:600;color:rgba(255,255,255,.75);margin-bottom:5px;white-space:nowrap}
+.ac-new .sf{font-size:10px;color:var(--acc)}
+.ac-c{display:flex;align-items:center;gap:7px;height:30px;padding:0 9px;border-radius:9px}
+.ac-c.on{background:rgba(255,255,255,.1)}
+.ac-c i{width:6px;height:6px;border-radius:50%;background:var(--d);flex:none}
+.ac-c b{flex:1;min-width:0;font-size:11px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ac-c time{font-size:9.5px;color:rgba(255,255,255,.4)}
+.ac-chat{flex:1;min-width:0;border-radius:14px;background:rgba(255,255,255,.05);padding:12px 14px 10px;display:flex;flex-direction:column;gap:9px}
+.ac-me{align-self:flex-end;display:flex;flex-direction:column;align-items:flex-end;gap:5px;max-width:75%}
+.ac-att{display:inline-flex;align-items:center;gap:6px;height:24px;padding:0 9px;border-radius:8px;background:rgba(255,255,255,.1);font-size:11px;font-weight:600}
+.ac-att .sf{font-size:10.5px;color:#ff8a7a}
+.ac-me p{margin:0;padding:7px 11px;border-radius:13px 13px 4px 13px;background:rgba(255,255,255,.14);font-size:11.5px}
+.ac-ans{flex:1;min-height:0;display:flex;flex-direction:column;gap:4px}
+.ac-ans h6{display:flex;align-items:center;gap:6px;margin:0 0 2px;font:600 11px/1 -apple-system,BlinkMacSystemFont,var(--sans);color:rgba(255,255,255,.55)}
+.ac-ans h6 .sf{font-size:11px;color:#d97857}
+.ac-ans p{position:relative;margin:0;padding-inline-start:12px;font-size:12px;line-height:1.45;color:rgba(255,255,255,.88);opacity:0;transform:translateY(3px);transition:opacity .3s,transform .3s}
+.ac-ans p::before{content:"";position:absolute;inset-inline-start:2px;top:.62em;width:4px;height:4px;border-radius:50%;background:rgba(255,255,255,.5)}
+.aiv.go .ac-ans p{opacity:1;transform:none}
+.aiv.go .ac-ans p:nth-of-type(2){transition-delay:.35s}.aiv.go .ac-ans p:nth-of-type(3){transition-delay:.7s}
+.ac-acts{display:flex;gap:6px;margin-top:6px;opacity:0;transition:opacity .3s}
+.aiv.go .ac-acts{opacity:1;transition-delay:1.05s}
+.ac-in{display:flex;align-items:center;gap:8px;height:32px;padding:0 5px 0 12px;border-radius:11px;background:rgba(255,255,255,.07);font-size:11.5px;color:rgba(255,255,255,.4);flex:none;white-space:nowrap}
+.ac-in .gap{flex:1}
+.ac-in .tg .sf{font-size:8px;color:rgba(255,255,255,.5)}
+
+/* the mixer: the main volume and the output on the left, one row per app on the right */
+.nv.mix{padding:40px 18px 14px}
+.mx{display:flex;gap:16px;height:100%}
+.mx-l{width:200px;flex:none;display:flex;flex-direction:column;justify-content:center;gap:10px}
+.mx-h{display:flex;align-items:center;margin:0}
+.mx-h b{flex:1;font-size:13px;font-weight:700}
+.mx-h .sf{font-size:11px;color:rgba(255,255,255,.5)}
+.mx-m,.mx-a{display:flex;align-items:center;gap:8px}
+.mx-m>.sf{font-size:12px;color:rgba(255,255,255,.8)}
+.mx em{width:32px;flex:none;font:600 11px/1 ui-monospace,SFMono-Regular,Menlo,monospace;font-style:normal;color:rgba(255,255,255,.75);text-align:end}
+.mx-out{display:inline-flex;align-items:center;gap:6px;height:24px;padding:0 9px;border-radius:12px;background:rgba(255,255,255,.1);font-size:11px;font-weight:500;align-self:flex-start;white-space:nowrap}
+.mx-out .sf{font-size:11px}
+.mx-out .i-updn{font-size:8px;color:rgba(255,255,255,.5)}
+.mx-out .i-spk,.mx-out .b,.mix.swap .mx-out .i-head,.mix.swap .mx-out .a{display:none}
+.mix.swap .mx-out .i-spk{display:inline-block}.mix.swap .mx-out .b{display:inline}
+.mix.swap .mx-out{animation:fadein .45s ease}
+.mx-l>.tg{align-self:flex-start}
+.mx-div{width:1px;background:rgba(255,255,255,.1);flex:none}
+.mx-r{flex:1;min-width:0;display:flex;flex-direction:column;justify-content:center;gap:12px}
+.mx-a b{width:86px;flex:none;font-size:11px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mx-a>.sf{font-size:10px;color:rgba(255,255,255,.55)}
+.mix.go #stGame{width:30%!important}
+@container (max-width:560px){.mx{flex-direction:column;gap:12px}.mx-l{width:auto;flex-direction:row;align-items:center}.mx-h,.mx-div{display:none}.mx-m{flex:1}.mx-out{align-self:center}.mx-a b{width:70px}}
+
+/* Clean-up: the disk gauge, the families with their size, delete then undo */
+.nv.clean{padding:38px 18px 14px;display:flex;flex-direction:column;gap:10px}
+.mg-top{display:flex;gap:6px;flex:none}
+.mg{flex:1;min-height:0;display:flex;gap:14px}
+.mg-g{position:relative;width:170px;flex:none;border-radius:14px;background:rgba(255,255,255,.06);display:grid;place-items:center}
+.mg-g svg{width:128px;height:128px;transform:rotate(-90deg)}
+.mg-g circle{fill:none;stroke-width:10}
+.mg-g .t{stroke:rgba(255,255,255,.1)}
+.mg-g .a{stroke:var(--acc);stroke-linecap:round;stroke-dasharray:var(--u,57.1) 100;transition:stroke-dasharray 1s ease}
+.mg-gt{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+.mg-gt p{margin:0;font:600 13px/1 ui-rounded,"SF Pro Rounded",-apple-system,BlinkMacSystemFont,var(--sans);color:rgba(255,255,255,.6)}
+.mg-gt p b{font-size:25px;font-weight:700;color:#fff;font-variant-numeric:tabular-nums}
+.mg-gt small{max-width:100px;margin-top:4px;font-size:10px;line-height:1.25;color:rgba(255,255,255,.5)}
+.mg-list{flex:1;min-width:0;display:flex;flex-direction:column;gap:4px}
+.mg-r{display:flex;align-items:center;gap:10px;height:38px;padding:0 10px;border-radius:10px;background:rgba(255,255,255,.05);transition:opacity .4s}
+.mg-ck{width:16px;height:16px;border-radius:5px;border:1.5px solid rgba(255,255,255,.3);flex:none;display:grid;place-items:center;color:rgba(0,0,0,.85)}
+.mg-ck.on{background:var(--acc);border-color:var(--acc)}
+.mg-ck .sf{font-size:8px}
+.mg-r div{flex:1;min-width:0}
+.mg-r b{display:block;font-size:12px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mg-r small{display:block;font-size:10.5px;color:rgba(255,255,255,.5);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mg-r em{font:600 12px/1 ui-rounded,"SF Pro Rounded",-apple-system,BlinkMacSystemFont,var(--sans);font-style:normal;color:rgba(255,255,255,.8);white-space:nowrap}
+.clean.done .mg-r.ck{opacity:.3}
+.mg-foot{display:flex;align-items:center;gap:10px;margin-top:auto;min-height:30px}
+.mg-foot .gap{flex:1}
+.mg-hint{min-width:0;font-size:10.5px;color:rgba(255,255,255,.45);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mg-del{height:28px;line-height:28px;padding:0 13px;border-radius:14px;background:#ff453a;color:#fff;font-size:12px;font-weight:600;white-space:nowrap;flex:none;transition:transform .15s}
+.clean.press .mg-del{transform:scale(.94)}
+.mg-done{display:none;align-items:center;gap:8px;font-size:12px;font-weight:600;color:#30d158;white-space:nowrap;flex:none}
+.mg-done .sf{font-size:11px}
+.mg-done .tg{color:#fff}
+.clean.done .mg-del{display:none}.clean.done .mg-done{display:flex;animation:fadein .4s}
+@container (max-width:560px){.mg-hint{display:none}}
+
 /* the companion who leaves the notch */
 .st-cat{position:absolute;left:0;top:0;width:72px;height:60px;image-rendering:pixelated;z-index:6;opacity:0;transition:opacity .3s;pointer-events:none}
-.house[data-c="10"] .st-cat{opacity:1}
+.house[data-k="cat"] .st-cat{opacity:1}
 .st-ball{position:absolute;left:0;top:0;width:18px;height:18px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#ffd36b,#ff7a3d);z-index:6;opacity:0;transition:opacity .3s}
-.house[data-c="10"] .st-ball{opacity:1}
+.house[data-k="cat"] .st-ball{opacity:1}
 
 /* captions under the screen */
-.st-caps{position:absolute;left:0;right:0;bottom:0;height:var(--capH,200px);list-style:none;margin:0;padding:0 24px;pointer-events:none}
+.st-caps{position:absolute;left:0;right:0;bottom:0;height:var(--capH,236px);list-style:none;margin:0;padding:0 24px;pointer-events:none}
 .st-caps::before{content:"";position:absolute;left:0;right:0;bottom:0;height:calc(100% + 70px);background:linear-gradient(180deg,rgba(27,33,71,0) 0,var(--sky) 70px);opacity:0;transition:opacity .5s}
 .story.live .st-caps::before{opacity:1}
 .cap{position:absolute;left:50%;top:18px;width:min(680px,calc(100% - 48px));transform:translateX(-50%);text-align:center;opacity:0;visibility:hidden;transition:opacity .25s ease,transform .25s ease,visibility 0s .25s}
 .cap.on{opacity:1;visibility:visible;transition:opacity .5s ease .12s,transform .6s cubic-bezier(.2,.9,.25,1) .12s,visibility 0s}
 .cap:not(.on){transform:translate(-50%,10px)}
+.cap .when{margin:0 auto 9px;font:600 12.5px/1 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--lamp)}
+.cap .when time{letter-spacing:.04em}
 .cap h3{font-size:clamp(26px,2.6vw,36px);line-height:1.12}
 .cap h3 .pro{display:inline-block;margin-inline-start:8px;font-family:var(--sans);font-size:13px;font-weight:600;line-height:1.5;color:var(--lamp);border:1px solid rgba(255,207,112,.45);border-radius:6px;padding:0 7px;vertical-align:6px}
 .cap p{color:var(--mist);margin:10px auto 0;max-width:54ch;font-size:17px;text-wrap:pretty}
@@ -463,6 +805,7 @@ section{padding:110px 0}
 
 /* only on Dormer */
 .duo{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:56px}
+.duo.solo{grid-template-columns:1fr}
 .room{border-radius:22px;background:rgba(10,13,38,.42);padding:36px;display:flex;flex-direction:column}
 .room h3{font-size:30px;line-height:1.12}
 .room p{color:var(--mist);margin-top:12px;max-width:46ch}
@@ -764,31 +1107,8 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
       <div class="house" id="house" data-c="0">
         <!-- the roof of the house; its dormer window sits right above the notch -->
         <svg class="roof" viewBox="0 -96 1120 166">
-          <defs>
-            <pattern id="tiles" width="28" height="18" patternUnits="userSpaceOnUse" x="0" y="-2">
-              <rect width="28" height="18" fill="#6b4a5a"/>
-              <path d="M0 9 Q7 1 14 9 Q21 1 28 9" fill="none" stroke="#80596b" stroke-width="2"/>
-              <path d="M-14 18 Q-7 10 0 18 Q7 10 14 18 Q21 10 28 18 Q35 10 42 18" fill="none" stroke="#4f3546" stroke-width="2"/>
-            </pattern>
-            <radialGradient id="lamp" cx=".5" cy=".9" r=".75">
-              <stop offset="0" stop-color="#ffcf70" stop-opacity=".95"/>
-              <stop offset=".55" stop-color="#ffb347" stop-opacity=".35"/>
-              <stop offset="1" stop-color="#ffb347" stop-opacity="0"/>
-            </radialGradient>
-          </defs>
-          <rect x="880" y="-58" width="46" height="70" fill="#7a4b52"/>
-          <path d="M880 -40h46M880 -22h46M880 -4h46" stroke="#62393f" stroke-width="2"/>
-          <rect x="872" y="-66" width="62" height="10" rx="2" fill="#5c363d"/>
-          <path d="M78 -16 H1042 L1120 66 H0 Z" fill="url(#tiles)"/>
-          <path d="M78 -16 H1042" stroke="#80596b" stroke-width="3"/>
-          <rect x="-6" y="62" width="1132" height="8" rx="2" fill="#3e2938"/>
-          <rect x="394" y="-6" width="332" height="72" fill="#4f3546"/>
-          <rect x="410" y="-2" width="300" height="72" fill="#000"/>
-          <rect x="410" y="-2" width="300" height="72" fill="url(#lamp)" class="glow"/>
-          <path d="M372 2 L560 -86 L748 2 Z" fill="url(#tiles)"/>
-          <path d="M366 5 L560 -90 L754 5" fill="none" stroke="#3e2938" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
-          <circle cx="560" cy="-34" r="11" fill="#3e2938"/>
-          <circle cx="560" cy="-34" r="6" fill="#ffcf70" class="glow"/>
+          <image href="/roof.png" x="0" y="-96" width="1120" height="168" preserveAspectRatio="none"/>
+          <image href="/roof-lit.png" x="0" y="-96" width="1120" height="168" preserveAspectRatio="none" class="glow"/>
         </svg>
         <div class="screen">
           <svg class="wall" viewBox="0 0 1000 200" preserveAspectRatio="none">
@@ -861,8 +1181,29 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
                 </div>
               </div>
 
-              <!-- 4 · a meeting reminder: the Banner template, Important level, with its countdown -->
-              <div class="nv banner" data-v="4">
+              <!-- personalise: the home editor, the Dormer and Pure styles, the accent colour, a widget from the gallery -->
+              <div class="nv edit" data-v="4">
+                <div class="nbar ed-bar"><span class="ed-for">Настроить для</span><span class="tg on">Всегда</span><span class="tg">По времени дня</span><span class="gap"></span><span class="ed-ok">Готово</span></div>
+                <div class="ed-style"><span class="ed-lab">Стиль</span><span class="ed-seg"><span class="a">Dormer</span><span class="b">Простой</span><i></i></span><span class="ed-lab s-hide">Акцент</span><span class="ed-dots"><i style="--c:#ffcf70"></i><i style="--c:#6fd0ff"></i><i style="--c:#ff7aa8"></i><i style="--c:#7ee0a1"></i><i style="--c:#b69bff"></i></span><span class="gap"></span><span class="tg s-hide">Стекло<b class="pro">Pro</b></span><span class="tg s-hide">Обложка<b class="pro">Pro</b></span></div>
+                <div class="ed-grid">
+                  <div class="ew mus"><i class="ed-x"></i><span class="art"></span><div><b>Nuit claire</b><small>Rivière</small><span class="ed-prog"><i></i></span></div></div>
+                  <div class="ew w2 s-hide"><i class="ed-x"></i><i class="sf i-wx"></i><b>12°</b><small>Облачно</small></div>
+                  <div class="ew ca s-hide"><i class="ed-x"></i><i class="sf i-cal"></i><b>10:00</b><small>Планёрка</small></div>
+                  <div class="ew slot"><span class="ed-ph">или перетащи карточку на Главную</span><div class="ed-bat"><i class="ed-x"></i><span class="batt"></span><b>68 %</b><small>Аккумулятор</small></div></div>
+                </div>
+                <div class="ed-gal">
+                  <div class="ed-gh"><b>Виджеты</b><span class="gap"></span><span class="tg">Маленький</span><span class="tg on">Средний</span><span class="tg s-hide">Большой</span><span class="tg s-hide">Баннер</span></div>
+                  <div class="ed-gr">
+                    <div class="gw"><i class="sf i-timer"></i><b>Таймер</b><span class="tg">Добавить</span></div>
+                    <div class="gw bat"><span class="batt"></span><b>Аккумулятор</b><span class="tg">Добавить</span></div>
+                    <div class="gw s-hide"><i class="sf i-clip"></i><b>Буфер обмена</b><span class="tg">Добавить</span></div>
+                    <div class="gw s-hide"><i class="sf i-list"></i><b>Заметки</b><span class="tg">Добавить</span></div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- 5 · a meeting reminder: the Banner template, Important level, with its countdown -->
+              <div class="nv banner" data-v="5">
                 <div class="bn">
                   <span class="chipb"><b>10</b></span>
                   <div class="bn-tx">
@@ -873,8 +1214,139 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
                 </div>
               </div>
 
-              <!-- 5 · Claude Code asks for permission -->
-              <div class="nv ask" data-v="5">
+              <!-- the Notifications tab: messages sorted by conversation, the important ones first, suggested replies -->
+              <div class="nv inbox" data-v="6">
+                <div class="nbar"><span class="tabs"><span class="tb"><i class="sf i-house"></i></span><span class="tb"><i class="sf i-tray"></i></span><span class="tb"><i class="sf i-clip"></i></span><span class="tb on"><i class="sf i-bell"></i><em>2</em></span><span class="tb"><i class="sf i-spark"></i></span><span class="tb"><i class="sf i-more"></i></span></span><span class="gap"></span><span class="st"><span class="wx"><i class="sf i-wx"></i>12°</span><span class="batt"></span><i class="sf i-gear"></i></span></div>
+                <div class="ib-top"><span class="tg on">Для тебя<em>2</em></span><span class="tg">Основные</span><span class="tg s-hide">Покупки</span><span class="tg s-hide">Реклама</span><span class="gap"></span><span class="rb"><i class="sf i-search"></i></span><span class="rb s-hide"><i class="sf i-moon"></i></span><span class="rb s-hide"><i class="sf i-trash"></i></span></div>
+                <div class="ib-body">
+                  <div class="ib-rail">
+                    <h6><i class="sf i-imp"></i>Важное</h6>
+                    <div class="ib-row on"><span class="ava" style="--t:176,106,82">I</span><div><p><b>Inès</b><time>10:41</time></p><small>В 12:30 в силе?</small></div><i class="ib-dot"></i></div>
+                    <div class="ib-row"><span class="ava" style="--t:91,127,184">L</span><div><p><b>Проект «Луна»</b><time>10:12</time></p><small>Юго: макет отправил</small></div><em class="ib-n">3</em></div>
+                    <h6>Остальное</h6>
+                    <div class="ib-row"><span class="ava" style="--t:112,134,92">C</span><div><p><b>Посылка</b><time>9:12</time></p><small>Придёт завтра до 13:00</small></div></div>
+                  </div>
+                  <div class="ib-pane">
+                    <div class="ib-ph"><b>Inès</b><time>Сообщения · 10:41</time></div>
+                    <div class="ib-msgs">
+                      <p class="ib-au">Inès</p>
+                      <p class="ib-m">В 12:30 в силе?</p>
+                      <p class="ib-m">Я забронировала столик в столовой.</p>
+                      <p class="ib-me">Да, увидимся там!</p>
+                    </div>
+                    <div class="ib-sug"><span class="tg"><kbd>⌘1</kbd>Да, увидимся там!</span><span class="tg"><kbd>⌘2</kbd>Опаздываю</span><span class="tg s-hide"><kbd>⌘3</kbd>Перенесём?</span></div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- a verification code: the message banner with its copy button -->
+              <div class="nv vcode" data-v="7">
+                <div class="bn">
+                  <span class="cd-ic"><i class="sf i-msg"></i></span>
+                  <div class="bn-tx">
+                    <div class="kick"><span>Сообщения</span><span class="gap"></span><time>сейчас</time></div>
+                    <b>Код подтверждения</b> <small>Код входа в твой банк</small>
+                  </div>
+                  <span class="cd-b"><i class="sf i-copy"></i><b>482913</b><span class="cd-ok"><i class="sf i-check"></i>Скопировано</span></span>
+                </div>
+              </div>
+
+              <!-- the palette, under ⌃⌥Space: one field for files, commands, calculations and the web -->
+              <div class="nv pal" data-v="8">
+                <div class="pl-keys"><kbd>⌃</kbd><kbd>⌥</kbd><kbd>Пробел</kbd></div>
+                <div class="pl-search"><i class="sf i-search"></i><span class="tg">Все</span><span class="pl-q"><span class="pl-t">re</span><i class="pl-caret"></i></span><span class="gap"></span><kbd>Esc</kbd></div>
+                <div class="pl-body">
+                  <div class="pl-list">
+                    <div class="pl-row on"><span class="pl-ic doc"><i class="sf i-doc"></i></span><div><b>Report.pdf</b><small>Файл · Документы</small></div><kbd>⌘1</kbd></div>
+                    <div class="pl-row"><span class="pl-ic fo"><i class="sf i-fold"></i></span><div><b>Отчёты</b><small>Папка · Документы</small></div><kbd>⌘2</kbd></div>
+                    <div class="pl-row"><span class="pl-ic tm"><i class="sf i-timer"></i></span><div><b>Напомнить через 10 мин</b><small>Команда</small></div><kbd>⌘3</kbd></div>
+                    <div class="pl-row"><span class="pl-ic gl"><i class="sf i-globe"></i></span><div><b>Искать «re» в интернете</b><small>Интернет</small></div><kbd>⌘4</kbd></div>
+                  </div>
+                  <div class="pl-prev s-hide"><span class="pl-doc"><i data-x="PDF"></i></span><b>Report.pdf</b><small>PDF · 640 КБ · изменён вчера</small></div>
+                </div>
+                <div class="pl-foot"><span>↩ открыть · ⌘C скопировать путь</span><span class="gap"></span><span class="tg">Действия<kbd>⌘K</kbd></span></div>
+              </div>
+
+              <!-- the clipboard in cards: tools, filters, then everything you copied -->
+              <div class="nv cbv" data-v="9">
+                <div class="nbar"><span class="tabs"><span class="tb"><i class="sf i-house"></i></span><span class="tb"><i class="sf i-tray"></i></span><span class="tb on"><i class="sf i-clip"></i></span><span class="tb"><i class="sf i-spark"></i></span><span class="tb"><i class="sf i-more"></i></span></span><span class="gap"></span><span class="st"><span class="wx"><i class="sf i-wx"></i>12°</span><span class="batt"></span><i class="sf i-gear"></i></span></div>
+                <div class="cb-tools"><span class="cbt"><i class="sf i-drop"></i><span>Пипетка</span></span><span class="cbt"><i class="sf i-ocr"></i><span>Текст с экрана</span></span><span class="cbt red"><i class="sf i-trash"></i><span>Очистить</span></span><span class="gap"></span><span class="cb-find s-hide"><i class="sf i-search"></i>Искать в истории</span></div>
+                <div class="cb-pills"><span class="tg on">Недавние<em>24</em></span><span class="tg">Закреплённые<em>3</em></span><span class="tg">Текст</span><span class="tg">Код</span><span class="tg">Ссылки</span><span class="tg">Цвета</span><span class="tg">Снимки</span></div>
+                <div class="cb-row">
+                  <div class="cc new"><div class="cc-p big">482913</div><p><b>Текст</b><small>SMS · сейчас</small></p><kbd>⌘1</kbd></div>
+                  <div class="cc"><div class="cc-p tx">Обед в 12:30 в столовой</div><p><b>Текст</b><small>Заметки · 8 мин</small></p><span class="cc-pin"><i class="sf i-pin"></i></span><kbd>⌘2</kbd></div>
+                  <div class="cc"><div class="cc-p ln"><i class="sf i-link"></i>dormernotch.com</div><p><b>Ссылка</b><small>21 мин</small></p><kbd>⌘3</kbd><span class="cc-ok"><i class="sf i-check"></i>Скопировано</span></div>
+                  <div class="cc"><div class="cc-p co">git commit -m<br>"fix notch"</div><p><b>Код</b><small>Терминал · 1 ч</small></p><kbd>⌘4</kbd></div>
+                  <div class="cc"><div class="cc-p col"><b>#FFCF70</b><small>rgb 255 207 112</small></div><p><b>Цвет</b><small>2 ч</small></p><kbd>⌘5</kbd></div>
+                  <div class="cc"><div class="cc-p shot"><i></i><i></i></div><p><b>Снимок экрана</b><small>3 ч</small></p></div>
+                </div>
+                <div class="cb-hint">Клик: копировать · Правый клик: ещё</div>
+              </div>
+
+              <!-- the calculator: write it as you would say it, the result, then the tape -->
+              <div class="nv calc" data-v="10">
+                <div class="nbar"><span class="tabs"><span class="tb"><i class="sf i-house"></i></span><span class="tb"><i class="sf i-tray"></i></span><span class="tb"><i class="sf i-clip"></i></span><span class="tb on"><i class="sf i-eq"></i></span><span class="tb"><i class="sf i-spark"></i></span><span class="tb"><i class="sf i-more"></i></span></span><span class="gap"></span><span class="st"><span class="wx"><i class="sf i-wx"></i>12°</span><span class="batt"></span><i class="sf i-gear"></i></span></div>
+                <div class="ca-wrap">
+                  <div class="ca-l">
+                    <div class="ca-seg"><span class="tg on">Считать</span><span class="tg">Таблица<b class="pro">Pro</b></span></div>
+                    <div class="ca-f"><i class="sf i-eq"></i><span>€240 − 18%</span></div>
+                    <div class="ca-pv">240 × 0.82</div>
+                    <div class="ca-r"><em>=</em><b>196.80</b><span>€</span></div>
+                    <div class="ca-d">Около 213,90 $ по курсу на сегодня</div>
+                    <div class="ca-chips"><span class="tg pri">Копировать ↩</span><span class="tg">В $</span><span class="tg"><i class="sf i-pin"></i></span></div>
+                  </div>
+                  <div class="ca-tape">
+                    <h6>Лента</h6>
+                    <div class="ca-t new"><span>€240 − 18%</span><b>€196.80</b></div>
+                    <div class="ca-t"><span>3 ч 20 + 45 мин</span><b>4 ч 05</b></div>
+                    <div class="ca-t"><span>12 км в милях</span><b>7,46 мили</b></div>
+                    <div class="ca-t"><span>1,280 / 4</span><b>320</b></div>
+                    <div class="ca-toast"><i class="sf i-check"></i>Сохранено в ленте</div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- an incoming call: who calls, the music paused, answer or decline -->
+              <div class="nv call" data-v="11">
+                <div class="cl-wrap">
+                  <div class="cl-id">
+                    <div class="cl-top"><span class="cl-av"><i></i><i></i><b>IR</b></span><div><b>Inès</b><small>Входящий звонок</small><small class="n">Мобильный</small></div></div>
+                    <div class="cl-mid s-hide"><h6>Пока звонит</h6><div><span class="tg"><i class="sf i-note"></i>Музыка на паузе</span><span class="tg"><i class="sf i-bell"></i>Звонок · <b id="stRing">0:03</b></span></div></div>
+                    <div class="cl-kb s-hide">↩ ответить · Esc отклонить · M сообщение</div>
+                  </div>
+                  <div class="cl-ctl">
+                    <div class="cl-bt"><span class="no"><i class="sf i-hang"></i></span><b>Отклонить</b></div>
+                    <div class="cl-bt"><span class="yes"><i class="sf i-phone"></i></span><b>Ответить</b></div>
+                    <div class="cl-pills"><span class="tg"><i class="sf i-msg"></i>Ответить сообщением</span><span class="tg s-hide"><i class="sf i-bell"></i>Напомнить</span></div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- the AI tab: a file, a question, an answer you can copy or put on the shelf -->
+              <div class="nv aiv" data-v="12">
+                <div class="nbar"><span class="tabs"><span class="tb"><i class="sf i-house"></i></span><span class="tb"><i class="sf i-tray"></i></span><span class="tb"><i class="sf i-clip"></i></span><span class="tb on"><i class="sf i-spark"></i></span><span class="tb"><i class="sf i-more"></i></span></span><span class="gap"></span><span class="st"><span class="wx"><i class="sf i-wx"></i>12°</span><span class="batt"></span><i class="sf i-gear"></i></span></div>
+                <div class="ac-wrap">
+                  <div class="ac-list s-hide">
+                    <span class="ac-new"><i class="sf i-plus"></i>Новый разговор</span>
+                    <div class="ac-c on"><i style="--d:#d97857"></i><b>Сводка отчёта</b><time>14:10</time></div>
+                    <div class="ac-c"><i style="--d:#4fc08d"></i><b>Перевести письмо</b><time>11:02</time></div>
+                    <div class="ac-c"><i style="--d:#d97857"></i><b>Идеи для сайта</b><time>Вчера</time></div>
+                  </div>
+                  <div class="ac-chat">
+                    <div class="ac-me"><span class="ac-att"><i class="sf i-doc"></i>Report.pdf</span><p>Перескажи в трёх пунктах.</p></div>
+                    <div class="ac-ans"><h6><i class="sf i-ast"></i>Claude</h6>
+                      <p>Продажи за год выросли на 12 %.</p>
+                      <p>Бюджет на маркетинг сокращается.</p>
+                      <p>В марте выходят два новых сотрудника.</p>
+                      <div class="ac-acts"><span class="tg"><i class="sf i-copy"></i>Копировать</span><span class="tg"><i class="sf i-tray"></i>Полка</span><span class="tg lamp s-hide"><i class="sf i-ast"></i>Передать в Claude Code</span></div>
+                    </div>
+                    <div class="ac-in"><span>Спроси Claude или ChatGPT…</span><span class="gap"></span><span class="tg">Claude<i class="sf i-updn"></i></span></div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- 13 · Claude Code asks for permission -->
+              <div class="nv ask" data-v="13">
                 <div class="q">
                   <div class="top">
                     <span class="hand"><i class="sf i-hand"></i></span>
@@ -886,13 +1358,13 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
                 <div class="answered"><span class="ok"><i class="sf i-check"></i></span><b>Отвечено</b></div>
               </div>
 
-              <!-- 6 · closed again: Claude keeps working and a download comes in, each in a bubble -->
-              <div class="nv closed" data-v="6">
+              <!-- 14 · closed again: Claude keeps working and a download comes in, each in a bubble -->
+              <div class="nv closed" data-v="14">
                 <div class="wings music"><span class="wart"></span><span class="weq"><i></i><i></i><i></i><i></i><i></i></span></div>
               </div>
 
-              <!-- 7 · a file lands on the shelf -->
-              <div class="nv shelf" data-v="7">
+              <!-- 15 · a file lands on the shelf -->
+              <div class="nv shelf" data-v="15">
                 <div class="nbar"><span class="tabs"><span class="tb"><i class="sf i-house"></i></span><span class="tb on"><i class="sf i-tray"></i><em id="stShelfN">2</em></span><span class="tb"><i class="sf i-clip"></i></span><span class="tb"><i class="sf i-spark"></i></span><span class="tb"><i class="sf i-more"></i></span></span><span class="gap"></span><span class="st"><span class="wx"><i class="sf i-wx"></i>12°</span><span class="batt"></span><i class="sf i-gear"></i></span></div>
                 <div class="sh">
                   <div class="sh-main">
@@ -914,8 +1386,27 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
                 </div>
               </div>
 
-              <!-- 8 · the match -->
-              <div class="nv match" data-v="8">
+              <!-- the mixer: one volume per app, and the output a click away -->
+              <div class="nv mix" data-v="17">
+                <div class="nbar"><span class="tabs"><span class="tb"><i class="sf i-house"></i></span><span class="tb"><i class="sf i-tray"></i></span><span class="tb"><i class="sf i-clip"></i></span><span class="tb on"><i class="sf i-vol"></i></span><span class="tb"><i class="sf i-spark"></i></span><span class="tb"><i class="sf i-more"></i></span></span><span class="gap"></span><span class="st"><span class="wx"><i class="sf i-wx"></i>12°</span><span class="batt"></span><i class="sf i-gear"></i></span></div>
+                <div class="mx">
+                  <div class="mx-l">
+                    <p class="mx-h"><b>Громкость</b><i class="sf i-gear"></i></p>
+                    <div class="mx-m"><i class="sf i-vol"></i><span class="sl"><i style="width:72%"></i></span><em>72%</em></div>
+                    <span class="mx-out"><i class="sf i-head"></i><i class="sf i-spk"></i><span class="a">Наушники</span><span class="b">Динамики</span><i class="sf i-updn"></i></span> <span class="tg s-hide"><i class="sf i-list"></i>Профили</span>
+                  </div>
+                  <span class="mx-div"></span>
+                  <div class="mx-r">
+                    <div class="mx-a"><span class="mx-ic" style="--g:linear-gradient(160deg,#ff7aa8,#e0457a)"><i class="sf i-note"></i></span><b>Музыка</b><i class="sf i-vol"></i><span class="sl"><i style="width:80%"></i></span><em>80 %</em></div>
+                    <div class="mx-a"><span class="mx-ic" style="--g:linear-gradient(160deg,#a58bff,#6b4fe0)"><i class="sf i-game"></i></span><b>Игра</b><i class="sf i-vol"></i><span class="sl"><i id="stGame" style="width:85%"></i></span><em id="stGameT">85 %</em></div>
+                    <div class="mx-a"><span class="mx-ic" style="--g:linear-gradient(160deg,#6fc3ff,#2f8ee0)"><i class="sf i-globe"></i></span><b>Браузер</b><i class="sf i-vol"></i><span class="sl"><i style="width:50%"></i></span><em>50 %</em></div>
+                    <div class="mx-a"><span class="mx-ic" style="--g:linear-gradient(160deg,#5ee27a,#26b24a)"><i class="sf i-video"></i></span><b>Созвон</b><i class="sf i-vol"></i><span class="sl"><i style="width:100%"></i></span><em>100 %</em></div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- 18 · the match -->
+              <div class="nv match" data-v="18">
                 <div class="nbar"><span class="tabs"><span class="tb"><i class="sf i-house"></i></span><span class="tb"><i class="sf i-tray"></i></span><span class="tb"><i class="sf i-clip"></i></span><span class="tb"><i class="sf i-spark"></i></span><span class="tb on"><i class="sf i-court"></i></span><span class="tb"><i class="sf i-more"></i></span></span><span class="gap"></span><span class="st"><span class="wx"><i class="sf i-wx"></i>12°</span><span class="batt"></span><i class="sf i-gear"></i></span></div>
                 <div class="mhead"><b>Счёт</b><i class="sf i-chl"></i><span class="tn">Rivière FC</span><span class="lg s-hide">Лига</span><i class="sf i-chr"></i><span class="gap"></span><span class="seg"><span class="on">Матч</span><span>Состав</span><span class="s-hide">Таблица</span></span><span class="gb"><i class="sf i-gear"></i></span></div>
                 <div class="board">
@@ -939,8 +1430,8 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
                 </div>
               </div>
 
-              <!-- 9 · ⌥Tab -->
-              <div class="nv sw" data-v="9">
+              <!-- 16 · ⌥Tab -->
+              <div class="nv sw" data-v="16">
                 <div class="grid">
                   <div class="cell"><span class="th" style="--wc:#2e3a66"><i class="mw"></i><em>1</em><span class="ai" style="--ac:linear-gradient(160deg,#5aa8ff,#2f6fe0)">●</span></span><span class="tt">Браузер</span></div>
                   <div class="cell"><span class="th" style="--wc:#5a4d2a"><i class="mw"></i><em>2</em><span class="ai" style="--ac:linear-gradient(160deg,#ffe07a,#f2b632)">≡</span></span><span class="tt">Заметки</span></div>
@@ -950,8 +1441,24 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
                 <div class="foot"><span id="stSwName">Заметки</span><span class="gap"></span><span class="hint">↩ открыть · esc закрыть</span></div>
               </div>
 
-              <!-- 10 · closed again: the cat has gone out -->
-              <div class="nv closed" data-v="10">
+              <!-- Clean-up: what takes space, from the largest down; everything goes to the Trash -->
+              <div class="nv clean" data-v="19">
+                <div class="nbar"><span class="tabs"><span class="tb"><i class="sf i-house"></i></span><span class="tb"><i class="sf i-tray"></i></span><span class="tb"><i class="sf i-clip"></i></span><span class="tb on"><i class="sf i-disk"></i></span><span class="tb"><i class="sf i-spark"></i></span><span class="tb"><i class="sf i-more"></i></span></span><span class="gap"></span><span class="st"><span class="wx"><i class="sf i-wx"></i>12°</span><span class="batt"></span><i class="sf i-gear"></i></span></div>
+                <div class="mg-top"><span class="tg on">Хранилище</span><span class="tg">Файлы</span><span class="tg">Приложения</span><span class="tg s-hide">Память</span><span class="tg s-hide">Автозапуск</span></div>
+                <div class="mg">
+                  <div class="mg-g s-hide"><svg viewBox="0 0 120 120"><circle class="t" cx="60" cy="60" r="50"/><circle class="a" id="stGauge" cx="60" cy="60" r="50" pathLength="100"/></svg><div class="mg-gt"><p><b id="stFree">212</b> GB</p><small>свободно из 494 ГБ</small></div></div>
+                  <div class="mg-list">
+                    <div class="mg-r ck"><span class="mg-ck on"><i class="sf i-check"></i></span><span class="mx-ic" style="--g:linear-gradient(160deg,#8e9bb5,#5d6a85)"><i class="sf i-arch"></i></span><div><b>Кэши</b><small>Приложения и браузер</small></div><em>6.2 GB</em></div>
+                    <div class="mg-r ck"><span class="mg-ck on"><i class="sf i-check"></i></span><span class="mx-ic" style="--g:linear-gradient(160deg,#6fc3ff,#2f8ee0)"><i class="sf i-down"></i></span><div><b>Старые загрузки</b><small>Старше 90 дней</small></div><em>4.8 GB</em></div>
+                    <div class="mg-r"><span class="mg-ck"></span><span class="mx-ic" style="--g:linear-gradient(160deg,#ffb35a,#f08a1c)"><i class="sf i-doc"></i></span><div><b>Большие файлы</b><small>Больше 1 ГБ</small></div><em>12.4 GB</em></div>
+                    <div class="mg-r ck"><span class="mg-ck on"><i class="sf i-check"></i></span><span class="mx-ic" style="--g:linear-gradient(160deg,#9aa3ad,#6a737d)"><i class="sf i-trash"></i></span><div><b>Корзина</b><small>Очищается через 30 дней</small></div><em>1.1 GB</em></div>
+                    <div class="mg-foot"><span class="mg-hint">Отмена вернёт всё в течение 30 дней</span><span class="gap"></span><span class="mg-del">Удалить 12,1 ГБ…</span><span class="mg-done"><i class="sf i-check"></i>12,1 ГБ в Корзине<span class="tg">Отменить</span></span></div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- 20 · closed again: the cat has gone out -->
+              <div class="nv closed" data-v="20">
                 <div class="wings music"><span class="wart"></span><span class="weq"><i></i><i></i><i></i><i></i><i></i></span></div>
               </div>
             </div>
@@ -963,28 +1470,48 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
     </div>
 
     <ol class="st-caps" id="stCaps">
-      <li class="cap" data-c="1"><h3>Свёрнутая, она не мешает.</h3>
+      <li class="cap" data-c="1" data-t="9:38"><p class="when">Утро · <time>9:38</time></p><h3>Свёрнутая, она не мешает.</h3>
         <p>Чёлка остаётся чёрной. Обложка песни и эквалайзер стоят рядом с камерой, а громкость ненадолго появляется там же.</p></li>
-      <li class="cap" data-c="2"><h3>Наведи курсор, и ты увидишь превью.</h3>
+      <li class="cap" data-c="2" data-t="9:40"><p class="when">Утро · <time>9:40</time></p><h3>Наведи курсор, и ты увидишь превью.</h3>
         <p>Песня опускается под камеру, с кнопками и шкалой времени. Нажми, чтобы открыть чёлку.</p></li>
-      <li class="cap" data-c="3"><h3>Нажми, и она откроется.</h3>
+      <li class="cap" data-c="3" data-t="9:41"><p class="when">Утро · <time>9:41</time></p><h3>Нажми, и она откроется.</h3>
         <p>Строка про время дня, потом твоя музыка и календарь. К следующей встрече подключаешься одним нажатием.</p></li>
-      <li class="cap" data-c="4"><h3>Напоминание, которое считает время.</h3>
+      <li class="cap" data-c="4" data-t="9:45"><p class="when">Утро · <time>9:45</time></p><h3>Настрой под себя.</h3>
+        <p>Выбирай виджеты и расставляй их как хочешь. Переключайся между стилями Dormer и «Простой» и выбирай цвет акцента. Больше виджетов и стили «Стекло» и «Обложка» входят в Pro.</p></li>
+      <li class="cap" data-c="5" data-t="9:50"><p class="when">Утро · <time>9:50</time></p><h3>Напоминание с обратным отсчётом. <span class="pro">Pro</span></h3>
         <p>За десять минут до встречи из чёлки опускается баннер с кнопкой «Присоединиться». Свет вокруг укорачивается, пока баннер не исчезнет.</p></li>
-      <li class="cap" data-c="5"><h3>Claude Code спрашивает. Ты отвечаешь. <span class="pro">Pro</span></h3>
+      <li class="cap" data-c="6" data-t="10:41"><p class="when">Утро · <time>10:41</time></p><h3>Сообщения, разложенные по разговорам. <span class="pro">Pro</span></h3>
+        <p>Важные идут первыми. Отвечай прямо из чёлки или выбери готовый ответ.</p></li>
+      <li class="cap" data-c="7" data-t="10:52"><p class="when">Утро · <time>10:52</time></p><h3>Код? Один клик.</h3>
+        <p>Код подтверждения из SMS или письма появляется в чёлке. Нажми, и он скопирован.</p></li>
+      <li class="cap" data-c="8" data-t="11:05"><p class="when">Утро · <time>11:05</time></p><h3>Всё по ⌃⌥Пробел.</h3>
+        <p>Открой приложение, выполни команду, посчитай или найди файл из одного поля.</p></li>
+      <li class="cap" data-c="9" data-t="11:20"><p class="when">Утро · <time>11:20</time></p><h3>Всё скопированное, в карточках.</h3>
+        <p>Текст, ссылки, код, цвета и снимки остаются в чёлке. Нажми на карточку, чтобы скопировать снова. Последние 25 копий бесплатно.</p></li>
+      <li class="cap" data-c="10" data-t="11:45"><p class="when">Утро · <time>11:45</time></p><h3>Пиши расчёт так, как сказал бы вслух.</h3>
+        <p>Проценты, единицы, валюты и время. Каждый результат попадает в ленту, его можно скопировать.</p></li>
+      <li class="cap" data-c="11" data-t="12:25"><p class="when">Утро · <time>12:25</time></p><h3>Звонок, не отрываясь от работы. <span class="pro">Pro</span></h3>
+        <p>Видно, кто звонит. Ответь, отклони или ответь сообщением. Музыка встаёт на паузу сама.</p></li>
+      <li class="cap" data-c="12" data-t="14:10"><p class="when">День · <time>14:10</time></p><h3>Спроси Claude или ChatGPT. <span class="pro">Pro</span></h3>
+        <p>Перетащи файл на чёлку и задай вопрос. Ответ попадёт в буфер обмена или на полку.</p></li>
+      <li class="cap" data-c="13" data-t="14:30"><p class="when">День · <time>14:30</time></p><h3>Claude Code спрашивает. Ты отвечаешь. <span class="pro">Pro</span></h3>
         <p>Разрешай или запрещай команду, не возвращаясь в Терминал. Свет вокруг чёлки становится оранжевым, пока агент ждёт.</p></li>
-      <li class="cap" data-c="6"><h3>Работа идёт рядом.</h3>
+      <li class="cap" data-c="14" data-t="14:32"><p class="when">День · <time>14:32</time></p><h3>Работа идёт рядом.</h3>
         <p>В стиле «Чистый» Claude, Codex, загрузка или таймер появляются пузырём рядом с чёлкой. Наведи курсор, чтобы заглянуть, нажми, чтобы открыть вкладку.</p></li>
-      <li class="cap" data-c="7"><h3>Брось файл на чёлку.</h3>
-        <p>Он ждёт на полке, пока не понадобится. Брось его на AirDrop, на ИИ или на инструмент, который его сожмёт, конвертирует или упакует в архив.</p></li>
-      <li class="cap" data-c="8"><h3>Матч идёт и там, наверху. <span class="pro">Pro</span></h3>
-        <p>Футбол, F1, NBA, теннис и регби в реальном времени. Каждый гол появляется сразу, а рядом статистика матча.</p></li>
-      <li class="cap" data-c="9"><h3>Все твои окна по ⌥Tab. <span class="pro">Pro</span></h3>
+      <li class="cap" data-c="15" data-t="15:10"><p class="when">День · <time>15:10</time></p><h3>Брось файл на чёлку.</h3>
+        <p>Он ждёт на полке, пока не понадобится. Перетащи его в AirDrop, на ИИ или на инструмент, который сожмёт, конвертирует или заархивирует. Пять файлов за раз бесплатно.</p></li>
+      <li class="cap" data-c="16" data-t="16:20"><p class="when">День · <time>16:20</time></p><h3>Все твои окна по ⌥Tab. <span class="pro">Pro</span></h3>
         <p>Удерживай ⌥Tab, выбери окно, отпусти. Можно искать по названию и смотреть живые превью.</p></li>
-      <li class="cap" data-c="10"><h3>А наверху живёт кот. <span class="pro">Pro</span></h3>
+      <li class="cap" data-c="17" data-t="18:40"><p class="when">Вечер · <time>18:40</time></p><h3>Своя громкость у каждого приложения. <span class="pro">Pro</span></h3>
+        <p>Сделай игру тише, не трогая музыку. Там же переключайся между наушниками и динамиками.</p></li>
+      <li class="cap" data-c="18" data-t="20:45"><p class="when">Вечер · <time>20:45</time></p><h3>Матч идёт и там, наверху. <span class="pro">Pro</span></h3>
+        <p>Футбол, F1, NBA, теннис и регби в реальном времени. Каждый гол появляется сразу, а рядом статистика матча.</p></li>
+      <li class="cap" data-c="19" data-t="22:30"><p class="when">Ночь · <time>22:30</time></p><h3>Освободи место перед сном. <span class="pro">Pro</span></h3>
+        <p>Кэши, старые загрузки и большие файлы, от самых крупных. Всё уходит в Корзину, отменить можно в течение 30 дней.</p></li>
+      <li class="cap" data-c="20" data-t="23:10"><p class="when">Ночь · <time>23:10</time></p><h3>А наверху живёт кот. <span class="pro">Pro</span></h3>
         <p>Он дремлет в чёлке, следит за курсором и прыгает по окнам, когда бросаешь ему мяч. Его можно выключить.</p></li>
     </ol>
-    <div class="st-dots" id="stDots" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <div class="st-dots" id="stDots" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
   </div>
 </section>
 
@@ -1009,19 +1536,7 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
       <h2>Чего больше нигде нет.</h2>
       <p class="lead">Любое приложение для чёлки играет музыку и хранит файлы. Dormer тоже, а ещё есть вот что.</p>
     </div>
-    <div class="duo">
-      <div class="room">
-        <h3>В твоей чёлке живёт пиксельный кот. <span class="pro">Pro</span></h3>
-        <p>Он моргает, следит за курсором, танцует под твою музыку и засыпает, когда ты уходишь. Корми его, помогай расти и играй с ним в пять игр, среди них прятки, которые чувствуешь через трекпад. Брось ему мяч, и он перепрыгнет через окна. Он помнит, что тебе нравится, и разговаривает через Apple Intelligence (macOS 27.2 или новее) или локальную модель в Ollama или LM Studio.</p>
-        <p class="small">Кот, пёс, зайчик, робот или привидение. Не твоё? Отключи в «Настройки › Питомец».</p>
-        <div class="stage" id="catStage">
-          <div class="mini"></div>
-          <div class="win" style="left:7%;top:38%;width:38%;height:50%"></div>
-          <div class="win" style="left:52%;top:56%;width:40%;height:36%"></div>
-          <canvas id="catR" width="24" height="20"></canvas>
-          <div class="ball" id="catBall"></div>
-        </div>
-      </div>
+    <div class="duo solo">
       <div class="room">
         <h3>Слушай вместе с Mac вокруг. <span class="pro">Pro</span></h3>
         <p>Друзья рядом видят твою песню в своей чёлке и слушают её синхронно с тобой, через Spotify или Apple Music. Всё идёт напрямую с одного Mac на другой, без сервера и без учётной записи.</p>
@@ -1038,14 +1553,6 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
     </div>
 
     <div class="exlist">
-      <div class="ex">
-        <div class="eave"><div class="mn" aria-hidden="true">
-          <div style="display:flex;gap:8px"><span style="flex:1;min-width:0;border:1.5px solid rgba(255,255,255,.12);background:rgba(255,255,255,.06);border-radius:11px;padding:7px 7px 6px;text-align:center"><i style="display:block;height:34px;border-radius:6px;background:#3b4a7a"></i><span class="mut" style="margin-top:5px">Safari</span></span><span style="flex:1;min-width:0;border:1.5px solid var(--lamp);background:rgba(255,207,112,.12);border-radius:11px;padding:7px 7px 6px;text-align:center"><i style="display:block;height:34px;border-radius:6px;background:#6b4a5a"></i><span class="mut" style="margin-top:5px">Заметки</span></span><span style="flex:1;min-width:0;border:1.5px solid rgba(255,255,255,.12);background:rgba(255,255,255,.06);border-radius:11px;padding:7px 7px 6px;text-align:center"><i style="display:block;height:34px;border-radius:6px;background:#2f5d50"></i><span class="mut" style="margin-top:5px">Почта</span></span></div>
-          <span class="mut" style="margin-top:9px;text-align:center">⌥ Tab</span>
-        </div></div>
-        <h3>Твои окна — в чёлке. <span class="pro">Pro</span></h3>
-        <p>Удерживай ⌥Tab, и все окна появятся в чёлке. Отпусти, чтобы открыть одно. Можно закрыть или свернуть окно, искать по названию, включить живые превью, назначить окну своё сочетание клавиш или открыть переключатель касанием четырёх пальцев.</p>
-      </div>
       <div class="ex">
         <div class="eave"><div class="mn" aria-hidden="true">
           <div class="mpal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span>prod</span><kbd>⌃⌥Пробел</kbd></div>
@@ -1065,21 +1572,6 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
         </div></div>
         <h3>Свет, который показывает, как идут дела.</h3>
         <p>Она повторяет форму чёлки, когда та движется, в выбранном тобой цвете. С <span class="pro">Pro</span> она заполняется во время загрузки или таймера, показывает, работает ли Claude Code или Codex, ждёт ли тебя или уже закончил, и может брать цвет приложения или обложки.</p>
-      </div>
-      <div class="ex">
-        <div class="eave"><div class="mn" aria-hidden="true">
-          <div class="mrow"><span class="av" style="background:#f2b48c">L</span><div><span class="mut">Сообщения</span><b>Léa</b><br>Ты придёшь сегодня вечером?</div></div>
-          <div class="mfield"><span>Да, уже иду!</span><i><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M6 11l6-6 6 6"/></svg></i></div>
-        </div></div>
-        <h3>Отвечай, не отрываясь от дел.</h3>
-        <p>Отвечай из чёлки в приложениях, которые это позволяют. Dormer нужно разрешение «Универсальный доступ», а для Сообщений macOS может попросить ещё и «Автоматизацию».</p>
-      </div>
-      <div class="ex">
-        <div class="eave"><div class="mn">
-          <div class="mrow"><span class="mic" style="background:#30d15822;color:#30d158"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><rect x="5" y="11" width="14" height="10" rx="2.5"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg></span><div><span class="mut">Код от твоего банка</span><span class="code">482 913</span></div><button class="mbtn" id="codeBtn" type="button">Копировать</button></div>
-        </div></div>
-        <h3>Коды приходят к тебе сами.</h3>
-        <p>Код подтверждения из SMS или письма появляется в чёлке. Один клик — и он скопирован, готов к вставке.</p>
       </div>
       <div class="ex">
         <div class="eave"><div class="mn" aria-hidden="true">
@@ -1103,29 +1595,6 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
       </div>
       <div class="ex">
         <div class="eave"><div class="mn" aria-hidden="true">
-          <div class="mrow"><span class="mic" style="background:rgba(255,207,112,.16);color:var(--lamp)"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M10 2l2 6 6 2-6 2-2 6-2-6-6-2 6-2zM18 13l1 3 3 1-3 1-1 3-1-3-3-1 3-1z"/></svg></span><div><span class="mut">Claude видит твой экран</span>Что такое столбец C в этой таблице?</div></div>
-          <div class="mans"><b>Claude</b> Столбец C — твоя маржа: цена продажи минус себестоимость, строка за строкой.</div>
-        </div></div>
-        <h3>ИИ, который видит твой экран. <span class="pro">Pro</span></h3>
-        <p>Спрашивай Claude или ChatGPT из чёлки. С разрешением «Запись экрана» добавь снимок экрана и обрежь его перед отправкой. Прикрепляй файлы, выбирай чат или сессию Claude Code или Codex, и ничего не уйдёт, пока не нажмёшь Return. Нужна совместимая учётная запись в одном из них.</p>
-      </div>
-      <div class="ex">
-        <div class="eave"><div class="mn">
-          <div class="mscore" id="scoreBox">
-            <span class="tm" id="scL">RIV</span> <span class="sc" id="scM">2 – 1</span> <span class="tm" id="scR">NPA</span> <span class="lv" id="scS">● 67'</span>
-          </div>
-          <div class="msports" id="scoreTabs">
-            <button class="mchip on" type="button" data-sp="foot">Футбол</button>
-            <button class="mchip" type="button" data-sp="f1">F1</button>
-            <button class="mchip" type="button" data-sp="nba">НБА</button>
-            <button class="mchip" type="button" data-sp="tennis">Теннис</button>
-          </div>
-        </div></div>
-        <h3>Счёт матчей и гонок в реальном времени. <span class="pro">Pro</span></h3>
-        <p>Следи за футбольными клубами (Лига чемпионов, Премьер-лига, Ла Лига, Лига 1, MLS и другие), командами NBA, WNBA, NFL, NHL и MLB, регби (Топ-14, Кубок шести наций), пилотами Формулы 1 с позицией и кругом, а также игроками ATP и WTA. Когда чёлка свёрнута, счёт стоит по бокам от камеры, а ещё есть турнирные таблицы и оповещения, которые ты выбираешь для каждой команды. Учётная запись не нужна.</p>
-      </div>
-      <div class="ex">
-        <div class="eave"><div class="mn" aria-hidden="true">
           <div class="mwg">
             <span class="mw sky"><span class="mut">Погода</span><b>14°</b><small>Небольшой дождь</small></span> <span class="mw on"><span class="mut">Счёт</span><b>2 – 1</b><small>RIV · NPA</small></span> <span class="mw"><span class="mut">Задачи</span><b>3</b><small>на сегодня</small></span>
           </div>
@@ -1133,20 +1602,6 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
         </div></div>
         <h3>Виджеты, которые открываются по клику.</h3>
         <p>Нажми на Погоду, Календарь, Аккумулятор, Производительность или Задачи, и в чёлке откроется полная страница. Редактируй прямо на месте. Перетащи виджет, и он встанет на своё место. С <span class="pro">Pro</span> добавляй, удаляй и меняй размер виджетов, давай каждому пиксельную сцену и следи за Рынками. Криптовалюты приходят из CoinGecko без учётной записи, акции и индексы по твоему бесплатному ключу Twelve Data, новости из Finnhub. Ценовые оповещения и портфель остаются на твоём Mac.</p>
-      </div>
-      <div class="ex">
-        <div class="eave"><div class="mn">
-          <div class="mrow">
-            <span class="mic" style="background:rgba(255,207,112,.16);color:var(--lamp)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="4 17 10 11 4 5"/><line x1="12" y1="19" x2="20" y2="19"/></svg></span>
-            <div><span class="mut">Claude Code · Разрешение</span><code>npm test -- --watch=false</code></div>
-          </div>
-          <div class="macts" id="ccActs">
-            <button class="mbtn pri" type="button" data-cc="allow">Разрешить</button>
-            <button class="mbtn no" type="button" data-cc="deny">Отклонить</button>
-          </div>
-        </div></div>
-        <h3>Одобряй Claude Code и Codex из чёлки. <span class="pro">Pro</span></h3>
-        <p>Свёрнутая чёлка бесплатно показывает идущие сессии Claude Code, текущий инструмент и потраченное время. С Pro разрешай или запрещай команду Claude Code или Codex прямо из чёлки и узнавай, когда Claude или ChatGPT закончили.</p>
       </div>
       <div class="ex">
         <div class="eave"><div class="mn" aria-hidden="true">
@@ -1200,9 +1655,6 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
       <div class="grp">
         <h3>Файлы и текст</h3>
         <dl>
-          <div><dt>Полка и AirDrop</dt><dd>Бросай файлы на полку, смотри превью, переименовывай и закрепляй их, а потом отправляй по AirDrop или через меню «Поделиться». Пять файлов за раз бесплатно, сколько угодно с Pro, где есть ещё и группы. Встряхни файл, пока тащишь его, и полка откроется.</dd></div>
-          <div><dt>Конвертация и переименование<span class="tag new">Новое</span></dt><dd>Брось файл на «Сжать», «Конвертировать» или «Архив» или щёлкни по нему правой кнопкой на полке. Убери фон с картинки, конвертируй или уменьши её, сожми или объедини PDF, вытащи звук из видео или переименуй сразу несколько файлов. Сжатие видео входит в Pro.</dd></div>
-          <div><dt>Буфер обмена и пипетка</dt><dd>Последние 25 копий бесплатно, все с Pro. Вставляй как простой текст и бери цвет с экрана в HEX, RGB, HSL или SwiftUI. Ещё Pro даёт названия скопированным изображениям прямо на твоём Mac.</dd></div>
           <div><dt>Заметки<span class="tag new">Новое</span></dt><dd>Маленькое приложение для заметок в чёлке, с закреплением, поиском и экспортом в Markdown или текст. Быстрые заметки можно отправить и в Напоминания или Заметки Apple.</dd></div>
           <div><dt>Снимки экрана<span class="tag new">Новое</span></dt><dd>После снимка области панель предложит скопировать текст или таблицу, добавить пометки или оставить снимок на полке. Добавляй стрелки, фигуры, текст, цифры, маркер или размытие. Прокручиваемые снимки, перевод и краткое содержание входят в Pro.</dd></div>
           <div><dt>Действия с выделенным текстом<span class="tag new">Новое</span></dt><dd>Выдели текст в любом приложении, и маленькая панель предложит скопировать, найти, посчитать, конвертировать, открыть ссылку или сохранить заметку. «Перевести» и «Спросить ИИ» входят в Pro.</dd></div>
@@ -1222,11 +1674,9 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
       <div class="grp">
         <h3>Твой день</h3>
         <dl>
-          <div><dt>Календарь</dt><dd>События на сегодня, кнопка «Присоединиться» для онлайн-встреч и полная страница: твой день с одной стороны, месяц с другой. Напоминания перед событием входят в Pro.</dd></div>
           <div><dt>Погода</dt><dd>Дождь на ближайшие часы, ветер, УФ-индекс и качество воздуха, с оповещениями, которые можно выключить на ночь.</dd></div>
           <div><dt>Время намаза<span class="tag new">Новое</span></dt><dd>Включи, чтобы видеть пять ежедневных намазов, киблу и дату по хиджре в виджете или во вкладке. Dormer считает их на твоём Mac, без интернета. Оповещения выключены, пока ты их не включишь.</dd></div>
           <div><dt>Таймер фокуса</dt><dd>Pomodoro, глубокая работа или свои интервалы, с кольцом в чёлке, задачами, которые возвращаются каждый день или неделю, недельной статистикой и живыми звуками природы: дождь, огонь, ветер или ручей.</dd></div>
-          <div><dt>Звонки<span class="pro">Pro</span></dt><dd>Звонки iPhone и FaceTime в чёлке, с таймером, выключением звука, камерой и кнопкой завершения.</dd></div>
           <div><dt>Тихие часы</dt><dd>Оповещения, которые могут подождать, ждут конца звонка, встречи или показа экрана. С Pro уведомления группируются по приложениям, с приоритетами, откладыванием и историей за семь дней на твоём Mac.</dd></div>
           <div><dt>Зеркало камеры</dt><dd>Посмотри, как выглядишь, перед звонком. Камера работает, только пока открыто зеркало.</dd></div>
         </dl>
@@ -1236,7 +1686,6 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
         <dl>
           <div><dt>Аккумуляторы<span class="tag new">Новое</span></dt><dd>Mac, AirPods, мышь и клавиатура с одного взгляда. Когда заряд кончается, баннер наполняется и пульсирует, как на iPhone.</dd></div>
           <div><dt>Производительность</dt><dd>Индикатор CPU в чёлке. Наведи курсор, чтобы увидеть GPU, память, диск, сеть, температуру и самые прожорливые приложения.</dd></div>
-          <div><dt>Очистка<span class="pro">Pro</span></dt><dd>Найди, что можно освободить: большие файлы, остатки удалённых приложений, дубликаты, старые установщики и объекты входа. Всё уходит в Корзину и только по твоей команде.</dd></div>
           <div><dt>Строка меню</dt><dd>Dormer сообщит, когда чёлка закрывает значок в строке меню. С Pro он убирает эти значки.</dd></div>
           <div><dt>Без сна и автоматизации</dt><dd>Не давай Mac уснуть какое-то время, пока приложение не закроется или пока не закончатся загрузки. С Pro он сам не засыпает, пока впереди нужное приложение, играет звук или ты в выбранной сети Wi-Fi. Ещё Pro запускает Быстрые команды по событию, даёт папкам раскладывать новые файлы и показывает превью окон над Dock.</dd></div>
           <div><dt>Быстрые кнопки</dt><dd>Снимок экрана, тёмный режим, блокировка экрана и горячие клавиши бесплатны. С Pro закрепляй нужные кнопки, в том числе фокусирование, сон дисплея, приложения и Быстрые команды.</dd></div>
@@ -1245,8 +1694,6 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
       <div class="grp">
         <h3>Под себя</h3>
         <dl>
-          <div><dt>Стили<span class="tag new">Новое</span></dt><dd>Ночной синий со звёздами или «Чистый», более простой стиль в духе macOS. В «Чистом» Claude, Codex, загрузки, таймер и звонки могут появляться пузырями рядом с закрытой чёлкой. С Pro «Стекло» показывает, что за чёлкой, а «Обложка» берёт цвета твоей песни.</dd></div>
-          <div><dt>Виджеты<span class="pro">Pro</span></dt><dd>Добавляй виджеты и меняй их размер: мировое время, обратный отсчёт, солнце и луна, экранное время, недавние файлы, задачи из Напоминаний или Todoist, SSH-хосты, Рынки и другое. Создавай свои из JSON-файла, команды или веб-адреса.</dd></div>
           <div><dt>Раскладки и профили</dt><dd>«Классика», «Вкладки» или «Лаунчер», акцентный цвет, размер чёлки и порядок вкладок, всё бесплатно. С Pro сохраняй раскладки как профили, делись ими файлом, а Smart Notch переключит их по приложению.</dd></div>
           <div><dt>Нет чёлки? Не беда.</dt><dd>На экране без чёлки Dormer рисует её или капсулу.</dd></div>
           <div><dt>11 языков и знакомство<span class="tag new">Новое</span></dt><dd>Dormer говорит на английском, французском, немецком, испанском, итальянском, бразильском португальском, русском, японском, упрощённом китайском, хинди и арабском. Знакомство при первом запуске настроит всё вместе с тобой, а Справка проверит настройки, если что-то не так.</dd></div>
@@ -1389,11 +1836,7 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
   <div class="wrap">
     <div class="nest" aria-hidden="true">
       <svg viewBox="0 0 240 150">
-        <defs><pattern id="tiles2" width="28" height="18" patternUnits="userSpaceOnUse"><rect width="28" height="18" fill="#6b4a5a"/><path d="M0 9 Q7 1 14 9 Q21 1 28 9" fill="none" stroke="#80596b" stroke-width="2"/><path d="M-14 18 Q-7 10 0 18 Q7 10 14 18 Q21 10 28 18 Q35 10 42 18" fill="none" stroke="#4f3546" stroke-width="2"/></pattern></defs>
-        <rect x="34" y="58" width="172" height="92" fill="#4f3546"/>
-        <rect x="50" y="64" width="140" height="86" fill="#0b0d1d"/>
-        <path d="M14 66 L120 4 L226 66 Z" fill="url(#tiles2)"/>
-        <path d="M8 69 L120 2 L232 69" fill="none" stroke="#3e2938" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+        <image href="/nest.png" x="0" y="0" width="240" height="152" preserveAspectRatio="none"/>
       </svg>
       <canvas id="sleepCat" width="24" height="20"></canvas>
     </div>
@@ -1457,20 +1900,30 @@ function drawCat(cv, eyes){ // eyes: 'open' | 'left' | 'right' | 'closed' | 'hap
   const views = [...nt.querySelectorAll('.nv')], cat = document.getElementById('stCat'), ball = document.getElementById('stBall');
   if (!sec || !house) return;
   const RM = matchMedia('(prefers-reduced-motion: reduce)');
-  const N = 10, ROOF = 212.5, HW = 1434, HH = 800 + ROOF;
+  const N = 20, ROOF = 212.5, HW = 1434, HH = 800 + ROOF;
   // per moment: notch [w, h, radius] on a large screen, then on a phone; how wide it should look; light; night sky
   const M = [
     null,
-    { d:[330,32,12], m:[330,32,12], fw:.40, fwm:.86 },
-    { d:[400,106,22], m:[400,106,22], fw:.52, fwm:.94 },
-    { d:[780,300,34], m:[450,318,30], fw:.62, fwm:.94, glow:'lamp', night:1, lit:1 },
-    { d:[420,88,22], m:[420,88,22], fw:.54, fwm:.94, halo:1 },
-    { d:[660,136,30], m:[450,166,30], fw:.60, fwm:.94, glow:'claude', lit:1 },
-    { d:[330,32,12], m:[330,32,12], fw:.42, fwm:.6 },
-    { d:[780,262,34], m:[450,226,30], fw:.62, fwm:.94, night:1, lit:1 },
-    { d:[780,284,34], m:[450,250,30], fw:.62, fwm:.94, lit:1 },
-    { d:[720,206,32], m:[450,188,30], fw:.62, fwm:.94, night:1, lit:1 },
-    { d:[330,32,12], m:[330,32,12], wide:1 },
+    { k:'closed', d:[330,32,12], m:[330,32,12], fw:.40, fwm:.86 },
+    { k:'peek', d:[400,106,22], m:[400,106,22], fw:.52, fwm:.94 },
+    { k:'open', d:[780,300,34], m:[450,318,30], fw:.62, fwm:.94, glow:'lamp', night:1, lit:1 },
+    { k:'edit', d:[780,330,34], m:[450,330,30], fw:.62, fwm:.94, glow:'lamp', night:1, lit:1 },
+    { k:'banner', d:[420,88,22], m:[420,88,22], fw:.54, fwm:.94, halo:1 },
+    { k:'inbox', d:[780,320,34], m:[450,320,30], fw:.62, fwm:.94, night:1, lit:1 },
+    { k:'code', d:[460,88,22], m:[440,88,22], fw:.56, fwm:.94 },
+    { k:'palette', d:[780,290,32], m:[450,290,30], fw:.62, fwm:.94, night:1, lit:1 },
+    { k:'clip', d:[780,306,34], m:[450,306,30], fw:.62, fwm:.94, night:1, lit:1 },
+    { k:'calc', d:[780,276,34], m:[450,384,30], fw:.62, fwm:.94, night:1, lit:1 },
+    { k:'call', d:[780,272,34], m:[450,306,30], fw:.62, fwm:.94, glow:'call', night:1, lit:1 },
+    { k:'ai', d:[780,292,34], m:[450,300,30], fw:.62, fwm:.94, night:1, lit:1, tod:'a' },
+    { k:'ask', d:[660,136,30], m:[450,166,30], fw:.60, fwm:.94, glow:'claude', lit:1, tod:'a' },
+    { k:'bubbles', d:[330,32,12], m:[330,32,12], fw:.42, fwm:.6, tod:'a' },
+    { k:'shelf', d:[780,262,34], m:[450,226,30], fw:.62, fwm:.94, night:1, lit:1, tod:'a' },
+    { k:'sw', d:[720,206,32], m:[450,188,30], fw:.62, fwm:.94, night:1, lit:1, tod:'a' },
+    { k:'mixer', d:[780,198,34], m:[450,224,30], fw:.62, fwm:.94, night:1, lit:1, tod:'e' },
+    { k:'match', d:[780,284,34], m:[450,250,30], fw:.62, fwm:.94, lit:1, tod:'e' },
+    { k:'clean', d:[780,292,34], m:[450,300,30], fw:.62, fwm:.94, night:1, lit:1, tod:'n' },
+    { k:'cat', d:[330,32,12], m:[330,32,12], wide:1, tod:'n' },
   ];
   // springs: x follows its target; response in seconds, damping 1 = no overshoot
   const spring = (x, response, damping) => ({ x, v:0, t:x, k:Math.pow(2*Math.PI/response, 2), c:4*Math.PI*damping/response });
@@ -1499,61 +1952,98 @@ function drawCat(cv, eyes){ // eyes: 'open' | 'left' | 'right' | 'closed' | 'hap
   }
 
   function clearTimers(){ timers.forEach(clearTimeout); timers.forEach(clearInterval); timers = []; }
+  // the time of each moment: in the captions and in the menu bar (12-hour clock in English)
+  const en = /^en/.test(document.documentElement.lang || 'en');
+  const clock = t => { if (!en) return t; let [h, mi] = t.split(':').map(Number); const ap = h < 12 ? 'AM' : 'PM'; h = h % 12 || 12; return h + ':' + String(mi).padStart(2, '0') + ' ' + ap; };
+  caps.forEach(p => { const t = p.querySelector('.when time'); if (t && p.dataset.t) t.textContent = clock(p.dataset.t); });
+  const mbar = [...document.querySelectorAll('.menubar .r span')].filter(x => /\d:\d\d/.test(x.textContent));
+  const STATES = ['allowed', 'goal', 'vol', 'pure', 'acc2', 'added', 'press', 'sent', 'copied', 'typed', 'done', 'go', 'swap'];
   function enter(c){
     clearTimers();
-    views.forEach(v => { v.classList.toggle('on', +v.dataset.v === (c || 1)); v.classList.remove('allowed', 'goal', 'vol'); });
+    views.forEach(v => { v.classList.toggle('on', +v.dataset.v === (c || 1)); v.classList.remove(...STATES); });
     caps.forEach(p => p.classList.toggle('on', +p.dataset.c === c));
     dots.forEach((d, i) => d.classList.toggle('on', i === c - 1));
     sec.classList.toggle('live', c > 0);
-    const m = M[c] || {};
-    house.dataset.c = c; house.classList.toggle('lit', !!m.lit);
+    const m = M[c] || {}, k = m.k || '';
+    house.dataset.c = c; house.dataset.k = k; house.dataset.tod = m.tod || 'm'; house.classList.toggle('lit', !!m.lit);
     if (m.glow) nt.dataset.glow = m.glow; else delete nt.dataset.glow;
     nt.classList.toggle('night', !!m.night); nt.classList.toggle('halo', !!m.halo);
+    const cp = caps.find(p => +p.dataset.c === c) || caps[0];
+    if (cp && cp.dataset.t) mbar.forEach(x => { x.textContent = x.textContent.replace(/\d{1,2}:\d{2}( ?[AP]M)?/, clock(cp.dataset.t)); });
     const $ = id => document.getElementById(id);
+    const later = (ms, f) => timers.push(setTimeout(f, ms));
+    const count = (el, from, to, ms, fmt) => { const t0 = performance.now(); const t = setInterval(() => { const u = Math.min(1, (performance.now() - t0) / ms); el.textContent = fmt(Math.round(from + (to - from) * u)); if (u === 1) clearInterval(t); }, 40); timers.push(t); };
     const score = $('stScore'); score.textContent = '1 · 1'; $('stShots').textContent = '9';
     const dlB = $('stDlB'), clB = dlB.nextElementSibling;
     dlB.classList.remove('on', 'fin'); clB.classList.remove('on');
     const v = views.find(x => +x.dataset.v === c);
-    if (c === 1) {
+    if (k === 'closed') {
       const vol = $('stVol'); vol.style.width = '50%';
-      timers.push(setTimeout(() => v.classList.add('vol'), 1300));
-      [56, 62, 68].forEach((w, k) => timers.push(setTimeout(() => { vol.style.width = w + '%'; }, 1500 + k * 260)));
-      timers.push(setTimeout(() => v.classList.remove('vol'), 3500));
+      later(1300, () => v.classList.add('vol'));
+      [56, 62, 68].forEach((w, i) => later(1500 + i * 260, () => { vol.style.width = w + '%'; }));
+      later(3500, () => v.classList.remove('vol'));
     }
-    if (c === 2) { const p = $('stPkProg'); let w = 38; p.style.width = w + '%'; timers.push(setInterval(() => { w = Math.min(96, w + .5); p.style.width = w + '%'; }, 1000)); }
-    if (c === 3) { const p = $('stProg'); let w = 38; p.style.width = w + '%'; timers.push(setInterval(() => { w = Math.min(96, w + .5); p.style.width = w + '%'; }, 1000)); }
-    if (c === 4) {
+    if (k === 'peek') { const p = $('stPkProg'); let w = 38; p.style.width = w + '%'; timers.push(setInterval(() => { w = Math.min(96, w + .5); p.style.width = w + '%'; }, 1000)); }
+    if (k === 'open') { const p = $('stProg'); let w = 38; p.style.width = w + '%'; timers.push(setInterval(() => { w = Math.min(96, w + .5); p.style.width = w + '%'; }, 1000)); }
+    if (k === 'edit') {
+      // Dormer, then Pure (pure black, no light), then another accent, then a widget from the gallery
+      later(1300, () => { v.classList.add('pure'); nt.classList.remove('night'); delete nt.dataset.glow; });
+      later(2600, () => v.classList.add('acc2'));
+      later(3700, () => v.classList.add('added'));
+    }
+    if (k === 'banner') {
       // the banner's light: one stroke centred on the bottom of the notch, shorter at both ends as its time runs out
-      const hl = $('stHalo'); let k = .8;
-      const set = () => hl.style.setProperty('--sp', k * 100);
-      set(); timers.push(setInterval(() => { k = Math.max(.12, k - .02); set(); }, 250));
+      const hl = $('stHalo'); let f = .8;
+      const set = () => hl.style.setProperty('--sp', f * 100);
+      set(); timers.push(setInterval(() => { f = Math.max(.12, f - .02); set(); }, 250));
     }
-    if (c === 5) {
+    if (k === 'inbox') { later(1400, () => v.classList.add('press')); later(1620, () => { v.classList.remove('press'); v.classList.add('sent'); }); }
+    if (k === 'code') { later(1300, () => v.classList.add('press')); later(1500, () => { v.classList.remove('press'); v.classList.add('copied'); }); }
+    if (k === 'palette') {
+      const q = v.querySelector('.pl-t'), full = q.dataset.full || (q.dataset.full = q.innerText.trim());
+      q.textContent = '';
+      [...full].forEach((ch, i) => later(500 + i * 150, () => { q.textContent = full.slice(0, i + 1); if (i === full.length - 1) v.classList.add('typed'); }));
+    }
+    if (k === 'clip') { later(1900, () => v.classList.add('copied')); later(3100, () => v.classList.remove('copied')); }
+    if (k === 'calc') { later(1300, () => v.classList.add('press')); later(1500, () => { v.classList.remove('press'); v.classList.add('done'); }); }
+    if (k === 'call') { const r = $('stRing'); let n = 3; r.textContent = '0:03'; timers.push(setInterval(() => { n++; r.textContent = '0:' + String(n).padStart(2, '0'); }, 1000)); }
+    if (k === 'ai') later(700, () => v.classList.add('go'));
+    if (k === 'ask') {
       const yes = v.querySelector('.btn.yes');
-      timers.push(setTimeout(() => yes.classList.add('press'), 1500));
-      timers.push(setTimeout(() => { yes.classList.remove('press'); v.classList.add('allowed'); }, 1720));
+      later(1500, () => yes.classList.add('press'));
+      later(1720, () => { yes.classList.remove('press'); v.classList.add('allowed'); });
     }
-    if (c === 6) {
+    if (k === 'bubbles') {
       const cl = $('stCl'), arc = $('stDl'), pct = $('stDlT'); let secs = 134, p = 12;
       const fmt = n => Math.floor(n / 60) + ':' + String(n % 60).padStart(2, '0');
       cl.textContent = fmt(secs); arc.style.setProperty('--p', p); pct.textContent = p + ' %';
-      timers.push(setTimeout(() => clB.classList.add('on'), 350));
+      later(350, () => clB.classList.add('on'));
       timers.push(setInterval(() => { cl.textContent = fmt(++secs); }, 1000));
-      timers.push(setTimeout(() => {
+      later(1300, () => {
         dlB.classList.add('on');
         const t = setInterval(() => {
           p = Math.min(100, p + 4); arc.style.setProperty('--p', p); pct.textContent = p + ' %';
-          if (p === 100) { clearInterval(t); dlB.classList.add('fin'); timers.push(setTimeout(() => dlB.classList.remove('on'), 1500)); }
+          if (p === 100) { clearInterval(t); dlB.classList.add('fin'); later(1500, () => dlB.classList.remove('on')); }
         }, 130);
         timers.push(t);
-      }, 1300));
+      });
     }
-    if (c === 7) { const a = $('stAll'), n = $('stShelfN'), d = $('stDocs'); a.textContent = n.textContent = '2'; d.textContent = '0'; timers.push(setTimeout(() => { a.textContent = n.textContent = '3'; d.textContent = '1'; }, 1150)); }
-    if (c === 8) timers.push(setTimeout(() => { score.textContent = '2 · 1'; $('stShots').textContent = '10'; v.classList.add('goal'); }, 1100));
-    if (c === 9) {
+    if (k === 'shelf') { const a = $('stAll'), n = $('stShelfN'), d = $('stDocs'); a.textContent = n.textContent = '2'; d.textContent = '0'; later(1150, () => { a.textContent = n.textContent = '3'; d.textContent = '1'; }); }
+    if (k === 'sw') {
       const ws = [...v.querySelectorAll('.cell')].filter(x => x.offsetParent !== null), name = $('stSwName'); let i = 1;
       const pick = () => { ws.forEach((x, j) => x.classList.toggle('on', j === i)); name.innerHTML = ws[i].querySelector('.tt').innerHTML; };
       pick(); timers.push(setInterval(() => { i = (i + 1) % ws.length; pick(); }, 900));
+    }
+    if (k === 'mixer') {
+      const g = $('stGame'), gt = $('stGameT'); gt.textContent = '85%';
+      later(900, () => { v.classList.add('go'); count(gt, 85, 30, 1000, n => n + '%'); });
+      later(2600, () => v.classList.add('swap'));
+    }
+    if (k === 'match') later(1100, () => { score.textContent = '2 · 1'; $('stShots').textContent = '10'; v.classList.add('goal'); });
+    if (k === 'clean') {
+      const fr = $('stFree'), g = $('stGauge'); fr.textContent = '212'; g.style.setProperty('--u', 57.1);
+      later(1400, () => v.classList.add('press'));
+      later(1600, () => { v.classList.remove('press'); v.classList.add('done'); g.style.setProperty('--u', 54.7); count(fr, 212, 224, 900, n => n); });
     }
     catT0 = performance.now();
   }
@@ -1575,7 +2065,7 @@ function drawCat(cv, eyes){ // eyes: 'open' | 'left' | 'right' | 'closed' | 'hap
   let catT0 = 0;
   const P = 3, spots = [{ x:800, y:32 }, { x:300, y:380 }, { x:790, y:470 }, { x:300, y:380 }];
   function drawCompanion(now){
-    if (!cat || house.dataset.c !== '10') return;
+    if (!cat || house.dataset.k !== 'cat') return;
     if (RM.matches) { drawCat(cat, 'open'); cat.style.transform = `translate(${spots[0].x - 36}px,${spots[0].y - 2}px)`; ball.style.opacity = 0; return; }
     const seg = 1.6, hop = .6, t = (Math.max(0, now - catT0) / 1000) % (seg * spots.length), k = Math.floor(t / seg), f = t - k * seg;
     const a = spots[k], b = spots[(k + 1) % spots.length];
@@ -1603,7 +2093,7 @@ function drawCat(cv, eyes){ // eyes: 'open' | 'left' | 'right' | 'closed' | 'hap
       apply();
     }
     drawCompanion(now);
-    if (visible && (moving || house.dataset.c === '10')) raf = requestAnimationFrame(frame); else last = 0;
+    if (visible && (moving || house.dataset.k === 'cat')) raf = requestAnimationFrame(frame); else last = 0;
   }
   const kick = () => { if (!raf) raf = requestAnimationFrame(frame); };
 
@@ -1620,34 +2110,6 @@ function drawCat(cv, eyes){ // eyes: 'open' | 'left' | 'right' | 'closed' | 'hap
   sky();
   if (window.IntersectionObserver) new IntersectionObserver(es => { visible = es[0].isIntersecting; if (visible) kick(); }).observe(sec);
   cur = moment(); enter(cur); target(cur); snap(); kick();
-})();
-
-// companion stage: the cat hops from window to window chasing the ball
-(function(){
-  const st=document.getElementById('catStage'), cv=document.getElementById('catR'), ball=document.getElementById('catBall');
-  const P=3; cv.style.width=24*P+'px'; cv.style.height=20*P+'px';
-  const spots=()=>{ const W=st.clientWidth,H=st.clientHeight; return [
-    {x:W*.5, y:24},             // notch
-    {x:W*.26, y:H*.38},         // window 1 top
-    {x:W*.72, y:H*.56},         // window 2 top
-  ];};
-  const path=[0,1,2,1,0], seg=1.5, hop=.55;
-  const t0=performance.now();
-  function frame(now){
-    const S=spots(), t=(Math.max(0,now-t0)/1000)%(seg*(path.length-1)), k=Math.floor(t/seg), f=t-k*seg;
-    const a=S[path[k]], b=S[path[k+1]];
-    let x,y,eyes='open',sq=1;
-    if (f<seg-hop){ x=a.x; y=a.y; eyes=(f%1.2<.1)?'closed':(b.x<a.x?'left':'right'); sq=1+.04*Math.sin(f*8); }
-    else { const u=(f-(seg-hop))/hop, e=u<.5?2*u*u:1-Math.pow(-2*u+2,2)/2; x=a.x+(b.x-a.x)*e; y=a.y+(b.y-a.y)*e-Math.sin(Math.PI*u)*70; eyes='happy'; sq=u<.15?.85:u>.9?.9:1.06; }
-    drawCat(cv,eyes);
-    const w=24*P, h=20*P*sq;
-    cv.style.left=(x-w/2)+'px'; cv.style.top=(y-h)+'px'; cv.style.height=h+'px';
-    // the ball always flies ahead to the next spot
-    const nb=S[path[(k+1)%path.length]], bu=Math.min(1,f/seg);
-    ball.style.left=(nb.x+30-7)+'px'; ball.style.top=(nb.y-14-Math.abs(Math.sin(bu*Math.PI*3))*18)+'px';
-    requestAnimationFrame(frame);
-  }
-  requestAnimationFrame(frame);
 })();
 
 // the 2FA code seals itself into the chip once, when the security section comes into view; the button replays it
@@ -1683,7 +2145,7 @@ function drawCat(cv, eyes){ // eyes: 'open' | 'left' | 'right' | 'closed' | 'hap
 (function(){
   const fr = () => document.documentElement.lang === 'fr';
   const c = document.getElementById('codeBtn');
-  c.addEventListener('click', () => {
+  if (c) c.addEventListener('click', () => {
     try { navigator.clipboard.writeText('482913'); } catch(e) {}
     const keep = c.innerHTML;
     c.classList.add('ok'); c.textContent = fr() ? 'Copié' : (window.DT && window.DT['Copied']) || 'Copied';
