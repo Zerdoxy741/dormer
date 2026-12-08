@@ -100,7 +100,7 @@ PAGES = {  # language -> URL path
 
 TEXT = {
     "en": {
-        "title": "Dormer — Dynamic Island for your MacBook notch | Free app",
+        "title": "Dormer: Free MacBook Notch App, a Dynamic Island for Mac",
         "desc": ("Dormer fills your MacBook notch with a pixel cat, your music, your windows, message replies, security codes, live scores and AI. Free to start."),
         "keywords": ("MacBook notch app, Dynamic Island Mac, notch music player, macOS notch, AirDrop shelf, "
                      "clipboard history Mac, per-app volume, NotchNook alternative"),
@@ -281,7 +281,7 @@ MATRIX = [
 ALT = {
     "en": {
         "nav": "Compare", "nav_home": "Home",
-        "title": "Dormer vs other Mac notch apps: features and price",
+        "title": "Best Mac Notch Apps Compared: Features, Pricing & Dormer",
         "desc": ("Dormer next to the other notch apps for Mac, feature by feature: music, live sports scores, Dormer highlights, what you find elsewhere, price and setup."),
         "h1": "Dormer next to the other notch apps.",
         "lead": ("Every notch app plays your music. Here's how the best-known ones compare, feature by feature, "
