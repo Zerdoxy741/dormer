@@ -1863,5 +1863,11 @@
  "site.blog-mac-file-shelf-airdrop.6d431dc7c3": "स्रोत",
  "site.blog-mac-file-shelf-airdrop.c3c50213b5": "<strong>Dormer मुफ़्त आज़माओ।</strong> Apple चिप और नॉच वाले MacBook के लिए, macOS 14.2 या उसके बाद के संस्करण पर। 14 दिन का Dormer Pro ट्रायल तब शुरू होता है जब तुम Dormer पहली बार खोलते हो। कोई खाता नहीं, कोई कार्ड नहीं।",
  "site.blog-mac-file-shelf-airdrop.d75ac97287": "<a class=\"btn\" href=\"/\">Dormer पाएँ</a>",
- "site.blog-mac-file-shelf-airdrop.40a74e1a2f": "<span>© 2026 Dormer</span> <a href=\"/\">Dormer पर वापस</a> <a href=\"/blog/\">ब्लॉग</a> <a href=\"/compare/\">नॉच ऐप्स की तुलना</a> <a href=\"/changelog/\">संस्करण</a> <a href=\"/privacy/\">गोपनीयता</a> <a href=\"https://github.com/Zerdoxy741/dormer\">GitHub</a>"
+ "site.blog-mac-file-shelf-airdrop.40a74e1a2f": "<span>© 2026 Dormer</span> <a href=\"/\">Dormer पर वापस</a> <a href=\"/blog/\">ब्लॉग</a> <a href=\"/compare/\">नॉच ऐप्स की तुलना</a> <a href=\"/changelog/\">संस्करण</a> <a href=\"/privacy/\">गोपनीयता</a> <a href=\"https://github.com/Zerdoxy741/dormer\">GitHub</a>",
+ "site.blog-macbook-notch-customization.4723a47152": "MacBook नॉच: Dynamic Island की तरह कस्टमाइज़ करें · Dormer",
+ "site.blog-macbook-notch-customization.dd4fdd7a08": "क्या Mac पर Dynamic Island है?",
+ "site.blog-macbook-notch-customization.15cf65b018": "Apple ने इसे अक्तूबर 2026 में PROLED XDR डिस्प्ले वाले MacBook Pro पर पेश किया। नॉच वाले MacBook पर Dormer जैसा ऐप नॉच को वैसी ही भूमिका देता है, जिसमें संगीत, टाइमर और लाइव गतिविधियाँ होती हैं।",
+ "site.blog-macbook-notch-customization.1ed6e8558b": "<a href=\"https://www.apple.com/newsroom/2026/10/apple-unveils-groundbreaking-macbook-pro-with-proled-xdr-display/\">Apple ने PROLED XDR डिस्प्ले वाला MacBook Pro पेश किया, Apple Newsroom</a>",
+ "site.blog-mac-timer-widget.d93d2a43f5": "Mac टाइमर: Mac पर टाइमर कैसे लगाएँ · Dormer",
+ "site.blog-mac-file-shelf-airdrop.c065852257": "Mac पर AirDrop: शेल्फ़ से फ़ाइलें भेजें · Dormer"
 }
