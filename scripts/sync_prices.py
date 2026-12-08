@@ -47,6 +47,8 @@ def polar(app):
 def notchnook(app):
     # The page shows euros or dollars depending on where it's read from (GitHub's servers are in the US).
     page = get("https://lo.cafe/notchnook/")
+    # A bundle with a second app is not the price of NotchNook
+    page = re.sub(r'data-xmas-price="bundle">[^<]*<', 'data-xmas-price="bundle"><', page)
     pat = re.compile(r"(?:(?P<c1>[€$])\s?(?P<a1>\d+(?:[.,]\d{2})?)|(?P<a2>\d+(?:[.,]\d{2})?)\s?(?P<c2>[€$]))"
                      r"(?P<per>\s?/\s?(?:month|mois|mo)\b)?")
     found = {}

@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>गोपनीयता · Dormer</title>
-<meta name="description" content="Dormer क्या भेजता है, क्या तुम्हारे Mac पर रहता है, उसकी अनुमतियाँ और डायग्नोस्टिक।">
+<title>प्राइवेसी: आपके Mac पर क्या रहता है · Dormer</title>
+<meta name="description" content="Mac का नॉच ऐप Dormer आपके कंप्यूटर पर क्या रखता है, इंटरनेट पर क्या भेजता है, कौन सी अनुमतियाँ माँगता है और डायग्नोस्टिक कैसे काम करता है।">
 <meta name="theme-color" content="#1b2147">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" href="/favicon-96.png?v=3" type="image/png" sizes="96x96">
@@ -23,6 +23,7 @@
 <link rel="alternate" hreflang="hi" href="https://dormernotch.com/hi/privacy/">
 <link rel="alternate" hreflang="ar" href="https://dormernotch.com/ar/privacy/">
 <link rel="alternate" hreflang="x-default" href="https://dormernotch.com/privacy/">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "प्राइवेसी: आपके Mac पर क्या रहता है · Dormer", "description": "Mac का नॉच ऐप Dormer आपके कंप्यूटर पर क्या रखता है, इंटरनेट पर क्या भेजता है, कौन सी अनुमतियाँ माँगता है और डायग्नोस्टिक कैसे काम करता है।", "url": "https://dormernotch.com/hi/privacy/", "inLanguage": "hi", "isPartOf": {"@type": "WebSite", "name": "Dormer", "url": "https://dormernotch.com/hi/"}, "publisher": {"@type": "Organization", "name": "Dormer", "url": "https://dormernotch.com/hi/", "logo": "https://dormernotch.com/icon.png"}}</script>
 <link rel="preload" href="/fonts/young-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/figtree-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/figtree-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
@@ -91,37 +92,44 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
 </head>
 <body>
 <nav><div class="wrap">
-  <a class="brand" href="/hi/" aria-label="Dormer"><img src="/icon-64.png?v=2" alt="" width="32" height="32"><span>Dormer</span></a> <span class="sp"></span> <!--langmenu--><details class="lm"><summary aria-label="भाषा: हिन्दी">HI</summary><ul><li><a href="/hi/privacy/" lang="en" hreflang="en" onclick="try{localStorage.setItem('lang','en')}catch(e){}">English</a></li><li><a href="/fr/confidentialite/" lang="fr" hreflang="fr" onclick="try{localStorage.setItem('lang','fr')}catch(e){}">Français</a></li><li><a href="/de/privacy/" lang="de" hreflang="de" onclick="try{localStorage.setItem('lang','de')}catch(e){}">Deutsch</a></li><li><a href="/es/privacy/" lang="es" hreflang="es" onclick="try{localStorage.setItem('lang','es')}catch(e){}">Español</a></li><li><a href="/it/privacy/" lang="it" hreflang="it" onclick="try{localStorage.setItem('lang','it')}catch(e){}">Italiano</a></li><li><a href="/pt-br/privacy/" lang="pt-BR" hreflang="pt-BR" onclick="try{localStorage.setItem('lang','pt-BR')}catch(e){}">Português (Brasil)</a></li><li><a href="/ru/privacy/" lang="ru" hreflang="ru" onclick="try{localStorage.setItem('lang','ru')}catch(e){}">Русский</a></li><li><a href="/ja/privacy/" lang="ja" hreflang="ja" onclick="try{localStorage.setItem('lang','ja')}catch(e){}">日本語</a></li><li><a href="/zh/privacy/" lang="zh-Hans" hreflang="zh-Hans" onclick="try{localStorage.setItem('lang','zh-Hans')}catch(e){}">简体中文</a></li><li><a href="/hi/privacy/" lang="hi" hreflang="hi" aria-current="true" onclick="try{localStorage.setItem('lang','hi')}catch(e){}">हिन्दी</a></li><li><a href="/ar/privacy/" lang="ar" hreflang="ar" onclick="try{localStorage.setItem('lang','ar')}catch(e){}">العربية</a></li></ul></details><!--/langmenu--> <a class="navlink" href="/hi/">होम</a>
+  <a class="brand" href="/hi/" aria-label="Dormer"><img src="/icon-64.png?v=2" alt="Dormer" width="32" height="32"><span>Dormer</span></a> <span class="sp"></span> <!--langmenu--><details class="lm"><summary aria-label="भाषा: हिन्दी">HI</summary><ul><li><a href="/hi/privacy/" lang="en" hreflang="en" onclick="try{localStorage.setItem('lang','en')}catch(e){}">English</a></li><li><a href="/fr/confidentialite/" lang="fr" hreflang="fr" onclick="try{localStorage.setItem('lang','fr')}catch(e){}">Français</a></li><li><a href="/de/privacy/" lang="de" hreflang="de" onclick="try{localStorage.setItem('lang','de')}catch(e){}">Deutsch</a></li><li><a href="/es/privacy/" lang="es" hreflang="es" onclick="try{localStorage.setItem('lang','es')}catch(e){}">Español</a></li><li><a href="/it/privacy/" lang="it" hreflang="it" onclick="try{localStorage.setItem('lang','it')}catch(e){}">Italiano</a></li><li><a href="/pt-br/privacy/" lang="pt-BR" hreflang="pt-BR" onclick="try{localStorage.setItem('lang','pt-BR')}catch(e){}">Português (Brasil)</a></li><li><a href="/ru/privacy/" lang="ru" hreflang="ru" onclick="try{localStorage.setItem('lang','ru')}catch(e){}">Русский</a></li><li><a href="/ja/privacy/" lang="ja" hreflang="ja" onclick="try{localStorage.setItem('lang','ja')}catch(e){}">日本語</a></li><li><a href="/zh/privacy/" lang="zh-Hans" hreflang="zh-Hans" onclick="try{localStorage.setItem('lang','zh-Hans')}catch(e){}">简体中文</a></li><li><a href="/hi/privacy/" lang="hi" hreflang="hi" aria-current="true" onclick="try{localStorage.setItem('lang','hi')}catch(e){}">हिन्दी</a></li><li><a href="/ar/privacy/" lang="ar" hreflang="ar" onclick="try{localStorage.setItem('lang','ar')}catch(e){}">العربية</a></li></ul></details><!--/langmenu--> <a class="navlink" href="/hi/">होम</a>
 </div></nav>
 <div class="mt" role="note" lang="hi"><p>यह मशीनी अनुवाद है। विवाद की स्थिति में <a href="/privacy/">अंग्रेज़ी संस्करण</a> मान्य है।</p></div>
 <header><div class="wrap narrow">
   <h1>गोपनीयता</h1>
   <p class="lead">Dormer लगभग सब कुछ तुम्हारे Mac पर ही रखता है। यहाँ ठीक-ठीक लिखा है कि क्या बाहर जाता है और कब।</p>
-  <p class="updated">5 दिसंबर 2026 को अपडेट किया गया</p>
+  <p class="updated">8 दिसंबर 2026 को अपडेट किया गया</p>
 </div></header>
 <main class="wrap narrow doc">
 <section>
 <h2>संक्षेप में</h2>
 <p>तुम्हारे डेटा के बारे में सवाल: <a href="mailto:info@dormernotch.com">info@dormernotch.com</a>।</p>
-<p>Dormer में कोई खाता या विज्ञापन नहीं है। वह तुम्हारा पीछा नहीं करता: वह खुद सिर्फ़ <a href="#statistics">गुमनाम गिनतियाँ</a> भेजता है (“एक और इंस्टॉलेशन”, “एक और अपडेट”, “आज एक और Mac ने Dormer इस्तेमाल किया”), बिना किसी पहचानकर्ता के, और तुम उन्हें बंद कर सकते हो। लगभग सब कुछ तुम्हारे Mac पर रहता है। जब किसी सुविधा को इंटरनेट चाहिए, तो वह सिर्फ़ उतना ही भेजती है जितना ज़रूरी है, और सिर्फ़ तब जब तुमने उसे चालू किया हो।</p>
+<p>Dormer में न खाता है, न विज्ञापन। यह आपको ट्रैक नहीं करता: अपने-आप यह सिर्फ़ <a href="#statistics">गुमनाम गिनती</a> भेजता है (“एक और इंस्टॉल”, “एक और अपडेट”, “आज एक और Mac ने Dormer इस्तेमाल किया”), बिना किसी पहचान के, और आप इसे बंद कर सकते हैं। लगभग सब कुछ आपके Mac पर रहता है। जब किसी सुविधा को इंटरनेट चाहिए, तो वह सिर्फ़ ज़रूरी चीज़ भेजती है। <a href="#internet">पूरी सूची</a> नीचे है।</p>
 
 <h2>अनुमतियाँ</h2>
 <p>macOS हर अनुमति तब माँगता है जब किसी सुविधा को उसकी ज़रूरत हो। तुम मना कर सकते हो: बस वही सुविधाएँ नहीं चलेंगी जिन्हें उसकी ज़रूरत है।</p>
 <ul>
-<li><strong>एक्सेसिबिलिटी:</strong> macOS के अपने संकेतकों की जगह नॉच में वॉल्यूम और ब्राइटनेस दिखाने, कॉल और ChatGPT पर नज़र रखने, और विंडो स्विचर चलाने के लिए। Dormer तुम्हारा टाइप किया हुआ दर्ज नहीं करता; स्विचर सिर्फ़ स्क्रीन पर रहते समय कुंजियाँ पढ़ता है। इससे Dormer यह भी देख पाता है कि तुम्हारे ब्राउज़र में Gemini या Perplexity कब जवाब दे रहा है: वह सिर्फ़ टैब का पता (या विंडो का शीर्षक) और बटनों के लेबल पढ़ता है, पेज नहीं।</li>
+<li><strong>ऐक्सेसिबिलिटी:</strong> macOS के संकेतकों की जगह नॉच में आवाज़ और चमक दिखाने, आपके नोटिफ़िकेशन दिखाने, कॉल और ChatGPT पर नज़र रखने, विंडो सजाने, विंडो स्विचर चलाने और चुने गए टेक्स्ट पर विकल्प देने के लिए। Dormer आपका टाइप किया हुआ रिकॉर्ड नहीं करता; स्विचर सिर्फ़ स्क्रीन पर रहते समय कुंजियाँ पढ़ता है। इससे यह भी पता चलता है कि ब्राउज़र में Gemini या Perplexity कब जवाब दे रहा है: यह सिर्फ़ टैब का पता (या विंडो का शीर्षक) और बटनों के नाम पढ़ता है, पन्ना नहीं।</li>
 <li><strong>Mac की आवाज़:</strong> इक्वलाइज़र को संगीत के साथ चलाने के लिए। आवाज़ का विश्लेषण सीधे होता है; कुछ रिकॉर्ड नहीं किया जाता। सिवाय उन मीटिंग नोट्स के दौरान जिन्हें तुम ख़ुद शुरू करते हो (Dormer Pro)।</li>
 <li><strong>संगीत और Spotify:</strong> मौजूदा गाना दिखाने और नियंत्रित करने के लिए।</li>
 <li><strong>कैलेंडर और रिमाइंडर:</strong> तुम्हारे आने वाले कार्यक्रम दिखाने और नॉच से रिमाइंडर टालने के लिए। कुछ भी तुम्हारे Mac से बाहर नहीं जाता।</li>
 <li><strong>माइक्रोफ़ोन (वैकल्पिक):</strong> Shazam के लिए, तुम्हारे कहने पर कुछ सेकंड, और रिकॉर्डिंग के दौरान डिक्टेशन और मीटिंग नोट्स (Dormer Pro) के लिए। आवाज़ तुम्हारे Mac पर ही टेक्स्ट में बदली जाती है; कुछ भी नहीं भेजा जाता।</li>
 <li><strong>स्पीच रिकग्निशन (वैकल्पिक):</strong> डिक्टेशन और मीटिंग नोट्स के लिए, तुम्हारे Mac पर।</li>
 <li><strong>ऑटोमेशन (वैकल्पिक):</strong> Messages में जवाब भेजने और ब्राउज़र में चल रहे संगीत को पढ़ने और कंट्रोल करने के लिए।</li>
-<li><strong>लोकेशन (वैकल्पिक):</strong> मौसम के लिए, लगभग 1 किमी तक गोल की हुई।</li>
+<li><strong>स्थान (वैकल्पिक):</strong> मौसम और नमाज़ के समय के लिए, लगभग 1 किमी तक गोल किया हुआ। समय आपका Mac निकालता है।</li>
+<li><strong>कैमरा (वैकल्पिक):</strong> आईने के लिए, सिर्फ़ खुले रहने तक चालू।</li>
+<li><strong>संपर्क (वैकल्पिक):</strong> कॉल करने वाले की फ़ोटो के लिए, सिर्फ़ कॉल के दौरान।</li>
+<li><strong>फ़ोटो (वैकल्पिक):</strong> फ़ोटो विजेट में चुना गया एल्बम दिखाने के लिए। आपके Mac से कुछ बाहर नहीं जाता।</li>
+<li><strong>डेस्कटॉप और दस्तावेज़ फ़ोल्डर (वैकल्पिक):</strong> नए स्क्रीनशॉट पहचानने के लिए, सिर्फ़ विकल्प चालू करने पर।</li>
+<li><strong>पूरी डिस्क का ऐक्सेस (वैकल्पिक):</strong> ताकि सफ़ाई (Dormer Pro) ज़्यादा फ़ोल्डर देख सके। यह सिर्फ़ नाम और आकार पढ़ती है।</li>
 <li><strong>ब्लूटूथ और लोकल नेटवर्क:</strong> AirPods के एनिमेशन के लिए और पास के उन Mac को खोजने के लिए जिन पर Dormer चल रहा है (साथ सुनो)।</li>
 <li><strong>स्क्रीन रिकॉर्डिंग (वैकल्पिक):</strong> सिर्फ़ किसी सवाल के साथ स्क्रीनशॉट जोड़ने, विंडो स्विचर और Dock में विंडो के पूर्वावलोकन (मेमोरी में रखे हुए), अपनी स्क्रीन रिकॉर्ड करने (वीडियो तुम्हारे Mac पर सेव होता है) या “तुम्हारी स्क्रीन देखे” चालू होने पर साथी के लिए। इस आख़िरी स्थिति में Apple का डिवाइस पर चलने वाला AI तुम्हारे Mac पर तस्वीर का वर्णन करता है और फिर उसे भूल जाता है: कुछ भी नहीं भेजा जाता। पूर्वावलोकन और साथी का स्क्रीन देखना डिफ़ॉल्ट रूप से बंद रहते हैं।</li>
 </ul>
 
 <h2>क्लिपबोर्ड</h2>
-<p>क्लिपबोर्ड का इतिहास मेमोरी में रहता है: वह कभी डिस्क पर नहीं लिखा जाता, कभी नहीं भेजा जाता, और Dormer से बाहर निकलते ही मिट जाता है। वह पासवर्ड छोड़ देता है: पासवर्ड मैनेजर जिन कॉपी को छिपा हुआ चिह्नित करते हैं और कीचेन एक्सेस, पासवर्ड ऐप, 1Password, Bitwarden, KeePassXC, Dashlane, LastPass, Proton Pass और कुछ अन्य से कॉपी की गई हर चीज़। तुम इसे सेटिंग में बंद कर सकते हो।</p>
+<p>डिफ़ॉल्ट रूप से क्लिपबोर्ड इतिहास मेमोरी में रहता है: Dormer बंद करते ही मिट जाता है। Dormer Pro के साथ आप “रीस्टार्ट के बाद इतिहास रखें” चालू कर सकते हैं (शुरू में बंद)। तब इतिहास आपके Mac पर एन्क्रिप्ट होकर सहेजा जाता है, कुंजी Keychain में, 1, 7 या 30 दिन के लिए। संवेदनशील जानकारी कभी नहीं रखी जाती।</p>
+<p>आप जो कॉपी करते हैं, Dormer उसे नहीं भेजता। लिंक के बारे में एक बात जान लें: वेब लिंक कॉपी करने पर Dormer उसका शीर्षक, तस्वीर और आइकन दिखाने के लिए साइट से पन्ना मँगाता है। इसलिए साइट को आपका IP पता दिखता है, जैसे आपने पन्ना खोला हो। आपके स्थानीय नेटवर्क के लिंक और संवेदनशील पहचानी गई कॉपी नहीं मँगाई जातीं।</p>
+<p>इतिहास पासवर्ड छोड़ देता है: पासवर्ड मैनेजर जिन कॉपी को गोपनीय बताते हैं, और Keychain Access, Passwords ऐप, 1Password, Bitwarden, KeePassXC, Dashlane, LastPass, Proton Pass और कुछ अन्य से कॉपी की गई हर चीज़। आप सेटिंग्ज़ में इतिहास बंद कर सकते हैं।</p>
 
 <h2>सूचनाएँ, विंडो और AI से जोड़ी गई फ़ाइलें</h2>
 <ul>
@@ -140,7 +148,7 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
 </ul>
 
 <h2>डायग्नोस्टिक</h2>
-<p>जब तुम <strong>सेटिंग › सामान्य › समस्या की रिपोर्ट करें…</strong> पर क्लिक करके <strong>भेजें</strong> दबाते हो, तो Dormer एक डायग्नोस्टिक अपने निर्माता को भेजता है। उस क्लिक के बिना कुछ नहीं जाता, और भेजने से पहले तुम सब कुछ पढ़ सकते हो।</p>
+<p>जब आप <strong>सेटिंग्ज़ › परिचय › दिक़्क़त बताएँ…</strong> और फिर <strong>भेजें</strong> पर क्लिक करते हैं, तो Dormer अपने निर्माता को डायग्नोस्टिक भेजता है। इस क्लिक के बिना कुछ नहीं जाता, और भेजने से पहले आप सब पढ़ सकते हैं।</p>
 <p><strong>क्या भेजा जाता है:</strong></p>
 <ul>
 <li>तुम्हारा लिखा हुआ और, अगर तुम दो, तुम्हारा नाम (वैकल्पिक);</li>
@@ -171,8 +179,13 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
 <p>होम पेज के नीचे, Dormer को दिखाने वाली साइटों (जैसे MacTools Pro) के बैज उन्हीं साइटों से लोड होते हैं: किसी भी दूसरी साइट की इमेज की तरह, उन्हें कनेक्शन के लिए इस्तेमाल हुआ IP पता दिखता है।</p>
 <p>होम पेज पर, Dormer Pro का खरीद बटन पेज के ऊपर Polar का भुगतान खोलता है। इसकी स्क्रिप्ट jsDelivr (cdn.jsdelivr.net) से लोड होती है, जिसे कनेक्शन के लिए इस्तेमाल हुआ IP पता दिखता है। भुगतान के लिए आप जो भरते हैं, वह सीधे Polar को जाता है, Dormer को कभी नहीं।</p>
 
-<h2>इंटरनेट इस्तेमाल करने वाली सुविधाएँ</h2>
+<h2 id="internet">इंटरनेट इस्तेमाल करने वाली सुविधाएँ</h2>
 <ul>
+<li><strong>कॉपी किए लिंक के प्रीव्यू:</strong> लिंक वाला पन्ना उसकी साइट से मँगाया जाता है (<em>क्लिपबोर्ड</em> देखें)।</li>
+<li><strong>AI सेवाओं की स्थिति:</strong> AI उपयोग वाला पन्ना खुला रहने पर Dormer, Anthropic और OpenAI के सार्वजनिक स्थिति पन्ने (status.anthropic.com और status.openai.com) पढ़ता है, ज़्यादा से ज़्यादा हर 10 मिनट में।</li>
+<li><strong>साइट के आइकन (डिफ़ॉल्ट रूप से बंद):</strong> किसी वेब नोटिफ़िकेशन या अनजान 2FA सेवा के लिए Dormer साइट से एक बार आइकन माँगता है और उसे आपके Mac पर रखता है।</li>
+<li><strong>Dormer Pro की कीमत:</strong> सेटिंग्ज़ का Dormer Pro पन्ना dormernotch.com से मौजूदा कीमत पूछता है।</li>
+<li><strong>कस्टम विजेट और गतिविधियाँ (Dormer Pro):</strong> Dormer आपके दिए पते को बुलाता है या आपकी दी हुई कमांड चलाता है।</li>
 <li><strong>अपडेट:</strong> Dormer GitHub से पूछता है कि नया संस्करण है या नहीं, और सिर्फ़ वही अपडेट इंस्टॉल करता है जो इंस्टॉल किए गए ऐप के उसी प्रमाणपत्र से, या Dormer के Apple “Developer ID” प्रमाणपत्र से हस्ताक्षरित हो।</li>
 <li><strong>Pro लाइसेंस:</strong> तुम्हारी लाइसेंस कुंजी की जाँच Polar से होती है, जो खरीदारी संभालता है।</li>
 <li><strong>मौसम:</strong> Mac की अनुमानित लोकेशन (लगभग 1 किमी तक) या शहर का नाम Open-Meteo को भेजा जाता है। यह पूर्वानुमान और हवा की गुणवत्ता के लिए है। सेटिंग्स में टाइप किया गया शहर भी Open-Meteo पर खोजा जाता है।</li>

@@ -12,8 +12,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent / "docs"
 SITE = "https://dormernotch.com"
 UPDATED = {"en": "Updated November 26, 2026", "fr": "Mis à jour le 26 novembre 2026"}
-UPDATED_PRIVACY = {"en": "Updated December 5, 2026", "fr": "Mis à jour le 5 décembre 2026"}
-UPDATED_TERMS = {"en": "Updated December 4, 2026", "fr": "Mis à jour le 4 décembre 2026"}
+UPDATED_PRIVACY = {"en": "Updated December 8, 2026", "fr": "Mis à jour le 8 décembre 2026"}
+UPDATED_TERMS = {"en": "Updated December 8, 2026", "fr": "Mis à jour le 8 décembre 2026"}
 CONTACT = '<a href="mailto:info@dormernotch.com">info@dormernotch.com</a>'
 # Polices hébergées sur le site (docs/fonts/), déclarées en ligne : rien ne bloque l'affichage.
 FONT_HEAD = ('<link rel="preload" href="/fonts/young-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>\n'
@@ -64,6 +64,16 @@ def _css() -> str:
 """
 
 
+ORG = {"@type": "Organization", "name": "Dormer", "url": SITE + "/", "logo": SITE + "/icon.png"}
+
+
+def ld_page(name: str, desc: str, url: str, lang: str, kind: str = "WebPage", **more) -> str:
+    """Données structurées d'une page ; i18n._ld traduit name, description, url et inLanguage."""
+    d = {"@context": "https://schema.org", "@type": kind, "name": name, "description": desc, "url": url, "inLanguage": lang,
+         "isPartOf": {"@type": "WebSite", "name": "Dormer", "url": SITE + "/"}, "publisher": ORG, **more}
+    return f'<script type="application/ld+json">{json.dumps(d, ensure_ascii=False)}</script>'
+
+
 def _page(key: str, lang: str, title: str, desc: str, h1: str, lead: str, body: str) -> str:
     other = "fr" if lang == "en" else "en"
     home = "/" if lang == "en" else "/fr/"
@@ -83,13 +93,14 @@ def _page(key: str, lang: str, title: str, desc: str, h1: str, lead: str, body: 
 <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3">
 <link rel="canonical" href="{SITE}{p[lang]}">
 {i18n.alternates(key)}
+{ld_page(f"{title} · Dormer", desc, SITE + p[lang], lang)}
 {FONT_HEAD}
 <style>
 {_css()}</style>
 </head>
 <body>
 <nav><div class="wrap">
-  <a class="brand" href="{home}" aria-label="Dormer"><img src="/icon-64.png?v=2" alt="" width="32" height="32"><span>Dormer</span></a>
+  <a class="brand" href="{home}" aria-label="Dormer"><img src="/icon-64.png?v=2" alt="Dormer" width="32" height="32"><span>Dormer</span></a>
   <span class="sp"></span>
   {i18n.menu(key, lang)}
   <a class="navlink" href="{home}">{"Home" if lang == "en" else "Accueil"}</a>
@@ -97,7 +108,7 @@ def _page(key: str, lang: str, title: str, desc: str, h1: str, lead: str, body: 
 <header><div class="wrap narrow">
   <h1>{h1}</h1>
   <p class="lead">{lead}</p>
-  <p class="updated">{(UPDATED_PRIVACY if key == "privacy" else UPDATED_TERMS if key == "terms" else UPDATED)[lang]}</p>
+  <p class="updated">{(UPDATED_PRIVACY if key == "privacy" else UPDATED_TERMS if key in ("terms", "legal") else UPDATED)[lang]}</p>
 </div></header>
 <main class="wrap narrow doc">
 <section>
@@ -119,25 +130,32 @@ def _page(key: str, lang: str, title: str, desc: str, h1: str, lead: str, body: 
 PRIVACY = {
 "fr": f"""<h2>L'essentiel</h2>
 <p>Pour toute question sur tes données : {CONTACT}.</p>
-<p>Dormer n'a pas de compte et pas de publicité. Il ne te suit pas : la seule chose qu'il envoie de lui-même, ce sont des <a href="#statistiques">compteurs anonymes</a> (« une installation de plus », « une mise à jour de plus », « un Mac de plus a utilisé Dormer aujourd'hui »), sans aucun identifiant, et tu peux les couper. Presque tout reste sur ton Mac. Quand une fonction a besoin d'Internet, elle n'envoie que le strict nécessaire, et seulement si tu l'as activée.</p>
+<p>Dormer n'a pas de compte et pas de publicité. Il ne te suit pas : la seule chose qu'il envoie de lui-même, ce sont des <a href="#statistiques">compteurs anonymes</a> (« une installation de plus », « une mise à jour de plus », « un Mac de plus a utilisé Dormer aujourd'hui »), sans aucun identifiant, et tu peux les couper. Presque tout reste sur ton Mac. Quand une fonction a besoin d'Internet, elle n'envoie que le strict nécessaire. La <a href="#internet">liste complète</a> est plus bas.</p>
 
 <h2>Les autorisations demandées</h2>
 <p>macOS te demande chaque autorisation au moment où une fonction en a besoin. Tu peux en refuser : seules les fonctions concernées ne marcheront pas.</p>
 <ul>
-<li><strong>Accessibilité :</strong> pour afficher le volume et la luminosité dans la notch à la place des fenêtres de macOS, suivre les appels et ChatGPT, et faire marcher le sélecteur de fenêtres. Dormer n'enregistre pas ce que tu tapes ; le sélecteur ne lit les touches que lorsqu'il est affiché. Elle sert aussi à voir quand Gemini ou Perplexity répond dans ton navigateur : Dormer ne lit que l'adresse de l'onglet (ou le titre de la fenêtre) et les libellés des boutons, pas la page.</li>
+<li><strong>Accessibilité :</strong> pour afficher le volume et la luminosité dans la notch à la place des fenêtres de macOS, montrer tes notifications, suivre les appels et ChatGPT, ranger tes fenêtres, faire marcher le sélecteur de fenêtres et proposer des actions sur le texte que tu sélectionnes. Dormer n'enregistre pas ce que tu tapes ; le sélecteur ne lit les touches que lorsqu'il est affiché. Elle sert aussi à voir quand Gemini ou Perplexity répond dans ton navigateur : Dormer ne lit que l'adresse de l'onglet (ou le titre de la fenêtre) et les libellés des boutons, pas la page.</li>
 <li><strong>Son du Mac :</strong> pour animer l'égaliseur au rythme de la musique. Le son est analysé en direct, rien n'est enregistré, sauf pendant les notes de réunion que tu lances toi-même (Dormer Pro).</li>
 <li><strong>Musique et Spotify :</strong> pour afficher et contrôler le morceau en cours.</li>
 <li><strong>Calendrier et Rappels :</strong> pour tes prochains événements et pour reporter un rappel depuis la notch. Rien ne quitte ton Mac.</li>
 <li><strong>Micro (facultatif) :</strong> pour Shazam, quelques secondes quand tu le demandes, et pour la dictée et les notes de réunion (Dormer Pro) pendant que tu enregistres. La parole est transcrite sur ton Mac, rien n'est envoyé.</li>
 <li><strong>Reconnaissance vocale (facultatif) :</strong> pour la dictée et les notes de réunion, faites sur ton Mac.</li>
 <li><strong>Automatisation (facultatif) :</strong> pour envoyer une réponse dans Messages et pour lire et contrôler la musique d'un navigateur.</li>
-<li><strong>Position (facultatif) :</strong> pour la météo, arrondie à environ 1 km.</li>
+<li><strong>Position (facultatif) :</strong> pour la météo et les horaires de prière, arrondie à environ 1 km. Les horaires sont calculés sur ton Mac.</li>
+<li><strong>Caméra (facultatif) :</strong> pour le miroir, allumée seulement tant qu'il est ouvert.</li>
+<li><strong>Contacts (facultatif) :</strong> pour la photo de la personne qui t'appelle, seulement pendant l'appel.</li>
+<li><strong>Photos (facultatif) :</strong> pour montrer l'album que tu choisis dans le widget Photo. Rien ne quitte ton Mac.</li>
+<li><strong>Dossiers Bureau et Documents (facultatif) :</strong> pour repérer tes nouvelles captures d'écran, seulement si tu actives l'option.</li>
+<li><strong>Accès complet au disque (facultatif) :</strong> pour que le Ménage (Dormer Pro) voie plus de dossiers. Il lit seulement les noms et les tailles.</li>
 <li><strong>Bluetooth et réseau local :</strong> pour l'animation de tes AirPods et pour trouver les Mac proches qui ont Dormer (Écouter ensemble).</li>
 <li><strong>Enregistrement de l'écran (facultatif) :</strong> seulement pour joindre une capture à une question, pour les aperçus des fenêtres dans le sélecteur et le Dock (gardés en mémoire), pour enregistrer ton écran (la vidéo est enregistrée sur ton Mac), ou avec « Il regarde ton écran » pour le compagnon. Dans ce dernier cas, l'image est décrite par l'IA d'Apple directement sur ton Mac, puis oubliée : rien n'est envoyé. Les aperçus et le regard du compagnon sont désactivés par défaut.</li>
 </ul>
 
 <h2>Le presse-papiers</h2>
-<p>L'historique du presse-papiers reste en mémoire : il n'est jamais écrit sur le disque, jamais envoyé, et il disparaît quand tu quittes Dormer. Il ignore les mots de passe : les copies que les gestionnaires de mots de passe marquent comme confidentielles, et tout ce qui est copié depuis le Trousseau, l'app Mots de passe, 1Password, Bitwarden, KeePassXC, Dashlane, LastPass, Proton Pass et quelques autres. Tu peux le désactiver dans les réglages.</p>
+<p>Par défaut, l'historique du presse-papiers reste en mémoire : il disparaît quand tu quittes Dormer. Avec Dormer Pro, tu peux activer « Garder l'historique après redémarrage » (désactivé au départ). L'historique est alors enregistré sur ton Mac, chiffré, avec la clé dans le Trousseau, pendant 1, 7 ou 30 jours. Les informations sensibles ne sont jamais gardées.</p>
+<p>Dormer n'envoie pas ce que tu copies. Il y a une chose à savoir sur les liens : quand tu copies un lien web, Dormer demande la page au site pour afficher son titre, son image et son icône. Le site voit donc ton adresse IP, comme si tu ouvrais la page. Les liens vers ton réseau local et les copies repérées comme sensibles ne sont pas demandés.</p>
+<p>L'historique ignore les mots de passe : les copies que les gestionnaires de mots de passe marquent comme confidentielles, et tout ce qui est copié depuis le Trousseau, l'app Mots de passe, 1Password, Bitwarden, KeePassXC, Dashlane, LastPass, Proton Pass et quelques autres. Tu peux désactiver l'historique dans les réglages.</p>
 
 <h2>Notifications, fenêtres et fichiers joints à l'IA</h2>
 <ul>
@@ -156,7 +174,7 @@ PRIVACY = {
 </ul>
 
 <h2>Le diagnostic</h2>
-<p>Quand tu cliques sur <strong>Réglages › Général › Signaler un problème…</strong>, puis sur <strong>Envoyer</strong>, Dormer envoie un diagnostic à son créateur. Rien ne part sans ce clic, et tu peux relire tout le contenu avant l'envoi.</p>
+<p>Quand tu cliques sur <strong>Réglages › À propos › Signaler un problème…</strong>, puis sur <strong>Envoyer</strong>, Dormer envoie un diagnostic à son créateur. Rien ne part sans ce clic, et tu peux relire tout le contenu avant l'envoi.</p>
 <p><strong>Ce qui part :</strong></p>
 <ul>
 <li>ce que tu écris, et ton prénom si tu le donnes (c'est facultatif) ;</li>
@@ -187,8 +205,13 @@ PRIVACY = {
 <p>En bas de l'accueil, les badges des sites qui présentent Dormer (comme MacTools Pro) sont chargés depuis ces sites : ils voient l'adresse IP utilisée pour se connecter, comme pour toute image d'un autre site.</p>
 <p>Sur l'accueil, le bouton d'achat de Dormer Pro ouvre le paiement de Polar par-dessus la page. Son script est chargé depuis jsDelivr (cdn.jsdelivr.net), qui voit l'adresse IP utilisée pour se connecter. Ce que tu saisis pour payer va directement à Polar, jamais à Dormer.</p>
 
-<h2>Les fonctions qui utilisent Internet</h2>
+<h2 id="internet">Les fonctions qui utilisent Internet</h2>
 <ul>
+<li><strong>Aperçu des liens copiés :</strong> la page du lien est demandée à son site (voir <em>Le presse-papiers</em>).</li>
+<li><strong>État des services d'IA :</strong> quand la page d'utilisation de l'IA est ouverte, Dormer lit les pages d'état publiques d'Anthropic et d'OpenAI (status.anthropic.com et status.openai.com), au plus toutes les 10 minutes.</li>
+<li><strong>Icônes de sites (désactivé par défaut) :</strong> pour une notification web ou un service 2FA inconnu, Dormer demande une fois son icône au site, puis la garde sur ton Mac.</li>
+<li><strong>Prix de Dormer Pro :</strong> la page Dormer Pro des réglages demande le prix du moment à dormernotch.com.</li>
+<li><strong>Widgets et activités personnalisés (Dormer Pro) :</strong> Dormer interroge l'adresse ou lance la commande que tu as indiquée.</li>
 <li><strong>Mises à jour :</strong> Dormer demande à GitHub s'il existe une nouvelle version, et n'installe une mise à jour que si elle est signée avec le même certificat que l'app installée ou avec le certificat Apple « Developer ID » de Dormer.</li>
 <li><strong>Licence Pro :</strong> ta clé de licence est vérifiée auprès de Polar, qui gère les achats.</li>
 <li><strong>Météo :</strong> la position approximative du Mac (à environ 1 km près) ou le nom de la ville est envoyé à Open-Meteo, pour les prévisions et la qualité de l'air. La ville que tu tapes dans les réglages est cherchée chez Open-Meteo aussi.</li>
@@ -210,25 +233,32 @@ PRIVACY = {
 
 "en": f"""<h2>The short version</h2>
 <p>Questions about your data: {CONTACT}.</p>
-<p>Dormer has no account and no ads. It doesn't track you: the only thing it sends on its own is <a href="#statistics">anonymous counts</a> ("one more install", "one more update", "one more Mac used Dormer today"), with no identifier, and you can turn them off. Almost everything stays on your Mac. When a feature needs the internet, it sends only what it needs, and only if you turned it on.</p>
+<p>Dormer has no account and no ads. It doesn't track you: the only thing it sends on its own is <a href="#statistics">anonymous counts</a> ("one more install", "one more update", "one more Mac used Dormer today"), with no identifier, and you can turn them off. Almost everything stays on your Mac. When a feature needs the internet, it sends only what it needs. The <a href="#internet">full list</a> is below.</p>
 
 <h2>Permissions</h2>
 <p>macOS asks for each permission when a feature needs it. You can say no: only the features that need it won't work.</p>
 <ul>
-<li><strong>Accessibility:</strong> to show volume and brightness in the notch instead of macOS's own overlays, to follow calls and ChatGPT, and to run the window switcher. Dormer doesn't record what you type; the switcher only reads keys while it is on screen. It also lets Dormer see when Gemini or Perplexity is answering in your browser: it reads only the tab's address (or the window title) and the button labels, not the page.</li>
+<li><strong>Accessibility:</strong> to show volume and brightness in the notch instead of macOS's own overlays, show your notifications, follow calls and ChatGPT, arrange your windows, run the window switcher and offer actions on the text you select. Dormer doesn't record what you type; the switcher only reads keys while it is on screen. It also lets Dormer see when Gemini or Perplexity is answering in your browser: it reads only the tab's address (or the window title) and the button labels, not the page.</li>
 <li><strong>Mac's sound:</strong> to move the equalizer with the music. The sound is analyzed live; nothing is recorded, except during meeting notes you start yourself (Dormer Pro).</li>
 <li><strong>Music and Spotify:</strong> to show and control the current song.</li>
 <li><strong>Calendar and Reminders:</strong> for your next events and to snooze a reminder from the notch. Nothing leaves your Mac.</li>
 <li><strong>Microphone (optional):</strong> for Shazam, a few seconds when you ask, and for dictation and meeting notes (Dormer Pro) while you record. Speech is transcribed on your Mac; nothing is sent.</li>
 <li><strong>Speech recognition (optional):</strong> for dictation and meeting notes, done on your Mac.</li>
 <li><strong>Automation (optional):</strong> to send a reply in Messages and to read and control music playing in a browser.</li>
-<li><strong>Location (optional):</strong> for the weather, rounded to about 1 km.</li>
+<li><strong>Location (optional):</strong> for the weather and prayer times, rounded to about 1 km. Your Mac calculates the times.</li>
+<li><strong>Camera (optional):</strong> for the mirror, on only while it is open.</li>
+<li><strong>Contacts (optional):</strong> for the photo of the person calling you, only during the call.</li>
+<li><strong>Photos (optional):</strong> to show the album you pick in the Photo widget. Nothing leaves your Mac.</li>
+<li><strong>Desktop and Documents folders (optional):</strong> to spot your new screenshots, only if you turn the option on.</li>
+<li><strong>Full Disk Access (optional):</strong> so Cleanup (Dormer Pro) can see more folders. It reads only names and sizes.</li>
 <li><strong>Bluetooth and local network:</strong> for the AirPods animation and to find nearby Macs running Dormer (Listen together).</li>
 <li><strong>Screen recording (optional):</strong> only to attach a screenshot to a question, for window previews in the switcher and the Dock (kept in memory), to record your screen (the video is saved on your Mac), or with "It looks at your screen" for the companion. In that last case, Apple's on-device AI describes the image on your Mac, then forgets it: nothing is sent. Previews and the companion's screen view are off by default.</li>
 </ul>
 
 <h2>Clipboard</h2>
-<p>Clipboard history stays in memory: it's never written to disk, never sent, and it's gone when you quit Dormer. It skips passwords: copies that password managers mark as concealed, and anything copied from Keychain Access, the Passwords app, 1Password, Bitwarden, KeePassXC, Dashlane, LastPass, Proton Pass and a few others. You can turn it off in settings.</p>
+<p>By default, clipboard history stays in memory: it's gone when you quit Dormer. With Dormer Pro, you can turn on "Keep the history after restarting" (off at first). The history is then saved on your Mac, encrypted, with the key in the Keychain, for 1, 7 or 30 days. Sensitive information is never kept.</p>
+<p>Dormer doesn't send what you copy. One thing to know about links: when you copy a web link, Dormer asks the site for the page to show its title, image and icon. So the site sees your IP address, as if you had opened the page. Links to your local network and copies detected as sensitive aren't requested.</p>
+<p>The history skips passwords: copies that password managers mark as concealed, and anything copied from Keychain Access, the Passwords app, 1Password, Bitwarden, KeePassXC, Dashlane, LastPass, Proton Pass and a few others. You can turn the history off in settings.</p>
 
 <h2>Notifications, windows and files attached to AI</h2>
 <ul>
@@ -247,7 +277,7 @@ PRIVACY = {
 </ul>
 
 <h2>Diagnostics</h2>
-<p>When you click <strong>Settings › General › Report a problem…</strong> and then <strong>Send</strong>, Dormer sends a diagnostic to its creator. Nothing leaves without that click, and you can read everything before it's sent.</p>
+<p>When you click <strong>Settings › About › Report a problem…</strong> and then <strong>Send</strong>, Dormer sends a diagnostic to its creator. Nothing leaves without that click, and you can read everything before it's sent.</p>
 <p><strong>What's sent:</strong></p>
 <ul>
 <li>what you write, and your first name if you give it (optional);</li>
@@ -278,8 +308,13 @@ PRIVACY = {
 <p>At the bottom of the home page, badges from sites that feature Dormer (such as MacTools Pro) are loaded from those sites: they see the IP address used to connect, as with any image from another site.</p>
 <p>On the home page, the Dormer Pro buy button opens Polar's checkout on top of the page. Its script is loaded from jsDelivr (cdn.jsdelivr.net), which sees the IP address used to connect. What you enter to pay goes straight to Polar, never to Dormer.</p>
 
-<h2>Features that use the internet</h2>
+<h2 id="internet">Features that use the internet</h2>
 <ul>
+<li><strong>Copied link previews:</strong> the linked page is requested from its site (see <em>Clipboard</em>).</li>
+<li><strong>AI service status:</strong> while the AI usage page is open, Dormer reads Anthropic's and OpenAI's public status pages (status.anthropic.com and status.openai.com), at most every 10 minutes.</li>
+<li><strong>Website icons (off by default):</strong> for a web notification or an unknown 2FA service, Dormer asks the site once for its icon, then keeps it on your Mac.</li>
+<li><strong>Dormer Pro price:</strong> the Dormer Pro page in settings asks dormernotch.com for the current price.</li>
+<li><strong>Custom widgets and activities (Dormer Pro):</strong> Dormer calls the address or runs the command you gave it.</li>
 <li><strong>Updates:</strong> Dormer asks GitHub whether a new version exists, and only installs an update signed with the same certificate as the installed app or with Dormer's Apple "Developer ID" certificate.</li>
 <li><strong>Pro license:</strong> your license key is checked with Polar, which handles purchases.</li>
 <li><strong>Weather:</strong> the Mac's approximate location (to about 1 km) or the city name is sent to Open-Meteo, for the forecast and air quality. The city you type in settings is looked up with Open-Meteo too.</li>
@@ -304,8 +339,8 @@ PRIVACY = {
 
 LEGAL = {
 "fr": f"""<h2>Éditeur</h2>
-<p><strong>Yanis Ziani</strong>, particulier, France.<br>Contact : {CONTACT}</p>
-<p>Directeur de la publication : Yanis Ziani.</p>
+<p><strong>Yanis Ziani Toumi</strong>, entrepreneur individuel (micro-entreprise), nom commercial Dormer.<br>Gaillard (74), France.<br>SIREN 133 955 559.<br>TVA non applicable, art. 293 B du CGI.<br>Contact : {CONTACT}</p>
+<p>Directeur de la publication : Yanis Ziani Toumi.</p>
 
 <h2>Hébergement</h2>
 <p><strong>Site dormernotch.com et service de diagnostic :</strong> Cloudflare, Inc., 101 Townsend St, San Francisco, CA 94107, États-Unis.</p>
@@ -318,11 +353,11 @@ LEGAL = {
 <p>Voir la page <a href="{PATHS['privacy']['fr']}">Confidentialité</a>.</p>
 
 <h2>Propriété intellectuelle</h2>
-<p>Le nom Dormer, son icône, l'application et le contenu de ce site appartiennent à Yanis Ziani, sauf mention contraire. Le code publié dans le <a href="{SOURCE}">dossier source</a> est publié pour être lu et vérifié, pas pour être réutilisé : tous droits réservés, voir la <a href="{LICENSE_URL}">licence</a>. Mentionner, citer et faire un lien vers Dormer reste permis.</p>""",
+<p>Le nom Dormer, son icône, l'application et le contenu de ce site appartiennent à Yanis Ziani Toumi, sauf mention contraire. Le code publié dans le <a href="{SOURCE}">dossier source</a> est publié pour être lu et vérifié, pas pour être réutilisé : tous droits réservés, voir la <a href="{LICENSE_URL}">licence</a>. Mentionner, citer et faire un lien vers Dormer reste permis.</p>""",
 
 "en": f"""<h2>Publisher</h2>
-<p><strong>Yanis Ziani</strong>, individual, France.<br>Contact: {CONTACT}</p>
-<p>Publication director: Yanis Ziani.</p>
+<p><strong>Yanis Ziani Toumi</strong>, sole trader (French micro-entreprise), trading as Dormer.<br>Gaillard (74), France.<br>SIREN 133 955 559.<br>VAT not applicable, article 293 B of the French Tax Code.<br>Contact: {CONTACT}</p>
+<p>Publication director: Yanis Ziani Toumi.</p>
 
 <h2>Hosting</h2>
 <p><strong>dormernotch.com and the diagnostics service:</strong> Cloudflare, Inc., 101 Townsend St, San Francisco, CA 94107, United States.</p>
@@ -335,7 +370,7 @@ LEGAL = {
 <p>See the <a href="{PATHS['privacy']['en']}">Privacy</a> page.</p>
 
 <h2>Intellectual property</h2>
-<p>The Dormer name, its icon, the app and this site's content belong to Yanis Ziani unless stated otherwise. The code published in the <a href="{SOURCE}">source folder</a> is published to be read and checked, not to be reused: all rights reserved, see the <a href="{LICENSE_URL}">license</a>. Mentioning, quoting and linking to Dormer is allowed.</p>""",
+<p>The Dormer name, its icon, the app and this site's content belong to Yanis Ziani Toumi unless stated otherwise. The code published in the <a href="{SOURCE}">source folder</a> is published to be read and checked, not to be reused: all rights reserved, see the <a href="{LICENSE_URL}">license</a>. Mentioning, quoting and linking to Dormer is allowed.</p>""",
 }
 
 # ---------------------------------------------------------------- Conditions d'utilisation
@@ -345,11 +380,11 @@ TERMS = {
 <p>En installant ou en utilisant Dormer, tu acceptes ces conditions. Elles sont courtes : Dormer est gratuit, Dormer Pro s'achète une seule fois, et tu peux arrêter de l'utiliser quand tu veux. Une question : {CONTACT}.</p>
 
 <h2>Qui fournit Dormer</h2>
-<p>Dormer est créé et publié par Yanis Ziani, particulier en France (voir les <a href="{PATHS['legal']['fr']}">mentions légales</a>).</p>
+<p>Dormer est créé et publié par Yanis Ziani Toumi, entrepreneur individuel (micro-entreprise), nom commercial Dormer, Gaillard (74), France. SIREN 133 955 559. TVA non applicable, art. 293 B du CGI (voir les <a href="{PATHS['legal']['fr']}">mentions légales</a>).</p>
 
 <h2>Dormer gratuit et Dormer Pro</h2>
 <ul>
-<li><strong>Gratuit :</strong> la notch, la musique, le calendrier, la météo et les autres fonctions de base restent gratuites, sans limite de durée.</li>
+<li><strong>Gratuit :</strong> la notch, la musique, le calendrier, la météo et les autres fonctions de base restent gratuites, sans limite de durée. Sans Pro, le presse-papiers montre 25 éléments, l'étagère garde 5 fichiers, et tu ne peux pas ajouter, retirer ni agrandir de widgets.</li>
 <li><strong>Essai :</strong> au premier lancement, l’essai des fonctions Pro démarre et dure 14 jours, sans carte bancaire. À la fin de l'essai, les fonctions Pro se mettent en pause ; tes réglages sont gardés.</li>
 <li><strong>Dormer Pro :</strong> {PRICE['fr']}{PRICE_NOTE['fr']}, payé une seule fois, sans abonnement. Le prix affiché au moment de l'achat fait foi.</li>
 <li><strong>Licence :</strong> une licence Dormer Pro s'active sur deux Mac. Pour passer à un autre Mac, désactive-la dans les réglages de Dormer sur l'ancien, puis active-la sur le nouveau.</li>
@@ -374,7 +409,10 @@ TERMS = {
 <p>Tu peux utiliser Dormer sur tes Mac, pour un usage personnel ou professionnel. Tu ne peux pas contourner le système de licence, ni revendre ou redistribuer l'app modifiée en la présentant comme Dormer. Le code publié dans le <a href="{SOURCE}">dossier source</a> est publié pour être lu et vérifié : il reste sous la <a href="{LICENSE_URL}">licence</a> du dépôt (tous droits réservés).</p>
 
 <h2>Les services d'autres sociétés</h2>
-<p>Certaines fonctions s'appuient sur des services tiers que tu choisis d'utiliser : Spotify et Musique d'Apple, Shazam, la météo, ChatGPT et Claude (avec ton propre compte), Polar pour les achats. Ces services ont leurs propres conditions, et Dormer n'est affilié à aucun d'eux. Les fonctions d'IA du compagnon utilisent l'IA d'Apple directement sur ton Mac : rien n'est envoyé. Le détail des données est sur la page <a href="{PATHS['privacy']['fr']}">Confidentialité</a>.</p>
+<p>Certaines fonctions s'appuient sur des services tiers que tu choisis d'utiliser : Spotify et Musique d'Apple, Shazam, la météo, les scores et les cours de bourse, GitHub, GitLab, Vercel et Todoist, ChatGPT et Claude (avec ton propre compte), Polar pour les achats. Ces services ont leurs propres conditions, et Dormer n'est affilié à aucun d'eux. Les fonctions d'IA du compagnon utilisent l'IA d'Apple directement sur ton Mac : rien n'est envoyé. Le détail des données est sur la page <a href="{PATHS['privacy']['fr']}">Confidentialité</a>.</p>
+
+<h2>Fonctions qui touchent à tes fichiers et à tes enregistrements</h2>
+<p>Le Ménage peut supprimer des fichiers et désinstaller des apps, après ta confirmation : vérifie ce que tu choisis. Si tu enregistres une réunion, un appel ou ton écran, c'est à toi de prévenir les personnes concernées et de respecter la loi de ton pays.</p>
 
 <h2>Garantie et responsabilité</h2>
 <p>Dormer est fourni tel quel, par une seule personne. Je fais de mon mieux pour qu'il marche bien et sans danger, mais je ne peux pas garantir qu'il sera toujours sans erreur, ni qu'il marchera avec toutes les futures versions de macOS. Dans la limite permise par la loi, ma responsabilité est limitée au montant que tu as payé pour Dormer Pro. Rien dans ces conditions ne retire les droits que la loi te donne en tant que consommateur.</p>
@@ -389,11 +427,11 @@ TERMS = {
 <p>By installing or using Dormer, you agree to these terms. They're short: Dormer is free, Dormer Pro is a one-time purchase, and you can stop using it whenever you like. Questions: {CONTACT}.</p>
 
 <h2>Who provides Dormer</h2>
-<p>Dormer is made and published by Yanis Ziani, an individual in France (see the <a href="{PATHS['legal']['en']}">legal notice</a>).</p>
+<p>Dormer is made and published by Yanis Ziani Toumi, sole trader (French micro-entreprise), trading as Dormer, Gaillard (74), France. SIREN 133 955 559. VAT not applicable, article 293 B of the French Tax Code (see the <a href="{PATHS['legal']['en']}">legal notice</a>).</p>
 
 <h2>Free Dormer and Dormer Pro</h2>
 <ul>
-<li><strong>Free:</strong> the notch, music, calendar, weather and the other core features stay free, with no time limit.</li>
+<li><strong>Free:</strong> the notch, music, calendar, weather and the other core features stay free, with no time limit. Without Pro, the clipboard shows 25 items, the shelf holds 5 files, and you can't add, remove or resize widgets.</li>
 <li><strong>Trial:</strong> the 14-day Pro trial starts when you first open Dormer, no card needed. When the trial ends, Pro features pause; your settings are kept.</li>
 <li><strong>Dormer Pro:</strong> {PRICE['en']}{PRICE_NOTE['en']}, paid once, no subscription. The price shown at checkout is the one that applies.</li>
 <li><strong>License:</strong> a Dormer Pro license activates on two Macs. To move to another Mac, deactivate it in Dormer's settings on the old one, then activate it on the new one.</li>
@@ -418,7 +456,10 @@ TERMS = {
 <p>You can use Dormer on your Macs, for personal or work use. You can't bypass the license system, or resell or redistribute a modified app presented as Dormer. The code published in the <a href="{SOURCE}">source folder</a> is published to be read and checked: it stays under the repository's <a href="{LICENSE_URL}">license</a> (all rights reserved).</p>
 
 <h2>Other companies' services</h2>
-<p>Some features rely on third-party services you choose to use: Spotify and Apple Music, Shazam, weather, ChatGPT and Claude (with your own account), and Polar for purchases. These services have their own terms, and Dormer isn't affiliated with any of them. The companion's AI features use Apple's on-device AI on your Mac: nothing is sent. Data details are on the <a href="{PATHS['privacy']['en']}">Privacy</a> page.</p>
+<p>Some features rely on third-party services you choose to use: Spotify and Apple Music, Shazam, weather, sports scores and stock prices, GitHub, GitLab, Vercel and Todoist, ChatGPT and Claude (with your own account), and Polar for purchases. These services have their own terms, and Dormer isn't affiliated with any of them. The companion's AI features use Apple's on-device AI on your Mac: nothing is sent. Data details are on the <a href="{PATHS['privacy']['en']}">Privacy</a> page.</p>
+
+<h2>Features that touch your files and recordings</h2>
+<p>Cleanup can delete files and uninstall apps after you confirm, so check what you select. If you record a meeting, a call or your screen, it's up to you to tell the people involved and to follow your country's law.</p>
 
 <h2>Warranty and liability</h2>
 <p>Dormer is provided as is, by one person. I do my best to make it work well and safely, but I can't promise it will always be free of bugs, or that it will work with every future macOS version. To the extent the law allows, my liability is limited to what you paid for Dormer Pro. Nothing in these terms takes away the rights the law gives you as a consumer.</p>
@@ -548,32 +589,33 @@ def build(write):
     for lang in ("en", "fr"):
         fr = lang == "fr"
         write(PATHS["privacy"][lang].strip("/") + "/index.html", _page(
-            "privacy", lang, LABELS["privacy"][lang],
-            "Ce que Dormer envoie, ce qu'il garde sur ton Mac, ses autorisations et le diagnostic." if fr else
-            "What Dormer sends, what stays on your Mac, its permissions and diagnostics.",
+            "privacy", lang, "Confidentialité : ce qui reste sur ton Mac" if fr else "Privacy: what stays on your Mac",
+            "Ce que Dormer garde sur ton Mac, ce qu'il envoie sur Internet, les autorisations demandées et le fonctionnement du diagnostic." if fr else
+            "What Dormer, the Mac notch app, keeps on your Mac, what it sends online, which permissions it asks for and how diagnostics work.",
             LABELS["privacy"][lang],
             "Dormer garde presque tout sur ton Mac. Voici exactement ce qui en sort, et quand." if fr else
             "Dormer keeps almost everything on your Mac. Here is exactly what leaves it, and when.",
             PRIVACY[lang]))
         write(PATHS["legal"][lang].strip("/") + "/index.html", _page(
-            "legal", lang, LABELS["legal"][lang],
-            "Éditeur, hébergement et ventes de Dormer." if fr else "Dormer's publisher, hosting and sales.",
+            "legal", lang, "Mentions légales : éditeur et hébergeur" if fr else "Legal notice: publisher and hosting",
+            "Mentions légales de Dormer, l'app d'encoche pour Mac : qui la publie, qui héberge dormernotch.com, qui gère les ventes et le contact." if fr else
+            "Legal notice for Dormer, the Mac notch app: who publishes it, who hosts dormernotch.com, who handles sales and how to get in touch.",
             LABELS["legal"][lang],
             "Qui publie Dormer, où il est hébergé et qui gère les ventes." if fr else
             "Who publishes Dormer, where it's hosted and who handles sales.",
             LEGAL[lang]))
         write(PATHS["terms"][lang].strip("/") + "/index.html", _page(
-            "terms", lang, LABELS["terms"][lang],
-            "Les règles d'utilisation de Dormer et de Dormer Pro : essai, achat, licence, garantie." if fr else
-            "The rules for using Dormer and Dormer Pro: trial, purchase, license, warranty.",
+            "terms", lang, "Conditions d'utilisation : essai et licence" if fr else "Terms of use: trial, purchase, license",
+            "Les règles de Dormer et Dormer Pro sur ton Mac : version gratuite, essai de 14 jours, achat en une fois, licence et garantie." if fr else
+            "The rules for using Dormer and Dormer Pro on your Mac: free version, 14-day trial, one-time purchase, license and warranty.",
             LABELS["terms"][lang],
             "Dormer est gratuit ; Dormer Pro s'achète une fois. Voici les règles, en clair." if fr else
             "Dormer is free; Dormer Pro is bought once. Here are the rules, in plain words.",
             TERMS[lang]))
         write(PATHS["changelog"][lang].strip("/") + "/index.html", _page(
-            "changelog", lang, "Versions et empreintes" if fr else "Versions and checksums",
-            "Ce qui change dans chaque version de Dormer, avec l'empreinte SHA-256 pour vérifier ton téléchargement." if fr else
-            "What changed in each Dormer version, with the SHA-256 to check your download.",
+            "changelog", lang, "Notes de version et empreintes SHA-256" if fr else "Release notes and SHA-256 checksums",
+            "Ce qui change à chaque version de Dormer, l'app d'encoche pour Mac, avec l'empreinte SHA-256 pour vérifier ton téléchargement." if fr else
+            "What changed in each version of Dormer, the Mac notch app, with the SHA-256 checksum and the steps to verify your download.",
             "Versions" if not fr else "Versions",
             "Ce qui change à chaque version, et comment vérifier ton téléchargement." if fr else
             "What changed in each version, and how to check your download.",

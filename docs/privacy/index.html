@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Privacy · Dormer</title>
-<meta name="description" content="What Dormer sends, what stays on your Mac, its permissions and diagnostics.">
+<title>Privacy: what stays on your Mac · Dormer</title>
+<meta name="description" content="What Dormer, the Mac notch app, keeps on your Mac, what it sends online, which permissions it asks for and how diagnostics work.">
 <meta name="theme-color" content="#1b2147">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" href="/favicon-96.png?v=3" type="image/png" sizes="96x96">
@@ -23,6 +23,7 @@
 <link rel="alternate" hreflang="hi" href="https://dormernotch.com/hi/privacy/">
 <link rel="alternate" hreflang="ar" href="https://dormernotch.com/ar/privacy/">
 <link rel="alternate" hreflang="x-default" href="https://dormernotch.com/privacy/">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Privacy: what stays on your Mac · Dormer", "description": "What Dormer, the Mac notch app, keeps on your Mac, what it sends online, which permissions it asks for and how diagnostics work.", "url": "https://dormernotch.com/privacy/", "inLanguage": "en", "isPartOf": {"@type": "WebSite", "name": "Dormer", "url": "https://dormernotch.com/"}, "publisher": {"@type": "Organization", "name": "Dormer", "url": "https://dormernotch.com/", "logo": "https://dormernotch.com/icon.png"}}</script>
 <link rel="preload" href="/fonts/young-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/figtree-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/figtree-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
@@ -90,7 +91,7 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
 </head>
 <body>
 <nav><div class="wrap">
-  <a class="brand" href="/" aria-label="Dormer"><img src="/icon-64.png?v=2" alt="" width="32" height="32"><span>Dormer</span></a>
+  <a class="brand" href="/" aria-label="Dormer"><img src="/icon-64.png?v=2" alt="Dormer" width="32" height="32"><span>Dormer</span></a>
   <span class="sp"></span>
   <!--langmenu--><details class="lm"><summary aria-label="Language: English">EN</summary><ul><li><a href="/privacy/" lang="en" hreflang="en" aria-current="true" onclick="try{localStorage.setItem('lang','en')}catch(e){}">English</a></li><li><a href="/fr/confidentialite/" lang="fr" hreflang="fr" onclick="try{localStorage.setItem('lang','fr')}catch(e){}">Français</a></li><li><a href="/de/privacy/" lang="de" hreflang="de" onclick="try{localStorage.setItem('lang','de')}catch(e){}">Deutsch</a></li><li><a href="/es/privacy/" lang="es" hreflang="es" onclick="try{localStorage.setItem('lang','es')}catch(e){}">Español</a></li><li><a href="/it/privacy/" lang="it" hreflang="it" onclick="try{localStorage.setItem('lang','it')}catch(e){}">Italiano</a></li><li><a href="/pt-br/privacy/" lang="pt-BR" hreflang="pt-BR" onclick="try{localStorage.setItem('lang','pt-BR')}catch(e){}">Português (Brasil)</a></li><li><a href="/ru/privacy/" lang="ru" hreflang="ru" onclick="try{localStorage.setItem('lang','ru')}catch(e){}">Русский</a></li><li><a href="/ja/privacy/" lang="ja" hreflang="ja" onclick="try{localStorage.setItem('lang','ja')}catch(e){}">日本語</a></li><li><a href="/zh/privacy/" lang="zh-Hans" hreflang="zh-Hans" onclick="try{localStorage.setItem('lang','zh-Hans')}catch(e){}">简体中文</a></li><li><a href="/hi/privacy/" lang="hi" hreflang="hi" onclick="try{localStorage.setItem('lang','hi')}catch(e){}">हिन्दी</a></li><li><a href="/ar/privacy/" lang="ar" hreflang="ar" onclick="try{localStorage.setItem('lang','ar')}catch(e){}">العربية</a></li></ul></details><!--/langmenu-->
   <a class="navlink" href="/">Home</a>
@@ -98,31 +99,38 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
 <header><div class="wrap narrow">
   <h1>Privacy</h1>
   <p class="lead">Dormer keeps almost everything on your Mac. Here is exactly what leaves it, and when.</p>
-  <p class="updated">Updated December 5, 2026</p>
+  <p class="updated">Updated December 8, 2026</p>
 </div></header>
 <main class="wrap narrow doc">
 <section>
 <h2>The short version</h2>
 <p>Questions about your data: <a href="mailto:info@dormernotch.com">info@dormernotch.com</a>.</p>
-<p>Dormer has no account and no ads. It doesn't track you: the only thing it sends on its own is <a href="#statistics">anonymous counts</a> ("one more install", "one more update", "one more Mac used Dormer today"), with no identifier, and you can turn them off. Almost everything stays on your Mac. When a feature needs the internet, it sends only what it needs, and only if you turned it on.</p>
+<p>Dormer has no account and no ads. It doesn't track you: the only thing it sends on its own is <a href="#statistics">anonymous counts</a> ("one more install", "one more update", "one more Mac used Dormer today"), with no identifier, and you can turn them off. Almost everything stays on your Mac. When a feature needs the internet, it sends only what it needs. The <a href="#internet">full list</a> is below.</p>
 
 <h2>Permissions</h2>
 <p>macOS asks for each permission when a feature needs it. You can say no: only the features that need it won't work.</p>
 <ul>
-<li><strong>Accessibility:</strong> to show volume and brightness in the notch instead of macOS's own overlays, to follow calls and ChatGPT, and to run the window switcher. Dormer doesn't record what you type; the switcher only reads keys while it is on screen. It also lets Dormer see when Gemini or Perplexity is answering in your browser: it reads only the tab's address (or the window title) and the button labels, not the page.</li>
+<li><strong>Accessibility:</strong> to show volume and brightness in the notch instead of macOS's own overlays, show your notifications, follow calls and ChatGPT, arrange your windows, run the window switcher and offer actions on the text you select. Dormer doesn't record what you type; the switcher only reads keys while it is on screen. It also lets Dormer see when Gemini or Perplexity is answering in your browser: it reads only the tab's address (or the window title) and the button labels, not the page.</li>
 <li><strong>Mac's sound:</strong> to move the equalizer with the music. The sound is analyzed live; nothing is recorded, except during meeting notes you start yourself (Dormer Pro).</li>
 <li><strong>Music and Spotify:</strong> to show and control the current song.</li>
 <li><strong>Calendar and Reminders:</strong> for your next events and to snooze a reminder from the notch. Nothing leaves your Mac.</li>
 <li><strong>Microphone (optional):</strong> for Shazam, a few seconds when you ask, and for dictation and meeting notes (Dormer Pro) while you record. Speech is transcribed on your Mac; nothing is sent.</li>
 <li><strong>Speech recognition (optional):</strong> for dictation and meeting notes, done on your Mac.</li>
 <li><strong>Automation (optional):</strong> to send a reply in Messages and to read and control music playing in a browser.</li>
-<li><strong>Location (optional):</strong> for the weather, rounded to about 1 km.</li>
+<li><strong>Location (optional):</strong> for the weather and prayer times, rounded to about 1 km. Your Mac calculates the times.</li>
+<li><strong>Camera (optional):</strong> for the mirror, on only while it is open.</li>
+<li><strong>Contacts (optional):</strong> for the photo of the person calling you, only during the call.</li>
+<li><strong>Photos (optional):</strong> to show the album you pick in the Photo widget. Nothing leaves your Mac.</li>
+<li><strong>Desktop and Documents folders (optional):</strong> to spot your new screenshots, only if you turn the option on.</li>
+<li><strong>Full Disk Access (optional):</strong> so Cleanup (Dormer Pro) can see more folders. It reads only names and sizes.</li>
 <li><strong>Bluetooth and local network:</strong> for the AirPods animation and to find nearby Macs running Dormer (Listen together).</li>
 <li><strong>Screen recording (optional):</strong> only to attach a screenshot to a question, for window previews in the switcher and the Dock (kept in memory), to record your screen (the video is saved on your Mac), or with "It looks at your screen" for the companion. In that last case, Apple's on-device AI describes the image on your Mac, then forgets it: nothing is sent. Previews and the companion's screen view are off by default.</li>
 </ul>
 
 <h2>Clipboard</h2>
-<p>Clipboard history stays in memory: it's never written to disk, never sent, and it's gone when you quit Dormer. It skips passwords: copies that password managers mark as concealed, and anything copied from Keychain Access, the Passwords app, 1Password, Bitwarden, KeePassXC, Dashlane, LastPass, Proton Pass and a few others. You can turn it off in settings.</p>
+<p>By default, clipboard history stays in memory: it's gone when you quit Dormer. With Dormer Pro, you can turn on "Keep the history after restarting" (off at first). The history is then saved on your Mac, encrypted, with the key in the Keychain, for 1, 7 or 30 days. Sensitive information is never kept.</p>
+<p>Dormer doesn't send what you copy. One thing to know about links: when you copy a web link, Dormer asks the site for the page to show its title, image and icon. So the site sees your IP address, as if you had opened the page. Links to your local network and copies detected as sensitive aren't requested.</p>
+<p>The history skips passwords: copies that password managers mark as concealed, and anything copied from Keychain Access, the Passwords app, 1Password, Bitwarden, KeePassXC, Dashlane, LastPass, Proton Pass and a few others. You can turn the history off in settings.</p>
 
 <h2>Notifications, windows and files attached to AI</h2>
 <ul>
@@ -141,7 +149,7 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
 </ul>
 
 <h2>Diagnostics</h2>
-<p>When you click <strong>Settings › General › Report a problem…</strong> and then <strong>Send</strong>, Dormer sends a diagnostic to its creator. Nothing leaves without that click, and you can read everything before it's sent.</p>
+<p>When you click <strong>Settings › About › Report a problem…</strong> and then <strong>Send</strong>, Dormer sends a diagnostic to its creator. Nothing leaves without that click, and you can read everything before it's sent.</p>
 <p><strong>What's sent:</strong></p>
 <ul>
 <li>what you write, and your first name if you give it (optional);</li>
@@ -172,8 +180,13 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
 <p>At the bottom of the home page, badges from sites that feature Dormer (such as MacTools Pro) are loaded from those sites: they see the IP address used to connect, as with any image from another site.</p>
 <p>On the home page, the Dormer Pro buy button opens Polar's checkout on top of the page. Its script is loaded from jsDelivr (cdn.jsdelivr.net), which sees the IP address used to connect. What you enter to pay goes straight to Polar, never to Dormer.</p>
 
-<h2>Features that use the internet</h2>
+<h2 id="internet">Features that use the internet</h2>
 <ul>
+<li><strong>Copied link previews:</strong> the linked page is requested from its site (see <em>Clipboard</em>).</li>
+<li><strong>AI service status:</strong> while the AI usage page is open, Dormer reads Anthropic's and OpenAI's public status pages (status.anthropic.com and status.openai.com), at most every 10 minutes.</li>
+<li><strong>Website icons (off by default):</strong> for a web notification or an unknown 2FA service, Dormer asks the site once for its icon, then keeps it on your Mac.</li>
+<li><strong>Dormer Pro price:</strong> the Dormer Pro page in settings asks dormernotch.com for the current price.</li>
+<li><strong>Custom widgets and activities (Dormer Pro):</strong> Dormer calls the address or runs the command you gave it.</li>
 <li><strong>Updates:</strong> Dormer asks GitHub whether a new version exists, and only installs an update signed with the same certificate as the installed app or with Dormer's Apple "Developer ID" certificate.</li>
 <li><strong>Pro license:</strong> your license key is checked with Polar, which handles purchases.</li>
 <li><strong>Weather:</strong> the Mac's approximate location (to about 1 km) or the city name is sent to Open-Meteo, for the forecast and air quality. The city you type in settings is looked up with Open-Meteo too.</li>
