@@ -1646,5 +1646,12 @@
   "site.blog-mac-alt-tab.d75ac97287": "<a class=\"btn\" href=\"/\">Dormer पाएँ</a>",
   "site.blog-mac-alt-tab.40a74e1a2f": "<span>© 2026 Dormer</span> <a href=\"/\">Dormer पर वापस</a> <a href=\"/blog/\">ब्लॉग</a> <a href=\"/compare/\">नॉच ऐप्स की तुलना</a> <a href=\"/changelog/\">संस्करण</a> <a href=\"/privacy/\">गोपनीयता</a> <a href=\"https://github.com/Zerdoxy741/dormer\">GitHub</a>",
   "site.blog.5bbad15c6c": "<a href=\"/blog/mac-alt-tab/\">Mac पर Alt Tab: Windows की तरह विंडो बदलें</a>",
-  "site.blog.ec0e36592f": "Command-Tab सिर्फ़ ऐप बदलता है। जानिए Mac पर असली alt tab कैसे पाएँ, बिल्ट-इन शॉर्टकट से या हर विंडो दिखाने वाले विंडो स्विचर से।"
+  "site.blog.ec0e36592f": "Command-Tab सिर्फ़ ऐप बदलता है। जानिए Mac पर असली alt tab कैसे पाएँ, बिल्ट-इन शॉर्टकट से या हर विंडो दिखाने वाले विंडो स्विचर से।",
+  "site.blog-mac-volume-mixer.e79850dddb": "macOS में हर ऐप के लिए अलग वॉल्यूम मिक्सर नहीं है। वॉल्यूम कुंजियाँ पूरे Mac की आवाज़ एक साथ बदलती हैं।",
+  "site.blog-mac-volume-mixer.c8d94e9ac3": "Background Music और FineTune यह काम मुफ़्त में करते हैं। SoundSource की कीमत $49 है।",
+  "site.blog-mac-volume-mixer.684812da4c": "हमारा ऐप Dormer मिक्सर को नॉच में रखता है, एक बार के €@PRO@ में, 14 दिन के ट्रायल के साथ।",
+  "site.blog-mac-alt-tab.324ec3f365": "संक्षेप में",
+  "site.blog-mac-alt-tab.1943258177": "Command–Tab ऐप बदलता है, विंडो नहीं। Command–ग्रेव एक्सेंट एक ही ऐप की विंडो के बीच जाता है।",
+  "site.blog-mac-alt-tab.9363c7e125": "सभी विंडो एक सूची में देखने के लिए विंडो स्विचर जोड़ें। AltTab मुफ़्त है।",
+  "site.blog-mac-alt-tab.b3eed553e9": "हमारा ऐप Dormer उन्हें Option–Tab से MacBook के नॉच में दिखाता है। 14 दिन के ट्रायल के बाद एक बार के €@PRO@ लगते हैं।"
 }

@@ -1646,5 +1646,12 @@
   "site.blog-mac-alt-tab.d75ac97287": "<a class=\"btn\" href=\"/\">Dormer holen</a>",
   "site.blog-mac-alt-tab.40a74e1a2f": "<span>© 2026 Dormer</span> <a href=\"/\">Zurück zu Dormer</a> <a href=\"/blog/\">Blog</a> <a href=\"/compare/\">Notch-Apps vergleichen</a> <a href=\"/changelog/\">Versionen</a> <a href=\"/privacy/\">Datenschutz</a> <a href=\"https://github.com/Zerdoxy741/dormer\">GitHub</a>",
   "site.blog.5bbad15c6c": "<a href=\"/blog/mac-alt-tab/\">Mac Alt Tab: Fenster wechseln wie unter Windows</a>",
-  "site.blog.ec0e36592f": "Command-Tab wechselt nur zwischen Apps. So bekommst du ein echtes Alt-Tab auf dem Mac, mit eingebauten Kurzbefehlen oder einem Fensterumschalter, der jedes Fenster zeigt."
+  "site.blog.ec0e36592f": "Command-Tab wechselt nur zwischen Apps. So bekommst du ein echtes Alt-Tab auf dem Mac, mit eingebauten Kurzbefehlen oder einem Fensterumschalter, der jedes Fenster zeigt.",
+  "site.blog-mac-volume-mixer.e79850dddb": "macOS hat keinen Lautstärkemixer pro App. Die Lautstärketasten ändern den ganzen Mac auf einmal.",
+  "site.blog-mac-volume-mixer.c8d94e9ac3": "Background Music und FineTune können das kostenlos. SoundSource kostet 49 $.",
+  "site.blog-mac-volume-mixer.684812da4c": "Dormer, unsere App, bringt den Mixer für einmalig @PRO@ € in die Notch, mit 14 Tagen Testphase.",
+  "site.blog-mac-alt-tab.324ec3f365": "Kurz gesagt",
+  "site.blog-mac-alt-tab.1943258177": "Command–Tab wechselt Apps, keine Fenster. Command–Gravis wechselt zwischen den Fenstern einer App.",
+  "site.blog-mac-alt-tab.9363c7e125": "Um alle Fenster in einer Liste zu sehen, brauchst du einen Fensterumschalter. AltTab ist kostenlos.",
+  "site.blog-mac-alt-tab.b3eed553e9": "Dormer, unsere App, zeigt sie mit Option–Tab in der Notch des MacBook. Nach 14 Tagen Testphase kostet das einmalig @PRO@ €."
 }

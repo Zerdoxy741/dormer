@@ -1646,5 +1646,12 @@
   "site.blog-mac-alt-tab.d75ac97287": "<a class=\"btn\" href=\"/\">Consigue Dormer</a>",
   "site.blog-mac-alt-tab.40a74e1a2f": "<span>© 2026 Dormer</span> <a href=\"/\">Volver a Dormer</a> <a href=\"/blog/\">Blog</a> <a href=\"/compare/\">Comparar apps para el notch</a> <a href=\"/changelog/\">Versiones</a> <a href=\"/privacy/\">Privacidad</a> <a href=\"https://github.com/Zerdoxy741/dormer\">GitHub</a>",
   "site.blog.5bbad15c6c": "<a href=\"/blog/mac-alt-tab/\">Alt Tab en Mac: cambia de ventana como en Windows</a>",
-  "site.blog.ec0e36592f": "Command-Tab solo cambia de app. Así consigues un alt tab de verdad en Mac, con atajos incluidos o con un selector de ventanas que muestra cada ventana."
+  "site.blog.ec0e36592f": "Command-Tab solo cambia de app. Así consigues un alt tab de verdad en Mac, con atajos incluidos o con un selector de ventanas que muestra cada ventana.",
+  "site.blog-mac-volume-mixer.e79850dddb": "macOS no tiene un mezclador de volumen por app. Las teclas de volumen cambian todo el Mac a la vez.",
+  "site.blog-mac-volume-mixer.c8d94e9ac3": "Background Music y FineTune lo hacen gratis. SoundSource cuesta 49 $.",
+  "site.blog-mac-volume-mixer.684812da4c": "Dormer, nuestra app, pone el mezclador en el notch por @PRO@ € en un solo pago, con 14 días de prueba.",
+  "site.blog-mac-alt-tab.324ec3f365": "Resumen",
+  "site.blog-mac-alt-tab.1943258177": "Command–Tab cambia de app, no de ventana. Command–Acento grave pasa entre las ventanas de una misma app.",
+  "site.blog-mac-alt-tab.9363c7e125": "Para ver todas las ventanas en una lista, añade un selector de ventanas. AltTab es gratis.",
+  "site.blog-mac-alt-tab.b3eed553e9": "Dormer, nuestra app, las muestra en el notch del MacBook con Opción–Tab. Cuesta @PRO@ € en un solo pago, tras 14 días de prueba."
 }

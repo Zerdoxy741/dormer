@@ -1646,5 +1646,12 @@
   "site.blog-mac-alt-tab.d75ac97287": "<a class=\"btn\" href=\"/\">获取 Dormer</a>",
   "site.blog-mac-alt-tab.40a74e1a2f": "<span>© 2026 Dormer</span> <a href=\"/\">返回 Dormer</a> <a href=\"/blog/\">博客</a> <a href=\"/compare/\">对比刘海应用</a> <a href=\"/changelog/\">版本</a> <a href=\"/privacy/\">隐私</a> <a href=\"https://github.com/Zerdoxy741/dormer\">GitHub</a>",
   "site.blog.5bbad15c6c": "<a href=\"/blog/mac-alt-tab/\">Mac 上的 Alt Tab：像 Windows 一样切换窗口</a>",
-  "site.blog.ec0e36592f": "Command-Tab 只能切换应用。本文介绍如何在 Mac 上实现真正的 Alt Tab：使用系统快捷键，或能显示每个窗口的切换工具。"
+  "site.blog.ec0e36592f": "Command-Tab 只能切换应用。本文介绍如何在 Mac 上实现真正的 Alt Tab：使用系统快捷键，或能显示每个窗口的切换工具。",
+  "site.blog-mac-volume-mixer.e79850dddb": "macOS 没有分应用的音量混合器。音量键调节的是整台 Mac。",
+  "site.blog-mac-volume-mixer.c8d94e9ac3": "Background Music 和 FineTune 可以免费做到。SoundSource 售价 49 美元。",
+  "site.blog-mac-volume-mixer.684812da4c": "我们的应用 Dormer 把混音器放进刘海，一次性 €@PRO@，可试用 14 天。",
+  "site.blog-mac-alt-tab.324ec3f365": "要点",
+  "site.blog-mac-alt-tab.1943258177": "Command–Tab 切换的是应用，不是窗口。同一应用的窗口用 Command–重音符切换。",
+  "site.blog-mac-alt-tab.9363c7e125": "想在一个列表里看到所有窗口，需要添加窗口切换工具。AltTab 是免费的。",
+  "site.blog-mac-alt-tab.b3eed553e9": "我们的应用 Dormer 按 Option–Tab 即可在 MacBook 刘海中显示它们。试用 14 天后一次性 €@PRO@。"
 }
