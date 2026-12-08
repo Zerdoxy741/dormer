@@ -98,7 +98,8 @@ def _with_toc(body: str) -> str:
     if 'id="table-of-contents"' in body:
         return body
     at = body.find("</ul>", body.find('<h2 id="tldr"')) + 5 if '<h2 id="tldr"' in body else body.find("<h2 ")
-    assert at > 4, "no place for the table of contents"
+    if at <= 4:  # an article without sections: no table of contents, never a failed build
+        return body
     return body[:at] + "\n" + TOC + body[at:]
 
 
