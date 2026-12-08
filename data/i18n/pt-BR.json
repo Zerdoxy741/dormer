@@ -1365,5 +1365,18 @@
  "site.home.250c0e26cd": "Madrugada · <time>22:30</time>",
  "site.home.b2c351afe3": "Libere espaço antes de dormir. <span class=\"pro\">Pro</span>",
  "site.home.3fbd2b4016": "Caches, downloads antigos e arquivos grandes, do maior para o menor. Tudo vai para o Lixo, e você pode desfazer por 30 dias.",
- "site.home.6b2c90ac5c": "Madrugada · <time>23:10</time>"
+ "site.home.6b2c90ac5c": "Madrugada · <time>23:10</time>",
+ "site.home.64646c26a3": "<b>Almoço com a Shayma</b><small>Refeitório</small>",
+ "site.home.d0cac90973": "<b>Shayma</b><time>Mensagens · 10:41</time>",
+ "site.home.02d34310ee": "<b>Shayma</b><small>Chamada recebida</small><small class=\"n\">Celular</small>",
+ "site.home.cb58ae8b32": "<b>Shayma</b><time>10:41</time>",
+ "site.home.417237776f": "Shayma",
+ "site.home.b4afb8d531": "<b>Códigos</b><span class=\"gap\"></span><span class=\"rb tf-lk\"><i class=\"sf i-lock\"></i><i class=\"sf i-unlock\"></i></span><span class=\"rb\"><i class=\"sf i-qr\"></i></span><span class=\"rb\"><i class=\"sf i-plus\"></i></span>",
+ "site.home.4196255fe2": "<i class=\"sf i-tid\"></i>Desbloqueie para ver os códigos",
+ "site.home.af0dfe578e": "<b>GitHub</b><small>shayma</small>",
+ "site.home.c211638afb": "<b>Banco</b><small>Conta corrente</small>",
+ "site.home.d2e8f5548a": "<b>Nuvem</b><small>Backups</small>",
+ "site.home.f2550046fd": "<b>Secure Enclave</b><small>A chave nunca sai deste Mac</small>",
+ "site.home.5f048cf8ba": "Todos os códigos, no notch.",
+ "site.home.ce1c46ccb4": "Um código de SMS ou e-mail aparece, e um clique copia. Com o Pro, seus códigos de dois fatores ganham uma aba própria, criptografados por uma chave que nunca sai da Secure Enclave do seu Mac."
 }
