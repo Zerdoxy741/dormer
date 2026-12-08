@@ -1,8 +1,8 @@
 [
   {
     "slug": "mac-volume-mixer",
-    "title": "Mac Volume Mixer: Control Each App's Volume From the Notch",
-    "desc": "macOS has no per-app volume mixer. Here is what Apple's Sound settings do, how to balance audio app by app, and how Dormer puts sliders in your MacBook's notch.",
+    "title": "Mac Volume Mixer: Set the Volume of Each App",
+    "desc": "macOS has no volume mixer. Compare four Mac sound mixer apps, free and paid, and set a different volume for each app.",
     "date": "2026-11-27",
     "cover": "cover.jpg",
     "cover_alt": "Abstract volume sliders arranged around a MacBook notch",
@@ -10,7 +10,7 @@
       1260,
       720
     ],
-    "seo_title": "Mac Volume Mixer: Set Each App's Volume"
+    "seo_title": "Mac Volume Mixer: 4 Apps for Per-App Volume Control"
   },
   {
     "slug": "copy-paste-history-mac",
