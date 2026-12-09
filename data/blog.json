@@ -1,5 +1,57 @@
 [
   {
+    "slug": "macbook-notch-customization",
+    "title": "MacBook Notch Customization: Layouts, Widgets and Colors",
+    "desc": "MacBook notch customization: what macOS can change, and how to add widgets, pick a layout and set colors with a notch app.",
+    "date": "2026-12-08",
+    "cover": "cover.jpg",
+    "cover_alt": "An open MacBook notch filled with widgets, next to round color swatches and a sleeping cat",
+    "cover_size": [
+      1260,
+      720
+    ],
+    "seo_title": "MacBook Notch: Customize It Like a Dynamic Island"
+  },
+  {
+    "slug": "mac-timer-widget",
+    "title": "Mac Timer Widget: Keep the Countdown in Sight",
+    "desc": "How to set a timer on Mac with the Clock app or Siri, and how to keep a countdown in your MacBook's notch while you work.",
+    "date": "2026-12-08",
+    "cover": "cover.jpg",
+    "cover_alt": "A large kitchen-style timer dial under a MacBook notch, with a sleeping cat",
+    "cover_size": [
+      1260,
+      720
+    ],
+    "seo_title": "Mac Timer: How to Set a Timer on Mac"
+  },
+  {
+    "slug": "mac-file-shelf-airdrop",
+    "title": "Mac File Shelf: AirDrop Files From the Notch",
+    "desc": "How to use AirDrop on a Mac, and how to add a file shelf to the MacBook notch to collect files, shrink them and send them later.",
+    "date": "2026-12-08",
+    "cover": "cover.jpg",
+    "cover_alt": "Files on a shelf under a MacBook notch, and a phone that receives them",
+    "cover_size": [
+      1260,
+      720
+    ],
+    "seo_title": "AirDrop on Mac: Send Files From a File Shelf"
+  },
+  {
+    "slug": "mac-alt-tab",
+    "title": "Mac Alt Tab: Switch Windows Like on Windows",
+    "desc": "Command-Tab only switches apps. Here is how to get a real alt tab on Mac, with built-in shortcuts or a window switcher that shows every window.",
+    "date": "2026-12-08",
+    "cover": "cover.jpg",
+    "cover_alt": "Five app windows standing in a row under a MacBook notch, next to Option and Tab keys",
+    "cover_size": [
+      1260,
+      720
+    ],
+    "seo_title": "Mac Alt Tab: Get Windows-Style Window Switching"
+  },
+  {
     "slug": "mac-volume-mixer",
     "title": "Mac Volume Mixer: Set the Volume of Each App",
     "desc": "macOS has no volume mixer. Compare four Mac sound mixer apps, free and paid, and set a different volume for each app.",

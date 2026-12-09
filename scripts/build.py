@@ -609,13 +609,24 @@ def finish_blog():
             (base / slug / "index.html").write_text(page)
 
 
+PRO_TOKEN = "@PRO@"  # Dormer Pro's amount in prose (blog), from data/prices.json, so translations survive a price change
+COMMA_LANGS = {"fr", "de", "es", "it", "pt-br", "ru"}
+
+
+def fill_pro_amount(rel: str, content: str) -> str:
+    if PRO_TOKEN not in content:
+        return content
+    n = f'{PRICES["Dormer"]["lifetime"]:.2f}'.removesuffix(".00")
+    return content.replace(PRO_TOKEN, n.replace(".", ",") if rel.split("/")[0] in COMMA_LANGS else n)
+
+
 def write(rel: str, content: str):
     if "<!--langmenu-->" in content and 'id="lm-css"' not in content:
         content = content.replace("</head>", i18n.MENU_CSS + "\n</head>", 1)
     GENERATED[rel] = content
     path = ROOT / rel
     path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text(fill_toc(rel, content))
+    path.write_text(fill_pro_amount(rel, fill_toc(rel, content)))  # GENERATED keeps the token: the translations are made from it
     print("wrote", path.relative_to(ROOT.parent))
 
 

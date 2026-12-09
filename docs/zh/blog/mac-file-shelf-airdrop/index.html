@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mac 隔空投送：从暂存架发送文件 · Dormer</title>
+<meta name="description" content="如何在 Mac 上使用 AirDrop，以及如何给 MacBook 刘海添加暂存架，收集文件、压缩后稍后发送。">
+<meta name="theme-color" content="#1b2147">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon-96.png?v=3" type="image/png" sizes="96x96">
+<link rel="icon" href="/logo.svg?v=3" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3">
+<link rel="canonical" href="https://dormernotch.com/zh/blog/mac-file-shelf-airdrop/">
+<link rel="alternate" hreflang="en" href="https://dormernotch.com/blog/mac-file-shelf-airdrop/">
+<link rel="alternate" hreflang="fr" href="https://dormernotch.com/fr/blog/mac-file-shelf-airdrop/">
+<link rel="alternate" hreflang="de" href="https://dormernotch.com/de/blog/mac-file-shelf-airdrop/">
+<link rel="alternate" hreflang="es" href="https://dormernotch.com/es/blog/mac-file-shelf-airdrop/">
+<link rel="alternate" hreflang="it" href="https://dormernotch.com/it/blog/mac-file-shelf-airdrop/">
+<link rel="alternate" hreflang="pt-BR" href="https://dormernotch.com/pt-br/blog/mac-file-shelf-airdrop/">
+<link rel="alternate" hreflang="ru" href="https://dormernotch.com/ru/blog/mac-file-shelf-airdrop/">
+<link rel="alternate" hreflang="ja" href="https://dormernotch.com/ja/blog/mac-file-shelf-airdrop/">
+<link rel="alternate" hreflang="zh-Hans" href="https://dormernotch.com/zh/blog/mac-file-shelf-airdrop/">
+<link rel="alternate" hreflang="hi" href="https://dormernotch.com/hi/blog/mac-file-shelf-airdrop/">
+<link rel="alternate" hreflang="ar" href="https://dormernotch.com/ar/blog/mac-file-shelf-airdrop/">
+<link rel="alternate" hreflang="x-default" href="https://dormernotch.com/blog/mac-file-shelf-airdrop/">
+<link rel="alternate" type="application/rss+xml" title="Dormer 博客" href="https://dormernotch.com/blog/feed.xml">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Mac 文件暂存架：从刘海用 AirDrop 发送">
+<meta property="og:description" content="如何在 Mac 上使用 AirDrop，以及如何给 MacBook 刘海添加暂存架，收集文件、压缩后稍后发送。">
+<meta property="og:image" content="https://dormernotch.com/blog/mac-file-shelf-airdrop/cover.jpg">
+<meta property="og:url" content="https://dormernotch.com/zh/blog/mac-file-shelf-airdrop/">
+<meta property="og:site_name" content="Dormer">
+<meta property="article:published_time" content="2026-12-08">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Mac 文件暂存架：从刘海用 AirDrop 发送", "description": "如何在 Mac 上使用 AirDrop，以及如何给 MacBook 刘海添加暂存架，收集文件、压缩后稍后发送。", "image": "https://dormernotch.com/blog/mac-file-shelf-airdrop/cover.jpg", "datePublished": "2026-12-08", "dateModified": "2026-12-08", "inLanguage": "zh-Hans", "mainEntityOfPage": "https://dormernotch.com/zh/blog/mac-file-shelf-airdrop/", "author": {"@type": "Organization", "name": "Dormer", "url": "https://dormernotch.com/zh/"}, "publisher": {"@type": "Organization", "name": "Dormer", "logo": {"@type": "ImageObject", "url": "https://dormernotch.com/icon.png"}}}]</script>
+<link rel="preload" href="/fonts/young-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/figtree-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/figtree-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<style>@font-face {font-family: 'Young Serif';font-style: normal;font-weight: 400;font-display: swap;src: url(/fonts/young-serif-latin-400-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}@font-face {font-family: 'Young Serif';font-style: normal;font-weight: 400;font-display: swap;src: url(/fonts/young-serif-latin-ext-400-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 400;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-400-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 400;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-ext-400-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 500;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-500-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 500;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-ext-500-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 600;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-600-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 600;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-ext-600-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 700;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-700-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 700;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-ext-700-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}</style>
+<style>
+:root{--sky:#1b2147;--sky2:#141936;--deep:#0f1330;--lamp:#ffcf70;--lamp-ink:#241c33;--ink:#f3ead8;--mist:#b3b8da;--faint:#8a91bb;--line:rgba(243,234,216,.13);--line2:rgba(243,234,216,.24);--serif:"Young Serif",Georgia,serif;--sans:"Figtree",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{overflow-x:clip;background:var(--deep);scrollbar-color:#6b4a5a var(--deep)}
+body{background:linear-gradient(180deg,var(--sky) 0,var(--sky) 900px,var(--sky2) 2200px,var(--deep) 100%);color:var(--ink);font:17px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
+::selection{background:var(--lamp);color:var(--lamp-ink)}
+:focus-visible{outline:2px solid var(--lamp);outline-offset:3px;border-radius:6px}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+.narrow{max-width:820px}
+nav{position:sticky;top:0;z-index:5;background:rgba(27,33,71,.94);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:16px;height:64px}
+.brand{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-size:21px}
+.brand img{width:30px;height:30px;border-radius:8px}
+.sp{margin-left:auto}
+.lang{display:inline-block;border:1px solid var(--line2);border-radius:8px;padding:4px 9px;font-size:13px;font-weight:600;color:var(--mist)}
+.lang:hover{color:var(--ink);border-color:var(--ink)}
+.navlink{font-size:15px;font-weight:600;color:var(--mist)}
+.navlink:hover,.navlink[aria-current]{color:var(--lamp)}
+.btn{display:inline-flex;align-items:center;gap:9px;border-radius:12px;padding:14px 22px;font-weight:600;font-size:16px;background:var(--lamp);color:var(--lamp-ink);transition:background .2s,box-shadow .2s}
+.btn:hover{background:#ffdb8f;box-shadow:0 10px 28px -8px rgba(255,207,112,.55)}
+.btn.sm{padding:9px 15px;font-size:14.5px;border-radius:10px}
+header{padding:84px 0 20px}
+h1,h2{font-family:var(--serif);font-weight:400;letter-spacing:-.012em;text-wrap:balance}
+h1{font-size:clamp(38px,5.8vw,68px);line-height:1.02;max-width:16ch}
+.lead{color:var(--mist);font-size:19px;margin-top:20px;max-width:62ch}
+section{padding:56px 0}
+h2{font-size:clamp(28px,3.4vw,38px);line-height:1.12;margin-bottom:22px}
+footer{border-top:1px solid var(--line);padding:30px 0 44px;font-size:14.5px;color:var(--faint)}
+footer .wrap{display:flex;gap:20px;flex-wrap:wrap}
+footer a:hover{color:var(--ink)}
+.doc h2{margin-top:44px}.doc h2:first-child{margin-top:0}.doc h3{font-size:18px;font-weight:600;margin-top:22px}
+.doc p,.doc li{color:var(--mist);max-width:68ch}.doc p+p{margin-top:12px}.doc ul{margin:10px 0 0 22px}.doc li{margin-top:6px}
+.doc strong{color:var(--ink);font-weight:600}.doc a{text-decoration:underline;text-underline-offset:3px}.doc a:hover{color:var(--ink)}
+.doc code{font-size:14px;background:rgba(243,234,216,.08);border-radius:6px;padding:2px 6px;word-break:break-all}
+.doc pre{background:rgba(243,234,216,.06);border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-top:10px;overflow-x:auto;font-size:14px;color:var(--ink)}
+.updated{color:var(--faint);font-size:14px;margin-top:14px}
+.rel{border-top:1px solid var(--line);padding-top:22px;margin-top:26px}.rel:first-of-type{border-top:0;margin-top:0;padding-top:0}
+.rel h3{margin-top:0;font-family:var(--serif);font-weight:400;font-size:24px}.rel .when{color:var(--faint);font-size:14px;margin-top:2px}
+.rel h4{margin:18px 0 6px;font-size:16px;font-weight:600;color:var(--lamp)}
+.rel .sum{color:var(--faint);font-size:13.5px;margin-top:10px}
+@media (max-width:640px){header{padding-top:56px}.wrap{padding:0 18px}.brand span{display:none}nav .wrap{gap:12px}}
+.doc h2{scroll-margin-top:80px}.doc ol{margin:10px 0 0 22px}.doc ol li{padding-left:4px}
+.doc figure{margin:28px 0 0}.doc figure img,.cover img{display:block;width:100%;height:auto;border-radius:14px;border:1px solid var(--line)}
+.cover{margin:26px 0 8px}.byline{color:var(--faint);font-size:14px;margin-top:14px}
+.cta{margin-top:44px;padding:22px 24px;border:1px solid var(--line);border-radius:14px;background:rgba(243,234,216,.04)}
+.cta p{margin:0}.cta a.btn{display:inline-block;margin-top:14px;background:var(--lamp,#ffcf70);color:#1b2147;font-weight:600;
+text-decoration:none;padding:10px 18px;border-radius:10px}.cta a.btn:hover{color:#1b2147;filter:brightness(1.05)}
+.posts{list-style:none;margin:0!important;padding:0}.posts li{border-top:1px solid var(--line);padding:22px 0;margin:0!important;max-width:none}
+.posts li:first-child{border-top:0;padding-top:0}.posts a{text-decoration:none!important;color:var(--ink);font-family:var(--serif);font-size:24px;line-height:1.25}
+.doc table{width:100%;border-collapse:collapse;margin-top:18px;font-size:15px}.doc th,.doc td{text-align:left;vertical-align:top;padding:10px 12px;border-bottom:1px solid var(--line)}
+.doc th{color:var(--ink);font-weight:600;border-bottom-color:var(--line2)}.doc .tbl{overflow-x:auto}
+.posts a:hover{text-decoration:underline!important}.posts p{margin-top:6px}.posts .when{color:var(--faint);font-size:14px;margin-top:6px}
+</style>
+<style id="lm-css">
+.lm{position:relative;font-size:13px;font-family:inherit}
+.lm summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:7px;border:1px solid var(--line2,rgba(243,234,216,.24));border-radius:8px;padding:4px 9px;font-weight:600;color:var(--mist,#b3b8da);user-select:none}
+.lm summary::-webkit-details-marker{display:none}
+.lm summary::after{content:"";width:5px;height:5px;border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(45deg) translateY(-2px)}
+.lm summary:hover,.lm[open] summary{color:var(--ink,#f3ead8);border-color:var(--ink,#f3ead8)}
+.lm ul{position:absolute;inset-inline-end:0;top:calc(100% + 8px);z-index:80;list-style:none;margin:0;padding:6px;min-width:200px;max-height:75vh;overflow:auto;background:#141936;border:1px solid var(--line2,rgba(243,234,216,.24));border-radius:12px;box-shadow:0 14px 34px rgba(0,0,0,.45)}
+.lm li{margin:0;padding:0}
+.lm li a{display:block;padding:9px 12px;border-radius:8px;color:var(--ink,#f3ead8);white-space:nowrap;text-decoration:none;font-size:15px}
+.lm li a:hover,.lm li a:focus-visible{background:rgba(243,234,216,.12)}
+.lm li a[aria-current]{color:var(--lamp,#ffcf70);font-weight:600}
+.mt{max-width:1120px;margin:0 auto;padding:12px 24px}
+.mt p{margin:0;padding:10px 14px;border:1px solid var(--line2,rgba(243,234,216,.24));border-inline-start:4px solid var(--lamp,#ffcf70);border-radius:10px;background:rgba(255,207,112,.1);color:var(--ink,#f3ead8);font-size:15px;line-height:1.5}
+.mt a{text-decoration:underline;text-underline-offset:3px}
+</style>
+<script>document.addEventListener('keydown',function(e){if(e.key==='Escape'){var m=document.querySelector('.lm[open]');if(m){m.open=false;m.querySelector('summary').focus()}}});
+document.addEventListener('click',function(e){var m=document.querySelector('.lm[open]');if(m&&!m.contains(e.target))m.open=false});</script>
+<style id="lx">html:lang(zh-Hans){--serif:"Songti SC","Noto Serif SC","SimSun",serif;--sans:-apple-system,"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",sans-serif}html:lang(de) body,html:lang(ru) body,html:lang(hi) body{overflow-wrap:break-word;hyphens:auto}html:lang(de) :is(h1,h2,h3,h4,.btn,.card,li,td,th),html:lang(ru) :is(h1,h2,h3,h4,.btn,.card,li,td,th),html:lang(hi) :is(h1,h2,h3,h4,.btn,.card,li,td,th){overflow-wrap:break-word;hyphens:auto;min-width:0}html:lang(de) h1,html:lang(ru) h1,html:lang(de) h2,html:lang(ru) h2{font-size-adjust:none}</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "zh-Hans", "mainEntity": [{"@type": "Question", "name": "Mac 上有文件暂存架吗？", "acceptedAnswer": {"@type": "Answer", "text": "macOS 的刘海里没有。可以用 Dormer 之类的应用添加。"}}, {"@type": "Question", "name": "可以一次用 AirDrop 发送多个文件吗？", "acceptedAnswer": {"@type": "Answer", "text": "可以。在访达中一起选中后共享，或收集到暂存架后一起发送。"}}, {"@type": "Question", "name": "暂存架会移动还是拷贝我的文件？", "acceptedAnswer": {"@type": "Answer", "text": "把文件放到 Dormer 暂存架不会移动它，文件仍在原文件夹中。"}}, {"@type": "Question", "name": "为什么 Mac 到 iPhone 的 AirDrop 用不了？", "acceptedAnswer": {"@type": "Answer", "text": "在两台设备上打开无线局域网和蓝牙并靠近一些，检查 iPhone 接收谁的文件。Apple 也建议重新启动。"}}]}</script>
+</head>
+<body>
+<nav><div class="wrap">
+  <a class="brand" href="/zh/" aria-label="Dormer"><img src="/icon-64.png?v=2" alt="Dormer logo" width="32" height="32"><span>Dormer</span></a> <span class="sp"></span> <a class="navlink" href="/zh/blog/">博客</a> <a class="navlink" href="/zh/">首页</a>
+</div></nav>
+<header><div class="wrap narrow">
+  <h1>Mac 文件暂存架：从刘海用 AirDrop 发送</h1>
+  <p class="byline">Dormer 团队 · <time datetime="2026-12-08">2026年12月8日</time></p>
+  <figure class="cover"><img src="/blog/mac-file-shelf-airdrop/cover.jpg" alt="MacBook 刘海下方架子上的文件，以及接收它们的手机" width="1260" height="720" fetchpriority="high"></figure>
+</div></header>
+<main class="wrap narrow doc">
+<section>
+<p>AirDrop 可以把文件从 Mac 发到 iPhone、从 Mac 发到 Mac，或发给附近的 iPad。但得先在各自的文件夹里找到每个文件。文件暂存架是工作时随手放文件的地方，稍后再发送或拖走。本指南先讲 Mac 上的 AirDrop，再讲 MacBook 刘海里的暂存架。</p>
+
+<h2 id="tldr">要点</h2>
+<ul>
+<li>使用 AirDrop：在两台设备上打开无线局域网和蓝牙，点按文件的共享按钮，再点按 AirDrop。</li>
+<li>AirDrop 是 macOS 自带的免费功能。</li>
+<li>我们的应用 Dormer 给刘海添加文件暂存架。免费可放五个文件，Dormer Pro（€10.99，一次性购买）取消上限。</li>
+</ul>
+<h2 id="table-of-contents">目录</h2>
+<ul>
+<li><a href="#airdrop-on-a-mac">在 Mac 上使用 AirDrop</a></li>
+<li><a href="#why-a-file-shelf">为什么要用暂存架</a></li>
+<li><a href="#shelf-in-the-notch">用 Dormer 给刘海添加暂存架</a></li>
+<li><a href="#receiving">跟踪接收中的文件</a></li>
+<li><a href="#price">免费包含什么</a></li>
+<li><a href="#faq">常见问题</a></li>
+<li><a href="#sources">来源</a></li>
+</ul>
+
+<h2 id="airdrop-on-a-mac">在 Mac 上使用 AirDrop</h2>
+<p>Apple 的 <a href="https://support.apple.com/guide/mac-help/use-airdrop-to-send-items-to-nearby-devices-mh35868/mac">AirDrop 指南</a>列出了条件：两台设备都打开无线局域网和蓝牙，彼此相距 10 米以内。</p>
+<ul>
+<li><strong>从文件发送。</strong>打开文件，点按共享按钮，再点按 AirDrop，然后选择对方。</li>
+<li><strong>从访达发送。</strong>点按边栏中的“隔空投送”，把文件拖到接收人上。</li>
+<li><strong>从 iPhone 到 Mac。</strong>在 iPhone 上打开项目，轻点共享按钮，再轻点“隔空投送”，选择你的 Mac。</li>
+<li><strong>谁能发给你。</strong>在控制中心选择“仅限联系人”或“所有人”。</li>
+<li><strong>文件存到哪里。</strong>在 Mac 上，许多接收的项目会进入“下载”文件夹。</li>
+</ul>
+
+<h2 id="why-a-file-shelf">为什么要用暂存架</h2>
+<p>两种方法都要同时选好文件和接收人。有了暂存架，可以先从多个文件夹或应用收集文件，稍后一起发送。</p>
+<figure><img src="/blog/mac-file-shelf-airdrop/drag-keep-send.jpg" alt="三个步骤：把文件拖到刘海、放在暂存架上、用 AirDrop 发到手机" width="1600" height="900" loading="lazy" decoding="async"></figure>
+
+<h2 id="shelf-in-the-notch">用 Dormer 给刘海添加暂存架</h2>
+<p>在带刘海的 MacBook 上，Dormer 把暂存架放在刘海里。</p>
+<ol>
+<li><strong>把文件拖到刘海上。</strong>暂存架随即打开。</li>
+<li><strong>松手放下。</strong>暂存架让它触手可及，原文件仍在原文件夹中。</li>
+<li><strong>使用文件。</strong>拖进邮件、聊天或任何应用，或放到 AirDrop 上。</li>
+</ol>
+<p>还可以开启“Shake for the shelf”。拖动文件时晃动指针，就会出现迷你暂存架。</p>
+<p>暂存架用于文件。复制过的文字和链接请看 <a href="/zh/blog/copy-paste-history-mac/">Mac 拷贝粘贴历史记录</a>；小组件和颜色请看 <a href="/zh/blog/macbook-notch-customization/">MacBook 刘海自定</a>。</p>
+
+<h3>发送前压缩或转换</h3>
+<p>发送前可以直接在暂存架上生成更小或转换过的副本。</p>
+<figure><img src="/blog/mac-file-shelf-airdrop/shelf-tools.jpg" alt="暂存架的四个工具：AirDrop 发送、压缩、转换和归档" width="1600" height="900" loading="lazy" decoding="async"></figure>
+<ul>
+<li><strong>图片。</strong>缩小、转换格式或去除背景。</li>
+<li><strong>PDF。</strong>缩小体积或将多个合并为一个。</li>
+<li><strong>视频。</strong>免费提取声音。压缩视频属于 Dormer Pro。</li>
+<li><strong>归档。</strong>把多个文件打包成一个 .zip。</li>
+</ul>
+
+<h2 id="receiving">跟踪接收中的文件</h2>
+<p>Dormer 可以在收起的刘海中为 AirDrop 传输和浏览器下载显示进度环，并在完成时提醒你。这两项都可在“设置”>“暂存架与 AirDrop”中开关。</p>
+
+<h2 id="price">免费包含什么</h2>
+<p>免费暂存架可放五个文件，包含 AirDrop 发送和下载跟踪。Dormer Pro 取消数量限制，并增加暂存架分组和视频压缩。一次性 €10.99。Dormer 需要搭载 Apple 芯片的 Mac 和 macOS 14.2 或更新版本。</p>
+
+<h2 id="faq">常见问题</h2>
+<h3>Mac 上有文件暂存架吗？</h3>
+<p>macOS 的刘海里没有。可以用 Dormer 之类的应用添加。</p>
+<h3>可以一次用 AirDrop 发送多个文件吗？</h3>
+<p>可以。在访达中一起选中后共享，或收集到暂存架后一起发送。</p>
+<h3>暂存架会移动还是拷贝我的文件？</h3>
+<p>把文件放到 Dormer 暂存架不会移动它，文件仍在原文件夹中。</p>
+<h3>为什么 Mac 到 iPhone 的 AirDrop 用不了？</h3>
+<p>在两台设备上打开无线局域网和蓝牙并靠近一些，检查 iPhone 接收谁的文件。Apple 也建议重新启动。</p>
+
+<h2 id="sources">来源</h2>
+<ul>
+<li><a href="https://support.apple.com/guide/mac-help/use-airdrop-to-send-items-to-nearby-devices-mh35868/mac">使用“隔空投送”向附近的 Apple 设备发送项目（Apple 支持）</a></li>
+</ul>
+<h2 id="related">相关指南</h2>
+<ul>
+<li><a href="/zh/blog/mac-alt-tab/">Mac 上的 Alt Tab：像 Windows 一样切换窗口</a></li>
+<li><a href="/zh/blog/mac-volume-mixer/">Mac 音量合成器：单独设置每个应用的音量</a></li>
+<li><a href="/zh/blog/copy-paste-history-mac/">Mac 上的剪贴板历史：如何查看你复制过的内容</a></li>
+</ul>
+
+<div class="cta"><p><strong>免费试用 Dormer。</strong>适用于搭载 Apple 芯片、带刘海并运行 macOS 14.2 或更高版本的 MacBook。14 天 Dormer Pro 试用从你首次打开 Dormer 时开始。无需账户，无需银行卡。</p><a class="btn" href="/zh/">获取 Dormer</a></div>
+</section>
+</main>
+<footer><div class="wrap">
+  <span>© 2026 Dormer</span> <a href="/zh/">返回 Dormer</a> <a href="/zh/blog/">博客</a> <a href="/zh/compare/">对比刘海应用</a> <a href="/zh/changelog/">版本</a> <a href="/zh/privacy/">隐私</a> <a href="https://github.com/Zerdoxy741/dormer">GitHub</a>
+</div></footer>
+</body>
+</html>

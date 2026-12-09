@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Alt Tab en Mac: cambia de ventana como en Windows · Dormer</title>
+<meta name="description" content="Command-Tab solo cambia de app. Así consigues un alt tab de verdad en Mac, con atajos incluidos o con un selector de ventanas que muestra cada ventana.">
+<meta name="theme-color" content="#1b2147">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon-96.png?v=3" type="image/png" sizes="96x96">
+<link rel="icon" href="/logo.svg?v=3" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3">
+<link rel="canonical" href="https://dormernotch.com/es/blog/mac-alt-tab/">
+<link rel="alternate" hreflang="en" href="https://dormernotch.com/blog/mac-alt-tab/">
+<link rel="alternate" hreflang="fr" href="https://dormernotch.com/fr/blog/mac-alt-tab/">
+<link rel="alternate" hreflang="de" href="https://dormernotch.com/de/blog/mac-alt-tab/">
+<link rel="alternate" hreflang="es" href="https://dormernotch.com/es/blog/mac-alt-tab/">
+<link rel="alternate" hreflang="it" href="https://dormernotch.com/it/blog/mac-alt-tab/">
+<link rel="alternate" hreflang="pt-BR" href="https://dormernotch.com/pt-br/blog/mac-alt-tab/">
+<link rel="alternate" hreflang="ru" href="https://dormernotch.com/ru/blog/mac-alt-tab/">
+<link rel="alternate" hreflang="ja" href="https://dormernotch.com/ja/blog/mac-alt-tab/">
+<link rel="alternate" hreflang="zh-Hans" href="https://dormernotch.com/zh/blog/mac-alt-tab/">
+<link rel="alternate" hreflang="hi" href="https://dormernotch.com/hi/blog/mac-alt-tab/">
+<link rel="alternate" hreflang="ar" href="https://dormernotch.com/ar/blog/mac-alt-tab/">
+<link rel="alternate" hreflang="x-default" href="https://dormernotch.com/blog/mac-alt-tab/">
+<link rel="alternate" type="application/rss+xml" title="Blog de Dormer" href="https://dormernotch.com/blog/feed.xml">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Alt Tab en Mac: cambia de ventana como en Windows">
+<meta property="og:description" content="Command-Tab solo cambia de app. Así consigues un alt tab de verdad en Mac, con atajos incluidos o con un selector de ventanas que muestra cada ventana.">
+<meta property="og:image" content="https://dormernotch.com/blog/mac-alt-tab/cover.jpg">
+<meta property="og:url" content="https://dormernotch.com/es/blog/mac-alt-tab/">
+<meta property="og:site_name" content="Dormer">
+<meta property="article:published_time" content="2026-12-08">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Alt Tab en Mac: cambia de ventana como en Windows", "description": "Command-Tab solo cambia de app. Así consigues un alt tab de verdad en Mac, con atajos incluidos o con un selector de ventanas que muestra cada ventana.", "image": "https://dormernotch.com/blog/mac-alt-tab/cover.jpg", "datePublished": "2026-12-08", "dateModified": "2026-12-08", "inLanguage": "es", "mainEntityOfPage": "https://dormernotch.com/es/blog/mac-alt-tab/", "author": {"@type": "Organization", "name": "Dormer", "url": "https://dormernotch.com/es/"}, "publisher": {"@type": "Organization", "name": "Dormer", "logo": {"@type": "ImageObject", "url": "https://dormernotch.com/icon.png"}}}]</script>
+<link rel="preload" href="/fonts/young-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/figtree-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/figtree-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<style>@font-face {font-family: 'Young Serif';font-style: normal;font-weight: 400;font-display: swap;src: url(/fonts/young-serif-latin-400-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}@font-face {font-family: 'Young Serif';font-style: normal;font-weight: 400;font-display: swap;src: url(/fonts/young-serif-latin-ext-400-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 400;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-400-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 400;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-ext-400-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 500;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-500-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 500;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-ext-500-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 600;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-600-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 600;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-ext-600-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 700;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-700-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 700;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-ext-700-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}</style>
+<style>
+:root{--sky:#1b2147;--sky2:#141936;--deep:#0f1330;--lamp:#ffcf70;--lamp-ink:#241c33;--ink:#f3ead8;--mist:#b3b8da;--faint:#8a91bb;--line:rgba(243,234,216,.13);--line2:rgba(243,234,216,.24);--serif:"Young Serif",Georgia,serif;--sans:"Figtree",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{overflow-x:clip;background:var(--deep);scrollbar-color:#6b4a5a var(--deep)}
+body{background:linear-gradient(180deg,var(--sky) 0,var(--sky) 900px,var(--sky2) 2200px,var(--deep) 100%);color:var(--ink);font:17px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
+::selection{background:var(--lamp);color:var(--lamp-ink)}
+:focus-visible{outline:2px solid var(--lamp);outline-offset:3px;border-radius:6px}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+.narrow{max-width:820px}
+nav{position:sticky;top:0;z-index:5;background:rgba(27,33,71,.94);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:16px;height:64px}
+.brand{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-size:21px}
+.brand img{width:30px;height:30px;border-radius:8px}
+.sp{margin-left:auto}
+.lang{display:inline-block;border:1px solid var(--line2);border-radius:8px;padding:4px 9px;font-size:13px;font-weight:600;color:var(--mist)}
+.lang:hover{color:var(--ink);border-color:var(--ink)}
+.navlink{font-size:15px;font-weight:600;color:var(--mist)}
+.navlink:hover,.navlink[aria-current]{color:var(--lamp)}
+.btn{display:inline-flex;align-items:center;gap:9px;border-radius:12px;padding:14px 22px;font-weight:600;font-size:16px;background:var(--lamp);color:var(--lamp-ink);transition:background .2s,box-shadow .2s}
+.btn:hover{background:#ffdb8f;box-shadow:0 10px 28px -8px rgba(255,207,112,.55)}
+.btn.sm{padding:9px 15px;font-size:14.5px;border-radius:10px}
+header{padding:84px 0 20px}
+h1,h2{font-family:var(--serif);font-weight:400;letter-spacing:-.012em;text-wrap:balance}
+h1{font-size:clamp(38px,5.8vw,68px);line-height:1.02;max-width:16ch}
+.lead{color:var(--mist);font-size:19px;margin-top:20px;max-width:62ch}
+section{padding:56px 0}
+h2{font-size:clamp(28px,3.4vw,38px);line-height:1.12;margin-bottom:22px}
+footer{border-top:1px solid var(--line);padding:30px 0 44px;font-size:14.5px;color:var(--faint)}
+footer .wrap{display:flex;gap:20px;flex-wrap:wrap}
+footer a:hover{color:var(--ink)}
+.doc h2{margin-top:44px}.doc h2:first-child{margin-top:0}.doc h3{font-size:18px;font-weight:600;margin-top:22px}
+.doc p,.doc li{color:var(--mist);max-width:68ch}.doc p+p{margin-top:12px}.doc ul{margin:10px 0 0 22px}.doc li{margin-top:6px}
+.doc strong{color:var(--ink);font-weight:600}.doc a{text-decoration:underline;text-underline-offset:3px}.doc a:hover{color:var(--ink)}
+.doc code{font-size:14px;background:rgba(243,234,216,.08);border-radius:6px;padding:2px 6px;word-break:break-all}
+.doc pre{background:rgba(243,234,216,.06);border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-top:10px;overflow-x:auto;font-size:14px;color:var(--ink)}
+.updated{color:var(--faint);font-size:14px;margin-top:14px}
+.rel{border-top:1px solid var(--line);padding-top:22px;margin-top:26px}.rel:first-of-type{border-top:0;margin-top:0;padding-top:0}
+.rel h3{margin-top:0;font-family:var(--serif);font-weight:400;font-size:24px}.rel .when{color:var(--faint);font-size:14px;margin-top:2px}
+.rel h4{margin:18px 0 6px;font-size:16px;font-weight:600;color:var(--lamp)}
+.rel .sum{color:var(--faint);font-size:13.5px;margin-top:10px}
+@media (max-width:640px){header{padding-top:56px}.wrap{padding:0 18px}.brand span{display:none}nav .wrap{gap:12px}}
+.doc h2{scroll-margin-top:80px}.doc ol{margin:10px 0 0 22px}.doc ol li{padding-left:4px}
+.doc figure{margin:28px 0 0}.doc figure img,.cover img{display:block;width:100%;height:auto;border-radius:14px;border:1px solid var(--line)}
+.cover{margin:26px 0 8px}.byline{color:var(--faint);font-size:14px;margin-top:14px}
+.cta{margin-top:44px;padding:22px 24px;border:1px solid var(--line);border-radius:14px;background:rgba(243,234,216,.04)}
+.cta p{margin:0}.cta a.btn{display:inline-block;margin-top:14px;background:var(--lamp,#ffcf70);color:#1b2147;font-weight:600;
+text-decoration:none;padding:10px 18px;border-radius:10px}.cta a.btn:hover{color:#1b2147;filter:brightness(1.05)}
+.posts{list-style:none;margin:0!important;padding:0}.posts li{border-top:1px solid var(--line);padding:22px 0;margin:0!important;max-width:none}
+.posts li:first-child{border-top:0;padding-top:0}.posts a{text-decoration:none!important;color:var(--ink);font-family:var(--serif);font-size:24px;line-height:1.25}
+.doc table{width:100%;border-collapse:collapse;margin-top:18px;font-size:15px}.doc th,.doc td{text-align:left;vertical-align:top;padding:10px 12px;border-bottom:1px solid var(--line)}
+.doc th{color:var(--ink);font-weight:600;border-bottom-color:var(--line2)}.doc .tbl{overflow-x:auto}
+.posts a:hover{text-decoration:underline!important}.posts p{margin-top:6px}.posts .when{color:var(--faint);font-size:14px;margin-top:6px}
+</style>
+<style id="lm-css">
+.lm{position:relative;font-size:13px;font-family:inherit}
+.lm summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:7px;border:1px solid var(--line2,rgba(243,234,216,.24));border-radius:8px;padding:4px 9px;font-weight:600;color:var(--mist,#b3b8da);user-select:none}
+.lm summary::-webkit-details-marker{display:none}
+.lm summary::after{content:"";width:5px;height:5px;border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(45deg) translateY(-2px)}
+.lm summary:hover,.lm[open] summary{color:var(--ink,#f3ead8);border-color:var(--ink,#f3ead8)}
+.lm ul{position:absolute;inset-inline-end:0;top:calc(100% + 8px);z-index:80;list-style:none;margin:0;padding:6px;min-width:200px;max-height:75vh;overflow:auto;background:#141936;border:1px solid var(--line2,rgba(243,234,216,.24));border-radius:12px;box-shadow:0 14px 34px rgba(0,0,0,.45)}
+.lm li{margin:0;padding:0}
+.lm li a{display:block;padding:9px 12px;border-radius:8px;color:var(--ink,#f3ead8);white-space:nowrap;text-decoration:none;font-size:15px}
+.lm li a:hover,.lm li a:focus-visible{background:rgba(243,234,216,.12)}
+.lm li a[aria-current]{color:var(--lamp,#ffcf70);font-weight:600}
+.mt{max-width:1120px;margin:0 auto;padding:12px 24px}
+.mt p{margin:0;padding:10px 14px;border:1px solid var(--line2,rgba(243,234,216,.24));border-inline-start:4px solid var(--lamp,#ffcf70);border-radius:10px;background:rgba(255,207,112,.1);color:var(--ink,#f3ead8);font-size:15px;line-height:1.5}
+.mt a{text-decoration:underline;text-underline-offset:3px}
+</style>
+<script>document.addEventListener('keydown',function(e){if(e.key==='Escape'){var m=document.querySelector('.lm[open]');if(m){m.open=false;m.querySelector('summary').focus()}}});
+document.addEventListener('click',function(e){var m=document.querySelector('.lm[open]');if(m&&!m.contains(e.target))m.open=false});</script>
+<style id="lx">html:lang(de) body,html:lang(ru) body,html:lang(hi) body{overflow-wrap:break-word;hyphens:auto}html:lang(de) :is(h1,h2,h3,h4,.btn,.card,li,td,th),html:lang(ru) :is(h1,h2,h3,h4,.btn,.card,li,td,th),html:lang(hi) :is(h1,h2,h3,h4,.btn,.card,li,td,th){overflow-wrap:break-word;hyphens:auto;min-width:0}html:lang(de) h1,html:lang(ru) h1,html:lang(de) h2,html:lang(ru) h2{font-size-adjust:none}</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "es", "mainEntity": [{"@type": "Question", "name": "¿Existe alt tab en Mac?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. Command–Tab cambia entre apps. Para cambiar entre las ventanas de una app, usa Command–Acento grave. Para ver todas las ventanas en una sola lista, necesitas una app selectora de ventanas."}}, {"@type": "Question", "name": "¿Cómo cambio entre ventanas de la misma app en un Mac?", "acceptedAnswer": {"@type": "Answer", "text": "Pulsa Command–Acento grave, normalmente la tecla encima de Tab. Control–Flecha abajo también muestra todas las ventanas de la app en primer plano."}}, {"@type": "Question", "name": "¿Hay una app de alt tab gratis para Mac?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. AltTab es gratis y de código abierto, y ofrece una versión Pro de pago con extras como la búsqueda."}}, {"@type": "Question", "name": "¿El selector de ventanas de Dormer es gratis?", "acceptedAnswer": {"@type": "Answer", "text": "Dormer se descarga gratis. El selector de ventanas forma parte de Dormer Pro, una licencia de pago único de 10,99 €, con una prueba gratuita de 14 días desde que abres Dormer por primera vez."}}]}</script>
+</head>
+<body>
+<nav><div class="wrap">
+  <a class="brand" href="/es/" aria-label="Dormer"><img src="/icon-64.png?v=2" alt="Dormer logo" width="32" height="32"><span>Dormer</span></a> <span class="sp"></span> <a class="navlink" href="/es/blog/">Blog</a> <a class="navlink" href="/es/">Inicio</a>
+</div></nav>
+<header><div class="wrap narrow">
+  <h1>Alt Tab en Mac: cambia de ventana como en Windows</h1>
+  <p class="byline">Por el equipo de Dormer · <time datetime="2026-12-08">8 de diciembre de 2026</time></p>
+  <figure class="cover"><img src="/blog/mac-alt-tab/cover.jpg" alt="Cinco ventanas de apps en fila bajo el notch de un MacBook, junto a las teclas Opción y Tab" width="1260" height="720" fetchpriority="high"></figure>
+</div></header>
+<main class="wrap narrow doc">
+<section>
+<p>En Windows, Alt+Tab muestra todas las ventanas abiertas. En un Mac, Command–Tab solo cambia entre apps, así que tres ventanas del navegador se esconden tras un solo icono. Para tener un alt tab de verdad en Mac, puedes aprender dos atajos incluidos o añadir un pequeño selector de ventanas. Así funcionan los dos.</p>
+
+<h2 id="tldr">Resumen</h2>
+<ul>
+<li>Command–Tab cambia de app, no de ventana. Command–Acento grave pasa entre las ventanas de una misma app.</li>
+<li>Para ver todas las ventanas en una lista, añade un selector de ventanas. AltTab es gratis.</li>
+<li>Dormer, nuestra app, las muestra en el notch del MacBook con Opción–Tab. Cuesta 10,99 € en un solo pago, tras 14 días de prueba.</li>
+</ul>
+<h2 id="table-of-contents">Índice</h2>
+<ul>
+<li><a href="#mac-window-switchers">Formas de cambiar de ventana en un Mac, comparadas</a></li>
+<li><a href="#what-macos-gives-you">Lo que macOS ya hace</a></li>
+<li><a href="#alt-tab-in-the-notch-with-dormer">Alt tab en el notch con Dormer</a></li>
+<li><a href="#how-to-turn-it-on">Cómo activarlo</a></li>
+<li><a href="#make-it-yours">Hazlo funcionar a tu manera</a></li>
+<li><a href="#when-a-window-is-missing">Cuando falta una ventana</a></li>
+<li><a href="#faq">Preguntas frecuentes</a></li>
+<li><a href="#sources">Fuentes</a></li>
+</ul>
+
+<figure><img src="/blog/mac-alt-tab/apps-vs-windows.jpg" alt="Command-Tab muestra un icono por app, mientras que Opción-Tab muestra cada ventana por separado" width="1600" height="900" loading="lazy" decoding="async"></figure>
+
+<h2 id="mac-window-switchers">Formas de cambiar de ventana en un Mac, comparadas</h2>
+<div class="tbl"><table>
+<thead><tr><th>Opción</th><th>Precio</th><th>Requiere</th><th>Qué ves</th><th>Buscar escribiendo</th></tr></thead>
+<tbody>
+<tr><td>Command–Tab (incluido)</td><td>Gratis</td><td>Cualquier Mac</td><td>Un icono por app</td><td>No</td></tr>
+<tr><td><a href="https://alt-tab.app/">AltTab</a></td><td>Gratis, Pro opcional</td><td>macOS 12+</td><td>Cada ventana, con vista previa</td><td>Pro</td></tr>
+<tr><td><a href="https://dormernotch.com/">Dormer</a></td><td>10,99 € una vez, prueba de 14 días</td><td>macOS 14.2+, chip de Apple, notch</td><td>Cada ventana, en el notch</td><td>Sí</td></tr>
+</tbody></table></div>
+<p style="margin-top:14px">Dormer es nuestra app, así que ten eso en cuenta al leer nuestra opinión. Los datos sobre AltTab vienen de su propia web, consultada el 8 de diciembre de 2026.</p>
+<ul>
+<li><strong>Lo quieres gratis.</strong> Aprende los atajos de abajo o prueba AltTab. Es de código abierto y también funciona en Mac con Intel.</li>
+<li><strong>Tienes un notch.</strong> Dormer abre el selector en el notch, junto a tu música, tu calendario y el historial del portapapeles.</li>
+</ul>
+
+<h2 id="what-macos-gives-you">Lo que macOS ya hace</h2>
+<p>Antes de añadir nada, prueba los atajos del sistema. Apple los enumera en su <a href="https://support.apple.com/en-us/102650">página de atajos de teclado</a>.</p>
+<ul>
+<li><strong>Command–Tab.</strong> Pasa a la app abierta que usaste más recientemente.</li>
+<li><strong>Command–Acento grave (`).</strong> Cambia entre las ventanas de la app que estás usando. La tecla varía según el teclado. Suele ser la que está encima de Tab.</li>
+<li><strong>Control–Flecha arriba.</strong> Abre Mission Control, que reparte tus ventanas por la pantalla.</li>
+<li><strong>Control–Flecha abajo.</strong> Muestra todas las ventanas de la app en primer plano.</li>
+</ul>
+<p>La pega es que necesitas dos atajos distintos. Primero eliges la app y luego la ventana. Windows hace las dos cosas en un solo gesto.</p>
+
+<h2 id="alt-tab-in-the-notch-with-dormer">Alt tab en el notch con Dormer</h2>
+<p>Dormer está hecho para los MacBook con notch. Su selector de ventanas muestra con Opción–Tab todas las ventanas, la más reciente primero.</p>
+<figure><img src="/blog/mac-alt-tab/switcher-in-the-notch.jpg" alt="Seis ventanas numeradas en el notch de un MacBook, con la segunda seleccionada" width="1600" height="900" loading="lazy" decoding="async"></figure>
+<ol>
+<li>Mantén Opción y pulsa Tab. El notch se abre con tus ventanas.</li>
+<li>Pulsa Tab otra vez para avanzar, o Mayús–Tab para retroceder. También sirven las flechas y los números del 1 al 9.</li>
+<li>Suelta Opción para pasar a la ventana seleccionada. Esc cierra el selector.</li>
+</ol>
+<p>Si prefieres tomarte tu tiempo, haz que el selector siga abierto al soltar las teclas. Entonces puedes escribir parte de un título o del nombre de una app para encontrar una ventana y pulsar Retorno.</p>
+
+<h3>Cierra, oculta o mueve una ventana sin salir</h3>
+<p>Mientras mantienes el atajo, una letra actúa sobre la ventana seleccionada.</p>
+<figure><img src="/blog/mac-alt-tab/window-actions.jpg" alt="Seis teclas: W cierra, M minimiza, H oculta la app, Q sale de ella, F activa la pantalla completa, S envía a la siguiente pantalla" width="1600" height="900" loading="lazy" decoding="async"></figure>
+<ul>
+<li><strong>W</strong> cierra la ventana.</li>
+<li><strong>M</strong> la minimiza.</li>
+<li><strong>H</strong> oculta la app.</li>
+<li><strong>Q</strong> sale de la app.</li>
+<li><strong>F</strong> pasa a pantalla completa.</li>
+<li><strong>S</strong> envía la ventana a la siguiente pantalla.</li>
+</ul>
+
+<h2 id="how-to-turn-it-on">Cómo activarlo</h2>
+<ol>
+<li><strong>Revisa tu Mac.</strong> Dormer está hecho para MacBook con chip de Apple y notch, con macOS 14.2 (Sonoma) o posterior.</li>
+<li><strong>Descarga Dormer</strong> en <a href="https://dormernotch.com/">dormernotch.com</a>. No necesitas cuenta, y la prueba de 14 días de Dormer Pro empieza la primera vez que lo abres.</li>
+<li><strong>Activa el selector.</strong> Viene desactivado. Abre los ajustes de Dormer, ve a «Ventanas» y activa «Cambiar de ventana en el notch».</li>
+<li><strong>Permite Accesibilidad.</strong> macOS lo exige para que Dormer lea y abra tus ventanas. Sin ese permiso, el selector solo muestra apps y eliges con el ratón.</li>
+<li><strong>Añade vistas previas si quieres.</strong> Activa «Vistas previas de ventanas». macOS pedirá entonces acceso a la grabación de pantalla. Las imágenes se quedan en tu Mac, en memoria, mientras eliges.</li>
+</ol>
+
+<h2 id="make-it-yours">Hazlo funcionar a tu manera</h2>
+<ul>
+<li><strong>Otro atajo.</strong> Elige en su lugar Control–Opción–Tab, Control–Tab, Opción–Espacio o Control–Opción–Espacio.</li>
+<li><strong>Menos ventanas.</strong> Muestra solo la app activa, la pantalla actual o el escritorio actual.</li>
+<li><strong>Grupos.</strong> Ordena las ventanas por app, por escritorio o por pantalla.</li>
+<li><strong>Trackpad.</strong> Abre el selector con un toque de cuatro dedos.</li>
+</ul>
+
+<h2 id="when-a-window-is-missing">Cuando falta una ventana</h2>
+<ul>
+<li><strong>Está minimizada, oculta o en otro escritorio.</strong> Activa la opción que muestra esas ventanas.</li>
+<li><strong>Está en un escritorio que no has visitado desde que arrancó Dormer.</strong> Al elegirla se abre la app, porque macOS no permite saltar directamente.</li>
+<li><strong>Solo aparecen iconos de apps.</strong> Comprueba que Dormer tenga permiso de Accesibilidad.</li>
+<li><strong>Se abren dos selectores a la vez.</strong> Otra app usa el mismo atajo. Cámbialo en una de las dos.</li>
+</ul>
+
+<h2 id="faq">Preguntas frecuentes</h2>
+<h3>¿Existe alt tab en Mac?</h3>
+<p>Sí. Command–Tab cambia entre apps. Para cambiar entre las ventanas de una app, usa Command–Acento grave. Para ver todas las ventanas en una sola lista, necesitas una app selectora de ventanas.</p>
+<h3>¿Cómo cambio entre ventanas de la misma app en un Mac?</h3>
+<p>Pulsa Command–Acento grave, normalmente la tecla encima de Tab. Control–Flecha abajo también muestra todas las ventanas de la app en primer plano.</p>
+<h3>¿Hay una app de alt tab gratis para Mac?</h3>
+<p>Sí. AltTab es gratis y de código abierto, y ofrece una versión Pro de pago con extras como la búsqueda.</p>
+<h3>¿El selector de ventanas de Dormer es gratis?</h3>
+<p>Dormer se descarga gratis. El selector de ventanas forma parte de Dormer Pro, una licencia de pago único de 10,99 €, con una prueba gratuita de 14 días desde que abres Dormer por primera vez.</p>
+
+<h2 id="sources">Fuentes</h2>
+<ul>
+<li><a href="https://support.apple.com/en-us/102650">Mac keyboard shortcuts - Apple Support</a></li>
+<li><a href="https://alt-tab.app/">AltTab - web oficial</a></li>
+<li><a href="https://github.com/lwouis/alt-tab-macos">AltTab - GitHub</a></li>
+</ul>
+<h2 id="related">Guías relacionadas</h2>
+<ul>
+<li><a href="/es/blog/mac-volume-mixer/">Mezclador de volumen para Mac: ajusta el volumen de cada app</a></li>
+<li><a href="/es/blog/copy-paste-history-mac/">Historial del portapapeles en Mac: cómo ver lo que copiaste</a></li>
+<li><a href="/es/blog/macbook-notch-customization/">Personalizar el notch del MacBook: disposiciones, widgets y colores</a></li>
+</ul>
+
+<div class="cta"><p><strong>Prueba Dormer gratis.</strong> Para MacBook con chip de Apple y notch, con macOS 14.2 o posterior. La prueba de 14 días de Dormer Pro empieza al abrir Dormer por primera vez. Sin cuenta, sin tarjeta.</p><a class="btn" href="/es/">Consigue Dormer</a></div>
+</section>
+</main>
+<footer><div class="wrap">
+  <span>© 2026 Dormer</span> <a href="/es/">Volver a Dormer</a> <a href="/es/blog/">Blog</a> <a href="/es/compare/">Comparar apps para el notch</a> <a href="/es/changelog/">Versiones</a> <a href="/es/privacy/">Privacidad</a> <a href="https://github.com/Zerdoxy741/dormer">GitHub</a>
+</div></footer>
+</body>
+</html>

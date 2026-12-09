@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Timer su Mac: come impostarlo · Dormer</title>
+<meta name="description" content="Come impostare un timer sul Mac con l&#x27;app Orologio o Siri, e come tenere il conto alla rovescia nel notch del MacBook mentre lavori.">
+<meta name="theme-color" content="#1b2147">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon-96.png?v=3" type="image/png" sizes="96x96">
+<link rel="icon" href="/logo.svg?v=3" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3">
+<link rel="canonical" href="https://dormernotch.com/it/blog/mac-timer-widget/">
+<link rel="alternate" hreflang="en" href="https://dormernotch.com/blog/mac-timer-widget/">
+<link rel="alternate" hreflang="fr" href="https://dormernotch.com/fr/blog/mac-timer-widget/">
+<link rel="alternate" hreflang="de" href="https://dormernotch.com/de/blog/mac-timer-widget/">
+<link rel="alternate" hreflang="es" href="https://dormernotch.com/es/blog/mac-timer-widget/">
+<link rel="alternate" hreflang="it" href="https://dormernotch.com/it/blog/mac-timer-widget/">
+<link rel="alternate" hreflang="pt-BR" href="https://dormernotch.com/pt-br/blog/mac-timer-widget/">
+<link rel="alternate" hreflang="ru" href="https://dormernotch.com/ru/blog/mac-timer-widget/">
+<link rel="alternate" hreflang="ja" href="https://dormernotch.com/ja/blog/mac-timer-widget/">
+<link rel="alternate" hreflang="zh-Hans" href="https://dormernotch.com/zh/blog/mac-timer-widget/">
+<link rel="alternate" hreflang="hi" href="https://dormernotch.com/hi/blog/mac-timer-widget/">
+<link rel="alternate" hreflang="ar" href="https://dormernotch.com/ar/blog/mac-timer-widget/">
+<link rel="alternate" hreflang="x-default" href="https://dormernotch.com/blog/mac-timer-widget/">
+<link rel="alternate" type="application/rss+xml" title="Blog di Dormer" href="https://dormernotch.com/blog/feed.xml">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Widget timer per Mac: il conto alla rovescia sempre in vista">
+<meta property="og:description" content="Come impostare un timer sul Mac con l&#x27;app Orologio o Siri, e come tenere il conto alla rovescia nel notch del MacBook mentre lavori.">
+<meta property="og:image" content="https://dormernotch.com/blog/mac-timer-widget/cover.jpg">
+<meta property="og:url" content="https://dormernotch.com/it/blog/mac-timer-widget/">
+<meta property="og:site_name" content="Dormer">
+<meta property="article:published_time" content="2026-12-08">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Widget timer per Mac: il conto alla rovescia sempre in vista", "description": "Come impostare un timer sul Mac con l'app Orologio o Siri, e come tenere il conto alla rovescia nel notch del MacBook mentre lavori.", "image": "https://dormernotch.com/blog/mac-timer-widget/cover.jpg", "datePublished": "2026-12-08", "dateModified": "2026-12-08", "inLanguage": "it", "mainEntityOfPage": "https://dormernotch.com/it/blog/mac-timer-widget/", "author": {"@type": "Organization", "name": "Dormer", "url": "https://dormernotch.com/it/"}, "publisher": {"@type": "Organization", "name": "Dormer", "logo": {"@type": "ImageObject", "url": "https://dormernotch.com/icon.png"}}}]</script>
+<link rel="preload" href="/fonts/young-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/figtree-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/figtree-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<style>@font-face {font-family: 'Young Serif';font-style: normal;font-weight: 400;font-display: swap;src: url(/fonts/young-serif-latin-400-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}@font-face {font-family: 'Young Serif';font-style: normal;font-weight: 400;font-display: swap;src: url(/fonts/young-serif-latin-ext-400-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 400;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-400-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 400;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-ext-400-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 500;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-500-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 500;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-ext-500-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 600;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-600-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 600;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-ext-600-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 700;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-700-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 700;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-ext-700-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}</style>
+<style>
+:root{--sky:#1b2147;--sky2:#141936;--deep:#0f1330;--lamp:#ffcf70;--lamp-ink:#241c33;--ink:#f3ead8;--mist:#b3b8da;--faint:#8a91bb;--line:rgba(243,234,216,.13);--line2:rgba(243,234,216,.24);--serif:"Young Serif",Georgia,serif;--sans:"Figtree",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{overflow-x:clip;background:var(--deep);scrollbar-color:#6b4a5a var(--deep)}
+body{background:linear-gradient(180deg,var(--sky) 0,var(--sky) 900px,var(--sky2) 2200px,var(--deep) 100%);color:var(--ink);font:17px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
+::selection{background:var(--lamp);color:var(--lamp-ink)}
+:focus-visible{outline:2px solid var(--lamp);outline-offset:3px;border-radius:6px}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+.narrow{max-width:820px}
+nav{position:sticky;top:0;z-index:5;background:rgba(27,33,71,.94);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:16px;height:64px}
+.brand{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-size:21px}
+.brand img{width:30px;height:30px;border-radius:8px}
+.sp{margin-left:auto}
+.lang{display:inline-block;border:1px solid var(--line2);border-radius:8px;padding:4px 9px;font-size:13px;font-weight:600;color:var(--mist)}
+.lang:hover{color:var(--ink);border-color:var(--ink)}
+.navlink{font-size:15px;font-weight:600;color:var(--mist)}
+.navlink:hover,.navlink[aria-current]{color:var(--lamp)}
+.btn{display:inline-flex;align-items:center;gap:9px;border-radius:12px;padding:14px 22px;font-weight:600;font-size:16px;background:var(--lamp);color:var(--lamp-ink);transition:background .2s,box-shadow .2s}
+.btn:hover{background:#ffdb8f;box-shadow:0 10px 28px -8px rgba(255,207,112,.55)}
+.btn.sm{padding:9px 15px;font-size:14.5px;border-radius:10px}
+header{padding:84px 0 20px}
+h1,h2{font-family:var(--serif);font-weight:400;letter-spacing:-.012em;text-wrap:balance}
+h1{font-size:clamp(38px,5.8vw,68px);line-height:1.02;max-width:16ch}
+.lead{color:var(--mist);font-size:19px;margin-top:20px;max-width:62ch}
+section{padding:56px 0}
+h2{font-size:clamp(28px,3.4vw,38px);line-height:1.12;margin-bottom:22px}
+footer{border-top:1px solid var(--line);padding:30px 0 44px;font-size:14.5px;color:var(--faint)}
+footer .wrap{display:flex;gap:20px;flex-wrap:wrap}
+footer a:hover{color:var(--ink)}
+.doc h2{margin-top:44px}.doc h2:first-child{margin-top:0}.doc h3{font-size:18px;font-weight:600;margin-top:22px}
+.doc p,.doc li{color:var(--mist);max-width:68ch}.doc p+p{margin-top:12px}.doc ul{margin:10px 0 0 22px}.doc li{margin-top:6px}
+.doc strong{color:var(--ink);font-weight:600}.doc a{text-decoration:underline;text-underline-offset:3px}.doc a:hover{color:var(--ink)}
+.doc code{font-size:14px;background:rgba(243,234,216,.08);border-radius:6px;padding:2px 6px;word-break:break-all}
+.doc pre{background:rgba(243,234,216,.06);border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-top:10px;overflow-x:auto;font-size:14px;color:var(--ink)}
+.updated{color:var(--faint);font-size:14px;margin-top:14px}
+.rel{border-top:1px solid var(--line);padding-top:22px;margin-top:26px}.rel:first-of-type{border-top:0;margin-top:0;padding-top:0}
+.rel h3{margin-top:0;font-family:var(--serif);font-weight:400;font-size:24px}.rel .when{color:var(--faint);font-size:14px;margin-top:2px}
+.rel h4{margin:18px 0 6px;font-size:16px;font-weight:600;color:var(--lamp)}
+.rel .sum{color:var(--faint);font-size:13.5px;margin-top:10px}
+@media (max-width:640px){header{padding-top:56px}.wrap{padding:0 18px}.brand span{display:none}nav .wrap{gap:12px}}
+.doc h2{scroll-margin-top:80px}.doc ol{margin:10px 0 0 22px}.doc ol li{padding-left:4px}
+.doc figure{margin:28px 0 0}.doc figure img,.cover img{display:block;width:100%;height:auto;border-radius:14px;border:1px solid var(--line)}
+.cover{margin:26px 0 8px}.byline{color:var(--faint);font-size:14px;margin-top:14px}
+.cta{margin-top:44px;padding:22px 24px;border:1px solid var(--line);border-radius:14px;background:rgba(243,234,216,.04)}
+.cta p{margin:0}.cta a.btn{display:inline-block;margin-top:14px;background:var(--lamp,#ffcf70);color:#1b2147;font-weight:600;
+text-decoration:none;padding:10px 18px;border-radius:10px}.cta a.btn:hover{color:#1b2147;filter:brightness(1.05)}
+.posts{list-style:none;margin:0!important;padding:0}.posts li{border-top:1px solid var(--line);padding:22px 0;margin:0!important;max-width:none}
+.posts li:first-child{border-top:0;padding-top:0}.posts a{text-decoration:none!important;color:var(--ink);font-family:var(--serif);font-size:24px;line-height:1.25}
+.doc table{width:100%;border-collapse:collapse;margin-top:18px;font-size:15px}.doc th,.doc td{text-align:left;vertical-align:top;padding:10px 12px;border-bottom:1px solid var(--line)}
+.doc th{color:var(--ink);font-weight:600;border-bottom-color:var(--line2)}.doc .tbl{overflow-x:auto}
+.posts a:hover{text-decoration:underline!important}.posts p{margin-top:6px}.posts .when{color:var(--faint);font-size:14px;margin-top:6px}
+</style>
+<style id="lm-css">
+.lm{position:relative;font-size:13px;font-family:inherit}
+.lm summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:7px;border:1px solid var(--line2,rgba(243,234,216,.24));border-radius:8px;padding:4px 9px;font-weight:600;color:var(--mist,#b3b8da);user-select:none}
+.lm summary::-webkit-details-marker{display:none}
+.lm summary::after{content:"";width:5px;height:5px;border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(45deg) translateY(-2px)}
+.lm summary:hover,.lm[open] summary{color:var(--ink,#f3ead8);border-color:var(--ink,#f3ead8)}
+.lm ul{position:absolute;inset-inline-end:0;top:calc(100% + 8px);z-index:80;list-style:none;margin:0;padding:6px;min-width:200px;max-height:75vh;overflow:auto;background:#141936;border:1px solid var(--line2,rgba(243,234,216,.24));border-radius:12px;box-shadow:0 14px 34px rgba(0,0,0,.45)}
+.lm li{margin:0;padding:0}
+.lm li a{display:block;padding:9px 12px;border-radius:8px;color:var(--ink,#f3ead8);white-space:nowrap;text-decoration:none;font-size:15px}
+.lm li a:hover,.lm li a:focus-visible{background:rgba(243,234,216,.12)}
+.lm li a[aria-current]{color:var(--lamp,#ffcf70);font-weight:600}
+.mt{max-width:1120px;margin:0 auto;padding:12px 24px}
+.mt p{margin:0;padding:10px 14px;border:1px solid var(--line2,rgba(243,234,216,.24));border-inline-start:4px solid var(--lamp,#ffcf70);border-radius:10px;background:rgba(255,207,112,.1);color:var(--ink,#f3ead8);font-size:15px;line-height:1.5}
+.mt a{text-decoration:underline;text-underline-offset:3px}
+</style>
+<script>document.addEventListener('keydown',function(e){if(e.key==='Escape'){var m=document.querySelector('.lm[open]');if(m){m.open=false;m.querySelector('summary').focus()}}});
+document.addEventListener('click',function(e){var m=document.querySelector('.lm[open]');if(m&&!m.contains(e.target))m.open=false});</script>
+<style id="lx">html:lang(de) body,html:lang(ru) body,html:lang(hi) body{overflow-wrap:break-word;hyphens:auto}html:lang(de) :is(h1,h2,h3,h4,.btn,.card,li,td,th),html:lang(ru) :is(h1,h2,h3,h4,.btn,.card,li,td,th),html:lang(hi) :is(h1,h2,h3,h4,.btn,.card,li,td,th){overflow-wrap:break-word;hyphens:auto;min-width:0}html:lang(de) h1,html:lang(ru) h1,html:lang(de) h2,html:lang(ru) h2{font-size-adjust:none}</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "it", "mainEntity": [{"@type": "Question", "name": "Come metto un timer sul Mac?", "acceptedAnswer": {"@type": "Answer", "text": "Apri Orologio, fai clic su Timer, imposta il tempo e fai clic su Avvia. Puoi anche chiedere a Siri."}}, {"@type": "Question", "name": "Posso avviare più di un timer sul Mac?", "acceptedAnswer": {"@type": "Answer", "text": "Sì. In Orologio aggiungi timer con il pulsante più. Anche Dormer ne gestisce diversi."}}, {"@type": "Question", "name": "Il timer continua se il Mac va in stop?", "acceptedAnswer": {"@type": "Answer", "text": "Apple dice che un timer di Orologio continua se il Mac va in stop."}}, {"@type": "Question", "name": "Il timer di Dormer è gratuito?", "acceptedAnswer": {"@type": "Answer", "text": "Sì. Timer e sessioni di concentrazione sono nella versione gratuita."}}]}</script>
+</head>
+<body>
+<nav><div class="wrap">
+  <a class="brand" href="/it/" aria-label="Dormer"><img src="/icon-64.png?v=2" alt="Dormer logo" width="32" height="32"><span>Dormer</span></a> <span class="sp"></span> <a class="navlink" href="/it/blog/">Blog</a> <a class="navlink" href="/it/">Home</a>
+</div></nav>
+<header><div class="wrap narrow">
+  <h1>Widget timer per Mac: il conto alla rovescia sempre in vista</h1>
+  <p class="byline">Dal team di Dormer · <time datetime="2026-12-08">8 dicembre 2026</time></p>
+  <figure class="cover"><img src="/blog/mac-timer-widget/cover.jpg" alt="Un grande timer da cucina sotto il notch di un MacBook, con un gatto che dorme" width="1260" height="720" fetchpriority="high"></figure>
+</div></header>
+<main class="wrap narrow doc">
+<section>
+<p>Imposti un timer, passi a un'altra app e perdi di vista il conto alla rovescia. Un widget timer per Mac dovrebbe mostrare il tempo rimasto mentre lavori. L'app Orologio di macOS ha i timer. Questa guida spiega come impostarne uno e come mostrare un conto alla rovescia nel notch del MacBook.</p>
+
+<h2 id="tldr">In breve</h2>
+<ul>
+<li>Per impostare un timer sul Mac, apri Orologio, fai clic su Timer, imposta il tempo e fai clic su Avvia.</li>
+<li>L'app Orologio e Siri sono incluse e gratuite.</li>
+<li>Dormer, la nostra app, mostra il conto alla rovescia nel notch del MacBook. Il timer è gratuito, e con Dormer Pro (10,99 €, una tantum) il notch si illumina man mano che passa il tempo.</li>
+</ul>
+<h2 id="table-of-contents">Indice</h2>
+<ul>
+<li><a href="#clock-app">Impostare un timer su Mac con l'app Orologio</a></li>
+<li><a href="#siri-and-widgets">Siri e il widget Orologio</a></li>
+<li><a href="#timer-in-the-notch">Un'app timer per Mac, nel notch</a></li>
+<li><a href="#which-one">Quale timer per Mac conviene usare?</a></li>
+<li><a href="#turn-it-on">Attiva il timer di Dormer</a></li>
+<li><a href="#faq">Domande frequenti</a></li>
+<li><a href="#sources">Fonti</a></li>
+</ul>
+
+<figure><img src="/blog/mac-timer-widget/ways-to-time.jpg" alt="Quattro modi per avviare un timer sul Mac: l&#x27;app Orologio, la voce, un widget e il notch" width="1600" height="900" loading="lazy" decoding="async"></figure>
+
+<h2 id="clock-app">Impostare un timer su Mac con l'app Orologio</h2>
+<p>Questi passaggi vengono dalla guida Apple ai <a href="https://support.apple.com/guide/clock-mac/set-timers-apdw3d5aebf9/mac">timer in Orologio</a>.</p>
+<ol>
+<li>Apri l'app Orologio.</li>
+<li>Fai clic su Timer in cima alla finestra.</li>
+<li>Imposta ore, minuti e secondi.</li>
+<li>Fai clic su Avvia. Il timer continua anche se apri un'altra app o il Mac va in stop.</li>
+</ol>
+<p>Puoi avviare più timer insieme e dare a ciascuno un nome e un suono. Come timer di spegnimento, apri il menu «Al termine» e scegli «Interrompi riproduzione». Musica o video si fermano allo scadere del tempo.</p>
+
+<h2 id="siri-and-widgets">Siri e il widget Orologio</h2>
+<ul>
+<li><strong>Chiedi a Siri.</strong> Con Siri attivo, di' qualcosa come «Imposta un timer pizza di 12 minuti».</li>
+<li><strong>Fai clic sul widget Orologio.</strong> Apple suggerisce di fare clic sull'ora nella barra dei menu, poi sul widget Orologio, per aprire l'app.</li>
+<li><strong>Metti i widget sulla scrivania.</strong> Fai Control-clic sullo sfondo e scegli <a href="https://support.apple.com/guide/mac-help/add-and-customize-widgets-mchl52be5da5/mac">Modifica widget</a>. Le finestre aperte li coprono.</li>
+</ul>
+
+<h2 id="timer-in-the-notch">Un'app timer per Mac, nel notch</h2>
+<p>Dormer aggiunge un timer gratuito al notch del MacBook. Mentre scorre, il notch chiuso mostra un anello di avanzamento in cima allo schermo.</p>
+<figure><img src="/blog/mac-timer-widget/dial-in-the-notch.jpg" alt="Un quadrante del timer in un notch aperto e un piccolo anello di avanzamento sul notch chiuso" width="1600" height="900" loading="lazy" decoding="async"></figure>
+<ul>
+<li><strong>Gira il quadrante o scrivi.</strong> Un giro sono 60 minuti. Puoi anche scrivere «40», «1h20» o «1:30».</li>
+<li><strong>Più timer.</strong> Controlla il tè e il bucato insieme.</li>
+<li><strong>Sessioni di concentrazione.</strong> Scegli Pomodoro, lavoro profondo o durate tue. Hanno pause, attività e statistiche settimanali.</li>
+<li><strong>Usa la scorciatoia.</strong> Control–Opzione–Comando–Spazio avvia o mette in pausa una sessione da qualsiasi app.</li>
+</ul>
+<p>Con Dormer Pro, la luce attorno al notch si riempie col passare del tempo. Per configurare il resto, leggi la guida per <a href="/it/blog/macbook-notch-customization/">personalizzare il notch del MacBook</a>.</p>
+
+<h3>Avviarlo da un comando rapido o da uno script</h3>
+<p>Puoi controllare Dormer con dei link. Aprire <code>dormer://focus?min=25</code> avvia 25 minuti di concentrazione, <code>dormer://pause</code> mette in pausa e <code>dormer://stop</code> ferma. Usa l'azione «Apri URL» in Comandi Rapidi.</p>
+
+<h2 id="which-one">Quale timer per Mac conviene usare?</h2>
+<div class="tbl"><table>
+<thead><tr><th>Metodo</th><th>Prezzo</th><th>Adatto a</th><th>Dove lo vedi</th></tr></thead>
+<tbody>
+<tr><td>App Orologio (inclusa)</td><td>Gratis</td><td>Cucina, bucato, ora di dormire</td><td>Nell'app Orologio</td></tr>
+<tr><td>Siri (incluso)</td><td>Gratis</td><td>Partire senza clic</td><td>In Orologio</td></tr>
+<tr><td><a href="https://dormernotch.com/">Dormer</a></td><td>Timer gratuito</td><td>Lavoro e concentrazione</td><td>Nel notch</td></tr>
+</tbody></table></div>
+<p style="margin-top:14px">Dormer è la nostra app, quindi pesa il nostro parere di conseguenza. Richiede un MacBook con chip Apple e macOS 14.2 o successivo. Se cronometri solo la pasta, basta Orologio.</p>
+
+<h2 id="turn-it-on">Attiva il timer di Dormer</h2>
+<ol>
+<li>Scarica Dormer da <a href="https://dormernotch.com/">dormernotch.com</a>.</li>
+<li>Apri il notch e vai alla scheda Timer. Se non la vedi, aggiungila in Impostazioni > Disposizione, tra le schede del notch.</li>
+<li>Gira il quadrante o scrivi una durata, poi premi Invio.</li>
+</ol>
+
+<h2 id="faq">Domande frequenti</h2>
+<h3>Come metto un timer sul Mac?</h3>
+<p>Apri Orologio, fai clic su Timer, imposta il tempo e fai clic su Avvia. Puoi anche chiedere a Siri.</p>
+<h3>Posso avviare più di un timer sul Mac?</h3>
+<p>Sì. In Orologio aggiungi timer con il pulsante più. Anche Dormer ne gestisce diversi.</p>
+<h3>Il timer continua se il Mac va in stop?</h3>
+<p>Apple dice che un timer di Orologio continua se il Mac va in stop.</p>
+<h3>Il timer di Dormer è gratuito?</h3>
+<p>Sì. Timer e sessioni di concentrazione sono nella versione gratuita.</p>
+
+<h2 id="sources">Fonti</h2>
+<ul>
+<li><a href="https://support.apple.com/guide/clock-mac/set-timers-apdw3d5aebf9/mac">Impostare timer in Orologio sul Mac, Supporto Apple</a></li>
+<li><a href="https://support.apple.com/guide/mac-help/add-and-customize-widgets-mchl52be5da5/mac">Aggiungere e personalizzare i widget sul Mac, Supporto Apple</a></li>
+</ul>
+<h2 id="related">Guide correlate</h2>
+<ul>
+<li><a href="/it/blog/mac-file-shelf-airdrop/">Ripiano file per Mac: AirDrop direttamente dal notch</a></li>
+<li><a href="/it/blog/mac-alt-tab/">Alt Tab su Mac: passa tra le finestre come su Windows</a></li>
+<li><a href="/it/blog/mac-volume-mixer/">Mixer volume per Mac: regola il volume di ogni app</a></li>
+</ul>
+
+<div class="cta"><p><strong>Prova Dormer gratis.</strong> Per MacBook con chip Apple e notch, con macOS 14.2 o successivo. La prova di 14 giorni di Dormer Pro inizia alla prima apertura di Dormer. Nessun account, nessuna carta.</p><a class="btn" href="/it/">Scarica Dormer</a></div>
+</section>
+</main>
+<footer><div class="wrap">
+  <span>© 2026 Dormer</span> <a href="/it/">Torna a Dormer</a> <a href="/it/blog/">Blog</a> <a href="/it/compare/">Confronta le app per il notch</a> <a href="/it/changelog/">Versioni</a> <a href="/it/privacy/">Privacy</a> <a href="https://github.com/Zerdoxy741/dormer">GitHub</a>
+</div></footer>
+</body>
+</html>

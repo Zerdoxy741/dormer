@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AirDrop sur Mac : envoyer des fichiers depuis une étagère · Dormer</title>
+<meta name="description" content="Comment utiliser AirDrop sur un Mac, et ajouter à l’encoche du MacBook une étagère pour rassembler des fichiers, les alléger et les envoyer plus tard.">
+<meta name="theme-color" content="#1b2147">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon-96.png?v=3" type="image/png" sizes="96x96">
+<link rel="icon" href="/logo.svg?v=3" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3">
+<link rel="canonical" href="https://dormernotch.com/fr/blog/mac-file-shelf-airdrop/">
+<link rel="alternate" hreflang="en" href="https://dormernotch.com/blog/mac-file-shelf-airdrop/">
+<link rel="alternate" hreflang="fr" href="https://dormernotch.com/fr/blog/mac-file-shelf-airdrop/">
+<link rel="alternate" hreflang="de" href="https://dormernotch.com/de/blog/mac-file-shelf-airdrop/">
+<link rel="alternate" hreflang="es" href="https://dormernotch.com/es/blog/mac-file-shelf-airdrop/">
+<link rel="alternate" hreflang="it" href="https://dormernotch.com/it/blog/mac-file-shelf-airdrop/">
+<link rel="alternate" hreflang="pt-BR" href="https://dormernotch.com/pt-br/blog/mac-file-shelf-airdrop/">
+<link rel="alternate" hreflang="ru" href="https://dormernotch.com/ru/blog/mac-file-shelf-airdrop/">
+<link rel="alternate" hreflang="ja" href="https://dormernotch.com/ja/blog/mac-file-shelf-airdrop/">
+<link rel="alternate" hreflang="zh-Hans" href="https://dormernotch.com/zh/blog/mac-file-shelf-airdrop/">
+<link rel="alternate" hreflang="hi" href="https://dormernotch.com/hi/blog/mac-file-shelf-airdrop/">
+<link rel="alternate" hreflang="ar" href="https://dormernotch.com/ar/blog/mac-file-shelf-airdrop/">
+<link rel="alternate" hreflang="x-default" href="https://dormernotch.com/blog/mac-file-shelf-airdrop/">
+<link rel="alternate" type="application/rss+xml" title="Blog Dormer" href="https://dormernotch.com/blog/feed.xml">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Étagère à fichiers sur Mac : AirDrop depuis l’encoche">
+<meta property="og:description" content="Comment utiliser AirDrop sur un Mac, et ajouter à l’encoche du MacBook une étagère pour rassembler des fichiers, les alléger et les envoyer plus tard.">
+<meta property="og:image" content="https://dormernotch.com/blog/mac-file-shelf-airdrop/cover.jpg">
+<meta property="og:url" content="https://dormernotch.com/fr/blog/mac-file-shelf-airdrop/">
+<meta property="og:site_name" content="Dormer">
+<meta property="article:published_time" content="2026-12-08">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Étagère à fichiers sur Mac : AirDrop depuis l’encoche", "description": "Comment utiliser AirDrop sur un Mac, et ajouter à l’encoche du MacBook une étagère pour rassembler des fichiers, les alléger et les envoyer plus tard.", "image": "https://dormernotch.com/blog/mac-file-shelf-airdrop/cover.jpg", "datePublished": "2026-12-08", "dateModified": "2026-12-08", "inLanguage": "fr", "mainEntityOfPage": "https://dormernotch.com/fr/blog/mac-file-shelf-airdrop/", "author": {"@type": "Organization", "name": "Dormer", "url": "https://dormernotch.com/fr/"}, "publisher": {"@type": "Organization", "name": "Dormer", "logo": {"@type": "ImageObject", "url": "https://dormernotch.com/icon.png"}}}]</script>
+<link rel="preload" href="/fonts/young-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/figtree-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/figtree-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<style>@font-face {font-family: 'Young Serif';font-style: normal;font-weight: 400;font-display: swap;src: url(/fonts/young-serif-latin-400-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}@font-face {font-family: 'Young Serif';font-style: normal;font-weight: 400;font-display: swap;src: url(/fonts/young-serif-latin-ext-400-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 400;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-400-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 400;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-ext-400-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 500;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-500-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 500;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-ext-500-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 600;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-600-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 600;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-ext-600-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 700;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-700-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 700;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-ext-700-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}</style>
+<style>
+:root{--sky:#1b2147;--sky2:#141936;--deep:#0f1330;--lamp:#ffcf70;--lamp-ink:#241c33;--ink:#f3ead8;--mist:#b3b8da;--faint:#8a91bb;--line:rgba(243,234,216,.13);--line2:rgba(243,234,216,.24);--serif:"Young Serif",Georgia,serif;--sans:"Figtree",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{overflow-x:clip;background:var(--deep);scrollbar-color:#6b4a5a var(--deep)}
+body{background:linear-gradient(180deg,var(--sky) 0,var(--sky) 900px,var(--sky2) 2200px,var(--deep) 100%);color:var(--ink);font:17px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
+::selection{background:var(--lamp);color:var(--lamp-ink)}
+:focus-visible{outline:2px solid var(--lamp);outline-offset:3px;border-radius:6px}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+.narrow{max-width:820px}
+nav{position:sticky;top:0;z-index:5;background:rgba(27,33,71,.94);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:16px;height:64px}
+.brand{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-size:21px}
+.brand img{width:30px;height:30px;border-radius:8px}
+.sp{margin-left:auto}
+.lang{display:inline-block;border:1px solid var(--line2);border-radius:8px;padding:4px 9px;font-size:13px;font-weight:600;color:var(--mist)}
+.lang:hover{color:var(--ink);border-color:var(--ink)}
+.navlink{font-size:15px;font-weight:600;color:var(--mist)}
+.navlink:hover,.navlink[aria-current]{color:var(--lamp)}
+.btn{display:inline-flex;align-items:center;gap:9px;border-radius:12px;padding:14px 22px;font-weight:600;font-size:16px;background:var(--lamp);color:var(--lamp-ink);transition:background .2s,box-shadow .2s}
+.btn:hover{background:#ffdb8f;box-shadow:0 10px 28px -8px rgba(255,207,112,.55)}
+.btn.sm{padding:9px 15px;font-size:14.5px;border-radius:10px}
+header{padding:84px 0 20px}
+h1,h2{font-family:var(--serif);font-weight:400;letter-spacing:-.012em;text-wrap:balance}
+h1{font-size:clamp(38px,5.8vw,68px);line-height:1.02;max-width:16ch}
+.lead{color:var(--mist);font-size:19px;margin-top:20px;max-width:62ch}
+section{padding:56px 0}
+h2{font-size:clamp(28px,3.4vw,38px);line-height:1.12;margin-bottom:22px}
+footer{border-top:1px solid var(--line);padding:30px 0 44px;font-size:14.5px;color:var(--faint)}
+footer .wrap{display:flex;gap:20px;flex-wrap:wrap}
+footer a:hover{color:var(--ink)}
+.doc h2{margin-top:44px}.doc h2:first-child{margin-top:0}.doc h3{font-size:18px;font-weight:600;margin-top:22px}
+.doc p,.doc li{color:var(--mist);max-width:68ch}.doc p+p{margin-top:12px}.doc ul{margin:10px 0 0 22px}.doc li{margin-top:6px}
+.doc strong{color:var(--ink);font-weight:600}.doc a{text-decoration:underline;text-underline-offset:3px}.doc a:hover{color:var(--ink)}
+.doc code{font-size:14px;background:rgba(243,234,216,.08);border-radius:6px;padding:2px 6px;word-break:break-all}
+.doc pre{background:rgba(243,234,216,.06);border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-top:10px;overflow-x:auto;font-size:14px;color:var(--ink)}
+.updated{color:var(--faint);font-size:14px;margin-top:14px}
+.rel{border-top:1px solid var(--line);padding-top:22px;margin-top:26px}.rel:first-of-type{border-top:0;margin-top:0;padding-top:0}
+.rel h3{margin-top:0;font-family:var(--serif);font-weight:400;font-size:24px}.rel .when{color:var(--faint);font-size:14px;margin-top:2px}
+.rel h4{margin:18px 0 6px;font-size:16px;font-weight:600;color:var(--lamp)}
+.rel .sum{color:var(--faint);font-size:13.5px;margin-top:10px}
+@media (max-width:640px){header{padding-top:56px}.wrap{padding:0 18px}.brand span{display:none}nav .wrap{gap:12px}}
+.doc h2{scroll-margin-top:80px}.doc ol{margin:10px 0 0 22px}.doc ol li{padding-left:4px}
+.doc figure{margin:28px 0 0}.doc figure img,.cover img{display:block;width:100%;height:auto;border-radius:14px;border:1px solid var(--line)}
+.cover{margin:26px 0 8px}.byline{color:var(--faint);font-size:14px;margin-top:14px}
+.cta{margin-top:44px;padding:22px 24px;border:1px solid var(--line);border-radius:14px;background:rgba(243,234,216,.04)}
+.cta p{margin:0}.cta a.btn{display:inline-block;margin-top:14px;background:var(--lamp,#ffcf70);color:#1b2147;font-weight:600;
+text-decoration:none;padding:10px 18px;border-radius:10px}.cta a.btn:hover{color:#1b2147;filter:brightness(1.05)}
+.posts{list-style:none;margin:0!important;padding:0}.posts li{border-top:1px solid var(--line);padding:22px 0;margin:0!important;max-width:none}
+.posts li:first-child{border-top:0;padding-top:0}.posts a{text-decoration:none!important;color:var(--ink);font-family:var(--serif);font-size:24px;line-height:1.25}
+.doc table{width:100%;border-collapse:collapse;margin-top:18px;font-size:15px}.doc th,.doc td{text-align:left;vertical-align:top;padding:10px 12px;border-bottom:1px solid var(--line)}
+.doc th{color:var(--ink);font-weight:600;border-bottom-color:var(--line2)}.doc .tbl{overflow-x:auto}
+.posts a:hover{text-decoration:underline!important}.posts p{margin-top:6px}.posts .when{color:var(--faint);font-size:14px;margin-top:6px}
+</style>
+<style id="lm-css">
+.lm{position:relative;font-size:13px;font-family:inherit}
+.lm summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:7px;border:1px solid var(--line2,rgba(243,234,216,.24));border-radius:8px;padding:4px 9px;font-weight:600;color:var(--mist,#b3b8da);user-select:none}
+.lm summary::-webkit-details-marker{display:none}
+.lm summary::after{content:"";width:5px;height:5px;border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(45deg) translateY(-2px)}
+.lm summary:hover,.lm[open] summary{color:var(--ink,#f3ead8);border-color:var(--ink,#f3ead8)}
+.lm ul{position:absolute;inset-inline-end:0;top:calc(100% + 8px);z-index:80;list-style:none;margin:0;padding:6px;min-width:200px;max-height:75vh;overflow:auto;background:#141936;border:1px solid var(--line2,rgba(243,234,216,.24));border-radius:12px;box-shadow:0 14px 34px rgba(0,0,0,.45)}
+.lm li{margin:0;padding:0}
+.lm li a{display:block;padding:9px 12px;border-radius:8px;color:var(--ink,#f3ead8);white-space:nowrap;text-decoration:none;font-size:15px}
+.lm li a:hover,.lm li a:focus-visible{background:rgba(243,234,216,.12)}
+.lm li a[aria-current]{color:var(--lamp,#ffcf70);font-weight:600}
+.mt{max-width:1120px;margin:0 auto;padding:12px 24px}
+.mt p{margin:0;padding:10px 14px;border:1px solid var(--line2,rgba(243,234,216,.24));border-inline-start:4px solid var(--lamp,#ffcf70);border-radius:10px;background:rgba(255,207,112,.1);color:var(--ink,#f3ead8);font-size:15px;line-height:1.5}
+.mt a{text-decoration:underline;text-underline-offset:3px}
+</style>
+<script>document.addEventListener('keydown',function(e){if(e.key==='Escape'){var m=document.querySelector('.lm[open]');if(m){m.open=false;m.querySelector('summary').focus()}}});
+document.addEventListener('click',function(e){var m=document.querySelector('.lm[open]');if(m&&!m.contains(e.target))m.open=false});</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "fr", "mainEntity": [{"@type": "Question", "name": "Existe-t-il une étagère à fichiers sur Mac ?", "acceptedAnswer": {"@type": "Answer", "text": "macOS n’en propose pas dans l’encoche. Tu peux en ajouter une avec une app comme Dormer."}}, {"@type": "Question", "name": "Peut-on envoyer plusieurs fichiers d’un coup avec AirDrop ?", "acceptedAnswer": {"@type": "Answer", "text": "Oui. Sélectionne-les ensemble dans le Finder et partage-les, ou rassemble-les sur l’étagère et envoie-les ensemble."}}, {"@type": "Question", "name": "L’étagère déplace-t-elle ou copie-t-elle mes fichiers ?", "acceptedAnswer": {"@type": "Answer", "text": "Déposer un fichier sur l’étagère de Dormer ne le déplace pas. Il reste dans son dossier."}}, {"@type": "Question", "name": "Pourquoi AirDrop ne marche pas entre mon Mac et mon iPhone ?", "acceptedAnswer": {"@type": "Answer", "text": "Active le Wi-Fi et le Bluetooth sur les deux appareils et rapproche-les. Vérifie de qui l’iPhone accepte des fichiers. Apple conseille aussi de redémarrer."}}]}</script>
+</head>
+<body>
+<nav><div class="wrap">
+  <a class="brand" href="/fr/" aria-label="Dormer"><img src="/icon-64.png?v=2" alt="Logo Dormer" width="32" height="32"><span>Dormer</span></a> <span class="sp"></span> <!--langmenu--><details class="lm"><summary aria-label="Langue : Français">FR</summary><ul><li><a href="/fr/blog/mac-file-shelf-airdrop/" lang="en" hreflang="en" onclick="try{localStorage.setItem('lang','en')}catch(e){}">English</a></li><li><a href="/fr/blog/mac-file-shelf-airdrop/" lang="fr" hreflang="fr" aria-current="true" onclick="try{localStorage.setItem('lang','fr')}catch(e){}">Français</a></li><li><a href="/de/blog/mac-file-shelf-airdrop/" lang="de" hreflang="de" onclick="try{localStorage.setItem('lang','de')}catch(e){}">Deutsch</a></li><li><a href="/es/blog/mac-file-shelf-airdrop/" lang="es" hreflang="es" onclick="try{localStorage.setItem('lang','es')}catch(e){}">Español</a></li><li><a href="/it/blog/mac-file-shelf-airdrop/" lang="it" hreflang="it" onclick="try{localStorage.setItem('lang','it')}catch(e){}">Italiano</a></li><li><a href="/pt-br/blog/mac-file-shelf-airdrop/" lang="pt-BR" hreflang="pt-BR" onclick="try{localStorage.setItem('lang','pt-BR')}catch(e){}">Português (Brasil)</a></li><li><a href="/ru/blog/mac-file-shelf-airdrop/" lang="ru" hreflang="ru" onclick="try{localStorage.setItem('lang','ru')}catch(e){}">Русский</a></li><li><a href="/ja/blog/mac-file-shelf-airdrop/" lang="ja" hreflang="ja" onclick="try{localStorage.setItem('lang','ja')}catch(e){}">日本語</a></li><li><a href="/zh/blog/mac-file-shelf-airdrop/" lang="zh-Hans" hreflang="zh-Hans" onclick="try{localStorage.setItem('lang','zh-Hans')}catch(e){}">简体中文</a></li><li><a href="/hi/blog/mac-file-shelf-airdrop/" lang="hi" hreflang="hi" onclick="try{localStorage.setItem('lang','hi')}catch(e){}">हिन्दी</a></li><li><a href="/ar/blog/mac-file-shelf-airdrop/" lang="ar" hreflang="ar" onclick="try{localStorage.setItem('lang','ar')}catch(e){}">العربية</a></li></ul></details><!--/langmenu--> <a class="navlink" href="/fr/blog/">Blog</a> <a class="navlink" href="/fr/">Accueil</a>
+</div></nav>
+<header><div class="wrap narrow">
+  <h1>Étagère à fichiers sur Mac : AirDrop depuis l’encoche</h1>
+  <p class="byline">Par l’équipe Dormer · <time datetime="2026-12-08">8 décembre 2026</time></p>
+  <figure class="cover"><img src="/blog/mac-file-shelf-airdrop/cover.jpg" alt="Des fichiers sur une étagère sous une encoche de MacBook, et un téléphone qui les reçoit" width="1260" height="720" fetchpriority="high"></figure>
+</div></header>
+<main class="wrap narrow doc">
+<section>
+<p>AirDrop envoie des fichiers d’un Mac vers un iPhone, un autre Mac ou un iPad à proximité. Il faut quand même retrouver chaque fichier dans son dossier. Une étagère à fichiers est un endroit où déposer des fichiers au fil du travail, pour les envoyer ou les faire glisser plus tard. Ce guide explique AirDrop sur Mac, puis l’étagère à fichiers dans l’encoche du MacBook.</p>
+
+<h2 id="tldr">En bref</h2>
+<ul>
+<li>Pour utiliser AirDrop, active le Wi-Fi et le Bluetooth sur les deux appareils, clique sur Partager sur le fichier, puis sur AirDrop.</li>
+<li>AirDrop est intégré à macOS et gratuit.</li>
+<li>Dormer, notre app, ajoute une étagère à l’encoche. Elle garde cinq fichiers gratuitement, et Dormer Pro (10,99 €, une seule fois) retire la limite.</li>
+</ul>
+<h2 id="table-of-contents">Sommaire</h2>
+<ul>
+<li><a href="#airdrop-on-a-mac">Utiliser AirDrop sur un Mac</a></li>
+<li><a href="#why-a-file-shelf">Pourquoi ajouter une étagère</a></li>
+<li><a href="#shelf-in-the-notch">Ajouter une étagère à l’encoche avec Dormer</a></li>
+<li><a href="#receiving">Suivre les fichiers qui arrivent</a></li>
+<li><a href="#price">Ce qui est gratuit</a></li>
+<li><a href="#faq">Questions fréquentes</a></li>
+<li><a href="#sources">Sources</a></li>
+</ul>
+
+<h2 id="airdrop-on-a-mac">Utiliser AirDrop sur un Mac</h2>
+<p>Le <a href="https://support.apple.com/fr-fr/guide/mac-help/mh35868/mac">guide AirDrop d’Apple</a> dit ce qu’il faut : Wi-Fi et Bluetooth activés sur les deux appareils, à moins de 10 mètres l’un de l’autre.</p>
+<ul>
+<li><strong>Depuis un fichier.</strong> Ouvre-le, clique sur le bouton Partager, puis sur AirDrop, et choisis la personne.</li>
+<li><strong>Depuis le Finder.</strong> Clique sur AirDrop dans la barre latérale, puis fais glisser le fichier sur le destinataire.</li>
+<li><strong>De l’iPhone vers le Mac.</strong> Sur l’iPhone, ouvre l’élément, touche le bouton Partager, puis AirDrop, et choisis ton Mac.</li>
+<li><strong>Qui peut t’envoyer des fichiers.</strong> Dans le centre de contrôle, choisis « Contacts uniquement » ou « Tout le monde ».</li>
+<li><strong>Où arrivent les fichiers.</strong> Sur un Mac, beaucoup d’éléments reçus vont dans le dossier Téléchargements.</li>
+</ul>
+
+<h2 id="why-a-file-shelf">Pourquoi ajouter une étagère</h2>
+<p>Avec ces deux méthodes, tu choisis le fichier et le destinataire au même moment. Avec une étagère, tu peux d’abord rassembler des fichiers venus de plusieurs dossiers ou apps, puis les envoyer ensemble plus tard.</p>
+<figure><img src="/blog/mac-file-shelf-airdrop/drag-keep-send.jpg" alt="Trois étapes : faire glisser un fichier vers l’encoche, le garder sur l’étagère, l’envoyer avec AirDrop vers un téléphone" width="1600" height="900" loading="lazy" decoding="async"></figure>
+
+<h2 id="shelf-in-the-notch">Ajouter une étagère à l’encoche avec Dormer</h2>
+<p>Sur un MacBook à encoche, Dormer place l’étagère dans l’encoche.</p>
+<ol>
+<li><strong>Fais glisser un fichier sur l’encoche.</strong> L’étagère s’ouvre.</li>
+<li><strong>Dépose-le.</strong> L’étagère le garde à portée de main. L’original reste dans son dossier.</li>
+<li><strong>Sers-t’en.</strong> Fais-le glisser dans un e-mail, une discussion ou n’importe quelle app, ou dépose-le sur AirDrop.</li>
+</ol>
+<p>Tu peux aussi activer « Secouer pour l’étagère ». Secoue le pointeur pendant que tu fais glisser un fichier, et une mini-étagère apparaît.</p>
+<p>L’étagère est faite pour les fichiers. Pour les textes et les liens copiés, vois l’<a href="/fr/blog/copy-paste-history-mac/">historique du copier-coller sur Mac</a>. Pour les widgets et les couleurs, vois comment <a href="/fr/blog/macbook-notch-customization/">personnaliser l’encoche du MacBook</a>.</p>
+
+<h3>Alléger ou convertir avant d’envoyer</h3>
+<p>Depuis l’étagère, tu peux créer une copie plus légère ou convertie d’un fichier avant de l’envoyer.</p>
+<figure><img src="/blog/mac-file-shelf-airdrop/shelf-tools.jpg" alt="Quatre outils de l’étagère : envoyer avec AirDrop, compresser, convertir et archiver" width="1600" height="900" loading="lazy" decoding="async"></figure>
+<ul>
+<li><strong>Images.</strong> Réduire le poids, changer de format ou retirer l’arrière-plan.</li>
+<li><strong>PDF.</strong> Les alléger ou en réunir plusieurs en un seul.</li>
+<li><strong>Vidéo.</strong> Extraire le son gratuitement. La compression vidéo fait partie de Dormer Pro.</li>
+<li><strong>Archive.</strong> Mettre plusieurs fichiers dans un seul .zip.</li>
+</ul>
+
+<h2 id="receiving">Suivre les fichiers qui arrivent</h2>
+<p>Dormer peut afficher un anneau de progression sur l’encoche fermée pour les transferts AirDrop et les téléchargements du navigateur, et te prévenir à la fin. Chaque option se règle dans Réglages &gt; Étagère et AirDrop.</p>
+
+<h2 id="price">Ce qui est gratuit</h2>
+<p>L’étagère gratuite garde cinq fichiers et comprend l’envoi par AirDrop et le suivi des téléchargements. Dormer Pro retire la limite de fichiers et ajoute les groupes d’étagère et la compression vidéo. Il coûte 10,99 €, payé une seule fois. Dormer demande un Mac avec puce Apple et macOS 14.2 ou version ultérieure.</p>
+
+<h2 id="faq">Questions fréquentes</h2>
+<h3>Existe-t-il une étagère à fichiers sur Mac ?</h3>
+<p>macOS n’en propose pas dans l’encoche. Tu peux en ajouter une avec une app comme Dormer.</p>
+<h3>Peut-on envoyer plusieurs fichiers d’un coup avec AirDrop ?</h3>
+<p>Oui. Sélectionne-les ensemble dans le Finder et partage-les, ou rassemble-les sur l’étagère et envoie-les ensemble.</p>
+<h3>L’étagère déplace-t-elle ou copie-t-elle mes fichiers ?</h3>
+<p>Déposer un fichier sur l’étagère de Dormer ne le déplace pas. Il reste dans son dossier.</p>
+<h3>Pourquoi AirDrop ne marche pas entre mon Mac et mon iPhone ?</h3>
+<p>Active le Wi-Fi et le Bluetooth sur les deux appareils et rapproche-les. Vérifie de qui l’iPhone accepte des fichiers. Apple conseille aussi de redémarrer.</p>
+
+<h2 id="sources">Sources</h2>
+<ul>
+<li><a href="https://support.apple.com/fr-fr/guide/mac-help/mh35868/mac">Utiliser AirDrop pour envoyer des éléments à des appareils Apple à proximité, Assistance Apple</a></li>
+</ul>
+<h2 id="related">Guides liés</h2>
+<ul>
+<li><a href="/fr/blog/mac-alt-tab/">Alt Tab sur Mac : changer de fenêtre comme sous Windows</a></li>
+<li><a href="/fr/blog/mac-volume-mixer/">Mélangeur de volume sur Mac : régler le son de chaque app</a></li>
+<li><a href="/fr/blog/copy-paste-history-mac/">Historique du copier-coller sur Mac : retrouver ce que tu as copié</a></li>
+</ul>
+
+<div class="cta"><p><strong>Essaie Dormer gratuitement.</strong> Pour les MacBook avec puce Apple et encoche, sous macOS 14.2 ou version ultérieure. L’essai de 14 jours de Dormer Pro commence à la première ouverture. Sans compte, sans carte bancaire.</p><a class="btn" href="/fr/">Obtenir Dormer</a></div>
+</section>
+</main>
+<footer><div class="wrap">
+  <span>© 2026 Dormer</span> <a href="/fr/">Retour à Dormer</a> <a href="/fr/blog/">Blog</a> <a href="/fr/compare/">Comparatif des apps de notch</a> <a href="/fr/versions/">Versions</a> <a href="/fr/confidentialite/">Confidentialité</a> <a href="https://github.com/Zerdoxy741/dormer">GitHub</a>
+</div></footer>
+</body>
+</html>

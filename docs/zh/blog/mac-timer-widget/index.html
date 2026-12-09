@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mac 计时器：如何在 Mac 上设置计时器 · Dormer</title>
+<meta name="description" content="如何用“时钟”应用或 Siri 在 Mac 上设置计时器，以及如何在工作时让倒计时显示在 MacBook 的刘海里。">
+<meta name="theme-color" content="#1b2147">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon-96.png?v=3" type="image/png" sizes="96x96">
+<link rel="icon" href="/logo.svg?v=3" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3">
+<link rel="canonical" href="https://dormernotch.com/zh/blog/mac-timer-widget/">
+<link rel="alternate" hreflang="en" href="https://dormernotch.com/blog/mac-timer-widget/">
+<link rel="alternate" hreflang="fr" href="https://dormernotch.com/fr/blog/mac-timer-widget/">
+<link rel="alternate" hreflang="de" href="https://dormernotch.com/de/blog/mac-timer-widget/">
+<link rel="alternate" hreflang="es" href="https://dormernotch.com/es/blog/mac-timer-widget/">
+<link rel="alternate" hreflang="it" href="https://dormernotch.com/it/blog/mac-timer-widget/">
+<link rel="alternate" hreflang="pt-BR" href="https://dormernotch.com/pt-br/blog/mac-timer-widget/">
+<link rel="alternate" hreflang="ru" href="https://dormernotch.com/ru/blog/mac-timer-widget/">
+<link rel="alternate" hreflang="ja" href="https://dormernotch.com/ja/blog/mac-timer-widget/">
+<link rel="alternate" hreflang="zh-Hans" href="https://dormernotch.com/zh/blog/mac-timer-widget/">
+<link rel="alternate" hreflang="hi" href="https://dormernotch.com/hi/blog/mac-timer-widget/">
+<link rel="alternate" hreflang="ar" href="https://dormernotch.com/ar/blog/mac-timer-widget/">
+<link rel="alternate" hreflang="x-default" href="https://dormernotch.com/blog/mac-timer-widget/">
+<link rel="alternate" type="application/rss+xml" title="Dormer 博客" href="https://dormernotch.com/blog/feed.xml">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Mac 计时器小组件：倒计时一直看得见">
+<meta property="og:description" content="如何用“时钟”应用或 Siri 在 Mac 上设置计时器，以及如何在工作时让倒计时显示在 MacBook 的刘海里。">
+<meta property="og:image" content="https://dormernotch.com/blog/mac-timer-widget/cover.jpg">
+<meta property="og:url" content="https://dormernotch.com/zh/blog/mac-timer-widget/">
+<meta property="og:site_name" content="Dormer">
+<meta property="article:published_time" content="2026-12-08">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Mac 计时器小组件：倒计时一直看得见", "description": "如何用“时钟”应用或 Siri 在 Mac 上设置计时器，以及如何在工作时让倒计时显示在 MacBook 的刘海里。", "image": "https://dormernotch.com/blog/mac-timer-widget/cover.jpg", "datePublished": "2026-12-08", "dateModified": "2026-12-08", "inLanguage": "zh-Hans", "mainEntityOfPage": "https://dormernotch.com/zh/blog/mac-timer-widget/", "author": {"@type": "Organization", "name": "Dormer", "url": "https://dormernotch.com/zh/"}, "publisher": {"@type": "Organization", "name": "Dormer", "logo": {"@type": "ImageObject", "url": "https://dormernotch.com/icon.png"}}}]</script>
+<link rel="preload" href="/fonts/young-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/figtree-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/figtree-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<style>@font-face {font-family: 'Young Serif';font-style: normal;font-weight: 400;font-display: swap;src: url(/fonts/young-serif-latin-400-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}@font-face {font-family: 'Young Serif';font-style: normal;font-weight: 400;font-display: swap;src: url(/fonts/young-serif-latin-ext-400-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 400;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-400-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 400;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-ext-400-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 500;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-500-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 500;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-ext-500-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 600;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-600-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 600;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-ext-600-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 700;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-700-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 700;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-ext-700-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}</style>
+<style>
+:root{--sky:#1b2147;--sky2:#141936;--deep:#0f1330;--lamp:#ffcf70;--lamp-ink:#241c33;--ink:#f3ead8;--mist:#b3b8da;--faint:#8a91bb;--line:rgba(243,234,216,.13);--line2:rgba(243,234,216,.24);--serif:"Young Serif",Georgia,serif;--sans:"Figtree",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{overflow-x:clip;background:var(--deep);scrollbar-color:#6b4a5a var(--deep)}
+body{background:linear-gradient(180deg,var(--sky) 0,var(--sky) 900px,var(--sky2) 2200px,var(--deep) 100%);color:var(--ink);font:17px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
+::selection{background:var(--lamp);color:var(--lamp-ink)}
+:focus-visible{outline:2px solid var(--lamp);outline-offset:3px;border-radius:6px}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+.narrow{max-width:820px}
+nav{position:sticky;top:0;z-index:5;background:rgba(27,33,71,.94);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:16px;height:64px}
+.brand{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-size:21px}
+.brand img{width:30px;height:30px;border-radius:8px}
+.sp{margin-left:auto}
+.lang{display:inline-block;border:1px solid var(--line2);border-radius:8px;padding:4px 9px;font-size:13px;font-weight:600;color:var(--mist)}
+.lang:hover{color:var(--ink);border-color:var(--ink)}
+.navlink{font-size:15px;font-weight:600;color:var(--mist)}
+.navlink:hover,.navlink[aria-current]{color:var(--lamp)}
+.btn{display:inline-flex;align-items:center;gap:9px;border-radius:12px;padding:14px 22px;font-weight:600;font-size:16px;background:var(--lamp);color:var(--lamp-ink);transition:background .2s,box-shadow .2s}
+.btn:hover{background:#ffdb8f;box-shadow:0 10px 28px -8px rgba(255,207,112,.55)}
+.btn.sm{padding:9px 15px;font-size:14.5px;border-radius:10px}
+header{padding:84px 0 20px}
+h1,h2{font-family:var(--serif);font-weight:400;letter-spacing:-.012em;text-wrap:balance}
+h1{font-size:clamp(38px,5.8vw,68px);line-height:1.02;max-width:16ch}
+.lead{color:var(--mist);font-size:19px;margin-top:20px;max-width:62ch}
+section{padding:56px 0}
+h2{font-size:clamp(28px,3.4vw,38px);line-height:1.12;margin-bottom:22px}
+footer{border-top:1px solid var(--line);padding:30px 0 44px;font-size:14.5px;color:var(--faint)}
+footer .wrap{display:flex;gap:20px;flex-wrap:wrap}
+footer a:hover{color:var(--ink)}
+.doc h2{margin-top:44px}.doc h2:first-child{margin-top:0}.doc h3{font-size:18px;font-weight:600;margin-top:22px}
+.doc p,.doc li{color:var(--mist);max-width:68ch}.doc p+p{margin-top:12px}.doc ul{margin:10px 0 0 22px}.doc li{margin-top:6px}
+.doc strong{color:var(--ink);font-weight:600}.doc a{text-decoration:underline;text-underline-offset:3px}.doc a:hover{color:var(--ink)}
+.doc code{font-size:14px;background:rgba(243,234,216,.08);border-radius:6px;padding:2px 6px;word-break:break-all}
+.doc pre{background:rgba(243,234,216,.06);border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-top:10px;overflow-x:auto;font-size:14px;color:var(--ink)}
+.updated{color:var(--faint);font-size:14px;margin-top:14px}
+.rel{border-top:1px solid var(--line);padding-top:22px;margin-top:26px}.rel:first-of-type{border-top:0;margin-top:0;padding-top:0}
+.rel h3{margin-top:0;font-family:var(--serif);font-weight:400;font-size:24px}.rel .when{color:var(--faint);font-size:14px;margin-top:2px}
+.rel h4{margin:18px 0 6px;font-size:16px;font-weight:600;color:var(--lamp)}
+.rel .sum{color:var(--faint);font-size:13.5px;margin-top:10px}
+@media (max-width:640px){header{padding-top:56px}.wrap{padding:0 18px}.brand span{display:none}nav .wrap{gap:12px}}
+.doc h2{scroll-margin-top:80px}.doc ol{margin:10px 0 0 22px}.doc ol li{padding-left:4px}
+.doc figure{margin:28px 0 0}.doc figure img,.cover img{display:block;width:100%;height:auto;border-radius:14px;border:1px solid var(--line)}
+.cover{margin:26px 0 8px}.byline{color:var(--faint);font-size:14px;margin-top:14px}
+.cta{margin-top:44px;padding:22px 24px;border:1px solid var(--line);border-radius:14px;background:rgba(243,234,216,.04)}
+.cta p{margin:0}.cta a.btn{display:inline-block;margin-top:14px;background:var(--lamp,#ffcf70);color:#1b2147;font-weight:600;
+text-decoration:none;padding:10px 18px;border-radius:10px}.cta a.btn:hover{color:#1b2147;filter:brightness(1.05)}
+.posts{list-style:none;margin:0!important;padding:0}.posts li{border-top:1px solid var(--line);padding:22px 0;margin:0!important;max-width:none}
+.posts li:first-child{border-top:0;padding-top:0}.posts a{text-decoration:none!important;color:var(--ink);font-family:var(--serif);font-size:24px;line-height:1.25}
+.doc table{width:100%;border-collapse:collapse;margin-top:18px;font-size:15px}.doc th,.doc td{text-align:left;vertical-align:top;padding:10px 12px;border-bottom:1px solid var(--line)}
+.doc th{color:var(--ink);font-weight:600;border-bottom-color:var(--line2)}.doc .tbl{overflow-x:auto}
+.posts a:hover{text-decoration:underline!important}.posts p{margin-top:6px}.posts .when{color:var(--faint);font-size:14px;margin-top:6px}
+</style>
+<style id="lm-css">
+.lm{position:relative;font-size:13px;font-family:inherit}
+.lm summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:7px;border:1px solid var(--line2,rgba(243,234,216,.24));border-radius:8px;padding:4px 9px;font-weight:600;color:var(--mist,#b3b8da);user-select:none}
+.lm summary::-webkit-details-marker{display:none}
+.lm summary::after{content:"";width:5px;height:5px;border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(45deg) translateY(-2px)}
+.lm summary:hover,.lm[open] summary{color:var(--ink,#f3ead8);border-color:var(--ink,#f3ead8)}
+.lm ul{position:absolute;inset-inline-end:0;top:calc(100% + 8px);z-index:80;list-style:none;margin:0;padding:6px;min-width:200px;max-height:75vh;overflow:auto;background:#141936;border:1px solid var(--line2,rgba(243,234,216,.24));border-radius:12px;box-shadow:0 14px 34px rgba(0,0,0,.45)}
+.lm li{margin:0;padding:0}
+.lm li a{display:block;padding:9px 12px;border-radius:8px;color:var(--ink,#f3ead8);white-space:nowrap;text-decoration:none;font-size:15px}
+.lm li a:hover,.lm li a:focus-visible{background:rgba(243,234,216,.12)}
+.lm li a[aria-current]{color:var(--lamp,#ffcf70);font-weight:600}
+.mt{max-width:1120px;margin:0 auto;padding:12px 24px}
+.mt p{margin:0;padding:10px 14px;border:1px solid var(--line2,rgba(243,234,216,.24));border-inline-start:4px solid var(--lamp,#ffcf70);border-radius:10px;background:rgba(255,207,112,.1);color:var(--ink,#f3ead8);font-size:15px;line-height:1.5}
+.mt a{text-decoration:underline;text-underline-offset:3px}
+</style>
+<script>document.addEventListener('keydown',function(e){if(e.key==='Escape'){var m=document.querySelector('.lm[open]');if(m){m.open=false;m.querySelector('summary').focus()}}});
+document.addEventListener('click',function(e){var m=document.querySelector('.lm[open]');if(m&&!m.contains(e.target))m.open=false});</script>
+<style id="lx">html:lang(zh-Hans){--serif:"Songti SC","Noto Serif SC","SimSun",serif;--sans:-apple-system,"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",sans-serif}html:lang(de) body,html:lang(ru) body,html:lang(hi) body{overflow-wrap:break-word;hyphens:auto}html:lang(de) :is(h1,h2,h3,h4,.btn,.card,li,td,th),html:lang(ru) :is(h1,h2,h3,h4,.btn,.card,li,td,th),html:lang(hi) :is(h1,h2,h3,h4,.btn,.card,li,td,th){overflow-wrap:break-word;hyphens:auto;min-width:0}html:lang(de) h1,html:lang(ru) h1,html:lang(de) h2,html:lang(ru) h2{font-size-adjust:none}</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "zh-Hans", "mainEntity": [{"@type": "Question", "name": "如何在 Mac 上放一个计时器？", "acceptedAnswer": {"@type": "Answer", "text": "打开“时钟”，点按“计时器”，设定时间，再点按“开始”。也可以问 Siri。"}}, {"@type": "Question", "name": "Mac 上可以同时运行多个计时器吗？", "acceptedAnswer": {"@type": "Answer", "text": "可以。在“时钟”中用加号按钮添加。Dormer 也支持多个。"}}, {"@type": "Question", "name": "Mac 睡眠时计时器还会走吗？", "acceptedAnswer": {"@type": "Answer", "text": "Apple 表示，Mac 进入睡眠时，“时钟”计时器仍会继续。"}}, {"@type": "Question", "name": "Dormer 计时器免费吗？", "acceptedAnswer": {"@type": "Answer", "text": "免费。计时器和专注时段都在免费版中。"}}]}</script>
+</head>
+<body>
+<nav><div class="wrap">
+  <a class="brand" href="/zh/" aria-label="Dormer"><img src="/icon-64.png?v=2" alt="Dormer logo" width="32" height="32"><span>Dormer</span></a> <span class="sp"></span> <a class="navlink" href="/zh/blog/">博客</a> <a class="navlink" href="/zh/">首页</a>
+</div></nav>
+<header><div class="wrap narrow">
+  <h1>Mac 计时器小组件：倒计时一直看得见</h1>
+  <p class="byline">Dormer 团队 · <time datetime="2026-12-08">2026年12月8日</time></p>
+  <figure class="cover"><img src="/blog/mac-timer-widget/cover.jpg" alt="MacBook 刘海下方的大号厨房计时器和一只睡着的猫" width="1260" height="720" fetchpriority="high"></figure>
+</div></header>
+<main class="wrap narrow doc">
+<section>
+<p>设好计时器后切换到别的应用，倒计时就看不见了。Mac 计时器小组件应该在你工作时显示剩余时间。macOS 自带的“时钟”应用有计时器。本指南介绍如何用它设置计时器，以及如何在 MacBook 刘海中显示倒计时。</p>
+
+<h2 id="tldr">要点</h2>
+<ul>
+<li>在 Mac 上设置计时器：打开“时钟”，点按“计时器”，设定时间，再点按“开始”。</li>
+<li>“时钟”应用和 Siri 系统自带且免费。</li>
+<li>我们的应用 Dormer 在 MacBook 刘海中显示倒计时。计时器免费，Dormer Pro（€10.99，一次性购买）会让刘海随时间推移亮起。</li>
+</ul>
+<h2 id="table-of-contents">目录</h2>
+<ul>
+<li><a href="#clock-app">用“时钟”应用在 Mac 上设置计时器</a></li>
+<li><a href="#siri-and-widgets">Siri 与时钟小组件</a></li>
+<li><a href="#timer-in-the-notch">刘海里的 Mac 计时器应用</a></li>
+<li><a href="#which-one">该用哪种 Mac 计时器？</a></li>
+<li><a href="#turn-it-on">启用 Dormer 计时器</a></li>
+<li><a href="#faq">常见问题</a></li>
+<li><a href="#sources">来源</a></li>
+</ul>
+
+<figure><img src="/blog/mac-timer-widget/ways-to-time.jpg" alt="在 Mac 上启动计时器的四种方式：“时钟”应用、语音、小组件和刘海" width="1600" height="900" loading="lazy" decoding="async"></figure>
+
+<h2 id="clock-app">用“时钟”应用在 Mac 上设置计时器</h2>
+<p>以下步骤来自 Apple 关于<a href="https://support.apple.com/guide/clock-mac/set-timers-apdw3d5aebf9/mac">“时钟”计时器</a>的指南。</p>
+<ol>
+<li>打开“时钟”应用。</li>
+<li>点按窗口顶部的“计时器”。</li>
+<li>设定小时、分钟和秒。</li>
+<li>点按“开始”。即使打开其他应用或 Mac 进入睡眠，计时器也会继续。</li>
+</ol>
+<p>可以同时运行多个计时器，并分别设置名称和声音。若用作睡眠定时器，请打开“计时结束时”菜单并选取“停止播放”。时间一到，音乐或视频就会停止。</p>
+
+<h2 id="siri-and-widgets">Siri 与时钟小组件</h2>
+<ul>
+<li><strong>问 Siri。</strong>开启 Siri 后，可以说“设一个 12 分钟的比萨计时器”。</li>
+<li><strong>点按时钟小组件。</strong>Apple 建议点按菜单栏中的时间，再点按时钟小组件打开应用。</li>
+<li><strong>把小组件放到桌面。</strong>按住 Control 键点按墙纸，选取<a href="https://support.apple.com/guide/mac-help/add-and-customize-widgets-mchl52be5da5/mac">“编辑小组件”</a>。打开的窗口会盖住它们。</li>
+</ul>
+
+<h2 id="timer-in-the-notch">刘海里的 Mac 计时器应用</h2>
+<p>Dormer 为 MacBook 刘海增加免费计时器。运行时，收起的刘海会在屏幕顶部显示进度环。</p>
+<figure><img src="/blog/mac-timer-widget/dial-in-the-notch.jpg" alt="展开的 MacBook 刘海中的计时器表盘，以及收起刘海上的小进度环" width="1600" height="900" loading="lazy" decoding="async"></figure>
+<ul>
+<li><strong>转动或输入。</strong>表盘转一圈是 60 分钟，也可以输入“40”“1h20”或“1:30”。</li>
+<li><strong>多个计时器。</strong>同时给泡茶和洗衣计时。</li>
+<li><strong>专注时段。</strong>可选番茄钟、深度工作或自定时长，包含休息、任务和每周统计。</li>
+<li><strong>使用快捷键。</strong>Control–Option–Command–空格可在任何应用中开始或暂停专注。</li>
+</ul>
+<p>使用 Dormer Pro 时，刘海周围的光会随时间推移逐渐填满。其余设置请看我们的 <a href="/zh/blog/macbook-notch-customization/">MacBook 刘海自定指南</a>。</p>
+
+<h3>用快捷指令或脚本启动</h3>
+<p>可以用链接控制 Dormer。打开 <code>dormer://focus?min=25</code> 开始 25 分钟专注，<code>dormer://pause</code> 暂停，<code>dormer://stop</code> 停止。在“快捷指令”中使用“打开 URL”操作。</p>
+
+<h2 id="which-one">该用哪种 Mac 计时器？</h2>
+<div class="tbl"><table>
+<thead><tr><th>方式</th><th>价格</th><th>适合</th><th>在哪里查看</th></tr></thead>
+<tbody>
+<tr><td>“时钟”应用（自带）</td><td>免费</td><td>做饭、洗衣、睡前</td><td>“时钟”应用中</td></tr>
+<tr><td>Siri（自带）</td><td>免费</td><td>无需点按即可开始</td><td>“时钟”中</td></tr>
+<tr><td><a href="https://dormernotch.com/">Dormer</a></td><td>计时器免费</td><td>工作与专注</td><td>刘海中</td></tr>
+</tbody></table></div>
+<p style="margin-top:14px">Dormer 是我们的应用，请据此看待我们的意见。它需要搭载 Apple 芯片的 MacBook 和 macOS 14.2 或更新版本。如果只是煮面计时，用“时钟”就够了。</p>
+
+<h2 id="turn-it-on">启用 Dormer 计时器</h2>
+<ol>
+<li>从 <a href="https://dormernotch.com/">dormernotch.com</a> 下载 Dormer。</li>
+<li>展开刘海，进入“计时器”标签页。如果没有，请在“设置”>“布局”的刘海标签页中添加。</li>
+<li>转动表盘或输入时长，然后按下回车键。</li>
+</ol>
+
+<h2 id="faq">常见问题</h2>
+<h3>如何在 Mac 上放一个计时器？</h3>
+<p>打开“时钟”，点按“计时器”，设定时间，再点按“开始”。也可以问 Siri。</p>
+<h3>Mac 上可以同时运行多个计时器吗？</h3>
+<p>可以。在“时钟”中用加号按钮添加。Dormer 也支持多个。</p>
+<h3>Mac 睡眠时计时器还会走吗？</h3>
+<p>Apple 表示，Mac 进入睡眠时，“时钟”计时器仍会继续。</p>
+<h3>Dormer 计时器免费吗？</h3>
+<p>免费。计时器和专注时段都在免费版中。</p>
+
+<h2 id="sources">来源</h2>
+<ul>
+<li><a href="https://support.apple.com/guide/clock-mac/set-timers-apdw3d5aebf9/mac">在 Mac 的“时钟”中设置计时器（Apple 支持）</a></li>
+<li><a href="https://support.apple.com/guide/mac-help/add-and-customize-widgets-mchl52be5da5/mac">在 Mac 上添加和自定小组件（Apple 支持）</a></li>
+</ul>
+<h2 id="related">相关指南</h2>
+<ul>
+<li><a href="/zh/blog/mac-file-shelf-airdrop/">Mac 文件暂存架：从刘海用 AirDrop 发送</a></li>
+<li><a href="/zh/blog/mac-alt-tab/">Mac 上的 Alt Tab：像 Windows 一样切换窗口</a></li>
+<li><a href="/zh/blog/mac-volume-mixer/">Mac 音量合成器：单独设置每个应用的音量</a></li>
+</ul>
+
+<div class="cta"><p><strong>免费试用 Dormer。</strong>适用于搭载 Apple 芯片、带刘海并运行 macOS 14.2 或更高版本的 MacBook。14 天 Dormer Pro 试用从你首次打开 Dormer 时开始。无需账户，无需银行卡。</p><a class="btn" href="/zh/">获取 Dormer</a></div>
+</section>
+</main>
+<footer><div class="wrap">
+  <span>© 2026 Dormer</span> <a href="/zh/">返回 Dormer</a> <a href="/zh/blog/">博客</a> <a href="/zh/compare/">对比刘海应用</a> <a href="/zh/changelog/">版本</a> <a href="/zh/privacy/">隐私</a> <a href="https://github.com/Zerdoxy741/dormer">GitHub</a>
+</div></footer>
+</body>
+</html>
