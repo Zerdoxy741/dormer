@@ -274,6 +274,7 @@ def french(page: str) -> str:
 # Facts about other apps come from their official websites, checked on CHECKED.
 # "—" means "not mentioned on their site", never "proven missing": say so on the page.
 CHECKED = {"en": "December 8, 2026", "fr": "8 décembre 2026"}
+UPDATED = {"en": "December 9, 2026", "fr": "9 décembre 2026"}  # last day the page text itself was edited
 APPS = ["Dormer", "NotchNook", "Alcove", "DynamicLake", "DynamicHorizon", "Boring Notch", "Atoll"]
 SOURCES = {"NotchNook": "https://lo.cafe/notchnook", "Alcove": "https://tryalcove.com",
            "DynamicLake": "https://www.dynamiclake.com", "DynamicHorizon": "https://www.dynamichorizon.app",
@@ -344,6 +345,14 @@ ALT = {
         "h1": "Dormer next to the other notch apps.",
         "lead": ("Every notch app plays your music. Here's how the best-known ones compare, feature by feature, "
                  "including live sports scores and highlights from Dormer."),
+        "tldr": ("Short answer: all seven apps play your music in the notch. Dormer is the only one of them whose official site mentions "
+                 "Shazam, verification codes, Anki flashcards and a pixel companion. Every fact comes from each app's own website."),
+        "updated": "Updated {date}.",
+        "faq_h": "Questions",
+        "vol": "Also looking at volume control? Read our {a}Mac volume mixer comparison{z}.",
+        "faq": [("Which Mac notch app is best?", "It depends on what you need. All the apps in this table play music in the notch. Check the rows you care about, then the price and the macOS version each one needs."),
+                ("Is there a free Mac notch app?", "Yes. Boring Notch and Atoll are free, and Dormer has a free version. The price rows show what the full versions cost."),
+                ("What does a dash mean in the table?", "It means the feature isn't mentioned on the app's official site. It does not prove the app lacks it.")],
         "groups": {"only": "Dormer highlights", "common": "Also found elsewhere", "price": "Price and setup"},
         "rows": {"pet": "Pixel companion with games & local AI", "party": "Listen together with nearby Macs",
                  "reply": "Reply to messages from the notch", "codes": "Verification codes, copied in one click",
@@ -410,6 +419,14 @@ ALT = {
         "h1": "Dormer face aux autres apps de notch.",
         "lead": ("Toutes les apps de notch jouent ta musique. Voici comment les plus connues se comparent, fonction par fonction, "
                  "y compris les scores en direct et les points forts de Dormer."),
+        "tldr": ("En bref : les sept apps jouent ta musique dans la notch. Dormer est la seule dont le site officiel mentionne "
+                 "Shazam, les codes de vérification, les cartes Anki et un compagnon en pixels. Chaque info vient du site de l'app."),
+        "updated": "Mis à jour le {date}.",
+        "faq_h": "Questions",
+        "vol": "Tu cherches aussi un volume par app ? Lis notre {a}comparatif des mixeurs de volume pour Mac{z}.",
+        "faq": [("Quelle est la meilleure app de notch pour Mac ?", "Ça dépend de ton besoin. Toutes les apps du tableau jouent la musique dans la notch. Regarde les lignes qui comptent pour toi, puis le prix et la version de macOS demandée."),
+                ("Existe-t-il une app de notch gratuite pour Mac ?", "Oui. Boring Notch et Atoll sont gratuites, et Dormer a une version gratuite. Les lignes de prix montrent le prix des versions complètes."),
+                ("Que veut dire un tiret dans le tableau ?", "La fonction n'est pas mentionnée sur le site officiel de l'app. Ça ne prouve pas qu'elle n'existe pas.")],
         "groups": {"only": "Points forts de Dormer", "common": "Ce que d’autres font aussi", "price": "Prix et installation"},
         "rows": {"pet": "Compagnon en pixels avec jeux et IA locale", "party": "Écouter ensemble avec les Mac proches",
                  "reply": "Répondre aux messages depuis la notch", "codes": "Codes de vérification copiés en un clic",
@@ -517,6 +534,8 @@ table.cmp{width:100%;min-width:900px;border-collapse:separate;border-spacing:0;f
 .txt{color:var(--mist);font-variant-numeric:tabular-nums}
 .us .txt{color:var(--lamp);font-weight:600}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.tldr{color:var(--ink);font-size:16px;margin-top:14px;max-width:70ch}
+.pick h3,section h3{font-size:17px;margin-top:18px}
 .note{color:var(--faint);font-size:14px;margin-top:16px;max-width:80ch}
 .src{color:var(--faint);font-size:14px;margin-top:6px}
 .src a{text-decoration:underline;text-underline-offset:3px}
@@ -553,6 +572,10 @@ def alt_page(lang: str) -> str:
                      "about": {"@type": "SoftwareApplication", "name": "Dormer", "url": SITE + home,
                                "operatingSystem": "macOS 14.2+ (Apple silicon)", "applicationCategory": "UtilitiesApplication"}},
                     ensure_ascii=False)
+    ld += '</script>\n<script type="application/ld+json">' + json.dumps(
+        {"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": lang,
+         "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in t["faq"]]},
+        ensure_ascii=False)
 
     def cell(key, v, i):
         cls = ' class="us"' if i == 0 else ""
@@ -575,6 +598,8 @@ def alt_page(lang: str) -> str:
             f'<td{us if i == 0 else ""}></td>' for i in range(len(APPS))) + "</tr>"
         for key, vals in rows:
             body += f'<tr><th scope="row">{e(t["rows"][key])}</th>' + "".join(cell(key, v, i) for i, v in enumerate(vals)) + "</tr>"
+    vol = ("/blog/mac-volume-mixer/" if lang == "en" else "/fr/blog/mac-volume-mixer/")
+    faq_html = "".join(f"<h3>{e(q)}</h3><p>{e(a)}</p>" for q, a in t["faq"])
     only = "".join(f'<div class="card"><h3>{e(a)}</h3><p>{e(b)}</p></div>' for a, b in t["only"])
     sources = ", ".join(f'<a href="{u}" rel="nofollow noopener">{e(n)}</a>' for n, u in SOURCES.items())
     return f"""<!doctype html>
@@ -618,6 +643,7 @@ def alt_page(lang: str) -> str:
 <header><div class="wrap">
   <h1>{e(t['h1'])}</h1>
   <p class="lead">{e(t['lead'])}</p>
+  <p class="tldr">{e(t['tldr'])} {e(t['updated'].format(date=UPDATED[lang]))}</p>
   <div class="tablewrap" role="region" aria-label="{e(t['nav'])}" tabindex="0">
     <table class="cmp"><thead><tr>{head}</tr></thead><tbody>{body}</tbody></table>
   </div>
@@ -626,6 +652,7 @@ def alt_page(lang: str) -> str:
 </div></header>
 <main class="wrap narrow">
   <section><h2>{e(t['only_h'])}</h2><div class="cards">{only}</div></section>
+  <section><h2>{e(t['faq_h'])}</h2>{faq_html}<p>{t['vol'].format(a=f'<a href="{vol}">', z='</a>')}</p></section>
   <section class="pick"><h2>{e(t['pick_h'])}</h2><p>{e(t['pick'])}</p></section>
   <div class="final">
     <a class="btn" href="{DOWNLOAD}">{e(t['cta'])}</a>
