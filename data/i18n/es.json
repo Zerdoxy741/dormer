@@ -1249,5 +1249,7 @@
  "site.blog-mac-file-shelf-airdrop.6cf88e95a0": "Cuando tu Mac y tu iPhone usan la misma cuenta de Apple, los elementos que envías entre ellos se aceptan sin preguntar. Si abriste AirDrop en el Finder, la notificación para aceptar aparece allí y no en el Centro de notificaciones.",
  "site.blog-mac-file-shelf-airdrop.0156a58369": "¿Por qué AirDrop me pide un código?",
  "site.blog-mac-file-shelf-airdrop.6ac2b3e968": "Desde macOS 26.2, Apple pide un código de AirDrop cuando alguien que no está en tus contactos te envía un elemento. Dile al remitente el código que aparece en tu dispositivo.",
- "site.blog-copy-paste-history-mac.9ab68d2e9b": "La web de Dormer: una pantalla de MacBook con un tejado sobre el notch y un gato de píxeles dentro"
+ "site.blog-copy-paste-history-mac.9ab68d2e9b": "La web de Dormer: una pantalla de MacBook con un tejado sobre el notch y un gato de píxeles dentro",
+ "site.legal.99bd981ca8": "<strong>Yanis Ziani EI</strong>, persona física, Francia.<br>RCS Thonon-les-Bains 133 955 559.<br>Contacto: <a href=\"mailto:info@dormernotch.com\">info@dormernotch.com</a>",
+ "site.terms.4ede3e56fd": "Dormer lo crea y publica Yanis Ziani EI, una persona física en Francia (consulta el <a href=\"/legal/\">aviso legal</a>). RCS Thonon-les-Bains 133 955 559."
 }

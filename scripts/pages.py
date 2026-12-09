@@ -284,7 +284,7 @@ PRIVACY = {
 
 LEGAL = {
 "fr": f"""<h2>Éditeur</h2>
-<p><strong>Yanis Ziani</strong>, particulier, France.<br>Contact : {CONTACT}</p>
+<p><strong>Yanis Ziani EI</strong>, entrepreneur individuel, France.<br>RCS Thonon-les-Bains 133 955 559.<br>Contact : {CONTACT}</p>
 <p>Directeur de la publication : Yanis Ziani.</p>
 
 <h2>Hébergement</h2>
@@ -301,7 +301,7 @@ LEGAL = {
 <p>Le nom Dormer, son icône, l'application et le contenu de ce site appartiennent à Yanis Ziani, sauf mention contraire. Le code publié dans le <a href="{SOURCE}">dossier source</a> est publié pour être lu et vérifié, pas pour être réutilisé : tous droits réservés, voir la <a href="{LICENSE_URL}">licence</a>. Mentionner, citer et faire un lien vers Dormer reste permis.</p>""",
 
 "en": f"""<h2>Publisher</h2>
-<p><strong>Yanis Ziani</strong>, individual, France.<br>Contact: {CONTACT}</p>
+<p><strong>Yanis Ziani EI</strong>, individual, France.<br>RCS Thonon-les-Bains 133 955 559.<br>Contact: {CONTACT}</p>
 <p>Publication director: Yanis Ziani.</p>
 
 <h2>Hosting</h2>
@@ -325,7 +325,7 @@ TERMS = {
 <p>En installant ou en utilisant Dormer, tu acceptes ces conditions. Elles sont courtes : Dormer est gratuit, Dormer Pro s'achète une seule fois, et tu peux arrêter de l'utiliser quand tu veux. Une question : {CONTACT}.</p>
 
 <h2>Qui fournit Dormer</h2>
-<p>Dormer est créé et publié par Yanis Ziani, particulier en France (voir les <a href="{PATHS['legal']['fr']}">mentions légales</a>).</p>
+<p>Dormer est créé et publié par Yanis Ziani EI, entrepreneur individuel en France (voir les <a href="{PATHS['legal']['fr']}">mentions légales</a>). RCS Thonon-les-Bains 133 955 559.</p>
 
 <h2>Dormer gratuit et Dormer Pro</h2>
 <ul>
@@ -368,7 +368,7 @@ TERMS = {
 <p>By installing or using Dormer, you agree to these terms. They're short: Dormer is free, Dormer Pro is a one-time purchase, and you can stop using it whenever you like. Questions: {CONTACT}.</p>
 
 <h2>Who provides Dormer</h2>
-<p>Dormer is made and published by Yanis Ziani, an individual in France (see the <a href="{PATHS['legal']['en']}">legal notice</a>).</p>
+<p>Dormer is made and published by Yanis Ziani EI, an individual in France (see the <a href="{PATHS['legal']['en']}">legal notice</a>). RCS Thonon-les-Bains 133 955 559.</p>
 
 <h2>Free Dormer and Dormer Pro</h2>
 <ul>

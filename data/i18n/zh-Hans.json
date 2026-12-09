@@ -1249,5 +1249,7 @@
  "site.blog-mac-file-shelf-airdrop.6cf88e95a0": "如果你的 Mac 和 iPhone 使用同一个 Apple 账户，二者之间发送的项目会直接接收，无需确认。如果你在访达中打开了 AirDrop，接收通知会出现在访达里，而不是通知中心。",
  "site.blog-mac-file-shelf-airdrop.0156a58369": "为什么 AirDrop 要我输入码？",
  "site.blog-mac-file-shelf-airdrop.6ac2b3e968": "从 macOS 26.2 起，如果不在你通讯录中的人向你发送项目，Apple 会要求输入 AirDrop 码。把你设备上显示的码告诉发送者即可。",
- "site.blog-copy-paste-history-mac.9ab68d2e9b": "Dormer 官网：刘海上方有屋顶、里面有一只像素猫的 MacBook 屏幕"
+ "site.blog-copy-paste-history-mac.9ab68d2e9b": "Dormer 官网：刘海上方有屋顶、里面有一只像素猫的 MacBook 屏幕",
+ "site.legal.99bd981ca8": "<strong>Yanis Ziani EI</strong>，个人，法国。<br>RCS Thonon-les-Bains 133 955 559。<br>联系方式：<a href=\"mailto:info@dormernotch.com\">info@dormernotch.com</a>",
+ "site.terms.4ede3e56fd": "Dormer 由 Yanis Ziani EI 制作并发布，他是法国的个人（见<a href=\"/legal/\">法律声明</a>）。 RCS Thonon-les-Bains 133 955 559。"
 }

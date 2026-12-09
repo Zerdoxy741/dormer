@@ -1249,5 +1249,7 @@
  "site.blog-mac-file-shelf-airdrop.6cf88e95a0": "Nutzen dein Mac und dein iPhone denselben Apple Account, werden Objekte zwischen beiden ohne Rückfrage angenommen. Hast du AirDrop im Finder geöffnet, erscheint die Benachrichtigung zum Annehmen dort statt in der Mitteilungszentrale.",
  "site.blog-mac-file-shelf-airdrop.0156a58369": "Warum fragt AirDrop mich nach einem Code?",
  "site.blog-mac-file-shelf-airdrop.6ac2b3e968": "Seit macOS 26.2 verlangt Apple einen AirDrop-Code, wenn dir jemand etwas schickt, der nicht in deinen Kontakten ist. Nenne dem Absender den Code, der auf deinem Gerät erscheint.",
- "site.blog-copy-paste-history-mac.9ab68d2e9b": "Die Dormer-Website: ein MacBook-Bildschirm mit einem Dach über der Notch und einer Pixelkatze darin"
+ "site.blog-copy-paste-history-mac.9ab68d2e9b": "Die Dormer-Website: ein MacBook-Bildschirm mit einem Dach über der Notch und einer Pixelkatze darin",
+ "site.legal.99bd981ca8": "<strong>Yanis Ziani EI</strong>, Privatperson, Frankreich.<br>RCS Thonon-les-Bains 133 955 559.<br>Kontakt: <a href=\"mailto:info@dormernotch.com\">info@dormernotch.com</a>",
+ "site.terms.4ede3e56fd": "Dormer wird von Yanis Ziani EI entwickelt und veröffentlicht, einer Privatperson in Frankreich (siehe das <a href=\"/legal/\">Impressum</a>). RCS Thonon-les-Bains 133 955 559."
 }

@@ -1249,5 +1249,7 @@
  "site.blog-mac-file-shelf-airdrop.6cf88e95a0": "Если Mac и iPhone используют одну учётную запись Apple, элементы между ними принимаются без запроса. Если вы открыли AirDrop в Finder, уведомление о приёме появится там, а не в Центре уведомлений.",
  "site.blog-mac-file-shelf-airdrop.0156a58369": "Почему AirDrop просит код?",
  "site.blog-mac-file-shelf-airdrop.6ac2b3e968": "Начиная с macOS 26.2 Apple запрашивает код AirDrop, когда вам что-то отправляет человек не из ваших контактов. Сообщите отправителю код, который появится на вашем устройстве.",
- "site.blog-copy-paste-history-mac.9ab68d2e9b": "Сайт Dormer: экран MacBook с крышей над чёлкой и пиксельным котом внутри"
+ "site.blog-copy-paste-history-mac.9ab68d2e9b": "Сайт Dormer: экран MacBook с крышей над чёлкой и пиксельным котом внутри",
+ "site.legal.99bd981ca8": "<strong>Yanis Ziani EI</strong>, физическое лицо, Франция.<br>RCS Thonon-les-Bains 133 955 559.<br>Контакт: <a href=\"mailto:info@dormernotch.com\">info@dormernotch.com</a>",
+ "site.terms.4ede3e56fd": "Dormer создаёт и публикует Yanis Ziani EI, физическое лицо во Франции (см. <a href=\"/legal/\">юридическую информацию</a>). RCS Thonon-les-Bains 133 955 559."
 }

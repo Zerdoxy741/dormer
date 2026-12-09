@@ -1249,5 +1249,7 @@
  "site.blog-mac-file-shelf-airdrop.6cf88e95a0": "عندما يستخدم Mac وiPhone حساب Apple نفسه، تُقبل العناصر المرسلة بينهما دون سؤال. وإذا فتحت AirDrop في Finder، يظهر إشعار القبول هناك بدلًا من مركز الإشعارات.",
  "site.blog-mac-file-shelf-airdrop.0156a58369": "لماذا يطلب مني AirDrop رمزًا؟",
  "site.blog-mac-file-shelf-airdrop.6ac2b3e968": "منذ macOS 26.2 تطلب Apple رمز AirDrop عندما يرسل إليك عنصرًا شخصٌ ليس في جهات اتصالك. أبلغ المرسِل بالرمز الذي يظهر على جهازك.",
- "site.blog-copy-paste-history-mac.9ab68d2e9b": "موقع Dormer: شاشة MacBook يعلو النوتش فيها سقف وبداخله قطة بكسلية"
+ "site.blog-copy-paste-history-mac.9ab68d2e9b": "موقع Dormer: شاشة MacBook يعلو النوتش فيها سقف وبداخله قطة بكسلية",
+ "site.legal.99bd981ca8": "<strong>Yanis Ziani EI</strong>، شخص طبيعي، فرنسا.<br>RCS Thonon-les-Bains 133 955 559.<br>للتواصل: <a href=\"mailto:info@dormernotch.com\">info@dormernotch.com</a>",
+ "site.terms.4ede3e56fd": "يصنع Dormer وينشره Yanis Ziani EI، وهو شخص طبيعي في فرنسا (انظر <a href=\"/legal/\">الإشعار القانوني</a>). RCS Thonon-les-Bains 133 955 559."
 }
