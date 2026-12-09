@@ -30,7 +30,7 @@ Dormer needs a Mac with Apple silicon running macOS 14.2 or later. It is designe
 
 ## Languages
 
-Every page is available in 11 languages (the blog in 10: no French version). The English pages are the reference; the privacy, terms and legal pages in other languages are machine translations.
+Every page is available in 11 languages. The English pages are the reference; the privacy, terms and legal pages in other languages are machine translations.
 
 - [English](https://dormernotch.com/): Dormer home page (en)
 - [Français](https://dormernotch.com/fr/): Dormer home page (fr)

@@ -194,6 +194,7 @@ def french(page: str) -> str:
     s = s.replace('href="/compare/"', 'href="/fr/compare/"')
     for key, p in pages.PATHS.items():
         s = s.replace(f'href="{p["en"]}"', f'href="{p["fr"]}"')
+    s = s.replace('href="/blog/"', 'href="/fr/blog/"')
     return set_menu(set_seo(s, "fr"), "home", "fr")
 
 
@@ -561,7 +562,7 @@ GENERATED: dict = {}
 PATH_LANG = {"pt-br": "pt-BR", "zh": "zh-Hans", **{l: l for l in ("fr", "de", "es", "it", "ru", "ja", "hi", "ar")}}
 
 
-TOC_TITLE = {"en": "Table of Contents", "de": "Inhaltsverzeichnis", "es": "Índice", "it": "Indice", "pt-BR": "Índice",
+TOC_TITLE = {"en": "Table of Contents", "fr": "Sommaire", "de": "Inhaltsverzeichnis", "es": "Índice", "it": "Indice", "pt-BR": "Índice",
              "ru": "Содержание", "ja": "目次", "zh-Hans": "目录", "hi": "विषय-सूची", "ar": "المحتويات"}
 
 
@@ -574,7 +575,7 @@ def fill_toc(rel: str, content: str) -> str:
     return content.replace(blog.TOC, f'<h2 id="table-of-contents">{title}</h2>\n<ul>\n{items}</ul>')
 
 
-RELATED_TITLE = {"en": "Related guides", "de": "Weitere Anleitungen", "es": "Guías relacionadas", "it": "Guide correlate",
+RELATED_TITLE = {"en": "Related guides", "fr": "Guides liés", "de": "Weitere Anleitungen", "es": "Guías relacionadas", "it": "Guide correlate",
                  "pt-BR": "Guias relacionados", "ru": "Другие руководства", "ja": "関連ガイド", "zh-Hans": "相关指南",
                  "hi": "मिलती-जुलती गाइड", "ar": "أدلة ذات صلة"}
 
@@ -584,7 +585,7 @@ def finish_blog():
     made from the questions of the page, so both stay in step with the text without anything to translate."""
     slugs = [p["slug"] for p in blog.POSTS]
     plain = lambda s: " ".join(html.unescape(re.sub(r"<[^>]+>", "", s)).split())
-    for folder, lang in {"": "en", **{k: v for k, v in PATH_LANG.items() if k != "fr"}}.items():
+    for folder, lang in {"": "en", **PATH_LANG}.items():
         base = ROOT / folder / "blog"
         pages_ = {s: (base / s / "index.html").read_text() for s in slugs}
         titles = {s: re.search(r"<h1[^>]*>(.*?)</h1>", c, re.S).group(1) for s, c in pages_.items()}
@@ -623,8 +624,10 @@ def build_languages():
     keys = {"index.html": "home", "compare/index.html": "compare",
             **{p["en"].strip("/") + "/index.html": k for k, p in pages.PATHS.items()},
             "blog/index.html": "blog", **{f"blog/{p['slug']}/index.html": f"blog:{p['slug']}" for p in blog.POSTS}}
-    for lang in i18n.NEW:
+    for lang in ["fr", *i18n.NEW]:
         for rel, key in keys.items():
+            if lang == "fr" and not key.startswith("blog"):  # the other French pages are written by build.py itself
+                continue
             page = GENERATED[rel]
             en_rels = pages._releases("en") if key == "changelog" else None
             if en_rels:

@@ -40,7 +40,7 @@ EN_PATHS = {"home": "/", "compare": "/compare/", "privacy": "/privacy/", "legal"
             "changelog": "/changelog/", "blog": "/blog/"}
 FR_PATHS = {"home": "/fr/", "compare": "/fr/compare/", "privacy": "/fr/confidentialite/", "legal": "/fr/mentions-legales/",
             "terms": "/fr/conditions/", "changelog": "/fr/versions/"}
-BLOG_POSTS: list = []          # rempli par build.py : slugs des articles (pas de version française)
+BLOG_POSTS: list = []          # rempli par build.py : slugs des articles
 LEGAL = ("privacy", "terms", "legal")
 
 
@@ -53,7 +53,7 @@ def path(key: str, lang: str):
     if lang == "en":
         return en_path(key)
     if lang == "fr":
-        return FR_PATHS.get(key)
+        return "/fr" + en_path(key) if key.startswith("blog") else FR_PATHS.get(key)
     return "/" + LANGS[lang][0] + en_path(key)
 
 
@@ -229,6 +229,8 @@ def apply(src: str, key: str, lang: str, extra: dict | None = None):
         out.append(src[pos:a]); out.append(r); pos = b
     out.append(src[pos:])
     res = re.sub(r'<a class="lang"[^>]*>[^<]*</a>', "<!--langmenu--><!--/langmenu-->", "".join(out))
+    if lang == "fr" and key.startswith("blog") and "<!--langmenu-->" not in res:   # the translated nav is one segment: put the menu back
+        res = res.replace('<a class="navlink"', '<!--langmenu--><!--/langmenu--> <a class="navlink"', 1)
     return res, mapping
 
 
@@ -322,6 +324,7 @@ def report():
 
 # ───────────────────────── dates, notes de version, 404, llms.txt ─────────────────────────
 MONTHS = {
+    "fr": "janvier février mars avril mai juin juillet août septembre octobre novembre décembre",
     "de": "Januar Februar März April Mai Juni Juli August September Oktober November Dezember",
     "es": "enero febrero marzo abril mayo junio julio agosto septiembre octubre noviembre diciembre",
     "it": "gennaio febbraio marzo aprile maggio giugno luglio agosto settembre ottobre novembre dicembre",
@@ -376,7 +379,7 @@ def page_404() -> str:
 def llms(file: Path) -> str:
     text = file.read_text().split("\n## Languages")[0].rstrip("\n")
     lines = ["", "", "## Languages", "",
-             "Every page is available in 11 languages (the blog in 10: no French version). The English pages are the reference; "
+             "Every page is available in 11 languages. The English pages are the reference; "
              "the privacy, terms and legal pages in other languages are machine translations.", ""]
     lines += [f"- [{LANGS[l][4]}]({SITE}{path('home', l)}): Dormer home page ({LANGS[l][1]})" for l in ORDER]
     return text + "\n".join(lines) + "\n"
