@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>AirDrop sur Mac : envoyer des fichiers depuis une étagère · Dormer</title>
+<title>AirDrop sur Mac : une étagère pour tes fichiers · Dormer</title>
 <meta name="description" content="Comment utiliser AirDrop sur un Mac, et ajouter à l’encoche du MacBook une étagère pour rassembler des fichiers, les alléger et les envoyer plus tard.">
 <meta name="theme-color" content="#1b2147">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
@@ -31,8 +31,9 @@
 <meta property="og:url" content="https://dormernotch.com/fr/blog/mac-file-shelf-airdrop/">
 <meta property="og:site_name" content="Dormer">
 <meta property="article:published_time" content="2026-12-08">
+<meta property="article:modified_time" content="2026-12-09">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Étagère à fichiers sur Mac : AirDrop depuis l’encoche", "description": "Comment utiliser AirDrop sur un Mac, et ajouter à l’encoche du MacBook une étagère pour rassembler des fichiers, les alléger et les envoyer plus tard.", "image": "https://dormernotch.com/blog/mac-file-shelf-airdrop/cover.jpg", "datePublished": "2026-12-08", "dateModified": "2026-12-08", "inLanguage": "fr", "mainEntityOfPage": "https://dormernotch.com/fr/blog/mac-file-shelf-airdrop/", "author": {"@type": "Organization", "name": "Dormer", "url": "https://dormernotch.com/fr/"}, "publisher": {"@type": "Organization", "name": "Dormer", "logo": {"@type": "ImageObject", "url": "https://dormernotch.com/icon.png"}}}]</script>
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Étagère à fichiers sur Mac : AirDrop depuis l’encoche", "description": "Comment utiliser AirDrop sur un Mac, et ajouter à l’encoche du MacBook une étagère pour rassembler des fichiers, les alléger et les envoyer plus tard.", "image": "https://dormernotch.com/blog/mac-file-shelf-airdrop/cover.jpg", "datePublished": "2026-12-08", "dateModified": "2026-12-09", "inLanguage": "fr", "mainEntityOfPage": "https://dormernotch.com/fr/blog/mac-file-shelf-airdrop/", "author": {"@type": "Organization", "name": "Dormer", "url": "https://dormernotch.com/fr/"}, "publisher": {"@type": "Organization", "name": "Dormer", "logo": {"@type": "ImageObject", "url": "https://dormernotch.com/icon.png"}}}]</script>
 <link rel="preload" href="/fonts/young-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/figtree-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/figtree-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
@@ -108,7 +109,7 @@ text-decoration:none;padding:10px 18px;border-radius:10px}.cta a.btn:hover{color
 </style>
 <script>document.addEventListener('keydown',function(e){if(e.key==='Escape'){var m=document.querySelector('.lm[open]');if(m){m.open=false;m.querySelector('summary').focus()}}});
 document.addEventListener('click',function(e){var m=document.querySelector('.lm[open]');if(m&&!m.contains(e.target))m.open=false});</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "fr", "mainEntity": [{"@type": "Question", "name": "Existe-t-il une étagère à fichiers sur Mac ?", "acceptedAnswer": {"@type": "Answer", "text": "macOS n’en propose pas dans l’encoche. Tu peux en ajouter une avec une app comme Dormer."}}, {"@type": "Question", "name": "Peut-on envoyer plusieurs fichiers d’un coup avec AirDrop ?", "acceptedAnswer": {"@type": "Answer", "text": "Oui. Sélectionne-les ensemble dans le Finder et partage-les, ou rassemble-les sur l’étagère et envoie-les ensemble."}}, {"@type": "Question", "name": "L’étagère déplace-t-elle ou copie-t-elle mes fichiers ?", "acceptedAnswer": {"@type": "Answer", "text": "Déposer un fichier sur l’étagère de Dormer ne le déplace pas. Il reste dans son dossier."}}, {"@type": "Question", "name": "Pourquoi AirDrop ne marche pas entre mon Mac et mon iPhone ?", "acceptedAnswer": {"@type": "Answer", "text": "Active le Wi-Fi et le Bluetooth sur les deux appareils et rapproche-les. Vérifie de qui l’iPhone accepte des fichiers. Apple conseille aussi de redémarrer."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "fr", "mainEntity": [{"@type": "Question", "name": "Existe-t-il une étagère à fichiers sur Mac ?", "acceptedAnswer": {"@type": "Answer", "text": "macOS n’en propose pas dans l’encoche. Tu peux en ajouter une avec une app comme Dormer."}}, {"@type": "Question", "name": "Peut-on envoyer plusieurs fichiers d’un coup avec AirDrop ?", "acceptedAnswer": {"@type": "Answer", "text": "Oui. Sélectionne-les ensemble dans le Finder et partage-les, ou rassemble-les sur l’étagère et envoie-les ensemble."}}, {"@type": "Question", "name": "L’étagère déplace-t-elle ou copie-t-elle mes fichiers ?", "acceptedAnswer": {"@type": "Answer", "text": "Déposer un fichier sur l’étagère de Dormer ne le déplace pas. Il reste dans son dossier."}}, {"@type": "Question", "name": "Pourquoi AirDrop ne marche pas entre mon Mac et mon iPhone ?", "acceptedAnswer": {"@type": "Answer", "text": "Active le Wi-Fi et le Bluetooth sur les deux appareils et rapproche-les. Vérifie de qui l’iPhone accepte des fichiers. Apple conseille aussi de redémarrer."}}, {"@type": "Question", "name": "Pourquoi AirDrop me demande-t-il un code ?", "acceptedAnswer": {"@type": "Answer", "text": "Depuis macOS 26.2, Apple demande un code AirDrop quand quelqu’un qui n’est pas dans tes contacts t’envoie un élément. Communique à l’expéditeur le code qui s’affiche sur ton appareil."}}]}</script>
 </head>
 <body>
 <nav><div class="wrap">
@@ -135,6 +136,7 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
 <li><a href="#why-a-file-shelf">Pourquoi ajouter une étagère</a></li>
 <li><a href="#shelf-in-the-notch">Ajouter une étagère à l’encoche avec Dormer</a></li>
 <li><a href="#receiving">Suivre les fichiers qui arrivent</a></li>
+<li><a href="#airdrop-not-working">AirDrop ne marche pas sur Mac ? Vérifie d’abord ceci</a></li>
 <li><a href="#price">Ce qui est gratuit</a></li>
 <li><a href="#faq">Questions fréquentes</a></li>
 <li><a href="#sources">Sources</a></li>
@@ -177,6 +179,17 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
 <h2 id="receiving">Suivre les fichiers qui arrivent</h2>
 <p>Dormer peut afficher un anneau de progression sur l’encoche fermée pour les transferts AirDrop et les téléchargements du navigateur, et te prévenir à la fin. Chaque option se règle dans Réglages &gt; Étagère et AirDrop.</p>
 
+<h2 id="airdrop-not-working">AirDrop ne marche pas sur Mac ? Vérifie d’abord ceci</h2>
+<p>Le guide d’Apple donne une courte liste. Suis-la dans cet ordre.</p>
+<ol>
+<li>Active le Wi-Fi et le Bluetooth sur les deux appareils. AirDrop fonctionne entre iPhone, iPad et Mac.</li>
+<li>Rapproche les appareils à moins de 10 mètres (30 pieds) l’un de l’autre.</li>
+<li>Sur l’appareil qui reçoit, règle AirDrop sur « Contacts uniquement » ou « Tout le monde ». Sur un iPhone, « Tout le monde pendant 10 minutes » est un moyen rapide de tester.</li>
+<li>Si l’expéditeur n’est pas dans les contacts du destinataire, macOS 26.2 et ultérieur demandent un code AirDrop. Le destinataire choisit « Obtenir le code AirDrop » et le communique à l’expéditeur. Les deux peuvent ensuite partager pendant 30 jours sans nouveau code.</li>
+<li>Redémarre les deux appareils et réessaie.</li>
+</ol>
+<p>Quand ton Mac et ton iPhone utilisent le même compte Apple, les éléments envoyés entre eux sont acceptés sans demande. Si tu as ouvert AirDrop dans le Finder, la notification d’acceptation s’affiche là, et non dans le Centre de notifications.</p>
+
 <h2 id="price">Ce qui est gratuit</h2>
 <p>L’étagère gratuite garde cinq fichiers et comprend l’envoi par AirDrop et le suivi des téléchargements. Dormer Pro retire la limite de fichiers et ajoute les groupes d’étagère et la compression vidéo. Il coûte 10,99 €, payé une seule fois. Dormer demande un Mac avec puce Apple et macOS 14.2 ou version ultérieure.</p>
 
@@ -190,6 +203,9 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
 <h3>Pourquoi AirDrop ne marche pas entre mon Mac et mon iPhone ?</h3>
 <p>Active le Wi-Fi et le Bluetooth sur les deux appareils et rapproche-les. Vérifie de qui l’iPhone accepte des fichiers. Apple conseille aussi de redémarrer.</p>
 
+<h3>Pourquoi AirDrop me demande-t-il un code ?</h3>
+<p>Depuis macOS 26.2, Apple demande un code AirDrop quand quelqu’un qui n’est pas dans tes contacts t’envoie un élément. Communique à l’expéditeur le code qui s’affiche sur ton appareil.</p>
+
 <h2 id="sources">Sources</h2>
 <ul>
 <li><a href="https://support.apple.com/fr-fr/guide/mac-help/mh35868/mac">Utiliser AirDrop pour envoyer des éléments à des appareils Apple à proximité, Assistance Apple</a></li>
@@ -199,6 +215,8 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
 <li><a href="/fr/blog/mac-alt-tab/">Alt Tab sur Mac : changer de fenêtre comme sous Windows</a></li>
 <li><a href="/fr/blog/mac-volume-mixer/">Mélangeur de volume sur Mac : régler le son de chaque app</a></li>
 <li><a href="/fr/blog/copy-paste-history-mac/">Historique du copier-coller sur Mac : retrouver ce que tu as copié</a></li>
+<li><a href="/fr/blog/macbook-notch-customization/">Personnaliser l’encoche du MacBook : dispositions, widgets et couleurs</a></li>
+<li><a href="/fr/blog/mac-timer-widget/">Minuteur sur Mac : garder le décompte sous les yeux</a></li>
 </ul>
 
 <div class="cta"><p><strong>Essaie Dormer gratuitement.</strong> Pour les MacBook avec puce Apple et encoche, sous macOS 14.2 ou version ultérieure. L’essai de 14 jours de Dormer Pro commence à la première ouverture. Sans compte, sans carte bancaire.</p><a class="btn" href="/fr/">Obtenir Dormer</a></div>

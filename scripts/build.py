@@ -544,7 +544,7 @@ def alt_page(lang: str) -> str:
 def sitemap() -> str:
     out = ['<?xml version="1.0" encoding="UTF-8"?>',
            '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">']
-    blog_dates = {"blog": blog.urls()[0][1] if blog.urls() else LASTMOD, **{f"blog:{p['slug']}": p["date"] for p in blog.POSTS}}
+    blog_dates = {"blog": blog.urls()[0][1] if blog.urls() else LASTMOD, **{f"blog:{p['slug']}": p.get("modified", p["date"]) for p in blog.POSTS}}
     for key in ["home", "compare", *pages.PATHS, "blog", *(f"blog:{p['slug']}" for p in blog.POSTS)]:
         for lang in i18n.langs_of(key):
             out.append(f"  <url><loc>{SITE}{i18n.path(key, lang)}</loc><lastmod>{blog_dates.get(key, LASTMOD)}</lastmod>")
@@ -581,7 +581,7 @@ RELATED_TITLE = {"en": "Related guides", "fr": "Guides liés", "de": "Weitere An
 
 
 def finish_blog():
-    """On every written article, in each language: links to up to three other articles, and FAQPage structured data
+    """On every written article, in each language: links to every other article, and FAQPage structured data
     made from the questions of the page, so both stay in step with the text without anything to translate."""
     slugs = [p["slug"] for p in blog.POSTS]
     plain = lambda s: " ".join(html.unescape(re.sub(r"<[^>]+>", "", s)).split())
@@ -592,7 +592,7 @@ def finish_blog():
         pre = f"/{folder}" if folder else ""
         for n, slug in enumerate(slugs):
             page = pages_[slug]
-            others = [slugs[(n + k) % len(slugs)] for k in range(1, min(4, len(slugs)))]  # never itself
+            others = [slugs[(n + k) % len(slugs)] for k in range(1, len(slugs))]  # every other article, never itself
             items = "".join(f'<li><a href="{pre}/blog/{s}/">{titles[s]}</a></li>\n' for s in others)
             assert blog.RELATED in page, f"{folder} {slug}: related marker lost"
             page = page.replace(blog.RELATED, f'<h2 id="related">{RELATED_TITLE[lang]}</h2>\n<ul>\n{items}</ul>')
