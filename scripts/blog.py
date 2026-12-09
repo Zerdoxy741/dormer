@@ -54,7 +54,7 @@ def _shell(key: str, path: str, title: str, desc: str, head_extra: str, header: 
 <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3">
 <link rel="canonical" href="{SITE}{path}">
 {i18n.alternates(key)}
-<link rel="alternate" type="application/rss+xml" title="Dormer blog" href="{SITE}/blog/feed.xml">
+{"" if "og:title" in head_extra else pages.og_tags(title, desc, SITE + path, "en_US") + chr(10)}<link rel="alternate" type="application/rss+xml" title="Dormer blog" href="{SITE}/blog/feed.xml">
 {head_extra}{pages.FONT_HEAD}
 <style>
 {pages._css()}{CSS}</style>

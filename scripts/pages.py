@@ -64,7 +64,18 @@ def _css() -> str:
 """
 
 
-ORG = {"@type": "Organization", "name": "Dormer", "url": SITE + "/", "logo": SITE + "/icon.png"}
+SAME_AS = ["https://github.com/Zerdoxy741/dormer", "https://github.com/Zerdoxy741/homebrew-dormer"]  # profiles that really exist
+ORG = {"@type": "Organization", "name": "Dormer", "url": SITE + "/", "logo": SITE + "/icon.png", "sameAs": SAME_AS,
+       "email": "info@dormernotch.com"}
+
+
+def og_tags(title: str, desc: str, url: str, locale: str) -> str:
+    """Link-preview tags (the same title and description as the page, so the translations are reused)."""
+    # og:title / og:description are left out on purpose: link previews fall back to <title> and the description, and
+    # new og texts would each need a translation in the 9 other languages (data/i18n).
+    return (f'<meta property="og:image" content="{SITE}/banner.png?v=3">\n<meta property="og:url" content="{url}">\n'
+            f'<meta property="og:type" content="website">\n<meta property="og:site_name" content="Dormer">\n'
+            f'<meta property="og:locale" content="{locale}">\n<meta name="twitter:card" content="summary_large_image">')
 
 
 def ld_page(name: str, desc: str, url: str, lang: str, kind: str = "WebPage", **more) -> str:
@@ -95,6 +106,7 @@ def _page(key: str, lang: str, title: str, desc: str, h1: str, lead: str, body: 
 <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3">
 <link rel="canonical" href="{SITE}{p[lang]}">
 {i18n.alternates(key)}
+{og_tags(title, desc, SITE + p[lang], "fr_FR" if lang == "fr" else "en_US")}
 {ld_page(title, desc, SITE + p[lang], lang)}
 {FONT_HEAD}
 <style>

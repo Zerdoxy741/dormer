@@ -1,15 +1,16 @@
 #!/usr/bin/env python3
 """Build the Dormer website's generated files.
 
-Edit docs/index.html (the English page, which also carries the French text in
+Edit data/home.src.html (the home page source: English, and the French text in
 <span lang="fr"> tags), then run:
 
     python3 scripts/build.py
 
 It rewrites:
-  - the SEO block (<!--seo--> … <!--/seo-->) in docs/index.html: hreflang links,
-    language redirect, and structured data (app, video, FAQ built from the page's FAQ)
-  - docs/fr/index.html, the French page
+  - the SEO block (<!--seo--> … <!--/seo-->) of the home page: hreflang links,
+    language redirect, and structured data (app, organization, website, video, FAQ built from the page's FAQ)
+  - docs/index.html (English) and docs/fr/index.html (French): written from the source with the other language's
+    <span lang> removed, so each page holds one language only (the source keeps both)
   - docs/compare/ and docs/fr/compare/ (old URLs redirected in docs/_redirects)
   - docs/privacy/, docs/legal/, docs/changelog/ and their French pages (scripts/pages.py,
     the changelog from data/releases.json, written by release.sh)
@@ -20,6 +21,8 @@ It rewrites:
   - the Dormer Pro price (<!--pro-price--> … <!--/pro-price-->) and the comparison table prices,
     from data/prices.json (kept up to date by scripts/sync_prices.py)
 """
+import datetime
+import hashlib
 import html
 import json
 import re
@@ -29,7 +32,9 @@ ROOT = Path(__file__).resolve().parent.parent / "docs"
 SITE = "https://dormernotch.com"
 DOWNLOAD = "https://dormernotch.com/download"
 BUY = "https://buy.polar.sh/polar_cl_i0J4wAjf6ZKOnhGaEk4EFbYijV0jW689W7zpv001BK6"
-LASTMOD = "2026-11-27"
+LASTMOD = "2026-11-27"  # fallback; real dates come from data/lastmod.json (see sitemap())
+HOME_SRC = ROOT.parent / "data" / "home.src.html"  # the bilingual source of the home page
+LASTMOD_FILE = ROOT.parent / "data" / "lastmod.json"
 FILM_DATE = "2026-12-14T09:00:00+01:00"
 
 PRICES = json.loads((ROOT.parent / "data" / "prices.json").read_text())["apps"]
@@ -149,6 +154,32 @@ TEXT = {
 }
 
 
+def only_lang(page: str, keep: str) -> str:
+    """The home source carries both languages (<span lang="en">…</span><span lang="fr">…</span>) and a CSS rule hides
+    one. Crawlers that read the HTML without the CSS (many AI crawlers) would see both glued together, so each served
+    page keeps its own language only. The language menu is left alone (its links carry lang= on purpose)."""
+    drop = "fr" if keep == "en" else "en"
+    menu = re.search(r"<!--langmenu-->.*?<!--/langmenu-->", page, re.S)
+    head, tail = (page[:menu.start()], page[menu.end():]) if menu else (page, "")
+    def clean(chunk):
+        out, i = [], 0
+        tag = re.compile(rf'<span lang="{drop}">')
+        while True:
+            m = tag.search(chunk, i)
+            if not m:
+                out.append(chunk[i:]); break
+            out.append(chunk[i:m.start()])
+            depth, j = 1, m.end()
+            while depth:
+                n = re.compile(r"<(/?)span\b[^>]*>").search(chunk, j)
+                assert n, "unbalanced <span lang> in the home source"
+                depth += -1 if n.group(1) else 1
+                j = n.end()
+            i = j
+        return "".join(out)
+    return clean(head) + (menu.group(0) if menu else "") + clean(tail)
+
+
 def strip(fragment: str) -> str:
     return html.unescape(re.sub(r"<[^>]+>", "", fragment)).strip()
 
@@ -186,9 +217,14 @@ def seo_block(page: str, lang: str) -> str:
         {"@type": "SoftwareApplication", "name": "Dormer", "url": url, "image": f"{SITE}/icon.png",
          "operatingSystem": "macOS 14.2+ (Apple silicon)", "applicationCategory": "UtilitiesApplication",
          "description": t["app_desc"], "downloadUrl": DOWNLOAD, "inLanguage": lang,
+         "disambiguatingDescription": "Dormer is a macOS app for MacBooks with a notch (not a roof window).",
+         "publisher": {"@id": SITE + "/#organization"}, "sameAs": pages.SAME_AS,
          "offers": [{"@type": "Offer", "price": "0", "priceCurrency": "EUR", "description": t["offer"]},
                     {"@type": "Offer", "name": "Dormer Pro", "price": f'{PRICES["Dormer"]["lifetime"]:.2f}',
                      "priceCurrency": PRICES["Dormer"]["currency"], "url": BUY, **pro_price_spec()}]},
+        {**pages.ORG, "@id": SITE + "/#organization"},
+        {"@type": "WebSite", "@id": SITE + "/#website", "name": "Dormer", "url": SITE + "/", "inLanguage": lang,
+         "publisher": {"@id": SITE + "/#organization"}},
         {"@type": "VideoObject", "name": t["film_name"], "description": t["film_desc"],
          "thumbnailUrl": f"{SITE}/film/poster.jpg", "uploadDate": FILM_DATE, "duration": "PT2M46S",
          "contentUrl": f"{SITE}/film/dormer.mp4", "embedUrl": f"{url}#film", "inLanguage": lang},
@@ -611,14 +647,27 @@ def sitemap() -> str:
     out = ['<?xml version="1.0" encoding="UTF-8"?>',
            '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">']
     blog_dates = {"blog": blog.urls()[0][1] if blog.urls() else LASTMOD, **{f"blog:{p['slug']}": p.get("modified", p["date"]) for p in blog.POSTS}}
+    seen = json.loads(LASTMOD_FILE.read_text()) if LASTMOD_FILE.exists() else {}
+    today, kept = datetime.date.today().isoformat(), {}
+
+    def changed_on(loc: str) -> str:
+        """The day this page's file last changed: a page whose file is the same as at the previous build keeps its date."""
+        f = ROOT / ((loc.strip("/") + "/index.html") if loc != "/" else "index.html")
+        h = hashlib.md5(f.read_text().encode()).hexdigest() if f.exists() else ""
+        old = seen.get(loc)
+        kept[loc] = {"h": h, "d": old["d"] if old and old["h"] == h else today}
+        return kept[loc]["d"]
     for key in ["home", "compare", *pages.PATHS, "blog", *(f"blog:{p['slug']}" for p in blog.POSTS)]:
         for lang in i18n.langs_of(key):
-            out.append(f"  <url><loc>{SITE}{i18n.path(key, lang)}</loc><lastmod>{blog_dates.get(key, LASTMOD)}</lastmod>")
+            loc = i18n.path(key, lang)
+            lm = blog_dates.get(key) or changed_on(loc)
+            out.append(f"  <url><loc>{SITE}{loc}</loc><lastmod>{lm}</lastmod>")
             for l2 in i18n.langs_of(key):
                 out.append(f'    <xhtml:link rel="alternate" hreflang="{i18n.LANGS[l2][1]}" href="{SITE}{i18n.path(key, l2)}"/>')
             out.append(f'    <xhtml:link rel="alternate" hreflang="x-default" href="{SITE}{i18n.en_path(key)}"/>')
             out.append("  </url>")
     out.append("</urlset>")
+    LASTMOD_FILE.write_text(json.dumps(kept, indent=1, sort_keys=True) + "\n")
     return "\n".join(out) + "\n"
 
 
@@ -709,13 +758,14 @@ def finish_blog():
             (base / slug / "index.html").write_text(page)
 
 
-def write(rel: str, content: str):
+def write(rel: str, content: str, serve=None):
+    """GENERATED keeps `content` (the translations are made from it); the file served is `serve(content)` when given."""
     if "<!--langmenu-->" in content and 'id="lm-css"' not in content:
         content = content.replace("</head>", i18n.MENU_CSS + "\n</head>", 1)
     GENERATED[rel] = content
     path = ROOT / rel
     path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text(fill_pro_amount(rel, fill_toc(rel, content)))  # GENERATED keeps the token: the translations are made from it
+    path.write_text(fill_pro_amount(rel, fill_toc(rel, serve(content) if serve else content)))  # GENERATED keeps the token
     print("wrote", path.relative_to(ROOT.parent))
 
 
@@ -764,16 +814,16 @@ def return_page_data():
 
 def main():
     i18n.BLOG_POSTS[:] = [p["slug"] for p in blog.POSTS]
-    src = (ROOT / "index.html").read_text()
-    assert "<!--seo-->" in src, "docs/index.html needs a <!--seo--><!--/seo--> block in <head>"
+    src = HOME_SRC.read_text()
+    assert "<!--seo-->" in src, "data/home.src.html needs a <!--seo--><!--/seo--> block in <head>"
     if '<meta property="og:locale"' not in src:
         src = src.replace('<meta property="og:site_name" content="Dormer">',
                           '<meta property="og:site_name" content="Dormer">\n<meta property="og:locale" content="en_US">', 1)
     src = set_fonts(set_pro_price(src))
-    write("index.html", src)  # keep the source in sync with the price
+    HOME_SRC.write_text(src)  # keep the source in sync with the price
     en = set_menu(set_seo(src, "en"), "home", "en")
-    write("index.html", en)
-    write("fr/index.html", french(en))
+    write("index.html", en, lambda c: only_lang(c, "en"))
+    write("fr/index.html", french(en), lambda c: only_lang(c, "fr"))
     write("compare/index.html", alt_page("en"))
     write("fr/compare/index.html", alt_page("fr"))
     pages.build(write)
