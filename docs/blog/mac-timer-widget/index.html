@@ -31,8 +31,9 @@
 <meta property="og:url" content="https://dormernotch.com/blog/mac-timer-widget/">
 <meta property="og:site_name" content="Dormer">
 <meta property="article:published_time" content="2026-12-08">
+<meta property="article:modified_time" content="2026-12-09">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Mac Timer Widget: Keep the Countdown in Sight", "description": "How to set a timer on Mac with the Clock app or Siri, and how to keep a countdown in your MacBook's notch while you work.", "image": "https://dormernotch.com/blog/mac-timer-widget/cover.jpg", "datePublished": "2026-12-08", "dateModified": "2026-12-08", "inLanguage": "en", "mainEntityOfPage": "https://dormernotch.com/blog/mac-timer-widget/", "author": {"@type": "Organization", "name": "Dormer", "url": "https://dormernotch.com/"}, "publisher": {"@type": "Organization", "name": "Dormer", "logo": {"@type": "ImageObject", "url": "https://dormernotch.com/icon.png"}}}]</script>
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Mac Timer Widget: Keep the Countdown in Sight", "description": "How to set a timer on Mac with the Clock app or Siri, and how to keep a countdown in your MacBook's notch while you work.", "image": "https://dormernotch.com/blog/mac-timer-widget/cover.jpg", "datePublished": "2026-12-08", "dateModified": "2026-12-09", "inLanguage": "en", "mainEntityOfPage": "https://dormernotch.com/blog/mac-timer-widget/", "author": {"@type": "Organization", "name": "Dormer", "url": "https://dormernotch.com/"}, "publisher": {"@type": "Organization", "name": "Dormer", "logo": {"@type": "ImageObject", "url": "https://dormernotch.com/icon.png"}}}]</script>
 <link rel="preload" href="/fonts/young-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/figtree-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/figtree-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
@@ -108,7 +109,7 @@ text-decoration:none;padding:10px 18px;border-radius:10px}.cta a.btn:hover{color
 </style>
 <script>document.addEventListener('keydown',function(e){if(e.key==='Escape'){var m=document.querySelector('.lm[open]');if(m){m.open=false;m.querySelector('summary').focus()}}});
 document.addEventListener('click',function(e){var m=document.querySelector('.lm[open]');if(m&&!m.contains(e.target))m.open=false});</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "en", "mainEntity": [{"@type": "Question", "name": "How do I put a timer on my Mac?", "acceptedAnswer": {"@type": "Answer", "text": "Open Clock, click Timers, set the time and click Start. You can also ask Siri."}}, {"@type": "Question", "name": "Can I run more than one timer on a Mac?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. In Clock, add timers with the plus button. Dormer also runs several timers."}}, {"@type": "Question", "name": "Does the timer keep going if my Mac sleeps?", "acceptedAnswer": {"@type": "Answer", "text": "Apple says a Clock timer continues if your Mac goes to sleep."}}, {"@type": "Question", "name": "Is the Dormer timer free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The timer and focus sessions are in the free version."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "en", "mainEntity": [{"@type": "Question", "name": "How do I put a timer on my Mac?", "acceptedAnswer": {"@type": "Answer", "text": "Open Clock, click Timers, set the time and click Start. You can also ask Siri."}}, {"@type": "Question", "name": "Can I run more than one timer on a Mac?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. In Clock, add timers with the plus button. Dormer also runs several timers."}}, {"@type": "Question", "name": "Does the timer keep going if my Mac sleeps?", "acceptedAnswer": {"@type": "Answer", "text": "Apple says a Clock timer continues if your Mac goes to sleep."}}, {"@type": "Question", "name": "How do I use a Pomodoro timer on a Mac?", "acceptedAnswer": {"@type": "Answer", "text": "Set a 25-minute timer in Clock, work until it rings, then take a 5-minute break. In Dormer, choose Pomodoro when you start a focus session. It is free."}}, {"@type": "Question", "name": "Is the Dormer timer free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The timer and focus sessions are in the free version."}}]}</script>
 </head>
 <body>
 <nav><div class="wrap">
@@ -138,6 +139,7 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
 <li><a href="#clock-app">Set a timer on Mac with the Clock app</a></li>
 <li><a href="#siri-and-widgets">Siri and the Clock widget</a></li>
 <li><a href="#timer-in-the-notch">A timer app for Mac, in the notch</a></li>
+<li><a href="#pomodoro">Use a Pomodoro timer on Mac</a></li>
 <li><a href="#which-one">Which timer for Mac should you use?</a></li>
 <li><a href="#turn-it-on">Turn on the Dormer timer</a></li>
 <li><a href="#faq">FAQ</a></li>
@@ -177,6 +179,11 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
 <h3>Start it from a Shortcut or a script</h3>
 <p>You can control Dormer with links. Opening <code>dormer://focus?min=25</code> starts a 25-minute focus, <code>dormer://pause</code> pauses it and <code>dormer://stop</code> stops it. Use the "Open URLs" action in Shortcuts.</p>
 
+<h2 id="pomodoro">Use a Pomodoro timer on Mac</h2>
+<p>The Pomodoro method splits work into short rounds. A common pattern is 25 minutes of work, then a 5-minute break, with a longer break after four rounds. A plain countdown can do this, but you have to restart it by hand each time.</p>
+<p>Dormer's focus sessions are built for it. Choose Pomodoro, deep work or your own lengths. Sessions have breaks, tasks and weekly stats. While one runs, the closed notch shows how much time is left, so you can stay in your editor or browser.</p>
+<p>To start a session without opening the notch, press Control–Option–Command–Space, or open <code>dormer://focus?min=25</code> from a Shortcut.</p>
+
 <h2 id="which-one">Which timer for Mac should you use?</h2>
 <div class="tbl"><table>
 <thead><tr><th>Way</th><th>Price</th><th>Good for</th><th>Where you see it</th></tr></thead>
@@ -201,6 +208,8 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
 <p>Yes. In Clock, add timers with the plus button. Dormer also runs several timers.</p>
 <h3>Does the timer keep going if my Mac sleeps?</h3>
 <p>Apple says a Clock timer continues if your Mac goes to sleep.</p>
+<h3>How do I use a Pomodoro timer on a Mac?</h3>
+<p>Set a 25-minute timer in Clock, work until it rings, then take a 5-minute break. In Dormer, choose Pomodoro when you start a focus session. It is free.</p>
 <h3>Is the Dormer timer free?</h3>
 <p>Yes. The timer and focus sessions are in the free version.</p>
 
@@ -214,6 +223,8 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
 <li><a href="/blog/mac-file-shelf-airdrop/">Mac File Shelf: AirDrop Files From the Notch</a></li>
 <li><a href="/blog/mac-alt-tab/">Mac Alt Tab: Switch Windows Like on Windows</a></li>
 <li><a href="/blog/mac-volume-mixer/">Mac Volume Mixer: Set the Volume of Each App</a></li>
+<li><a href="/blog/copy-paste-history-mac/">Copy and Paste History on Mac: How to See What You Copied</a></li>
+<li><a href="/blog/macbook-notch-customization/">MacBook Notch Customization: Layouts, Widgets and Colors</a></li>
 </ul>
 
 <div class="cta"><p><strong>Try Dormer free.</strong> For MacBooks with Apple silicon and a notch, on macOS 14.2 or later. The 14-day Dormer Pro trial starts when you first open Dormer. No account, no card.</p><a class="btn" href="/">Get Dormer</a></div>

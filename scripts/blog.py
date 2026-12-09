@@ -110,14 +110,14 @@ def _post(p: dict) -> str:
     body = _with_toc((HERE / "blog" / f"{p['slug']}.html").read_text().strip())
     ld = [{
         "@context": "https://schema.org", "@type": "BlogPosting", "headline": p["title"], "description": p["desc"],
-        "image": img, "datePublished": p["date"], "dateModified": p["date"], "inLanguage": "en",
+        "image": img, "datePublished": p["date"], "dateModified": p.get("modified", p["date"]), "inLanguage": "en",
         "mainEntityOfPage": SITE + path, "author": {"@type": "Organization", "name": "Dormer", "url": SITE + "/"},
         "publisher": {"@type": "Organization", "name": "Dormer", "logo": {"@type": "ImageObject", "url": SITE + "/icon.png"}},
     }]
     head = (f'<meta property="og:type" content="article">\n<meta property="og:title" content="{html.escape(p["title"])}">\n'
             f'<meta property="og:description" content="{html.escape(p["desc"])}">\n<meta property="og:image" content="{img}">\n'
             f'<meta property="og:url" content="{SITE}{path}">\n<meta property="og:site_name" content="Dormer">\n'
-            f'<meta property="article:published_time" content="{p["date"]}">\n<meta name="twitter:card" content="summary_large_image">\n'
+            f'<meta property="article:published_time" content="{p["date"]}">\n<meta property="article:modified_time" content="{p.get("modified", p["date"])}">\n<meta name="twitter:card" content="summary_large_image">\n'
             f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>\n')
     header = (f'  <h1>{html.escape(p["title"], quote=False)}</h1>\n'
               f'  <p class="byline">By the Dormer team · <time datetime="{p["date"]}">{_day(p["date"])}</time></p>\n'
@@ -158,7 +158,7 @@ def _feed() -> str:
 def urls():
     """(path, lastmod) for the sitemap."""
     out = [("/blog/", POSTS[0]["date"])] if POSTS else []
-    return out + [(f"/blog/{p['slug']}/", p["date"]) for p in POSTS]
+    return out + [(f"/blog/{p['slug']}/", p.get("modified", p["date"])) for p in POSTS]
 
 
 def build(write):
