@@ -926,6 +926,21 @@
   </url>
   <url><loc>https://dormernotch.com/blog/</loc><lastmod>2026-12-08</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://dormernotch.com/blog/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dormernotch.com/fr/blog/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dormernotch.com/de/blog/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dormernotch.com/es/blog/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://dormernotch.com/it/blog/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://dormernotch.com/pt-br/blog/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://dormernotch.com/ru/blog/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dormernotch.com/ja/blog/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://dormernotch.com/zh/blog/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://dormernotch.com/hi/blog/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dormernotch.com/ar/blog/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dormernotch.com/blog/"/>
+  </url>
+  <url><loc>https://dormernotch.com/fr/blog/</loc><lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dormernotch.com/blog/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dormernotch.com/fr/blog/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dormernotch.com/de/blog/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://dormernotch.com/es/blog/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://dormernotch.com/it/blog/"/>
@@ -939,6 +954,7 @@
   </url>
   <url><loc>https://dormernotch.com/de/blog/</loc><lastmod>2026-12-08</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://dormernotch.com/blog/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dormernotch.com/fr/blog/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dormernotch.com/de/blog/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://dormernotch.com/es/blog/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://dormernotch.com/it/blog/"/>
@@ -952,6 +968,7 @@
   </url>
   <url><loc>https://dormernotch.com/es/blog/</loc><lastmod>2026-12-08</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://dormernotch.com/blog/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dormernotch.com/fr/blog/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dormernotch.com/de/blog/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://dormernotch.com/es/blog/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://dormernotch.com/it/blog/"/>
@@ -965,6 +982,7 @@
   </url>
   <url><loc>https://dormernotch.com/it/blog/</loc><lastmod>2026-12-08</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://dormernotch.com/blog/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dormernotch.com/fr/blog/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dormernotch.com/de/blog/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://dormernotch.com/es/blog/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://dormernotch.com/it/blog/"/>
@@ -978,6 +996,7 @@
   </url>
   <url><loc>https://dormernotch.com/pt-br/blog/</loc><lastmod>2026-12-08</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://dormernotch.com/blog/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dormernotch.com/fr/blog/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dormernotch.com/de/blog/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://dormernotch.com/es/blog/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://dormernotch.com/it/blog/"/>
@@ -991,6 +1010,7 @@
   </url>
   <url><loc>https://dormernotch.com/ru/blog/</loc><lastmod>2026-12-08</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://dormernotch.com/blog/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dormernotch.com/fr/blog/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dormernotch.com/de/blog/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://dormernotch.com/es/blog/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://dormernotch.com/it/blog/"/>
@@ -1004,6 +1024,7 @@
   </url>
   <url><loc>https://dormernotch.com/ja/blog/</loc><lastmod>2026-12-08</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://dormernotch.com/blog/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dormernotch.com/fr/blog/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dormernotch.com/de/blog/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://dormernotch.com/es/blog/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://dormernotch.com/it/blog/"/>
@@ -1017,6 +1038,7 @@
   </url>
   <url><loc>https://dormernotch.com/zh/blog/</loc><lastmod>2026-12-08</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://dormernotch.com/blog/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dormernotch.com/fr/blog/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dormernotch.com/de/blog/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://dormernotch.com/es/blog/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://dormernotch.com/it/blog/"/>
@@ -1030,6 +1052,7 @@
   </url>
   <url><loc>https://dormernotch.com/hi/blog/</loc><lastmod>2026-12-08</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://dormernotch.com/blog/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dormernotch.com/fr/blog/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dormernotch.com/de/blog/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://dormernotch.com/es/blog/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://dormernotch.com/it/blog/"/>
@@ -1043,6 +1066,7 @@
   </url>
   <url><loc>https://dormernotch.com/ar/blog/</loc><lastmod>2026-12-08</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://dormernotch.com/blog/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dormernotch.com/fr/blog/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dormernotch.com/de/blog/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://dormernotch.com/es/blog/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://dormernotch.com/it/blog/"/>
@@ -1056,6 +1080,21 @@
   </url>
   <url><loc>https://dormernotch.com/blog/macbook-notch-customization/</loc><lastmod>2026-12-08</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://dormernotch.com/blog/macbook-notch-customization/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dormernotch.com/fr/blog/macbook-notch-customization/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dormernotch.com/de/blog/macbook-notch-customization/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dormernotch.com/es/blog/macbook-notch-customization/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://dormernotch.com/it/blog/macbook-notch-customization/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://dormernotch.com/pt-br/blog/macbook-notch-customization/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://dormernotch.com/ru/blog/macbook-notch-customization/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dormernotch.com/ja/blog/macbook-notch-customization/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://dormernotch.com/zh/blog/macbook-notch-customization/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://dormernotch.com/hi/blog/macbook-notch-customization/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dormernotch.com/ar/blog/macbook-notch-customization/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dormernotch.com/blog/macbook-notch-customization/"/>
+  </url>
+  <url><loc>https://dormernotch.com/fr/blog/macbook-notch-customization/</loc><lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dormernotch.com/blog/macbook-notch-customization/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dormernotch.com/fr/blog/macbook-notch-customization/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dormernotch.com/de/blog/macbook-notch-customization/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://dormernotch.com/es/blog/macbook-notch-customization/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://dormernotch.com/it/blog/macbook-notch-customization/"/>
@@ -1069,6 +1108,7 @@
   </url>
   <url><loc>https://dormernotch.com/de/blog/macbook-notch-customization/</loc><lastmod>2026-12-08</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://dormernotch.com/blog/macbook-notch-customization/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dormernotch.com/fr/blog/macbook-notch-customization/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dormernotch.com/de/blog/macbook-notch-customization/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://dormernotch.com/es/blog/macbook-notch-customization/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://dormernotch.com/it/blog/macbook-notch-customization/"/>
@@ -1082,6 +1122,7 @@
   </url>
   <url><loc>https://dormernotch.com/es/blog/macbook-notch-customization/</loc><lastmod>2026-12-08</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://dormernotch.com/blog/macbook-notch-customization/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dormernotch.com/fr/blog/macbook-notch-customization/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dormernotch.com/de/blog/macbook-notch-customization/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://dormernotch.com/es/blog/macbook-notch-customization/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://dormernotch.com/it/blog/macbook-notch-customization/"/>
@@ -1095,6 +1136,7 @@
   </url>
   <url><loc>https://dormernotch.com/it/blog/macbook-notch-customization/</loc><lastmod>2026-12-08</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://dormernotch.com/blog/macbook-notch-customization/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dormernotch.com/fr/blog/macbook-notch-customization/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dormernotch.com/de/blog/macbook-notch-customization/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://dormernotch.com/es/blog/macbook-notch-customization/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://dormernotch.com/it/blog/macbook-notch-customization/"/>
@@ -1108,6 +1150,7 @@
   </url>
   <url><loc>https://dormernotch.com/pt-br/blog/macbook-notch-customization/</loc><lastmod>2026-12-08</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://dormernotch.com/blog/macbook-notch-customization/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dormernotch.com/fr/blog/macbook-notch-customization/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dormernotch.com/de/blog/macbook-notch-customization/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://dormernotch.com/es/blog/macbook-notch-customization/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://dormernotch.com/it/blog/macbook-notch-customization/"/>
@@ -1121,6 +1164,7 @@
   </url>
   <url><loc>https://dormernotch.com/ru/blog/macbook-notch-customization/</loc><lastmod>2026-12-08</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://dormernotch.com/blog/macbook-notch-customization/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dormernotch.com/fr/blog/macbook-notch-customization/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dormernotch.com/de/blog/macbook-notch-customization/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://dormernotch.com/es/blog/macbook-notch-customization/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://dormernotch.com/it/blog/macbook-notch-customization/"/>
@@ -1134,6 +1178,7 @@
   </url>
   <url><loc>https://dormernotch.com/ja/blog/macbook-notch-customization/</loc><lastmod>2026-12-08</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://dormernotch.com/blog/macbook-notch-customization/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dormernotch.com/fr/blog/macbook-notch-customization/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dormernotch.com/de/blog/macbook-notch-customization/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://dormernotch.com/es/blog/macbook-notch-customization/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://dormernotch.com/it/blog/macbook-notch-customization/"/>
@@ -1147,6 +1192,7 @@
   </url>
   <url><loc>https://dormernotch.com/zh/blog/macbook-notch-customization/</loc><lastmod>2026-12-08</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://dormernotch.com/blog/macbook-notch-customization/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dormernotch.com/fr/blog/macbook-notch-customization/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dormernotch.com/de/blog/macbook-notch-customization/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://dormernotch.com/es/blog/macbook-notch-customization/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://dormernotch.com/it/blog/macbook-notch-customization/"/>
@@ -1160,6 +1206,7 @@
   </url>
   <url><loc>https://dormernotch.com/hi/blog/macbook-notch-customization/</loc><lastmod>2026-12-08</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://dormernotch.com/blog/macbook-notch-customization/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dormernotch.com/fr/blog/macbook-notch-customization/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dormernotch.com/de/blog/macbook-notch-customization/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://dormernotch.com/es/blog/macbook-notch-customization/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://dormernotch.com/it/blog/macbook-notch-customization/"/>
@@ -1173,6 +1220,7 @@
   </url>
   <url><loc>https://dormernotch.com/ar/blog/macbook-notch-customization/</loc><lastmod>2026-12-08</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://dormernotch.com/blog/macbook-notch-customization/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dormernotch.com/fr/blog/macbook-notch-customization/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dormernotch.com/de/blog/macbook-notch-customization/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://dormernotch.com/es/blog/macbook-notch-customization/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://dormernotch.com/it/blog/macbook-notch-customization/"/>
@@ -1186,6 +1234,21 @@
   </url>
   <url><loc>https://dormernotch.com/blog/mac-timer-widget/</loc><lastmod>2026-12-08</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://dormernotch.com/blog/mac-timer-widget/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dormernotch.com/fr/blog/mac-timer-widget/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dormernotch.com/de/blog/mac-timer-widget/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dormernotch.com/es/blog/mac-timer-widget/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://dormernotch.com/it/blog/mac-timer-widget/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://dormernotch.com/pt-br/blog/mac-timer-widget/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://dormernotch.com/ru/blog/mac-timer-widget/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dormernotch.com/ja/blog/mac-timer-widget/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://dormernotch.com/zh/blog/mac-timer-widget/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://dormernotch.com/hi/blog/mac-timer-widget/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dormernotch.com/ar/blog/mac-timer-widget/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dormernotch.com/blog/mac-timer-widget/"/>
+  </url>
+  <url><loc>https://dormernotch.com/fr/blog/mac-timer-widget/</loc><lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dormernotch.com/blog/mac-timer-widget/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dormernotch.com/fr/blog/mac-timer-widget/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dormernotch.com/de/blog/mac-timer-widget/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://dormernotch.com/es/blog/mac-timer-widget/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://dormernotch.com/it/blog/mac-timer-widget/"/>
@@ -1199,6 +1262,7 @@
   </url>
   <url><loc>https://dormernotch.com/de/blog/mac-timer-widget/</loc><lastmod>2026-12-08</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://dormernotch.com/blog/mac-timer-widget/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dormernotch.com/fr/blog/mac-timer-widget/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dormernotch.com/de/blog/mac-timer-widget/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://dormernotch.com/es/blog/mac-timer-widget/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://dormernotch.com/it/blog/mac-timer-widget/"/>
@@ -1212,6 +1276,7 @@
   </url>
   <url><loc>https://dormernotch.com/es/blog/mac-timer-widget/</loc><lastmod>2026-12-08</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://dormernotch.com/blog/mac-timer-widget/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dormernotch.com/fr/blog/mac-timer-widget/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dormernotch.com/de/blog/mac-timer-widget/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://dormernotch.com/es/blog/mac-timer-widget/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://dormernotch.com/it/blog/mac-timer-widget/"/>
@@ -1225,6 +1290,7 @@
   </url>
   <url><loc>https://dormernotch.com/it/blog/mac-timer-widget/</loc><lastmod>2026-12-08</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://dormernotch.com/blog/mac-timer-widget/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dormernotch.com/fr/blog/mac-timer-widget/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dormernotch.com/de/blog/mac-timer-widget/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://dormernotch.com/es/blog/mac-timer-widget/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://dormernotch.com/it/blog/mac-timer-widget/"/>
@@ -1238,6 +1304,7 @@
   </url>
   <url><loc>https://dormernotch.com/pt-br/blog/mac-timer-widget/</loc><lastmod>2026-12-08</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://dormernotch.com/blog/mac-timer-widget/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dormernotch.com/fr/blog/mac-timer-widget/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dormernotch.com/de/blog/mac-timer-widget/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://dormernotch.com/es/blog/mac-timer-widget/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://dormernotch.com/it/blog/mac-timer-widget/"/>
@@ -1251,6 +1318,7 @@
   </url>
   <url><loc>https://dormernotch.com/ru/blog/mac-timer-widget/</loc><lastmod>2026-12-08</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://dormernotch.com/blog/mac-timer-widget/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dormernotch.com/fr/blog/mac-timer-widget/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dormernotch.com/de/blog/mac-timer-widget/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://dormernotch.com/es/blog/mac-timer-widget/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://dormernotch.com/it/blog/mac-timer-widget/"/>
@@ -1264,6 +1332,7 @@
   </url>
   <url><loc>https://dormernotch.com/ja/blog/mac-timer-widget/</loc><lastmod>2026-12-08</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://dormernotch.com/blog/mac-timer-widget/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dormernotch.com/fr/blog/mac-timer-widget/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dormernotch.com/de/blog/mac-timer-widget/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://dormernotch.com/es/blog/mac-timer-widget/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://dormernotch.com/it/blog/mac-timer-widget/"/>
@@ -1277,6 +1346,7 @@
   </url>
   <url><loc>https://dormernotch.com/zh/blog/mac-timer-widget/</loc><lastmod>2026-12-08</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://dormernotch.com/blog/mac-timer-widget/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dormernotch.com/fr/blog/mac-timer-widget/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dormernotch.com/de/blog/mac-timer-widget/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://dormernotch.com/es/blog/mac-timer-widget/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://dormernotch.com/it/blog/mac-timer-widget/"/>
@@ -1290,6 +1360,7 @@
   </url>
   <url><loc>https://dormernotch.com/hi/blog/mac-timer-widget/</loc><lastmod>2026-12-08</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://dormernotch.com/blog/mac-timer-widget/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dormernotch.com/fr/blog/mac-timer-widget/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dormernotch.com/de/blog/mac-timer-widget/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://dormernotch.com/es/blog/mac-timer-widget/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://dormernotch.com/it/blog/mac-timer-widget/"/>
@@ -1303,6 +1374,7 @@
   </url>
   <url><loc>https://dormernotch.com/ar/blog/mac-timer-widget/</loc><lastmod>2026-12-08</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://dormernotch.com/blog/mac-timer-widget/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dormernotch.com/fr/blog/mac-timer-widget/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dormernotch.com/de/blog/mac-timer-widget/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://dormernotch.com/es/blog/mac-timer-widget/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://dormernotch.com/it/blog/mac-timer-widget/"/>
@@ -1316,6 +1388,21 @@
   </url>
   <url><loc>https://dormernotch.com/blog/mac-file-shelf-airdrop/</loc><lastmod>2026-12-08</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://dormernotch.com/blog/mac-file-shelf-airdrop/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dormernotch.com/fr/blog/mac-file-shelf-airdrop/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dormernotch.com/de/blog/mac-file-shelf-airdrop/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dormernotch.com/es/blog/mac-file-shelf-airdrop/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://dormernotch.com/it/blog/mac-file-shelf-airdrop/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://dormernotch.com/pt-br/blog/mac-file-shelf-airdrop/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://dormernotch.com/ru/blog/mac-file-shelf-airdrop/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dormernotch.com/ja/blog/mac-file-shelf-airdrop/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://dormernotch.com/zh/blog/mac-file-shelf-airdrop/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://dormernotch.com/hi/blog/mac-file-shelf-airdrop/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dormernotch.com/ar/blog/mac-file-shelf-airdrop/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dormernotch.com/blog/mac-file-shelf-airdrop/"/>
+  </url>
+  <url><loc>https://dormernotch.com/fr/blog/mac-file-shelf-airdrop/</loc><lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dormernotch.com/blog/mac-file-shelf-airdrop/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dormernotch.com/fr/blog/mac-file-shelf-airdrop/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dormernotch.com/de/blog/mac-file-shelf-airdrop/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://dormernotch.com/es/blog/mac-file-shelf-airdrop/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://dormernotch.com/it/blog/mac-file-shelf-airdrop/"/>
@@ -1329,6 +1416,7 @@
   </url>
   <url><loc>https://dormernotch.com/de/blog/mac-file-shelf-airdrop/</loc><lastmod>2026-12-08</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://dormernotch.com/blog/mac-file-shelf-airdrop/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dormernotch.com/fr/blog/mac-file-shelf-airdrop/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dormernotch.com/de/blog/mac-file-shelf-airdrop/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://dormernotch.com/es/blog/mac-file-shelf-airdrop/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://dormernotch.com/it/blog/mac-file-shelf-airdrop/"/>
@@ -1342,6 +1430,7 @@
   </url>
   <url><loc>https://dormernotch.com/es/blog/mac-file-shelf-airdrop/</loc><lastmod>2026-12-08</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://dormernotch.com/blog/mac-file-shelf-airdrop/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dormernotch.com/fr/blog/mac-file-shelf-airdrop/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dormernotch.com/de/blog/mac-file-shelf-airdrop/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://dormernotch.com/es/blog/mac-file-shelf-airdrop/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://dormernotch.com/it/blog/mac-file-shelf-airdrop/"/>
@@ -1355,6 +1444,7 @@
   </url>
   <url><loc>https://dormernotch.com/it/blog/mac-file-shelf-airdrop/</loc><lastmod>2026-12-08</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://dormernotch.com/blog/mac-file-shelf-airdrop/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dormernotch.com/fr/blog/mac-file-shelf-airdrop/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dormernotch.com/de/blog/mac-file-shelf-airdrop/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://dormernotch.com/es/blog/mac-file-shelf-airdrop/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://dormernotch.com/it/blog/mac-file-shelf-airdrop/"/>
@@ -1368,6 +1458,7 @@
   </url>
   <url><loc>https://dormernotch.com/pt-br/blog/mac-file-shelf-airdrop/</loc><lastmod>2026-12-08</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://dormernotch.com/blog/mac-file-shelf-airdrop/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dormernotch.com/fr/blog/mac-file-shelf-airdrop/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dormernotch.com/de/blog/mac-file-shelf-airdrop/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://dormernotch.com/es/blog/mac-file-shelf-airdrop/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://dormernotch.com/it/blog/mac-file-shelf-airdrop/"/>
@@ -1381,6 +1472,7 @@
   </url>
   <url><loc>https://dormernotch.com/ru/blog/mac-file-shelf-airdrop/</loc><lastmod>2026-12-08</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://dormernotch.com/blog/mac-file-shelf-airdrop/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dormernotch.com/fr/blog/mac-file-shelf-airdrop/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dormernotch.com/de/blog/mac-file-shelf-airdrop/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://dormernotch.com/es/blog/mac-file-shelf-airdrop/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://dormernotch.com/it/blog/mac-file-shelf-airdrop/"/>
@@ -1394,6 +1486,7 @@
   </url>
   <url><loc>https://dormernotch.com/ja/blog/mac-file-shelf-airdrop/</loc><lastmod>2026-12-08</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://dormernotch.com/blog/mac-file-shelf-airdrop/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dormernotch.com/fr/blog/mac-file-shelf-airdrop/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dormernotch.com/de/blog/mac-file-shelf-airdrop/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://dormernotch.com/es/blog/mac-file-shelf-airdrop/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://dormernotch.com/it/blog/mac-file-shelf-airdrop/"/>
@@ -1407,6 +1500,7 @@
   </url>
   <url><loc>https://dormernotch.com/zh/blog/mac-file-shelf-airdrop/</loc><lastmod>2026-12-08</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://dormernotch.com/blog/mac-file-shelf-airdrop/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dormernotch.com/fr/blog/mac-file-shelf-airdrop/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dormernotch.com/de/blog/mac-file-shelf-airdrop/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://dormernotch.com/es/blog/mac-file-shelf-airdrop/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://dormernotch.com/it/blog/mac-file-shelf-airdrop/"/>
@@ -1420,6 +1514,7 @@
   </url>
   <url><loc>https://dormernotch.com/hi/blog/mac-file-shelf-airdrop/</loc><lastmod>2026-12-08</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://dormernotch.com/blog/mac-file-shelf-airdrop/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dormernotch.com/fr/blog/mac-file-shelf-airdrop/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dormernotch.com/de/blog/mac-file-shelf-airdrop/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://dormernotch.com/es/blog/mac-file-shelf-airdrop/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://dormernotch.com/it/blog/mac-file-shelf-airdrop/"/>
@@ -1433,6 +1528,7 @@
   </url>
   <url><loc>https://dormernotch.com/ar/blog/mac-file-shelf-airdrop/</loc><lastmod>2026-12-08</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://dormernotch.com/blog/mac-file-shelf-airdrop/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dormernotch.com/fr/blog/mac-file-shelf-airdrop/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dormernotch.com/de/blog/mac-file-shelf-airdrop/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://dormernotch.com/es/blog/mac-file-shelf-airdrop/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://dormernotch.com/it/blog/mac-file-shelf-airdrop/"/>
@@ -1446,6 +1542,21 @@
   </url>
   <url><loc>https://dormernotch.com/blog/mac-alt-tab/</loc><lastmod>2026-12-08</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://dormernotch.com/blog/mac-alt-tab/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dormernotch.com/fr/blog/mac-alt-tab/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dormernotch.com/de/blog/mac-alt-tab/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dormernotch.com/es/blog/mac-alt-tab/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://dormernotch.com/it/blog/mac-alt-tab/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://dormernotch.com/pt-br/blog/mac-alt-tab/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://dormernotch.com/ru/blog/mac-alt-tab/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dormernotch.com/ja/blog/mac-alt-tab/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://dormernotch.com/zh/blog/mac-alt-tab/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://dormernotch.com/hi/blog/mac-alt-tab/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dormernotch.com/ar/blog/mac-alt-tab/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dormernotch.com/blog/mac-alt-tab/"/>
+  </url>
+  <url><loc>https://dormernotch.com/fr/blog/mac-alt-tab/</loc><lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dormernotch.com/blog/mac-alt-tab/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dormernotch.com/fr/blog/mac-alt-tab/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dormernotch.com/de/blog/mac-alt-tab/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://dormernotch.com/es/blog/mac-alt-tab/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://dormernotch.com/it/blog/mac-alt-tab/"/>
@@ -1459,6 +1570,7 @@
   </url>
   <url><loc>https://dormernotch.com/de/blog/mac-alt-tab/</loc><lastmod>2026-12-08</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://dormernotch.com/blog/mac-alt-tab/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dormernotch.com/fr/blog/mac-alt-tab/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dormernotch.com/de/blog/mac-alt-tab/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://dormernotch.com/es/blog/mac-alt-tab/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://dormernotch.com/it/blog/mac-alt-tab/"/>
@@ -1472,6 +1584,7 @@
   </url>
   <url><loc>https://dormernotch.com/es/blog/mac-alt-tab/</loc><lastmod>2026-12-08</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://dormernotch.com/blog/mac-alt-tab/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dormernotch.com/fr/blog/mac-alt-tab/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dormernotch.com/de/blog/mac-alt-tab/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://dormernotch.com/es/blog/mac-alt-tab/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://dormernotch.com/it/blog/mac-alt-tab/"/>
@@ -1485,6 +1598,7 @@
   </url>
   <url><loc>https://dormernotch.com/it/blog/mac-alt-tab/</loc><lastmod>2026-12-08</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://dormernotch.com/blog/mac-alt-tab/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dormernotch.com/fr/blog/mac-alt-tab/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dormernotch.com/de/blog/mac-alt-tab/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://dormernotch.com/es/blog/mac-alt-tab/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://dormernotch.com/it/blog/mac-alt-tab/"/>
@@ -1498,6 +1612,7 @@
   </url>
   <url><loc>https://dormernotch.com/pt-br/blog/mac-alt-tab/</loc><lastmod>2026-12-08</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://dormernotch.com/blog/mac-alt-tab/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dormernotch.com/fr/blog/mac-alt-tab/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dormernotch.com/de/blog/mac-alt-tab/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://dormernotch.com/es/blog/mac-alt-tab/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://dormernotch.com/it/blog/mac-alt-tab/"/>
@@ -1511,6 +1626,7 @@
   </url>
   <url><loc>https://dormernotch.com/ru/blog/mac-alt-tab/</loc><lastmod>2026-12-08</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://dormernotch.com/blog/mac-alt-tab/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dormernotch.com/fr/blog/mac-alt-tab/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dormernotch.com/de/blog/mac-alt-tab/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://dormernotch.com/es/blog/mac-alt-tab/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://dormernotch.com/it/blog/mac-alt-tab/"/>
@@ -1524,6 +1640,7 @@
   </url>
   <url><loc>https://dormernotch.com/ja/blog/mac-alt-tab/</loc><lastmod>2026-12-08</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://dormernotch.com/blog/mac-alt-tab/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dormernotch.com/fr/blog/mac-alt-tab/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dormernotch.com/de/blog/mac-alt-tab/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://dormernotch.com/es/blog/mac-alt-tab/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://dormernotch.com/it/blog/mac-alt-tab/"/>
@@ -1537,6 +1654,7 @@
   </url>
   <url><loc>https://dormernotch.com/zh/blog/mac-alt-tab/</loc><lastmod>2026-12-08</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://dormernotch.com/blog/mac-alt-tab/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dormernotch.com/fr/blog/mac-alt-tab/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dormernotch.com/de/blog/mac-alt-tab/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://dormernotch.com/es/blog/mac-alt-tab/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://dormernotch.com/it/blog/mac-alt-tab/"/>
@@ -1550,6 +1668,7 @@
   </url>
   <url><loc>https://dormernotch.com/hi/blog/mac-alt-tab/</loc><lastmod>2026-12-08</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://dormernotch.com/blog/mac-alt-tab/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dormernotch.com/fr/blog/mac-alt-tab/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dormernotch.com/de/blog/mac-alt-tab/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://dormernotch.com/es/blog/mac-alt-tab/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://dormernotch.com/it/blog/mac-alt-tab/"/>
@@ -1563,6 +1682,7 @@
   </url>
   <url><loc>https://dormernotch.com/ar/blog/mac-alt-tab/</loc><lastmod>2026-12-08</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://dormernotch.com/blog/mac-alt-tab/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dormernotch.com/fr/blog/mac-alt-tab/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dormernotch.com/de/blog/mac-alt-tab/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://dormernotch.com/es/blog/mac-alt-tab/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://dormernotch.com/it/blog/mac-alt-tab/"/>
@@ -1576,6 +1696,21 @@
   </url>
   <url><loc>https://dormernotch.com/blog/mac-volume-mixer/</loc><lastmod>2026-11-27</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://dormernotch.com/blog/mac-volume-mixer/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dormernotch.com/fr/blog/mac-volume-mixer/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dormernotch.com/de/blog/mac-volume-mixer/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dormernotch.com/es/blog/mac-volume-mixer/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://dormernotch.com/it/blog/mac-volume-mixer/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://dormernotch.com/pt-br/blog/mac-volume-mixer/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://dormernotch.com/ru/blog/mac-volume-mixer/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dormernotch.com/ja/blog/mac-volume-mixer/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://dormernotch.com/zh/blog/mac-volume-mixer/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://dormernotch.com/hi/blog/mac-volume-mixer/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dormernotch.com/ar/blog/mac-volume-mixer/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dormernotch.com/blog/mac-volume-mixer/"/>
+  </url>
+  <url><loc>https://dormernotch.com/fr/blog/mac-volume-mixer/</loc><lastmod>2026-11-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dormernotch.com/blog/mac-volume-mixer/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dormernotch.com/fr/blog/mac-volume-mixer/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dormernotch.com/de/blog/mac-volume-mixer/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://dormernotch.com/es/blog/mac-volume-mixer/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://dormernotch.com/it/blog/mac-volume-mixer/"/>
@@ -1589,6 +1724,7 @@
   </url>
   <url><loc>https://dormernotch.com/de/blog/mac-volume-mixer/</loc><lastmod>2026-11-27</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://dormernotch.com/blog/mac-volume-mixer/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dormernotch.com/fr/blog/mac-volume-mixer/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dormernotch.com/de/blog/mac-volume-mixer/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://dormernotch.com/es/blog/mac-volume-mixer/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://dormernotch.com/it/blog/mac-volume-mixer/"/>
@@ -1602,6 +1738,7 @@
   </url>
   <url><loc>https://dormernotch.com/es/blog/mac-volume-mixer/</loc><lastmod>2026-11-27</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://dormernotch.com/blog/mac-volume-mixer/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dormernotch.com/fr/blog/mac-volume-mixer/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dormernotch.com/de/blog/mac-volume-mixer/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://dormernotch.com/es/blog/mac-volume-mixer/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://dormernotch.com/it/blog/mac-volume-mixer/"/>
@@ -1615,6 +1752,7 @@
   </url>
   <url><loc>https://dormernotch.com/it/blog/mac-volume-mixer/</loc><lastmod>2026-11-27</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://dormernotch.com/blog/mac-volume-mixer/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dormernotch.com/fr/blog/mac-volume-mixer/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dormernotch.com/de/blog/mac-volume-mixer/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://dormernotch.com/es/blog/mac-volume-mixer/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://dormernotch.com/it/blog/mac-volume-mixer/"/>
@@ -1628,6 +1766,7 @@
   </url>
   <url><loc>https://dormernotch.com/pt-br/blog/mac-volume-mixer/</loc><lastmod>2026-11-27</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://dormernotch.com/blog/mac-volume-mixer/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dormernotch.com/fr/blog/mac-volume-mixer/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dormernotch.com/de/blog/mac-volume-mixer/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://dormernotch.com/es/blog/mac-volume-mixer/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://dormernotch.com/it/blog/mac-volume-mixer/"/>
@@ -1641,6 +1780,7 @@
   </url>
   <url><loc>https://dormernotch.com/ru/blog/mac-volume-mixer/</loc><lastmod>2026-11-27</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://dormernotch.com/blog/mac-volume-mixer/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dormernotch.com/fr/blog/mac-volume-mixer/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dormernotch.com/de/blog/mac-volume-mixer/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://dormernotch.com/es/blog/mac-volume-mixer/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://dormernotch.com/it/blog/mac-volume-mixer/"/>
@@ -1654,6 +1794,7 @@
   </url>
   <url><loc>https://dormernotch.com/ja/blog/mac-volume-mixer/</loc><lastmod>2026-11-27</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://dormernotch.com/blog/mac-volume-mixer/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dormernotch.com/fr/blog/mac-volume-mixer/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dormernotch.com/de/blog/mac-volume-mixer/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://dormernotch.com/es/blog/mac-volume-mixer/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://dormernotch.com/it/blog/mac-volume-mixer/"/>
@@ -1667,6 +1808,7 @@
   </url>
   <url><loc>https://dormernotch.com/zh/blog/mac-volume-mixer/</loc><lastmod>2026-11-27</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://dormernotch.com/blog/mac-volume-mixer/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dormernotch.com/fr/blog/mac-volume-mixer/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dormernotch.com/de/blog/mac-volume-mixer/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://dormernotch.com/es/blog/mac-volume-mixer/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://dormernotch.com/it/blog/mac-volume-mixer/"/>
@@ -1680,6 +1822,7 @@
   </url>
   <url><loc>https://dormernotch.com/hi/blog/mac-volume-mixer/</loc><lastmod>2026-11-27</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://dormernotch.com/blog/mac-volume-mixer/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dormernotch.com/fr/blog/mac-volume-mixer/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dormernotch.com/de/blog/mac-volume-mixer/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://dormernotch.com/es/blog/mac-volume-mixer/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://dormernotch.com/it/blog/mac-volume-mixer/"/>
@@ -1693,6 +1836,7 @@
   </url>
   <url><loc>https://dormernotch.com/ar/blog/mac-volume-mixer/</loc><lastmod>2026-11-27</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://dormernotch.com/blog/mac-volume-mixer/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dormernotch.com/fr/blog/mac-volume-mixer/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dormernotch.com/de/blog/mac-volume-mixer/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://dormernotch.com/es/blog/mac-volume-mixer/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://dormernotch.com/it/blog/mac-volume-mixer/"/>
@@ -1706,6 +1850,21 @@
   </url>
   <url><loc>https://dormernotch.com/blog/copy-paste-history-mac/</loc><lastmod>2026-11-27</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://dormernotch.com/blog/copy-paste-history-mac/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dormernotch.com/fr/blog/copy-paste-history-mac/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dormernotch.com/de/blog/copy-paste-history-mac/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dormernotch.com/es/blog/copy-paste-history-mac/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://dormernotch.com/it/blog/copy-paste-history-mac/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://dormernotch.com/pt-br/blog/copy-paste-history-mac/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://dormernotch.com/ru/blog/copy-paste-history-mac/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dormernotch.com/ja/blog/copy-paste-history-mac/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://dormernotch.com/zh/blog/copy-paste-history-mac/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://dormernotch.com/hi/blog/copy-paste-history-mac/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dormernotch.com/ar/blog/copy-paste-history-mac/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dormernotch.com/blog/copy-paste-history-mac/"/>
+  </url>
+  <url><loc>https://dormernotch.com/fr/blog/copy-paste-history-mac/</loc><lastmod>2026-11-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dormernotch.com/blog/copy-paste-history-mac/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dormernotch.com/fr/blog/copy-paste-history-mac/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dormernotch.com/de/blog/copy-paste-history-mac/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://dormernotch.com/es/blog/copy-paste-history-mac/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://dormernotch.com/it/blog/copy-paste-history-mac/"/>
@@ -1719,6 +1878,7 @@
   </url>
   <url><loc>https://dormernotch.com/de/blog/copy-paste-history-mac/</loc><lastmod>2026-11-27</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://dormernotch.com/blog/copy-paste-history-mac/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dormernotch.com/fr/blog/copy-paste-history-mac/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dormernotch.com/de/blog/copy-paste-history-mac/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://dormernotch.com/es/blog/copy-paste-history-mac/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://dormernotch.com/it/blog/copy-paste-history-mac/"/>
@@ -1732,6 +1892,7 @@
   </url>
   <url><loc>https://dormernotch.com/es/blog/copy-paste-history-mac/</loc><lastmod>2026-11-27</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://dormernotch.com/blog/copy-paste-history-mac/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dormernotch.com/fr/blog/copy-paste-history-mac/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dormernotch.com/de/blog/copy-paste-history-mac/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://dormernotch.com/es/blog/copy-paste-history-mac/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://dormernotch.com/it/blog/copy-paste-history-mac/"/>
@@ -1745,6 +1906,7 @@
   </url>
   <url><loc>https://dormernotch.com/it/blog/copy-paste-history-mac/</loc><lastmod>2026-11-27</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://dormernotch.com/blog/copy-paste-history-mac/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dormernotch.com/fr/blog/copy-paste-history-mac/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dormernotch.com/de/blog/copy-paste-history-mac/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://dormernotch.com/es/blog/copy-paste-history-mac/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://dormernotch.com/it/blog/copy-paste-history-mac/"/>
@@ -1758,6 +1920,7 @@
   </url>
   <url><loc>https://dormernotch.com/pt-br/blog/copy-paste-history-mac/</loc><lastmod>2026-11-27</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://dormernotch.com/blog/copy-paste-history-mac/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dormernotch.com/fr/blog/copy-paste-history-mac/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dormernotch.com/de/blog/copy-paste-history-mac/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://dormernotch.com/es/blog/copy-paste-history-mac/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://dormernotch.com/it/blog/copy-paste-history-mac/"/>
@@ -1771,6 +1934,7 @@
   </url>
   <url><loc>https://dormernotch.com/ru/blog/copy-paste-history-mac/</loc><lastmod>2026-11-27</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://dormernotch.com/blog/copy-paste-history-mac/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dormernotch.com/fr/blog/copy-paste-history-mac/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dormernotch.com/de/blog/copy-paste-history-mac/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://dormernotch.com/es/blog/copy-paste-history-mac/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://dormernotch.com/it/blog/copy-paste-history-mac/"/>
@@ -1784,6 +1948,7 @@
   </url>
   <url><loc>https://dormernotch.com/ja/blog/copy-paste-history-mac/</loc><lastmod>2026-11-27</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://dormernotch.com/blog/copy-paste-history-mac/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dormernotch.com/fr/blog/copy-paste-history-mac/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dormernotch.com/de/blog/copy-paste-history-mac/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://dormernotch.com/es/blog/copy-paste-history-mac/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://dormernotch.com/it/blog/copy-paste-history-mac/"/>
@@ -1797,6 +1962,7 @@
   </url>
   <url><loc>https://dormernotch.com/zh/blog/copy-paste-history-mac/</loc><lastmod>2026-11-27</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://dormernotch.com/blog/copy-paste-history-mac/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dormernotch.com/fr/blog/copy-paste-history-mac/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dormernotch.com/de/blog/copy-paste-history-mac/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://dormernotch.com/es/blog/copy-paste-history-mac/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://dormernotch.com/it/blog/copy-paste-history-mac/"/>
@@ -1810,6 +1976,7 @@
   </url>
   <url><loc>https://dormernotch.com/hi/blog/copy-paste-history-mac/</loc><lastmod>2026-11-27</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://dormernotch.com/blog/copy-paste-history-mac/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dormernotch.com/fr/blog/copy-paste-history-mac/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dormernotch.com/de/blog/copy-paste-history-mac/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://dormernotch.com/es/blog/copy-paste-history-mac/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://dormernotch.com/it/blog/copy-paste-history-mac/"/>
@@ -1823,6 +1990,7 @@
   </url>
   <url><loc>https://dormernotch.com/ar/blog/copy-paste-history-mac/</loc><lastmod>2026-11-27</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://dormernotch.com/blog/copy-paste-history-mac/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dormernotch.com/fr/blog/copy-paste-history-mac/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://dormernotch.com/de/blog/copy-paste-history-mac/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://dormernotch.com/es/blog/copy-paste-history-mac/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://dormernotch.com/it/blog/copy-paste-history-mac/"/>

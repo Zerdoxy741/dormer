@@ -61,7 +61,7 @@ The home page follows one day of a MacBook notch, from 9:38 in the morning to 23
 
 ## Languages
 
-Every page is available in 11 languages (the blog in 10: no French version). The English pages are the reference; the privacy, terms and legal pages in other languages are machine translations.
+Every page is available in 11 languages. The English pages are the reference; the privacy, terms and legal pages in other languages are machine translations.
 
 - [English](https://dormernotch.com/): Dormer home page (en)
 - [Français](https://dormernotch.com/fr/): Dormer home page (fr)
