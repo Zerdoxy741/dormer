@@ -1251,5 +1251,7 @@
  "site.blog-mac-file-shelf-airdrop.6ac2b3e968": "Seit macOS 26.2 verlangt Apple einen AirDrop-Code, wenn dir jemand etwas schickt, der nicht in deinen Kontakten ist. Nenne dem Absender den Code, der auf deinem Gerät erscheint.",
  "site.blog-copy-paste-history-mac.9ab68d2e9b": "Die Dormer-Website: ein MacBook-Bildschirm mit einem Dach über der Notch und einer Pixelkatze darin",
  "site.legal.99bd981ca8": "<strong>Yanis Ziani EI</strong>, Privatperson, Frankreich.<br>RCS Thonon-les-Bains 133 955 559.<br>Kontakt: <a href=\"mailto:info@dormernotch.com\">info@dormernotch.com</a>",
- "site.terms.4ede3e56fd": "Dormer wird von Yanis Ziani EI entwickelt und veröffentlicht, einer Privatperson in Frankreich (siehe das <a href=\"/legal/\">Impressum</a>). RCS Thonon-les-Bains 133 955 559."
+ "site.terms.4ede3e56fd": "Dormer wird von Yanis Ziani EI entwickelt und veröffentlicht, einer Privatperson in Frankreich (siehe das <a href=\"/legal/\">Impressum</a>). RCS Thonon-les-Bains 133 955 559.",
+ "site.legal.23f2f72764": "<strong>Yanis Ziani EI</strong>, Privatperson, Frankreich.<br>SIREN 133 955 559.<br>RCS Thonon-les-Bains 133 955 559.<br>Kontakt: <a href=\"mailto:info@dormernotch.com\">info@dormernotch.com</a>",
+ "site.terms.5202726a1d": "Dormer wird von Yanis Ziani EI entwickelt und veröffentlicht, einer Privatperson in Frankreich (siehe das <a href=\"/legal/\">Impressum</a>). SIREN 133 955 559. RCS Thonon-les-Bains 133 955 559."
 }
