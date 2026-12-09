@@ -846,7 +846,7 @@
  "site.compare.a76fdbd11f": "Apps de notch para Mac: Dormer, NotchNook, Alcove",
  "site.privacy.b8e06c90c6": "Privacidade no Mac: Dados, Permissões e Proteção no Dormer",
  "site.privacy.1683913204": "O que o Dormer, o app de notch para Mac, guarda no seu computador, o que envia pela internet, quais permissões pede e como funciona o diagnóstico.",
- "site.legal.519c4bc317": "Aviso Legal do Dormer: Editor, Hospedagem e Vendas Pro",
+ "site.legal.519c4bc317": "Aviso Legal do Dormer: Editor, Hospedagem e Contato",
  "site.legal.4b4c944334": "Aviso legal do Dormer, o app de notch para Mac: quem publica, quem hospeda o dormernotch.com, quem cuida das vendas e como falar com a gente.",
  "site.terms.890a218592": "Termos de uso: teste, compra e licença · Dormer",
  "site.terms.c5424f425a": "As regras do Dormer e do Dormer Pro no seu Mac: versão grátis, teste de 14 dias, compra única, licença e garantia.",
@@ -1223,5 +1223,9 @@
  "site.blog-mac-alt-tab.cdd4c0fd20": "<a href=\"https://github.com/lwouis/alt-tab-macos\">AltTab - GitHub</a>",
  "site.blog-mac-alt-tab.c3c50213b5": "<strong>Experimente o Dormer grátis.</strong> Para MacBooks com chip Apple e notch, com macOS 14.2 ou posterior. O teste de 14 dias do Dormer Pro começa quando você abre o Dormer pela primeira vez. Sem conta, sem cartão.",
  "site.blog-mac-alt-tab.d75ac97287": "<a class=\"btn\" href=\"/\">Baixar o Dormer</a>",
- "site.blog-mac-alt-tab.40a74e1a2f": "<span>© 2026 Dormer</span> <a href=\"/\">Voltar ao Dormer</a> <a href=\"/blog/\">Blog</a> <a href=\"/compare/\">Comparar apps para o notch</a> <a href=\"/changelog/\">Versões</a> <a href=\"/privacy/\">Privacidade</a> <a href=\"https://github.com/Zerdoxy741/dormer\">GitHub</a>"
+ "site.blog-mac-alt-tab.40a74e1a2f": "<span>© 2026 Dormer</span> <a href=\"/\">Voltar ao Dormer</a> <a href=\"/blog/\">Blog</a> <a href=\"/compare/\">Comparar apps para o notch</a> <a href=\"/changelog/\">Versões</a> <a href=\"/privacy/\">Privacidade</a> <a href=\"https://github.com/Zerdoxy741/dormer\">GitHub</a>",
+ "site.compare.d38cad9900": "Dormer e outros apps de notch: recursos e preços",
+ "site.compare.31150d09c2": "Compare o Dormer com NotchNook, Alcove, DynamicLake, DynamicHorizon, Boring Notch e Atoll: recursos, versões gratuitas, testes, preço e suporte ao macOS.",
+ "site.compare.94ce3c9f9f": "Dormer e outros apps de notch: recursos e preços",
+ "site.compare.c0dadb2e61": "Compare o Dormer com NotchNook, Alcove, DynamicLake, DynamicHorizon, Boring Notch e Atoll: recursos, versões gratuitas, testes, preço e suporte ao macOS."
 }
