@@ -1898,5 +1898,15 @@
  "site.blog-mac-file-shelf-airdrop.6cf88e95a0": "如果你的 Mac 和 iPhone 使用同一个 Apple 账户，二者之间发送的项目会直接接收，无需确认。如果你在访达中打开了 AirDrop，接收通知会出现在访达里，而不是通知中心。",
  "site.blog-mac-file-shelf-airdrop.0156a58369": "为什么 AirDrop 要我输入码？",
  "site.blog-mac-file-shelf-airdrop.6ac2b3e968": "从 macOS 26.2 起，如果不在你通讯录中的人向你发送项目，Apple 会要求输入 AirDrop 码。把你设备上显示的码告诉发送者即可。",
- "site.blog-copy-paste-history-mac.9ab68d2e9b": "Dormer 官网：刘海上方有屋顶、里面有一只像素猫的 MacBook 屏幕"
+ "site.blog-copy-paste-history-mac.9ab68d2e9b": "Dormer 官网：刘海上方有屋顶、里面有一只像素猫的 MacBook 屏幕",
+ "site.home.87fdfdd313": "Dormer 是一款面向刘海屏 MacBook 的 macOS 应用：你的音乐、文件和消息都住在刘海里。",
+ "site.compare.a7b98c0348": "简而言之：这七款应用都能在刘海里播放音乐。只有 Dormer 的官网提到了 Shazam、验证码、Anki 卡片和像素伙伴。所有信息都来自各应用自己的官网。更新于 2026 年 12 月 9 日。",
+ "site.compare.808e894070": "常见问题",
+ "site.compare.58526d90ba": "哪款 Mac 刘海应用最好？",
+ "site.compare.cd93a26f0a": "这取决于你的需求。表中的应用都能在刘海里播放音乐。先看你在意的行，再看价格和所需的 macOS 版本。",
+ "site.compare.599541caa1": "有免费的 Mac 刘海应用吗？",
+ "site.compare.e54b237731": "有。Boring Notch 和 Atoll 免费，Dormer 也有免费版。价格行会显示完整版的价格。",
+ "site.compare.2d2b2cb27f": "表中的破折号是什么意思？",
+ "site.compare.e8f2566eb1": "表示该功能在应用官网上没有提到，并不证明应用没有这个功能。",
+ "site.compare.b1e32b13ab": "还想调节音量？请阅读我们的<a href=\"/blog/mac-volume-mixer/\">Mac 音量混音器对比</a>。"
 }

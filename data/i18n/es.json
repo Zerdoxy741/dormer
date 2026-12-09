@@ -1898,5 +1898,15 @@
  "site.blog-mac-file-shelf-airdrop.6cf88e95a0": "Cuando tu Mac y tu iPhone usan la misma cuenta de Apple, los elementos que envías entre ellos se aceptan sin preguntar. Si abriste AirDrop en el Finder, la notificación para aceptar aparece allí y no en el Centro de notificaciones.",
  "site.blog-mac-file-shelf-airdrop.0156a58369": "¿Por qué AirDrop me pide un código?",
  "site.blog-mac-file-shelf-airdrop.6ac2b3e968": "Desde macOS 26.2, Apple pide un código de AirDrop cuando alguien que no está en tus contactos te envía un elemento. Dile al remitente el código que aparece en tu dispositivo.",
- "site.blog-copy-paste-history-mac.9ab68d2e9b": "La web de Dormer: una pantalla de MacBook con un tejado sobre el notch y un gato de píxeles dentro"
+ "site.blog-copy-paste-history-mac.9ab68d2e9b": "La web de Dormer: una pantalla de MacBook con un tejado sobre el notch y un gato de píxeles dentro",
+ "site.home.87fdfdd313": "Dormer es una app de macOS para MacBook con notch: tu música, tus archivos y tus mensajes viven en ella.",
+ "site.compare.a7b98c0348": "En resumen: las siete apps reproducen tu música en el notch. Dormer es la única cuya web oficial menciona Shazam, códigos de verificación, tarjetas de Anki y un compañero en píxeles. Cada dato viene de la web de cada app. Actualizado el 9 de diciembre de 2026.",
+ "site.compare.808e894070": "Preguntas",
+ "site.compare.58526d90ba": "¿Cuál es la mejor app de notch para Mac?",
+ "site.compare.cd93a26f0a": "Depende de lo que necesites. Todas las apps de la tabla reproducen música en el notch. Mira las filas que te importan y luego el precio y la versión de macOS que pide cada una.",
+ "site.compare.599541caa1": "¿Existe una app de notch gratuita para Mac?",
+ "site.compare.e54b237731": "Sí. Boring Notch y Atoll son gratuitas, y Dormer tiene una versión gratuita. Las filas de precio muestran lo que cuestan las versiones completas.",
+ "site.compare.2d2b2cb27f": "¿Qué significa un guion en la tabla?",
+ "site.compare.e8f2566eb1": "La función no se menciona en la web oficial de la app. Eso no demuestra que no la tenga.",
+ "site.compare.b1e32b13ab": "¿Buscas también control de volumen? Lee nuestra <a href=\"/blog/mac-volume-mixer/\">comparativa de mezcladores de volumen para Mac</a>."
 }

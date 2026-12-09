@@ -1898,5 +1898,15 @@
  "site.blog-mac-file-shelf-airdrop.6cf88e95a0": "MacとiPhoneで同じApple Accountを使っていれば、その間で送った項目は確認なしで受け入れられます。FinderでAirDropを開いている場合、受け入れの通知は通知センターではなくFinderに表示されます。",
  "site.blog-mac-file-shelf-airdrop.0156a58369": "AirDropでコードを求められるのはなぜ？",
  "site.blog-mac-file-shelf-airdrop.6ac2b3e968": "macOS 26.2以降では、連絡先にいない人から項目を受け取るときにAirDropコードが求められます。お使いのデバイスに表示されるコードを送信者に伝えてください。",
- "site.blog-copy-paste-history-mac.9ab68d2e9b": "Dormerのサイト：ノッチの上に屋根があり、中にドット絵の猫がいるMacBookの画面"
+ "site.blog-copy-paste-history-mac.9ab68d2e9b": "Dormerのサイト：ノッチの上に屋根があり、中にドット絵の猫がいるMacBookの画面",
+ "site.home.87fdfdd313": "Dormer はノッチ付き MacBook 向けの macOS アプリです。音楽、ファイル、メッセージがノッチの中で動きます。",
+ "site.compare.a7b98c0348": "要点：7つのアプリはどれもノッチで音楽を再生します。公式サイトで Shazam、認証コード、Anki カード、ピクセルのコンパニオンに触れているのは Dormer だけです。情報はすべて各アプリの公式サイトに基づきます。2026年12月9日更新。",
+ "site.compare.808e894070": "よくある質問",
+ "site.compare.58526d90ba": "Mac のノッチアプリでおすすめはどれ？",
+ "site.compare.cd93a26f0a": "必要なものによって変わります。この表のアプリはどれもノッチで音楽を再生します。気になる行を確認し、価格と必要な macOS のバージョンを見比べてください。",
+ "site.compare.599541caa1": "Mac に無料のノッチアプリはある？",
+ "site.compare.e54b237731": "はい。Boring Notch と Atoll は無料で、Dormer にも無料版があります。価格の行で完全版の料金を確認できます。",
+ "site.compare.2d2b2cb27f": "表の「—」は何を意味する？",
+ "site.compare.e8f2566eb1": "その機能がアプリの公式サイトに記載されていないという意味です。機能がないことの証明ではありません。",
+ "site.compare.b1e32b13ab": "音量コントロールもお探しですか？<a href=\"/blog/mac-volume-mixer/\">Mac の音量ミキサー比較</a>もご覧ください。"
 }

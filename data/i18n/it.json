@@ -1898,5 +1898,15 @@
  "site.blog-mac-file-shelf-airdrop.6cf88e95a0": "Quando Mac e iPhone usano lo stesso account Apple, gli elementi inviati tra i due vengono accettati senza richiesta. Se hai aperto AirDrop nel Finder, la notifica per accettare compare lì e non nel Centro Notifiche.",
  "site.blog-mac-file-shelf-airdrop.0156a58369": "Perché AirDrop mi chiede un codice?",
  "site.blog-mac-file-shelf-airdrop.6ac2b3e968": "Da macOS 26.2, Apple chiede un codice AirDrop quando ti invia un elemento qualcuno che non è tra i tuoi contatti. Comunica al mittente il codice che compare sul tuo dispositivo.",
- "site.blog-copy-paste-history-mac.9ab68d2e9b": "Il sito di Dormer: uno schermo di MacBook con un tetto sopra il notch e un gatto pixel art all'interno"
+ "site.blog-copy-paste-history-mac.9ab68d2e9b": "Il sito di Dormer: uno schermo di MacBook con un tetto sopra il notch e un gatto pixel art all'interno",
+ "site.home.87fdfdd313": "Dormer è un'app macOS per MacBook con notch: la tua musica, i tuoi file e i tuoi messaggi vivono lì dentro.",
+ "site.compare.a7b98c0348": "In breve: tutte e sette le app riproducono la tua musica nel notch. Dormer è l'unica il cui sito ufficiale cita Shazam, codici di verifica, schede Anki e un compagno in pixel. Ogni dato proviene dal sito di ciascuna app. Aggiornato il 9 dicembre 2026.",
+ "site.compare.808e894070": "Domande",
+ "site.compare.58526d90ba": "Qual è la migliore app per il notch del Mac?",
+ "site.compare.cd93a26f0a": "Dipende da ciò che ti serve. Tutte le app della tabella riproducono musica nel notch. Guarda le righe che ti interessano, poi il prezzo e la versione di macOS richiesta.",
+ "site.compare.599541caa1": "Esiste un'app gratuita per il notch del Mac?",
+ "site.compare.e54b237731": "Sì. Boring Notch e Atoll sono gratuite, e Dormer ha una versione gratuita. Le righe dei prezzi mostrano quanto costano le versioni complete.",
+ "site.compare.2d2b2cb27f": "Cosa significa un trattino nella tabella?",
+ "site.compare.e8f2566eb1": "La funzione non è citata sul sito ufficiale dell'app. Non dimostra che manchi.",
+ "site.compare.b1e32b13ab": "Cerchi anche il controllo del volume? Leggi il nostro <a href=\"/blog/mac-volume-mixer/\">confronto dei mixer del volume per Mac</a>."
 }
