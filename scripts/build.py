@@ -343,8 +343,8 @@ MATRIX = [
 ALT = {
     "en": {
         "nav": "Compare", "nav_home": "Home",
-        "title": "Best Mac Notch Apps: Compare Features, Pricing & Dormer",
-        "desc": ("Compare Dormer with NotchNook, Alcove, DynamicLake, DynamicHorizon, Boring Notch and Atoll: features, free versions, trials, price and macOS support."),
+        "title": "Best Mac Notch Apps & NotchNook Alternatives Compared",
+        "desc": ("Compare Dormer, NotchNook, Alcove, DynamicLake, DynamicHorizon, Boring Notch and Atoll: free Mac notch apps, features, prices and macOS support."),
         "h1": "Dormer next to the other notch apps.",
         "lead": ("Every notch app plays your music. Here's how the best-known ones compare, feature by feature, "
                  "including live sports scores and highlights from Dormer."),
@@ -355,6 +355,7 @@ ALT = {
         "vol": "Also looking at volume control? Read our {a}Mac volume mixer comparison{z}.",
         "faq": [("Which Mac notch app is best?", "It depends on what you need. All the apps in this table play music in the notch. Check the rows you care about, then the price and the macOS version each one needs."),
                 ("Is there a free Mac notch app?", "Yes. Boring Notch and Atoll are free, and Dormer has a free version. The price rows show what the full versions cost."),
+                ("Is there a free NotchNook alternative?", "Yes. Dormer has a free version, and Boring Notch and Atoll are free and open source. NotchNook is paid, with a 48-hour trial."),
                 ("What does a dash mean in the table?", "It means the feature isn't mentioned on the app's official site. It does not prove the app lacks it.")],
         "groups": {"only": "Dormer highlights", "common": "Also found elsewhere", "price": "Price and setup"},
         "rows": {"pet": "Pixel companion with games & local AI", "party": "Listen together with nearby Macs",
@@ -417,8 +418,8 @@ ALT = {
     },
     "fr": {
         "nav": "Comparatif", "nav_home": "Accueil",
-        "title": "Dormer face aux apps de notch Mac : fonctions et prix",
-        "desc": ("Dormer face aux autres apps de notch pour Mac, fonction par fonction : musique, scores en direct, points forts de Dormer, prix et installation."),
+        "title": "App notch Mac : comparatif, alternative à NotchNook",
+        "desc": ("Compare Dormer, NotchNook, Alcove, DynamicLake, DynamicHorizon, Boring Notch et Atoll : apps notch Mac gratuites, fonctions, prix et versions de macOS."),
         "h1": "Dormer face aux autres apps de notch.",
         "lead": ("Toutes les apps de notch jouent ta musique. Voici comment les plus connues se comparent, fonction par fonction, "
                  "y compris les scores en direct et les points forts de Dormer."),
@@ -429,6 +430,7 @@ ALT = {
         "vol": "Tu cherches aussi un volume par app ? Lis notre {a}comparatif des mixeurs de volume pour Mac{z}.",
         "faq": [("Quelle est la meilleure app de notch pour Mac ?", "Ça dépend de ton besoin. Toutes les apps du tableau jouent la musique dans la notch. Regarde les lignes qui comptent pour toi, puis le prix et la version de macOS demandée."),
                 ("Existe-t-il une app de notch gratuite pour Mac ?", "Oui. Boring Notch et Atoll sont gratuites, et Dormer a une version gratuite. Les lignes de prix montrent le prix des versions complètes."),
+                ("Existe-t-il une alternative gratuite à NotchNook ?", "Oui. Dormer a une version gratuite, et Boring Notch et Atoll sont gratuites et open source. NotchNook est payante, avec 48 heures d'essai."),
                 ("Que veut dire un tiret dans le tableau ?", "La fonction n'est pas mentionnée sur le site officiel de l'app. Ça ne prouve pas qu'elle n'existe pas.")],
         "groups": {"only": "Points forts de Dormer", "common": "Ce que d’autres font aussi", "price": "Prix et installation"},
         "rows": {"pet": "Compagnon en pixels avec jeux et IA locale", "party": "Écouter ensemble avec les Mac proches",
@@ -637,7 +639,7 @@ def alt_page(lang: str) -> str:
     home = PAGES["home"][lang]
     e = lambda x: html.escape(x, quote=False)
     ld = json.dumps({"@context": "https://schema.org", "@type": "WebPage", "name": t["title"], "url": url,
-                     "description": t["desc"], "inLanguage": lang,
+                     "description": t["desc"], "inLanguage": lang, "dateModified": "2026-12-13",
                      "about": {"@type": "SoftwareApplication", "name": "Dormer", "url": SITE + home,
                                "operatingSystem": "macOS 14.2+ (Apple silicon)", "applicationCategory": "UtilitiesApplication"}},
                     ensure_ascii=False)

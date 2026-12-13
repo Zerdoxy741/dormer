@@ -9,6 +9,11 @@ LANGS = ["en", "fr", "de", "es", "it", "pt-br", "ru", "ja", "zh", "hi", "ar"]  #
 
 # One line per string, in LANGS order.
 S = {
+    "hero_alt": ["Dormer open in the Mac notch: music and calendar", "Dormer ouvert dans la notch du Mac : musique et agenda",
+                 "Dormer in der Mac-Notch: Musik und Kalender", "Dormer abierto en el notch del Mac: música y calendario",
+                 "Dormer aperto nel notch del Mac: musica e calendario", "Dormer aberto no notch do Mac: música e agenda",
+                 "Dormer в чёлке Mac: музыка и календарь", "Macのノッチで開いたDormer：音楽とカレンダー", "在 Mac 刘海中打开的 Dormer：音乐与日历",
+                 "Mac के नॉच में खुला Dormer: संगीत और कैलेंडर", "‏Dormer مفتوح في نوتش الماك: الموسيقى والتقويم"],
     "h2": ["Dormer or {x}?", "Dormer ou {x} ?", "Dormer oder {x}?", "¿Dormer o {x}?", "Dormer o {x}?", "Dormer ou {x}?",
            "Dormer или {x}?", "Dormerと{x}、どっち？", "Dormer 还是 {x}？", "Dormer या {x}?", "‏Dormer أم {x}؟"],
     "short": [
@@ -93,7 +98,7 @@ S = {
 
 HOME = ["Home", "Accueil", "Startseite", "Inicio", "Home", "Início", "Главная", "ホーム", "首页", "होम", "الرئيسية"]
 CMP = ["Compare", "Comparatif", "Vergleich", "Comparativa", "Confronto", "Comparativo", "Сравнение", "比較", "对比", "तुलना", "مقارنة"]
-ROOF = '<span class="rf"><img src="/roof.png" alt="" width="560"><img src="/roof-lit.png" alt="" width="560"></span>'
+ROOF = '<span class="rf"><img src="/roof.png" alt="" width="560" height="84"><img src="/roof-lit.png" alt="" width="560" height="84"></span>'
 
 
 def crumb(lang: str, home: str) -> str:
@@ -265,7 +270,7 @@ def build(lang: str, *, apps, matrix, prices, money, row_labels) -> dict:
 <p class="short">{s("short", x=x, n=len(missing))}</p>
 <div class="vs"><div class="side us">{ROOF}<h3>Dormer</h3><div class="p">{dprice}</div><small>{s("d_small")}</small></div><div class="vsm" aria-hidden="true">vs</div>
 <div class="side"><img class="logo" src="{logo}" alt="{e(x)}" width="72" height="72" loading="lazy"><h3>{e(x)}</h3><div class="p">{big}</div><small>{small}</small></div></div>
-<div class="screen"><img src="{shot(3)}" alt="Dormer" loading="lazy" decoding="async"></div>
+<div class="screen"><img src="{shot(3)}" alt="{s("hero_alt")}" width="960" height="369" loading="lazy" decoding="async"></div>
 <div class="stats">{stats}</div>
 <h3 class="gh">{s("gal_missing", x=x)}</h3>
 <div class="gal">{"".join(card(k) for k in cards_m)}</div>
