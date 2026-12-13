@@ -570,7 +570,10 @@ def _releases(lang: str, hooks: dict | None = None) -> str:
     rels = json.loads(path.read_text()) if path.exists() else []
     out = []
     for index, r in enumerate(rels):
-        lines, english = _split_notes(r["notes"])
+        # data/notes/<version>.md : la version détaillée, pour le site seulement (GitHub et l'app ont la courte)
+        own = ROOT.parent / "data" / "notes" / f'{r["version"]}.md'
+        notes = re.sub(r"<!--.*?-->", "", own.read_text(encoding="utf-8"), flags=re.S) if own.exists() else r["notes"]
+        lines, english = _split_notes(notes)
         if lang == "en" and english:
             lines = english
         if "note" in hooks:
