@@ -135,8 +135,8 @@ TEXT = {
         "locale": "en_US",
         "app_desc": "A Dynamic Island for your MacBook notch with a free music player, file shelf and clipboard history, plus optional Pro features.",
         "offer": "Free version, plus a 14-day free trial of Dormer Pro",
-        "film_name": "Dormer: a few minutes in the notch",
-        "film_desc": "A short film showing Dormer on a MacBook: music, AI, widgets, messages and the pixel cat that lives in the notch.",
+        "film_name": "Dormer: everything, right in your notch",
+        "film_desc": "A two-minute film showing Dormer on a MacBook: files, clipboard, palette, windows, music, notifications and AI, all in the notch.",
     },
     "fr": {
         "title": "Dormer : une Dynamic Island pour ton MacBook | Gratuit",
@@ -148,8 +148,8 @@ TEXT = {
         "locale": "fr_FR",
         "app_desc": "Une Dynamic Island pour l’encoche de ton MacBook avec lecteur, étagère et presse-papiers gratuits, et des fonctions Pro en option.",
         "offer": "Version gratuite, plus 14 jours d'essai gratuit de Dormer Pro",
-        "film_name": "Dormer : quelques minutes dans la notch",
-        "film_desc": "Un court film qui montre Dormer sur un MacBook : musique, IA, widgets, messages et le chat en pixels qui vit dans l'encoche.",
+        "film_name": "Dormer : tout, dans ta notch",
+        "film_desc": "Un film de deux minutes qui montre Dormer sur un MacBook : fichiers, presse-papiers, palette, fenêtres, musique, notifications et IA, tout dans l'encoche.",
     },
 }
 
@@ -226,7 +226,7 @@ def seo_block(page: str, lang: str) -> str:
         {"@type": "WebSite", "@id": SITE + "/#website", "name": "Dormer", "url": SITE + "/", "inLanguage": lang,
          "publisher": {"@id": SITE + "/#organization"}},
         {"@type": "VideoObject", "name": t["film_name"], "description": t["film_desc"],
-         "thumbnailUrl": f"{SITE}/film/poster.jpg", "uploadDate": FILM_DATE, "duration": "PT2M46S",
+         "thumbnailUrl": f"{SITE}/film/poster.jpg", "uploadDate": FILM_DATE, "duration": "PT2M16S",
          "contentUrl": f"{SITE}/film/dormer.mp4", "embedUrl": f"{url}#film", "inLanguage": lang},
         {"@type": "FAQPage", "inLanguage": lang, "mainEntity": faq_items(page, lang)},
     ]
