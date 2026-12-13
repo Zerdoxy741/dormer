@@ -104,7 +104,7 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
 <header><div class="wrap narrow">
   <h1>隐私</h1>
   <p class="lead">Dormer 把几乎所有内容都留在你的 Mac 上。下面准确说明哪些内容会离开，以及何时离开。</p>
-  <p class="updated">更新于 2026年12月8日</p>
+  <p class="updated">更新于 2026年12月13日</p>
 </div></header>
 <main class="wrap narrow doc">
 <section>
@@ -143,6 +143,7 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
 <li><strong>窗口切换器（默认关闭）：</strong>窗口标题和预览保存在内存中。窗口的直达快捷键会在你的 Mac 上记住它的应用、标题和打开的文档。程序坞预览（Dormer Pro）同样只保存在内存中。</li>
 <li><strong>附给 AI 的文件：</strong>只有在你确认时，才会发送给你选择的服务。如果 Dormer 需要拷贝你拖入的内容，会在发送或移除后删除该副本，除非有编程代理需要打开它：此时它会保留在你的 Mac 上。</li>
 <li><strong>AI 用量：</strong>Dormer 从 Claude Code 和 Codex 保存在你 Mac 上的文件中读取用量数字，不会显示你的对话，也不会读取你的凭据。对于 Claude 的限额，它可以向 Claude Code 的设置添加一个状态行，仅在你点按“安装”时才会这样做。</li>
+<li><strong>编程代理：</strong>为了跟踪 Claude Code、Codex、Gemini CLI、Copilot CLI、Cursor 或 Antigravity，并在刘海里回应它们的请求，Dormer 会在你 Mac 上该工具的钩子（hooks）设置中加入自己的条目（例如 <code>~/.claude/settings.json</code> 或 <code>~/.codex/hooks.json</code>），且只在你确认它展示的修改之后才这样做。它不会改动其他条目，关闭该功能时会删除自己的条目。不发送任何内容。</li>
 </ul>
 
 <h2>验证码、密钥和录制内容</h2>
@@ -193,7 +194,7 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
 <li><strong>Dormer Pro 价格：</strong>设置中的 Dormer Pro 页面向 dormernotch.com 查询当前价格。</li>
 <li><strong>自定义小组件和实时活动（Dormer Pro）：</strong>Dormer 访问你指定的地址或运行你指定的命令。</li>
 <li><strong>更新：</strong>Dormer 向 GitHub 查询是否有新版本，并且只安装使用与已安装应用相同证书、或 Dormer 的 Apple“Developer ID”证书签名的更新。</li>
-<li><strong>Pro 许可证：</strong>你的许可证密钥通过负责购买事务的 Polar 校验。</li>
+<li><strong>Pro 许可证：</strong>你的许可证密钥通过负责购买事务的 Polar 校验。激活时，Dormer 还会发送你 Mac 的名称（即“系统设置 › 通用 › 关于本机”中的名称），方便你在 Polar 客户页面上区分自己的 Mac。</li>
 <li><strong>天气：</strong>Mac 的大致位置（约 1 公里）或城市名会发送给 Open-Meteo。用于天气预报和空气质量。你在设置中输入的城市也会通过 Open-Meteo 查找。</li>
 <li><strong>股市（Dormer Pro）：</strong>你关注的加密货币向 CoinGecko 查询，无需账户。股票和指数向 Twelve Data 查询，新闻向 Finnhub 查询，都使用你自己的密钥，且只在你添加了密钥时才会查询。汇率来自 Frankfurter（欧洲中央银行汇率）。只发送你关注的代码，而且只在小组件显示在屏幕上或设置了提醒时才发送。你的投资组合留在你的 Mac 上。</li>
 <li><strong>计算器：</strong>进行货币换算时，Dormer 向 Frankfurter 查询当天的汇率，不发送其他任何内容。</li>
@@ -201,15 +202,21 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
 <li><strong>桌宠（Dormer Pro）：</strong>使用 Apple Intelligence 时，一切都在你的 Mac 上完成。使用 Ollama 或 LM Studio 时，Dormer 只与你自己 Mac 上的模型通信（127.0.0.1）。</li>
 <li><strong>安装 Codex：</strong>如果你让 Dormer 为 ChatGPT 安装 Codex，它会从 GitHub 下载 OpenAI 的官方工具。</li>
 <li><strong>实时比分（ESPN）：</strong>开启此功能后，Dormer 会直接向 <code>site.api.espn.com</code> 请求比分、球队列表和网球排名。请求会指明运动项目和联赛。Dormer 在你的 Mac 上按你的关注筛选结果，并加载随结果提供的徽标或旗帜。你不需要 ESPN 账户。ESPN 能看到用于连接的公网 IP 地址。你可以在<strong>设置 › 体育 › 关注我的球队</strong>中关闭此功能。<a href="https://support.espn.com/hc/en-us/articles/360035445411-Privacy-Policy">ESPN 隐私政策</a>。</li>
-<li><strong>歌词和封面：</strong>歌名和歌手会发送给 lrclib.net 和 Apple 的 iTunes 搜索；如果 iTunes 找不到封面，还会发送给 Deezer 的搜索。</li>
-<li><strong>Shazam：</strong>发送给 Shazam（Apple）用于识别歌曲的是声音指纹，而不是录音。</li>
+<li><strong>歌词和封面：</strong>歌名和歌手会发送给 lrclib.net 和 Apple 的 iTunes 搜索；如果 iTunes 找不到封面，还会发送给 Deezer 的搜索。对于在浏览器中播放的音乐，封面从播放它的网站加载。</li>
+<li><strong>Shazam：</strong>发送给 Shazam（Apple）用于识别歌曲的是声音指纹，而不是录音。识别出的歌曲封面随后从 Apple 的服务器加载。</li>
 <li><strong>向 Claude 或 ChatGPT 提问：</strong>问题通过你 Mac 上安装的 Claude Code 或 ChatGPT 工具发出，使用你自己的账户。中间没有 Dormer 的服务器。只有你添加了截屏或文件，或开启了“查看屏幕”，才会附上。</li>
-<li><strong>一起听：</strong>Mac 之间通过本地网络或蓝牙直接加密通信。不使用任何服务器。</li>
+<li><strong>一起听和附近分享：</strong>Mac 之间通过本地网络或蓝牙直接加密通信。不使用任何服务器。附近的 Mac 会看到你 Mac 的名称，以便知道是谁在分享。</li>
 </ul>
 
 <h2>你的权利</h2>
 <p>你可以随时要求查看、更正或删除你的诊断信息。请带上你的签名（显示在诊断窗口中）发邮件到 <a href="mailto:info@dormernotch.com">info@dormernotch.com</a>。要获得新的签名，请重置 Dormer 的设置。你也可以向所在地的数据保护机构投诉。</p>
+<p>你也可以写信到同一地址，反对某项处理、要求限制处理，或以可携带的格式获取你的数据。</p>
 <p>这些数据的控制者是 Dormer 的发布者：见<a href="/zh/legal/">法律声明</a>。</p>
+
+<h2>法律依据与跨境传输</h2>
+<p>诊断信息基于你的同意发送（“发送”按钮）；你可以随时要求删除，以撤回同意。匿名统计和网站访问计数基于 Dormer 了解有多少人在使用它的正当利益：其中不含任何个人数据，你也可以关闭统计。校验 Pro 许可证是为了向你提供你所购买的内容（合同）。</p>
+<p>Polar 作为记录商户（Merchant of Record）处理购买：你在结账时填写的姓名、电子邮件、账单地址和付款信息由 Polar 作为独立的控制者，按其自己的隐私政策处理。Dormer 会从 Polar 收到你的电子邮件和许可证密钥，以便在出问题时帮助你。</p>
+<p>Cloudflare、GitHub 和 Polar 可能在美国处理数据。对于已获认证的公司，这些传输依据欧盟—美国数据隐私框架（Data Privacy Framework）；否则依据欧盟委员会的标准合同条款。</p>
 </section>
 </main>
 <footer><div class="wrap">

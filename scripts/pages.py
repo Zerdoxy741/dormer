@@ -12,8 +12,9 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent / "docs"
 SITE = "https://dormernotch.com"
 UPDATED = {"en": "Updated November 26, 2026", "fr": "Mis à jour le 26 novembre 2026"}
-UPDATED_PRIVACY = {"en": "Updated December 8, 2026", "fr": "Mis à jour le 8 décembre 2026"}
-UPDATED_TERMS = {"en": "Updated December 8, 2026", "fr": "Mis à jour le 8 décembre 2026"}
+UPDATED_PRIVACY = {"en": "Updated December 13, 2026", "fr": "Mis à jour le 13 décembre 2026"}
+UPDATED_TERMS = {"en": "Updated December 13, 2026", "fr": "Mis à jour le 13 décembre 2026"}
+UPDATED_LEGAL = {"en": "Updated December 8, 2026", "fr": "Mis à jour le 8 décembre 2026"}
 CONTACT = '<a href="mailto:info@dormernotch.com">info@dormernotch.com</a>'
 # Polices hébergées sur le site (docs/fonts/), déclarées en ligne : rien ne bloque l'affichage.
 FONT_HEAD = ('<link rel="preload" href="/fonts/young-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>\n'
@@ -122,7 +123,7 @@ def _page(key: str, lang: str, title: str, desc: str, h1: str, lead: str, body: 
 <header><div class="wrap narrow">
   <h1>{h1}</h1>
   <p class="lead">{lead}</p>
-  <p class="updated">{(UPDATED_PRIVACY if key == "privacy" else UPDATED_TERMS if key in ("terms", "legal") else UPDATED)[lang]}</p>
+  <p class="updated">{(UPDATED_PRIVACY if key == "privacy" else UPDATED_TERMS if key == "terms" else UPDATED_LEGAL if key == "legal" else UPDATED)[lang]}</p>
 </div></header>
 <main class="wrap narrow doc">
 <section>
@@ -177,6 +178,7 @@ PRIVACY = {
 <li><strong>Sélecteur de fenêtres (désactivé par défaut) :</strong> les titres et les aperçus des fenêtres restent en mémoire. Un raccourci direct vers une fenêtre retient sur ton Mac son application, son titre et le document ouvert. Les aperçus du Dock (Dormer Pro) restent eux aussi en mémoire.</li>
 <li><strong>Fichiers joints à l'IA :</strong> ils ne partent vers le service choisi que lorsque tu valides. Si Dormer doit faire une copie d'un contenu déposé, il l'efface après l'envoi ou le retrait, sauf si un agent de code doit l'ouvrir : elle reste alors sur ton Mac.</li>
 <li><strong>Utilisation de l'IA :</strong> Dormer lit les chiffres de consommation dans les fichiers que Claude Code et Codex gardent sur ton Mac, sans afficher tes conversations ni lire tes identifiants. Pour les limites de Claude, il peut ajouter une ligne d'état aux réglages de Claude Code, uniquement si tu cliques sur « Installer ».</li>
+<li><strong>Agents de code :</strong> pour suivre Claude Code, Codex, Gemini CLI, Copilot CLI, Cursor ou Antigravity et répondre à leurs demandes depuis la notch, Dormer ajoute ses propres entrées dans les réglages de crochets (hooks) de l'outil, sur ton Mac (par exemple <code>~/.claude/settings.json</code> ou <code>~/.codex/hooks.json</code>), seulement après que tu as validé la modification qu'il te montre. Il ne touche pas aux autres entrées et retire les siennes quand tu coupes la fonction. Rien n'est envoyé.</li>
 </ul>
 
 <h2>Codes, clés et enregistrements</h2>
@@ -227,7 +229,7 @@ PRIVACY = {
 <li><strong>Prix de Dormer Pro :</strong> la page Dormer Pro des réglages demande le prix du moment à dormernotch.com.</li>
 <li><strong>Widgets et activités personnalisés (Dormer Pro) :</strong> Dormer interroge l'adresse ou lance la commande que tu as indiquée.</li>
 <li><strong>Mises à jour :</strong> Dormer demande à GitHub s'il existe une nouvelle version, et n'installe une mise à jour que si elle est signée avec le même certificat que l'app installée ou avec le certificat Apple « Developer ID » de Dormer.</li>
-<li><strong>Licence Pro :</strong> ta clé de licence est vérifiée auprès de Polar, qui gère les achats.</li>
+<li><strong>Licence Pro :</strong> ta clé de licence est vérifiée auprès de Polar, qui gère les achats. À l'activation, Dormer envoie aussi le nom de ton Mac (celui de Réglages Système › Général › Informations), pour que tu reconnaisses tes Mac sur ta page client Polar.</li>
 <li><strong>Météo :</strong> la position approximative du Mac (à environ 1 km près) ou le nom de la ville est envoyé à Open-Meteo, pour les prévisions et la qualité de l'air. La ville que tu tapes dans les réglages est cherchée chez Open-Meteo aussi.</li>
 <li><strong>Bourse (Dormer Pro) :</strong> les cryptos que tu suis sont demandées à CoinGecko, sans compte. Les actions et les indices sont demandés à Twelve Data, et l'actualité à Finnhub, avec ta propre clé, seulement si tu en ajoutes une. Les taux de change viennent de Frankfurter (taux de la Banque centrale européenne). Seuls les symboles suivis sont envoyés, et seulement quand le widget est à l'écran ou qu'une alerte est posée. Ton portefeuille reste sur ton Mac.</li>
 <li><strong>Calculatrice :</strong> pour les conversions de devises, Dormer demande les taux du jour à Frankfurter, sans rien envoyer d'autre.</li>
@@ -235,15 +237,21 @@ PRIVACY = {
 <li><strong>Compagnon (Dormer Pro) :</strong> avec Apple Intelligence, tout se passe sur ton Mac. Avec Ollama ou LM Studio, Dormer ne parle qu'au modèle installé sur ton propre Mac (127.0.0.1).</li>
 <li><strong>Installation de Codex :</strong> si tu demandes à Dormer d'installer Codex pour ChatGPT, il télécharge l'outil officiel d'OpenAI depuis GitHub.</li>
 <li><strong>Scores en direct (ESPN) :</strong> si tu actives cette fonction, Dormer interroge directement <code>site.api.espn.com</code> pour récupérer les scores, les listes d’équipes et les classements de tennis. Les requêtes indiquent le sport et la ligue. Dormer filtre les résultats selon tes favoris sur ton Mac et charge les logos ou drapeaux fournis avec les résultats. Aucun compte ESPN n’est nécessaire. ESPN voit l’adresse IP publique utilisée pour te connecter. Tu peux couper la fonction dans <strong>Réglages › Sports › Suivre mes équipes</strong>. <a href="https://support.espn.com/hc/en-us/articles/360035445411-Privacy-Policy">Politique de confidentialité d’ESPN</a>.</li>
-<li><strong>Paroles et pochettes :</strong> le titre et l'artiste du morceau sont envoyés à lrclib.net et à la recherche iTunes d'Apple, puis à la recherche de Deezer quand iTunes ne trouve pas la pochette.</li>
-<li><strong>Shazam :</strong> une empreinte du son, et non l'enregistrement, est envoyée à Shazam (Apple) pour reconnaître le morceau.</li>
+<li><strong>Paroles et pochettes :</strong> le titre et l'artiste du morceau sont envoyés à lrclib.net et à la recherche iTunes d'Apple, puis à la recherche de Deezer quand iTunes ne trouve pas la pochette. Pour une musique jouée dans un navigateur, la pochette est chargée depuis le site qui la diffuse.</li>
+<li><strong>Shazam :</strong> une empreinte du son, et non l'enregistrement, est envoyée à Shazam (Apple) pour reconnaître le morceau. La pochette du morceau trouvé est ensuite chargée depuis les serveurs d'Apple.</li>
 <li><strong>Poser une question à Claude ou ChatGPT :</strong> la question part par l'outil Claude Code ou ChatGPT installé sur ton Mac, avec ton propre compte. Dormer n'a pas de serveur entre les deux. Une capture ou un fichier n'est joint que si tu l'ajoutes ou si tu as activé « voir l'écran ».</li>
-<li><strong>Écouter ensemble :</strong> les Mac se parlent directement, chiffrés, sur le réseau local ou en Bluetooth. Aucun serveur n'est utilisé.</li>
+<li><strong>Écouter ensemble et partager à proximité :</strong> les Mac se parlent directement, chiffrés, sur le réseau local ou en Bluetooth. Aucun serveur n'est utilisé. Les Mac proches voient le nom de ton Mac, pour savoir qui partage.</li>
 </ul>
 
 <h2>Tes droits</h2>
 <p>Tu peux demander à voir, corriger ou effacer tes diagnostics à tout moment. Écris à {CONTACT} en donnant ta signature (affichée dans la fenêtre du diagnostic). Pour obtenir une nouvelle signature, efface les réglages de Dormer. Tu peux aussi adresser une réclamation à la CNIL.</p>
-<p>Le responsable de ces données est l'éditeur de Dormer : voir les <a href="{PATHS['legal']['fr']}">mentions légales</a>.</p>""",
+<p>Tu peux aussi t'opposer à un traitement, demander à le limiter ou recevoir tes données dans un format lisible, en écrivant à la même adresse.</p>
+<p>Le responsable de ces données est l'éditeur de Dormer : voir les <a href="{PATHS['legal']['fr']}">mentions légales</a>.</p>
+
+<h2>Bases légales et transferts</h2>
+<p>Les diagnostics sont envoyés avec ton consentement (le bouton Envoyer) ; tu peux le retirer à tout moment en demandant leur suppression. Les statistiques anonymes et le comptage des visites du site reposent sur l'intérêt légitime de Dormer à savoir combien de personnes l'utilisent : ils ne contiennent aucune donnée personnelle, et tu peux couper les statistiques. La vérification de la licence Pro sert à te fournir ce que tu as acheté (le contrat).</p>
+<p>Polar encaisse les achats en tant que revendeur officiel : le nom, l'e-mail, l'adresse de facturation et le moyen de paiement saisis au moment de l'achat sont traités par Polar, comme responsable de traitement, selon sa propre politique de confidentialité. Dormer reçoit de Polar ton e-mail et ta clé de licence, pour pouvoir t'aider en cas de problème.</p>
+<p>Cloudflare, GitHub et Polar peuvent traiter des données aux États-Unis. Ces transferts reposent sur le cadre de protection des données UE–États-Unis (Data Privacy Framework) pour les sociétés certifiées, ou sur les clauses contractuelles types de la Commission européenne.</p>""",
 
 "en": f"""<h2>The short version</h2>
 <p>Questions about your data: {CONTACT}.</p>
@@ -280,6 +288,7 @@ PRIVACY = {
 <li><strong>Window switcher (off by default):</strong> window titles and previews stay in memory. A direct shortcut to a window remembers its app, its title and the open document on your Mac. Dock previews (Dormer Pro) also stay in memory.</li>
 <li><strong>Files attached to AI:</strong> they only go to the service you chose when you confirm. If Dormer has to copy something you dropped, it deletes the copy after sending or removing it, unless a coding agent has to open it: it then stays on your Mac.</li>
 <li><strong>AI usage:</strong> Dormer reads usage figures from the files Claude Code and Codex keep on your Mac, without showing your conversations or reading your credentials. For Claude's limits, it can add a status line to Claude Code's settings, only if you click "Install".</li>
+<li><strong>Coding agents:</strong> to follow Claude Code, Codex, Gemini CLI, Copilot CLI, Cursor or Antigravity and answer their requests from the notch, Dormer adds its own entries to that tool's hook settings on your Mac (for example <code>~/.claude/settings.json</code> or <code>~/.codex/hooks.json</code>), only after you approve the change it shows you. It leaves other entries alone and removes its own when you turn the feature off. Nothing is sent.</li>
 </ul>
 
 <h2>Codes, keys and recordings</h2>
@@ -330,7 +339,7 @@ PRIVACY = {
 <li><strong>Dormer Pro price:</strong> the Dormer Pro page in settings asks dormernotch.com for the current price.</li>
 <li><strong>Custom widgets and activities (Dormer Pro):</strong> Dormer calls the address or runs the command you gave it.</li>
 <li><strong>Updates:</strong> Dormer asks GitHub whether a new version exists, and only installs an update signed with the same certificate as the installed app or with Dormer's Apple "Developer ID" certificate.</li>
-<li><strong>Pro license:</strong> your license key is checked with Polar, which handles purchases.</li>
+<li><strong>Pro license:</strong> your license key is checked with Polar, which handles purchases. When you activate it, Dormer also sends your Mac's name (the one in System Settings › General › About), so you can tell your Macs apart on your Polar customer page.</li>
 <li><strong>Weather:</strong> the Mac's approximate location (to about 1 km) or the city name is sent to Open-Meteo, for the forecast and air quality. The city you type in settings is looked up with Open-Meteo too.</li>
 <li><strong>Markets (Dormer Pro):</strong> the crypto you follow is requested from CoinGecko, with no account. Stocks and indices are requested from Twelve Data, and news from Finnhub, with your own key, only if you add one. Exchange rates come from Frankfurter (European Central Bank rates). Only the symbols you follow are sent, and only while the widget is on screen or an alert is set. Your portfolio stays on your Mac.</li>
 <li><strong>Calculator:</strong> for currency conversions, Dormer asks Frankfurter for the day's rates and sends nothing else.</li>
@@ -338,15 +347,21 @@ PRIVACY = {
 <li><strong>Companion (Dormer Pro):</strong> with Apple Intelligence, everything happens on your Mac. With Ollama or LM Studio, Dormer only talks to the model on your own Mac (127.0.0.1).</li>
 <li><strong>Codex installation:</strong> if you ask Dormer to install Codex for ChatGPT, it downloads OpenAI's official tool from GitHub.</li>
 <li><strong>Live scores (ESPN):</strong> when you enable this feature, Dormer requests scores, team lists and tennis rankings directly from <code>site.api.espn.com</code>. The requests specify the sport and league. Dormer filters results by your favorites on your Mac and loads logos or flags provided with the results. You do not need an ESPN account. ESPN sees the public IP address used to connect. You can turn off the feature in <strong>Settings › Sports › Follow my teams</strong>. <a href="https://support.espn.com/hc/en-us/articles/360035445411-Privacy-Policy">ESPN privacy policy</a>.</li>
-<li><strong>Lyrics and artwork:</strong> the song title and artist are sent to lrclib.net and Apple's iTunes search, then to Deezer's search when iTunes does not find the cover.</li>
-<li><strong>Shazam:</strong> a sound fingerprint, not the recording, is sent to Shazam (Apple) to recognize the song.</li>
+<li><strong>Lyrics and artwork:</strong> the song title and artist are sent to lrclib.net and Apple's iTunes search, then to Deezer's search when iTunes does not find the cover. For music playing in a browser, the cover is loaded from the site that plays it.</li>
+<li><strong>Shazam:</strong> a sound fingerprint, not the recording, is sent to Shazam (Apple) to recognize the song. The cover of the song found is then loaded from Apple's servers.</li>
 <li><strong>Asking Claude or ChatGPT:</strong> the question goes through the Claude Code or ChatGPT tool installed on your Mac, with your own account. Dormer has no server in between. A screenshot or a file is attached only if you add it or turned on "see the screen".</li>
-<li><strong>Listen together:</strong> Macs talk directly, encrypted, over the local network or Bluetooth. No server is used.</li>
+<li><strong>Listen together and Share nearby:</strong> Macs talk directly, encrypted, over the local network or Bluetooth. No server is used. Nearby Macs see your Mac's name, so they know who is sharing.</li>
 </ul>
 
 <h2>Your rights</h2>
 <p>You can ask to see, correct or delete your diagnostics at any time. Email {CONTACT} with your signature (shown in the diagnostic window). To get a new signature, reset Dormer's settings. You can also complain to your data protection authority.</p>
-<p>The controller of this data is Dormer's publisher: see the <a href="{PATHS['legal']['en']}">legal notice</a>.</p>""",
+<p>You can also object to a processing, ask to restrict it or get your data in a portable format, by writing to the same address.</p>
+<p>The controller of this data is Dormer's publisher: see the <a href="{PATHS['legal']['en']}">legal notice</a>.</p>
+
+<h2>Legal bases and transfers</h2>
+<p>Diagnostics are sent with your consent (the Send button); you can withdraw it at any time by asking for their deletion. The anonymous statistics and the website's visit counts rely on Dormer's legitimate interest in knowing how many people use it: they contain no personal data, and you can turn the statistics off. Checking a Pro license is needed to provide what you bought (the contract).</p>
+<p>Polar processes purchases as Merchant of Record: the name, email, billing address and payment details you enter at checkout are handled by Polar as its own controller, under its own privacy policy. Dormer receives your email and license key from Polar, to help you if something goes wrong.</p>
+<p>Cloudflare, GitHub and Polar may process data in the United States. These transfers rely on the EU–US Data Privacy Framework for certified companies, or on the European Commission's standard contractual clauses.</p>""",
 }
 
 # ---------------------------------------------------------------- Mentions légales
@@ -423,13 +438,13 @@ TERMS = {
 <p>Tu peux utiliser Dormer sur tes Mac, pour un usage personnel ou professionnel. Tu ne peux pas contourner le système de licence, ni revendre ou redistribuer l'app modifiée en la présentant comme Dormer. Le code publié dans le <a href="{SOURCE}">dossier source</a> est publié pour être lu et vérifié : il reste sous la <a href="{LICENSE_URL}">licence</a> du dépôt (tous droits réservés).</p>
 
 <h2>Les services d'autres sociétés</h2>
-<p>Certaines fonctions s'appuient sur des services tiers que tu choisis d'utiliser : Spotify et Musique d'Apple, Shazam, la météo, les scores et les cours de bourse, GitHub, GitLab, Vercel et Todoist, ChatGPT et Claude (avec ton propre compte), Polar pour les achats. Ces services ont leurs propres conditions, et Dormer n'est affilié à aucun d'eux. Les fonctions d'IA du compagnon utilisent l'IA d'Apple directement sur ton Mac : rien n'est envoyé. Le détail des données est sur la page <a href="{PATHS['privacy']['fr']}">Confidentialité</a>.</p>
+<p>Certaines fonctions s'appuient sur des services tiers que tu choisis d'utiliser : Spotify et Musique d'Apple, Shazam, les paroles et les pochettes (lrclib, iTunes, Deezer), la météo (Open-Meteo), les scores (ESPN), la bourse (CoinGecko, Twelve Data, Finnhub, Frankfurter), GitHub, GitLab, Vercel et Todoist, ChatGPT, Claude et les autres agents de code que tu utilises (avec ton propre compte), Polar pour les achats. Ces services ont leurs propres conditions, et Dormer n'est affilié à aucun d'eux. Les fonctions d'IA du compagnon utilisent l'IA d'Apple directement sur ton Mac : rien n'est envoyé. Le détail des données est sur la page <a href="{PATHS['privacy']['fr']}">Confidentialité</a>.</p>
 
 <h2>Fonctions qui touchent à tes fichiers et à tes enregistrements</h2>
 <p>Le Ménage peut supprimer des fichiers et désinstaller des apps, après ta confirmation : vérifie ce que tu choisis. Si tu enregistres une réunion, un appel ou ton écran, c'est à toi de prévenir les personnes concernées et de respecter la loi de ton pays.</p>
 
 <h2>Garantie et responsabilité</h2>
-<p>Dormer est fourni tel quel, par une seule personne. Je fais de mon mieux pour qu'il marche bien et sans danger, mais je ne peux pas garantir qu'il sera toujours sans erreur, ni qu'il marchera avec toutes les futures versions de macOS. Dans la limite permise par la loi, ma responsabilité est limitée au montant que tu as payé pour Dormer Pro. Rien dans ces conditions ne retire les droits que la loi te donne en tant que consommateur.</p>
+<p>Dormer est fourni tel quel, par une seule personne. Je fais de mon mieux pour qu'il marche bien et sans danger, mais je ne peux pas garantir qu'il sera toujours sans erreur, ni qu'il marchera avec toutes les futures versions de macOS. Rien dans ces conditions ne retire les droits que la loi te donne en tant que consommateur, notamment la garantie légale de conformité et la réparation d'un dommage causé par ma faute.</p>
 
 <h2>Changements</h2>
 <p>Ces conditions peuvent évoluer, par exemple si une fonction change. La date en haut de la page indique la dernière version. Un changement ne retire jamais ce que tu as déjà acheté.</p>
@@ -470,13 +485,13 @@ TERMS = {
 <p>You can use Dormer on your Macs, for personal or work use. You can't bypass the license system, or resell or redistribute a modified app presented as Dormer. The code published in the <a href="{SOURCE}">source folder</a> is published to be read and checked: it stays under the repository's <a href="{LICENSE_URL}">license</a> (all rights reserved).</p>
 
 <h2>Other companies' services</h2>
-<p>Some features rely on third-party services you choose to use: Spotify and Apple Music, Shazam, weather, sports scores and stock prices, GitHub, GitLab, Vercel and Todoist, ChatGPT and Claude (with your own account), and Polar for purchases. These services have their own terms, and Dormer isn't affiliated with any of them. The companion's AI features use Apple's on-device AI on your Mac: nothing is sent. Data details are on the <a href="{PATHS['privacy']['en']}">Privacy</a> page.</p>
+<p>Some features rely on third-party services you choose to use: Spotify and Apple Music, Shazam, lyrics and artwork (lrclib, iTunes, Deezer), weather (Open-Meteo), sports scores (ESPN), markets (CoinGecko, Twelve Data, Finnhub, Frankfurter), GitHub, GitLab, Vercel and Todoist, ChatGPT, Claude and the other coding agents you use (with your own account), and Polar for purchases. These services have their own terms, and Dormer isn't affiliated with any of them. The companion's AI features use Apple's on-device AI on your Mac: nothing is sent. Data details are on the <a href="{PATHS['privacy']['en']}">Privacy</a> page.</p>
 
 <h2>Features that touch your files and recordings</h2>
 <p>Cleanup can delete files and uninstall apps after you confirm, so check what you select. If you record a meeting, a call or your screen, it's up to you to tell the people involved and to follow your country's law.</p>
 
 <h2>Warranty and liability</h2>
-<p>Dormer is provided as is, by one person. I do my best to make it work well and safely, but I can't promise it will always be free of bugs, or that it will work with every future macOS version. To the extent the law allows, my liability is limited to what you paid for Dormer Pro. Nothing in these terms takes away the rights the law gives you as a consumer.</p>
+<p>Dormer is provided as is, by one person. I do my best to make it work well and safely, but I can't promise it will always be free of bugs, or that it will work with every future macOS version. Nothing in these terms takes away the rights the law gives you as a consumer, including the legal guarantee of conformity and compensation for damage caused by my fault.</p>
 
 <h2>Changes</h2>
 <p>These terms may change, for example when a feature changes. The date at the top of the page shows the latest version. A change never takes away something you've already bought.</p>

@@ -1917,5 +1917,21 @@
  "site.terms.839c28ef61": "Dormer は、Yanis Ziani Toumi EI（個人事業主、フランスの micro-entreprise、屋号 Dormer、Gaillard (74)、フランス）が制作・公開しています。SIREN 133 955 559。 RCS Thonon-les-Bains 133 955 559。付加価値税は適用されません（フランス租税一般法典第293 B条）（<a href=\"/legal/\">法的表示</a>をご覧ください）。",
  "site.privacy.e52b8dbf12": "<strong>歌詞とジャケット:</strong> 曲名とアーティスト名が lrclib.net と Apple の iTunes 検索に送られ、iTunes でジャケットが見つからない場合は Deezer の検索にも送られます。",
  "site.home.e2e9bdc3d0": "ファイル、クリップボード、パレット、ウィンドウ、音楽、AIを2分で。音声をオンにしてご覧ください。",
- "site.home.291974cab2": "映像の音楽：The_Mountain「Glitch Hop」（Pixabay）"
+ "site.home.291974cab2": "映像の音楽：The_Mountain「Glitch Hop」（Pixabay）",
+ "site.privacy.75fc9e5004": "<strong>コーディングエージェント:</strong> Claude Code、Codex、Gemini CLI、Copilot CLI、Cursor、Antigravity の動きを追い、ノッチからリクエストに答えられるように、Dormer はそのツールの Mac 上のフック設定（たとえば <code>~/.claude/settings.json</code> や <code>~/.codex/hooks.json</code>）に自分のエントリを追加します。追加するのは、表示した変更をあなたが承認したあとだけです。ほかのエントリには触れず、機能をオフにすると自分のエントリを削除します。何も送信しません。",
+ "site.privacy.a41deede62": "<strong>Pro ライセンス:</strong> ライセンスキーは、購入を扱う Polar で確認されます。有効化のとき、Dormer は Mac の名前（「システム設定 › 一般 › 情報」の名前）も送ります。Polar のお客様ページで自分の Mac を見分けられるようにするためです。",
+ "site.privacy.196d91b283": "<strong>歌詞とジャケット:</strong> 曲名とアーティスト名が lrclib.net と Apple の iTunes 検索に送られ、iTunes でジャケットが見つからない場合は Deezer の検索にも送られます。ブラウザで再生中の音楽では、ジャケットは再生しているサイトから読み込まれます。",
+ "site.privacy.f490480042": "<strong>Shazam:</strong> 曲を認識するために、録音ではなく音の指紋が Shazam（Apple）に送られます。見つかった曲のジャケットは、そのあと Apple のサーバから読み込まれます。",
+ "site.privacy.907d22a764": "<strong>いっしょに聴く・近くに共有:</strong> Mac どうしがローカルネットワークまたは Bluetooth で、暗号化して直接通信します。サーバは使いません。近くの Mac には、だれが共有しているかわかるよう、あなたの Mac の名前が表示されます。",
+ "site.privacy.ce1cdd2ebc": "同じアドレスに連絡すれば、処理への異議、処理の制限、持ち運びできる形式でのデータの受け取りも求められます。",
+ "site.privacy.ce4f2cde72": "法的根拠とデータの移転",
+ "site.privacy.f7e55d9e3f": "診断情報は、あなたの同意（「送信」ボタン）にもとづいて送られます。削除を求めれば、いつでも同意を取り消せます。匿名の統計とサイトの訪問数の集計は、何人が Dormer を使っているかを知るという Dormer の正当な利益にもとづきます。個人データは含まれず、統計はオフにできます。Pro ライセンスの確認は、購入されたものを提供するため（契約）に必要です。",
+ "site.privacy.3ecc983b40": "Polar は販売者（Merchant of Record）として購入を処理します。購入時に入力する名前、メールアドレス、請求先住所、支払い情報は、Polar が独自の管理者として、自社のプライバシーポリシーにもとづいて扱います。Dormer は、問題があったときに手助けできるよう、Polar からメールアドレスとライセンスキーを受け取ります。",
+ "site.privacy.6c07653cc1": "Cloudflare、GitHub、Polar は米国でデータを処理することがあります。これらの移転は、認証を受けた企業については EU・米国データプライバシーフレームワークに、それ以外は欧州委員会の標準契約条項にもとづきます。",
+ "site.terms.4040a31199": "一部の機能は、あなたが利用を選ぶ他社のサービスを使います。SpotifyとApple Music、Shazam、歌詞とジャケット（lrclib、iTunes、Deezer）、天気（Open-Meteo）、スポーツの結果（ESPN）、株式・相場（CoinGecko、Twelve Data、Finnhub、Frankfurter）、GitHub、GitLab、Vercel、Todoist、ChatGPT、Claude、そのほかお使いのコーディングエージェント（ご自身のアカウント）、購入にはPolarです。各サービスには独自の規約があり、Dormerはいずれとも提携していません。コンパニオンのAI機能はMac上のAppleのAIを使い、何も送信しません。データの詳細は<a href=\"/privacy/\">プライバシー</a>ページをご覧ください。",
+ "site.terms.dd47669c24": "Dormer は、一人の人間が「現状のまま」提供します。きちんと安全に動くよう努めていますが、常にエラーがないことや、将来のあらゆる macOS で動くことをお約束はできません。この規約のどの部分も、消費者として法律があなたに与える権利（法定の適合性保証や、私の過失による損害の賠償を含む）を奪うものではありません。",
+ "site.privacy.15bec7f083": "2026年12月13日更新",
+ "site.terms.15bec7f083": "2026年12月13日更新",
+ "site.terms.cc237c37b0": "<strong>Dormer Pro：</strong>19.99 ユーロ（税込）、一度だけの支払いでサブスクリプションなし。購入時に表示される価格が適用されます。",
+ "site.home.8d4d4055e3": "€19.99<span class=\"vat\">税込</span>"
 }

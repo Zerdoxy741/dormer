@@ -1917,5 +1917,21 @@
  "site.terms.839c28ef61": "Dormer 由 Yanis Ziani Toumi EI 制作并发布，个体经营者（法国 micro-entreprise），商业名称 Dormer，Gaillard (74)，法国。SIREN 133 955 559。 RCS Thonon-les-Bains 133 955 559。不适用增值税，法国《税收总法典》第 293 B 条（见<a href=\"/legal/\">法律声明</a>）。",
  "site.privacy.e52b8dbf12": "<strong>歌词和封面：</strong>歌名和歌手会发送给 lrclib.net 和 Apple 的 iTunes 搜索；如果 iTunes 找不到封面，还会发送给 Deezer 的搜索。",
  "site.home.e2e9bdc3d0": "文件、剪贴板、命令面板、窗口、音乐和 AI，两分钟看完。请打开声音。",
- "site.home.291974cab2": "影片配乐：The_Mountain 的《Glitch Hop》（Pixabay）"
+ "site.home.291974cab2": "影片配乐：The_Mountain 的《Glitch Hop》（Pixabay）",
+ "site.privacy.75fc9e5004": "<strong>编程代理：</strong>为了跟踪 Claude Code、Codex、Gemini CLI、Copilot CLI、Cursor 或 Antigravity，并在刘海里回应它们的请求，Dormer 会在你 Mac 上该工具的钩子（hooks）设置中加入自己的条目（例如 <code>~/.claude/settings.json</code> 或 <code>~/.codex/hooks.json</code>），且只在你确认它展示的修改之后才这样做。它不会改动其他条目，关闭该功能时会删除自己的条目。不发送任何内容。",
+ "site.privacy.a41deede62": "<strong>Pro 许可证：</strong>你的许可证密钥通过负责购买事务的 Polar 校验。激活时，Dormer 还会发送你 Mac 的名称（即“系统设置 › 通用 › 关于本机”中的名称），方便你在 Polar 客户页面上区分自己的 Mac。",
+ "site.privacy.196d91b283": "<strong>歌词和封面：</strong>歌名和歌手会发送给 lrclib.net 和 Apple 的 iTunes 搜索；如果 iTunes 找不到封面，还会发送给 Deezer 的搜索。对于在浏览器中播放的音乐，封面从播放它的网站加载。",
+ "site.privacy.f490480042": "<strong>Shazam：</strong>发送给 Shazam（Apple）用于识别歌曲的是声音指纹，而不是录音。识别出的歌曲封面随后从 Apple 的服务器加载。",
+ "site.privacy.907d22a764": "<strong>一起听和附近分享：</strong>Mac 之间通过本地网络或蓝牙直接加密通信。不使用任何服务器。附近的 Mac 会看到你 Mac 的名称，以便知道是谁在分享。",
+ "site.privacy.ce1cdd2ebc": "你也可以写信到同一地址，反对某项处理、要求限制处理，或以可携带的格式获取你的数据。",
+ "site.privacy.ce4f2cde72": "法律依据与跨境传输",
+ "site.privacy.f7e55d9e3f": "诊断信息基于你的同意发送（“发送”按钮）；你可以随时要求删除，以撤回同意。匿名统计和网站访问计数基于 Dormer 了解有多少人在使用它的正当利益：其中不含任何个人数据，你也可以关闭统计。校验 Pro 许可证是为了向你提供你所购买的内容（合同）。",
+ "site.privacy.3ecc983b40": "Polar 作为记录商户（Merchant of Record）处理购买：你在结账时填写的姓名、电子邮件、账单地址和付款信息由 Polar 作为独立的控制者，按其自己的隐私政策处理。Dormer 会从 Polar 收到你的电子邮件和许可证密钥，以便在出问题时帮助你。",
+ "site.privacy.6c07653cc1": "Cloudflare、GitHub 和 Polar 可能在美国处理数据。对于已获认证的公司，这些传输依据欧盟—美国数据隐私框架（Data Privacy Framework）；否则依据欧盟委员会的标准合同条款。",
+ "site.terms.4040a31199": "部分功能依赖你选择使用的第三方服务：Spotify 和 Apple Music、Shazam、歌词和封面（lrclib、iTunes、Deezer）、天气（Open-Meteo）、体育比分（ESPN）、行情（CoinGecko、Twelve Data、Finnhub、Frankfurter）、GitHub、GitLab、Vercel 和 Todoist、ChatGPT、Claude 以及你使用的其他编程代理（使用你自己的账户），以及用于购买的 Polar。这些服务有各自的条款，Dormer 与它们均无隶属关系。桌宠的 AI 功能使用 Mac 上的 Apple AI：不发送任何内容。数据详情见<a href=\"/privacy/\">隐私</a>页面。",
+ "site.terms.dd47669c24": "Dormer 按“现状”由一个人提供。我会尽力让它好用且安全，但不能保证它永远没有错误，也不能保证它兼容将来的每个 macOS 版本。本条款中的任何内容都不会剥夺法律赋予你作为消费者的权利，包括法定的符合性保证，以及因我的过错造成损害时的赔偿。",
+ "site.privacy.15bec7f083": "更新于 2026年12月13日",
+ "site.terms.15bec7f083": "更新于 2026年12月13日",
+ "site.terms.cc237c37b0": "<strong>Dormer Pro：</strong>19.99 欧元，含增值税，一次付费，无订阅。以结账时显示的价格为准。",
+ "site.home.8d4d4055e3": "€19.99<span class=\"vat\">含增值税</span>"
 }

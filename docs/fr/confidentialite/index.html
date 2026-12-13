@@ -105,7 +105,7 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
 <header><div class="wrap narrow">
   <h1>Confidentialité</h1>
   <p class="lead">Dormer garde presque tout sur ton Mac. Voici exactement ce qui en sort, et quand.</p>
-  <p class="updated">Mis à jour le 8 décembre 2026</p>
+  <p class="updated">Mis à jour le 13 décembre 2026</p>
 </div></header>
 <main class="wrap narrow doc">
 <section>
@@ -144,6 +144,7 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
 <li><strong>Sélecteur de fenêtres (désactivé par défaut) :</strong> les titres et les aperçus des fenêtres restent en mémoire. Un raccourci direct vers une fenêtre retient sur ton Mac son application, son titre et le document ouvert. Les aperçus du Dock (Dormer Pro) restent eux aussi en mémoire.</li>
 <li><strong>Fichiers joints à l'IA :</strong> ils ne partent vers le service choisi que lorsque tu valides. Si Dormer doit faire une copie d'un contenu déposé, il l'efface après l'envoi ou le retrait, sauf si un agent de code doit l'ouvrir : elle reste alors sur ton Mac.</li>
 <li><strong>Utilisation de l'IA :</strong> Dormer lit les chiffres de consommation dans les fichiers que Claude Code et Codex gardent sur ton Mac, sans afficher tes conversations ni lire tes identifiants. Pour les limites de Claude, il peut ajouter une ligne d'état aux réglages de Claude Code, uniquement si tu cliques sur « Installer ».</li>
+<li><strong>Agents de code :</strong> pour suivre Claude Code, Codex, Gemini CLI, Copilot CLI, Cursor ou Antigravity et répondre à leurs demandes depuis la notch, Dormer ajoute ses propres entrées dans les réglages de crochets (hooks) de l'outil, sur ton Mac (par exemple <code>~/.claude/settings.json</code> ou <code>~/.codex/hooks.json</code>), seulement après que tu as validé la modification qu'il te montre. Il ne touche pas aux autres entrées et retire les siennes quand tu coupes la fonction. Rien n'est envoyé.</li>
 </ul>
 
 <h2>Codes, clés et enregistrements</h2>
@@ -194,7 +195,7 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
 <li><strong>Prix de Dormer Pro :</strong> la page Dormer Pro des réglages demande le prix du moment à dormernotch.com.</li>
 <li><strong>Widgets et activités personnalisés (Dormer Pro) :</strong> Dormer interroge l'adresse ou lance la commande que tu as indiquée.</li>
 <li><strong>Mises à jour :</strong> Dormer demande à GitHub s'il existe une nouvelle version, et n'installe une mise à jour que si elle est signée avec le même certificat que l'app installée ou avec le certificat Apple « Developer ID » de Dormer.</li>
-<li><strong>Licence Pro :</strong> ta clé de licence est vérifiée auprès de Polar, qui gère les achats.</li>
+<li><strong>Licence Pro :</strong> ta clé de licence est vérifiée auprès de Polar, qui gère les achats. À l'activation, Dormer envoie aussi le nom de ton Mac (celui de Réglages Système › Général › Informations), pour que tu reconnaisses tes Mac sur ta page client Polar.</li>
 <li><strong>Météo :</strong> la position approximative du Mac (à environ 1 km près) ou le nom de la ville est envoyé à Open-Meteo, pour les prévisions et la qualité de l'air. La ville que tu tapes dans les réglages est cherchée chez Open-Meteo aussi.</li>
 <li><strong>Bourse (Dormer Pro) :</strong> les cryptos que tu suis sont demandées à CoinGecko, sans compte. Les actions et les indices sont demandés à Twelve Data, et l'actualité à Finnhub, avec ta propre clé, seulement si tu en ajoutes une. Les taux de change viennent de Frankfurter (taux de la Banque centrale européenne). Seuls les symboles suivis sont envoyés, et seulement quand le widget est à l'écran ou qu'une alerte est posée. Ton portefeuille reste sur ton Mac.</li>
 <li><strong>Calculatrice :</strong> pour les conversions de devises, Dormer demande les taux du jour à Frankfurter, sans rien envoyer d'autre.</li>
@@ -202,15 +203,21 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
 <li><strong>Compagnon (Dormer Pro) :</strong> avec Apple Intelligence, tout se passe sur ton Mac. Avec Ollama ou LM Studio, Dormer ne parle qu'au modèle installé sur ton propre Mac (127.0.0.1).</li>
 <li><strong>Installation de Codex :</strong> si tu demandes à Dormer d'installer Codex pour ChatGPT, il télécharge l'outil officiel d'OpenAI depuis GitHub.</li>
 <li><strong>Scores en direct (ESPN) :</strong> si tu actives cette fonction, Dormer interroge directement <code>site.api.espn.com</code> pour récupérer les scores, les listes d’équipes et les classements de tennis. Les requêtes indiquent le sport et la ligue. Dormer filtre les résultats selon tes favoris sur ton Mac et charge les logos ou drapeaux fournis avec les résultats. Aucun compte ESPN n’est nécessaire. ESPN voit l’adresse IP publique utilisée pour te connecter. Tu peux couper la fonction dans <strong>Réglages › Sports › Suivre mes équipes</strong>. <a href="https://support.espn.com/hc/en-us/articles/360035445411-Privacy-Policy">Politique de confidentialité d’ESPN</a>.</li>
-<li><strong>Paroles et pochettes :</strong> le titre et l'artiste du morceau sont envoyés à lrclib.net et à la recherche iTunes d'Apple, puis à la recherche de Deezer quand iTunes ne trouve pas la pochette.</li>
-<li><strong>Shazam :</strong> une empreinte du son, et non l'enregistrement, est envoyée à Shazam (Apple) pour reconnaître le morceau.</li>
+<li><strong>Paroles et pochettes :</strong> le titre et l'artiste du morceau sont envoyés à lrclib.net et à la recherche iTunes d'Apple, puis à la recherche de Deezer quand iTunes ne trouve pas la pochette. Pour une musique jouée dans un navigateur, la pochette est chargée depuis le site qui la diffuse.</li>
+<li><strong>Shazam :</strong> une empreinte du son, et non l'enregistrement, est envoyée à Shazam (Apple) pour reconnaître le morceau. La pochette du morceau trouvé est ensuite chargée depuis les serveurs d'Apple.</li>
 <li><strong>Poser une question à Claude ou ChatGPT :</strong> la question part par l'outil Claude Code ou ChatGPT installé sur ton Mac, avec ton propre compte. Dormer n'a pas de serveur entre les deux. Une capture ou un fichier n'est joint que si tu l'ajoutes ou si tu as activé « voir l'écran ».</li>
-<li><strong>Écouter ensemble :</strong> les Mac se parlent directement, chiffrés, sur le réseau local ou en Bluetooth. Aucun serveur n'est utilisé.</li>
+<li><strong>Écouter ensemble et partager à proximité :</strong> les Mac se parlent directement, chiffrés, sur le réseau local ou en Bluetooth. Aucun serveur n'est utilisé. Les Mac proches voient le nom de ton Mac, pour savoir qui partage.</li>
 </ul>
 
 <h2>Tes droits</h2>
 <p>Tu peux demander à voir, corriger ou effacer tes diagnostics à tout moment. Écris à <a href="mailto:info@dormernotch.com">info@dormernotch.com</a> en donnant ta signature (affichée dans la fenêtre du diagnostic). Pour obtenir une nouvelle signature, efface les réglages de Dormer. Tu peux aussi adresser une réclamation à la CNIL.</p>
+<p>Tu peux aussi t'opposer à un traitement, demander à le limiter ou recevoir tes données dans un format lisible, en écrivant à la même adresse.</p>
 <p>Le responsable de ces données est l'éditeur de Dormer : voir les <a href="/fr/mentions-legales/">mentions légales</a>.</p>
+
+<h2>Bases légales et transferts</h2>
+<p>Les diagnostics sont envoyés avec ton consentement (le bouton Envoyer) ; tu peux le retirer à tout moment en demandant leur suppression. Les statistiques anonymes et le comptage des visites du site reposent sur l'intérêt légitime de Dormer à savoir combien de personnes l'utilisent : ils ne contiennent aucune donnée personnelle, et tu peux couper les statistiques. La vérification de la licence Pro sert à te fournir ce que tu as acheté (le contrat).</p>
+<p>Polar encaisse les achats en tant que revendeur officiel : le nom, l'e-mail, l'adresse de facturation et le moyen de paiement saisis au moment de l'achat sont traités par Polar, comme responsable de traitement, selon sa propre politique de confidentialité. Dormer reçoit de Polar ton e-mail et ta clé de licence, pour pouvoir t'aider en cas de problème.</p>
+<p>Cloudflare, GitHub et Polar peuvent traiter des données aux États-Unis. Ces transferts reposent sur le cadre de protection des données UE–États-Unis (Data Privacy Framework) pour les sociétés certifiées, ou sur les clauses contractuelles types de la Commission européenne.</p>
 </section>
 </main>
 <footer><div class="wrap">

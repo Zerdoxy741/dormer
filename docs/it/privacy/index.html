@@ -104,7 +104,7 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
 <header><div class="wrap narrow">
   <h1>Privacy</h1>
   <p class="lead">Dormer tiene quasi tutto sul tuo Mac. Ecco esattamente cosa ne esce e quando.</p>
-  <p class="updated">Aggiornato l'8 dicembre 2026</p>
+  <p class="updated">Aggiornato il 13 dicembre 2026</p>
 </div></header>
 <main class="wrap narrow doc">
 <section>
@@ -143,6 +143,7 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
 <li><strong>Selettore finestre (disattivato per impostazione predefinita):</strong> titoli e anteprime delle finestre restano in memoria. Una scorciatoia diretta a una finestra ricorda sul tuo Mac la sua app, il suo titolo e il documento aperto. Anche le anteprime del Dock (Dormer Pro) restano in memoria.</li>
 <li><strong>File allegati all'IA:</strong> vanno solo al servizio che hai scelto, quando confermi. Se Dormer deve copiare qualcosa che hai rilasciato, cancella la copia dopo averla inviata o rimossa, a meno che un agente di programmazione non debba aprirla: in quel caso resta sul tuo Mac.</li>
 <li><strong>Utilizzo dell'IA:</strong> Dormer legge i dati d'uso dai file che Claude Code e Codex tengono sul tuo Mac, senza mostrare le tue conversazioni né leggere le tue credenziali. Per i limiti di Claude può aggiungere una riga di stato alle impostazioni di Claude Code, solo se clicchi “Installa”.</li>
+<li><strong>Agenti di codice:</strong> per seguire Claude Code, Codex, Gemini CLI, Copilot CLI, Cursor o Antigravity e rispondere alle loro richieste dal notch, Dormer aggiunge le proprie voci alle impostazioni degli hook di quello strumento sul tuo Mac (per esempio <code>~/.claude/settings.json</code> o <code>~/.codex/hooks.json</code>), solo dopo che hai approvato la modifica che ti mostra. Non tocca le altre voci e rimuove le sue quando disattivi la funzione. Non viene inviato nulla.</li>
 </ul>
 
 <h2>Codici, chiavi e registrazioni</h2>
@@ -193,7 +194,7 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
 <li><strong>Prezzo di Dormer Pro:</strong> la pagina Dormer Pro nelle impostazioni chiede il prezzo attuale a dormernotch.com.</li>
 <li><strong>Widget e attività personalizzati (Dormer Pro):</strong> Dormer interroga l'indirizzo o esegue il comando che hai indicato.</li>
 <li><strong>Aggiornamenti:</strong> Dormer chiede a GitHub se esiste una nuova versione e installa un aggiornamento solo se firmato con lo stesso certificato dell'app installata o con il certificato “Developer ID” di Apple di Dormer.</li>
-<li><strong>Licenza Pro:</strong> la tua chiave di licenza viene verificata con Polar, che gestisce gli acquisti.</li>
+<li><strong>Licenza Pro:</strong> la tua chiave di licenza viene verificata con Polar, che gestisce gli acquisti. Quando la attivi, Dormer invia anche il nome del tuo Mac (quello in Impostazioni di Sistema › Generali › Info), così riconosci i tuoi Mac nella tua pagina cliente di Polar.</li>
 <li><strong>Meteo:</strong> la posizione approssimativa del Mac (a circa 1 km) o il nome della città viene inviato a Open-Meteo. Serve per le previsioni e la qualità dell'aria. Anche la città che scrivi nelle impostazioni viene cercata su Open-Meteo.</li>
 <li><strong>Borsa (Dormer Pro):</strong> le cripto che segui vengono richieste a CoinGecko, senza account. Azioni e indici vengono richiesti a Twelve Data, e le notizie a Finnhub, con la tua chiave, solo se ne aggiungi una. I tassi di cambio vengono da Frankfurter (tassi della Banca centrale europea). Vengono inviati solo i simboli che segui, e solo mentre il widget è sullo schermo o c'è un avviso impostato. Il tuo portafoglio resta sul tuo Mac.</li>
 <li><strong>Calcolatrice:</strong> per le conversioni di valuta, Dormer chiede a Frankfurter i tassi del giorno e non invia nient'altro.</li>
@@ -201,15 +202,21 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
 <li><strong>Compagno (Dormer Pro):</strong> con Apple Intelligence, tutto avviene sul tuo Mac. Con Ollama o LM Studio, Dormer parla solo con il modello sul tuo Mac (127.0.0.1).</li>
 <li><strong>Installazione di Codex:</strong> se chiedi a Dormer di installare Codex per ChatGPT, scarica lo strumento ufficiale di OpenAI da GitHub.</li>
 <li><strong>Risultati in diretta (ESPN):</strong> quando attivi questa funzione, Dormer richiede punteggi, elenchi di squadre e classifiche del tennis direttamente a <code>site.api.espn.com</code>. Le richieste indicano sport e campionato. Dormer filtra i risultati in base ai tuoi preferiti sul tuo Mac e carica i loghi o le bandiere forniti con i risultati. Non serve un account ESPN. ESPN vede l'indirizzo IP pubblico usato per connettersi. Puoi disattivare la funzione in <strong>Impostazioni › Sport › Segui le mie squadre</strong>. <a href="https://support.espn.com/hc/en-us/articles/360035445411-Privacy-Policy">Informativa sulla privacy di ESPN</a>.</li>
-<li><strong>Testi e copertine:</strong> titolo del brano e artista vengono inviati a lrclib.net e alla ricerca iTunes di Apple e, se iTunes non trova la copertina, alla ricerca di Deezer.</li>
-<li><strong>Shazam:</strong> a Shazam (Apple) viene inviata un'impronta del suono, non la registrazione, per riconoscere il brano.</li>
+<li><strong>Testi e copertine:</strong> titolo del brano e artista vengono inviati a lrclib.net e alla ricerca iTunes di Apple e, se iTunes non trova la copertina, alla ricerca di Deezer. Per la musica riprodotta in un browser, la copertina viene caricata dal sito che la riproduce.</li>
+<li><strong>Shazam:</strong> a Shazam (Apple) viene inviata un'impronta del suono, non la registrazione, per riconoscere il brano. La copertina del brano trovato viene poi caricata dai server di Apple.</li>
 <li><strong>Chiedere a Claude o ChatGPT:</strong> la domanda passa dallo strumento di Claude Code o ChatGPT installato sul tuo Mac, con il tuo account. Dormer non ha un server in mezzo. Un'istantanea o un file viene allegato solo se lo aggiungi o hai attivato “vedere lo schermo”.</li>
-<li><strong>Ascolta insieme:</strong> i Mac comunicano direttamente, in modo cifrato, tramite la rete locale o il Bluetooth. Non si usa alcun server.</li>
+<li><strong>Ascolta insieme e Condividi nelle vicinanze:</strong> i Mac comunicano direttamente, in modo cifrato, tramite la rete locale o il Bluetooth. Non si usa alcun server. I Mac vicini vedono il nome del tuo Mac, così sanno chi sta condividendo.</li>
 </ul>
 
 <h2>I tuoi diritti</h2>
 <p>Puoi chiedere in qualsiasi momento di vedere, correggere o eliminare le tue diagnostiche. Scrivi a <a href="mailto:info@dormernotch.com">info@dormernotch.com</a> con la tua firma (mostrata nella finestra della diagnostica). Per ottenere una nuova firma, reimposta le impostazioni di Dormer. Puoi anche presentare reclamo alla tua autorità per la protezione dei dati.</p>
+<p>Puoi anche opporti a un trattamento, chiederne la limitazione o ricevere i tuoi dati in un formato portabile, scrivendo allo stesso indirizzo.</p>
 <p>Il titolare del trattamento di questi dati è l'editore di Dormer: vedi le <a href="/it/legal/">note legali</a>.</p>
+
+<h2>Basi giuridiche e trasferimenti</h2>
+<p>Le diagnostiche vengono inviate con il tuo consenso (il pulsante Invia); puoi revocarlo in qualsiasi momento chiedendone la cancellazione. Le statistiche anonime e il conteggio delle visite del sito si basano sul legittimo interesse di Dormer a sapere quante persone lo usano: non contengono dati personali, e puoi disattivare le statistiche. La verifica di una licenza Pro serve a fornirti ciò che hai acquistato (il contratto).</p>
+<p>Polar gestisce gli acquisti come Merchant of Record: nome, email, indirizzo di fatturazione e dati di pagamento che inserisci al pagamento sono trattati da Polar come titolare autonomo, secondo la propria informativa sulla privacy. Dormer riceve da Polar la tua email e la tua chiave di licenza, per aiutarti se qualcosa va storto.</p>
+<p>Cloudflare, GitHub e Polar possono trattare dati negli Stati Uniti. Questi trasferimenti si basano sul quadro UE-USA per la protezione dei dati (Data Privacy Framework) per le aziende certificate, o sulle clausole contrattuali tipo della Commissione europea.</p>
 </section>
 </main>
 <footer><div class="wrap">

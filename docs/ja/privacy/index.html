@@ -104,7 +104,7 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
 <header><div class="wrap narrow">
   <h1>プライバシー</h1>
   <p class="lead">Dormer はほとんどすべてを Mac の中に留めます。何がいつ外に出るのかを、ここに正確に書きます。</p>
-  <p class="updated">2026年12月8日更新</p>
+  <p class="updated">2026年12月13日更新</p>
 </div></header>
 <main class="wrap narrow doc">
 <section>
@@ -143,6 +143,7 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
 <li><strong>ウィンドウスイッチャー（初期設定でオフ）:</strong> ウィンドウのタイトルとプレビューはメモリ上に留まります。特定のウィンドウへの直接ショートカットは、その App、タイトル、開いている書類を Mac 上に記憶します。Dockのプレビュー（Dormer Pro）もメモリ上に置かれます。</li>
 <li><strong>AI に添付したファイル:</strong> あなたが確認したときにだけ、選んだサービスへ送られます。ドロップしたものを Dormer がコピーする必要がある場合は、送信後または削除後にそのコピーを消します。ただしコーディングエージェントが開く必要があるときは、Mac に残ります。</li>
 <li><strong>AI の使用状況:</strong> Dormer は、Claude Code と Codex が Mac に保存しているファイルから使用量の数値を読み取ります。会話の内容を表示したり、認証情報を読んだりはしません。Claude の上限については、「インストール」をクリックしたときに限り、Claude Code の設定にステータス行を追加できます。</li>
+<li><strong>コーディングエージェント:</strong> Claude Code、Codex、Gemini CLI、Copilot CLI、Cursor、Antigravity の動きを追い、ノッチからリクエストに答えられるように、Dormer はそのツールの Mac 上のフック設定（たとえば <code>~/.claude/settings.json</code> や <code>~/.codex/hooks.json</code>）に自分のエントリを追加します。追加するのは、表示した変更をあなたが承認したあとだけです。ほかのエントリには触れず、機能をオフにすると自分のエントリを削除します。何も送信しません。</li>
 </ul>
 
 <h2>コード、鍵、録音・録画</h2>
@@ -193,7 +194,7 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
 <li><strong>Dormer Proの価格:</strong> 設定のDormer Proページは、現在の価格をdormernotch.comに問い合わせます。</li>
 <li><strong>カスタムウィジェットとアクティビティ（Dormer Pro）:</strong> 指定されたアドレスを呼び出すか、指定されたコマンドを実行します。</li>
 <li><strong>アップデート:</strong> Dormer は GitHub に新しいバージョンがあるか確認し、インストール済みのアプリと同じ証明書、または Dormer の Apple「Developer ID」証明書で署名されたアップデートだけをインストールします。</li>
-<li><strong>Pro ライセンス:</strong> ライセンスキーは、購入を扱う Polar で確認されます。</li>
+<li><strong>Pro ライセンス:</strong> ライセンスキーは、購入を扱う Polar で確認されます。有効化のとき、Dormer は Mac の名前（「システム設定 › 一般 › 情報」の名前）も送ります。Polar のお客様ページで自分の Mac を見分けられるようにするためです。</li>
 <li><strong>天気:</strong> Mac のおおよその位置（約 1 km の精度）または都市名が Open-Meteo に送られます。予報と空気質のためです。設定で入力した都市もOpen-Meteoで検索されます。</li>
 <li><strong>株式（Dormer Pro）:</strong> フォローしている暗号資産は、アカウントなしでCoinGeckoに問い合わせます。株と指数はTwelve Dataに、ニュースはFinnhubに、ご自身の鍵を追加した場合に限り問い合わせます。為替レートはFrankfurter（欧州中央銀行のレート）から取得します。送るのはフォロー中のシンボルだけで、ウィジェットが画面にあるときかアラートを設定しているときに限ります。ポートフォリオはMacに残ります。</li>
 <li><strong>計算機:</strong> 通貨の換算のために、DormerはFrankfurterにその日のレートを問い合わせ、それ以外は何も送りません。</li>
@@ -201,15 +202,21 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
 <li><strong>ペット（Dormer Pro）:</strong> Apple Intelligenceなら、すべてMac上で行われます。OllamaやLM Studioの場合、Dormerが話すのはご自身のMac上のモデル（127.0.0.1）だけです。</li>
 <li><strong>Codexのインストール:</strong> ChatGPT用にCodexのインストールをDormerに頼むと、OpenAIの公式ツールをGitHubからダウンロードします。</li>
 <li><strong>ライブスコア（ESPN）:</strong> この機能をオンにすると、Dormer はスコア、チーム一覧、テニスのランキングを <code>site.api.espn.com</code> に直接リクエストします。リクエストにはスポーツとリーグが含まれます。Dormer は Mac 上でお気に入りに合わせて結果を絞り込み、結果に付属するロゴや旗を読み込みます。ESPN のアカウントは不要です。ESPN には接続に使うパブリック IP アドレスが見えます。この機能は <strong>設定 › スポーツ › 自分のチームを追う</strong> でオフにできます。<a href="https://support.espn.com/hc/en-us/articles/360035445411-Privacy-Policy">ESPN のプライバシーポリシー</a></li>
-<li><strong>歌詞とジャケット:</strong> 曲名とアーティスト名が lrclib.net と Apple の iTunes 検索に送られ、iTunes でジャケットが見つからない場合は Deezer の検索にも送られます。</li>
-<li><strong>Shazam:</strong> 曲を認識するために、録音ではなく音の指紋が Shazam（Apple）に送られます。</li>
+<li><strong>歌詞とジャケット:</strong> 曲名とアーティスト名が lrclib.net と Apple の iTunes 検索に送られ、iTunes でジャケットが見つからない場合は Deezer の検索にも送られます。ブラウザで再生中の音楽では、ジャケットは再生しているサイトから読み込まれます。</li>
+<li><strong>Shazam:</strong> 曲を認識するために、録音ではなく音の指紋が Shazam（Apple）に送られます。見つかった曲のジャケットは、そのあと Apple のサーバから読み込まれます。</li>
 <li><strong>Claude や ChatGPT への質問:</strong> 質問は、Mac にインストールされた Claude Code や ChatGPT のツールを、あなた自身のアカウントで経由します。途中に Dormer のサーバはありません。スクリーンショットやファイルは、あなたが追加したか、「画面を見る」をオンにした場合にだけ添付されます。</li>
-<li><strong>いっしょに聴く:</strong> Mac どうしがローカルネットワークまたは Bluetooth で、暗号化して直接通信します。サーバは使いません。</li>
+<li><strong>いっしょに聴く・近くに共有:</strong> Mac どうしがローカルネットワークまたは Bluetooth で、暗号化して直接通信します。サーバは使いません。近くの Mac には、だれが共有しているかわかるよう、あなたの Mac の名前が表示されます。</li>
 </ul>
 
 <h2>あなたの権利</h2>
 <p>診断情報の閲覧、訂正、削除をいつでも求めることができます。署名（診断ウィンドウに表示されます）を添えて <a href="mailto:info@dormernotch.com">info@dormernotch.com</a> までご連絡ください。新しい署名がほしい場合は、Dormer の設定をリセットしてください。お住まいの国のデータ保護当局に苦情を申し立てることもできます。</p>
+<p>同じアドレスに連絡すれば、処理への異議、処理の制限、持ち運びできる形式でのデータの受け取りも求められます。</p>
 <p>これらのデータの管理者は Dormer の発行者です。<a href="/ja/legal/">法的表示</a>をご覧ください。</p>
+
+<h2>法的根拠とデータの移転</h2>
+<p>診断情報は、あなたの同意（「送信」ボタン）にもとづいて送られます。削除を求めれば、いつでも同意を取り消せます。匿名の統計とサイトの訪問数の集計は、何人が Dormer を使っているかを知るという Dormer の正当な利益にもとづきます。個人データは含まれず、統計はオフにできます。Pro ライセンスの確認は、購入されたものを提供するため（契約）に必要です。</p>
+<p>Polar は販売者（Merchant of Record）として購入を処理します。購入時に入力する名前、メールアドレス、請求先住所、支払い情報は、Polar が独自の管理者として、自社のプライバシーポリシーにもとづいて扱います。Dormer は、問題があったときに手助けできるよう、Polar からメールアドレスとライセンスキーを受け取ります。</p>
+<p>Cloudflare、GitHub、Polar は米国でデータを処理することがあります。これらの移転は、認証を受けた企業については EU・米国データプライバシーフレームワークに、それ以外は欧州委員会の標準契約条項にもとづきます。</p>
 </section>
 </main>
 <footer><div class="wrap">
