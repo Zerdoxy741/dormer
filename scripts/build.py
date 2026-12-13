@@ -52,6 +52,8 @@ def money(amount: float, currency: str, lang: str) -> str:
 def price_text(name: str, lang: str) -> str:
     """Short price of the full version, for the comparison table."""
     p = PRICES[name]
+    if name == "Dormer":  # in dollars like the others: Polar sells it at the same figure in EUR, USD and CHF
+        p = {**p, "currency": "USD"}
     if "lifetime" not in p:
         return "Free" if lang == "en" else "Gratuit"
     s = money(p["lifetime"], p["currency"], lang)

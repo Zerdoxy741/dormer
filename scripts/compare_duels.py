@@ -228,7 +228,7 @@ def build(lang: str, *, apps, matrix, prices, money, row_labels) -> dict:
             return s("yes")
         return s("days14") if v == "14 d" else e(v.removesuffix("+"))
 
-    dprice = money(prices["Dormer"]["lifetime"], prices["Dormer"]["currency"], mlang)
+    dprice = money(prices["Dormer"]["lifetime"], "USD", mlang)  # same figure in EUR and USD on Polar
     chips, duels = "", ""
     for a, x in enumerate(apps[1:], 1):
         sid, logo = slug(x), f"/compare-img/logos/{slug(x)}.webp"
