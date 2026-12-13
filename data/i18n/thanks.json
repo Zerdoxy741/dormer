@@ -1,10 +1,10 @@
 {
- "_about": "Page de retour après l'achat sur Polar (dormernotch.com/thanks/). 'app' : libellés exacts de l'app (Réglages, À propos, Licence, Coller, Activer, Retirer de ce Mac), tirés de translations/app du dépôt de l'app. Dans les textes : {remove} = libellé « Retirer de ce Mac », {mail} = adresse de contact, [texte] = lien vers l'espace client Polar.",
+ "_about": "Page de retour après l'achat sur Polar (dormernotch.com/thanks/). 'app' : libellés exacts de l'app (Réglages, page Dormer Pro, Clé de licence, Coller, Activer, Retirer de ce Mac), tirés de translations/app du dépôt de l'app. Dans les textes : {remove} = libellé « Retirer de ce Mac », {mail} = adresse de contact, [texte] = lien vers l'espace client Polar.",
  "en": {
   "app": {
    "settings": "Settings",
-   "about": "About",
-   "license": "License",
+   "about": "Dormer Pro",
+   "license": "License key",
    "paste": "Paste",
    "activate": "Activate",
    "remove": "Remove from this Mac"
@@ -16,7 +16,7 @@
   "s1h": "Copy your key",
   "s1p": "It’s in the email from Polar, the service that handles our payments. It usually arrives within a minute.",
   "s2h": "Open Settings",
-  "s2p": "In Dormer’s Settings, the license is on the About page, below Updates.",
+  "s2p": "In Dormer’s Settings, the license is on the Dormer Pro page.",
   "s3h": "Paste, then Activate",
   "s3p": "Every Pro feature unlocks right away on this Mac.",
   "f1h": "Two Macs per license",
@@ -31,8 +31,8 @@
  "fr": {
   "app": {
    "settings": "Réglages",
-   "about": "À propos",
-   "license": "Licence",
+   "about": "Dormer Pro",
+   "license": "Clé de licence",
    "paste": "Coller",
    "activate": "Activer",
    "remove": "Retirer de ce Mac"
@@ -44,7 +44,7 @@
   "s1h": "Copie ta clé",
   "s1p": "Elle est dans l’e-mail de Polar, le service qui gère nos paiements. Il arrive en général dans la minute.",
   "s2h": "Ouvre les réglages",
-  "s2p": "Dans les Réglages de Dormer, la licence se trouve sur la page À propos, sous les mises à jour.",
+  "s2p": "Dans les Réglages de Dormer, la licence se trouve sur la page Dormer Pro.",
   "s3h": "Colle, puis Activer",
   "s3p": "Toutes les fonctions Pro se débloquent tout de suite sur ce Mac.",
   "f1h": "Deux Mac par licence",
@@ -59,8 +59,8 @@
  "de": {
   "app": {
    "settings": "Einstellungen",
-   "about": "Über",
-   "license": "Lizenz",
+   "about": "Dormer Pro",
+   "license": "Lizenzschlüssel",
    "paste": "Einsetzen",
    "activate": "Aktivieren",
    "remove": "Von diesem Mac entfernen"
@@ -72,7 +72,7 @@
   "s1h": "Schlüssel kopieren",
   "s1p": "Er steht in der E-Mail von Polar, dem Dienst, der unsere Zahlungen abwickelt. Sie kommt meist innerhalb einer Minute.",
   "s2h": "Einstellungen öffnen",
-  "s2p": "In den Einstellungen von Dormer findest du die Lizenz auf der Seite „Über“, unter den Updates.",
+  "s2p": "In den Einstellungen von Dormer findest du die Lizenz auf der Seite „Dormer Pro“.",
   "s3h": "Einsetzen, dann Aktivieren",
   "s3p": "Alle Pro-Funktionen sind auf diesem Mac sofort freigeschaltet.",
   "f1h": "Zwei Macs pro Lizenz",
@@ -87,8 +87,8 @@
  "es": {
   "app": {
    "settings": "Ajustes",
-   "about": "Acerca de",
-   "license": "Licencia",
+   "about": "Dormer Pro",
+   "license": "Clave de licencia",
    "paste": "Pegar",
    "activate": "Activar",
    "remove": "Retirar de este Mac"
@@ -100,7 +100,7 @@
   "s1h": "Copia tu clave",
   "s1p": "Está en el correo de Polar, el servicio que gestiona nuestros pagos. Suele llegar en menos de un minuto.",
   "s2h": "Abre los ajustes",
-  "s2p": "En los Ajustes de Dormer, la licencia está en la página Acerca de, debajo de las actualizaciones.",
+  "s2p": "En los Ajustes de Dormer, la licencia está en la página Dormer Pro.",
   "s3h": "Pega y pulsa Activar",
   "s3p": "Todas las funciones Pro se desbloquean al momento en este Mac.",
   "f1h": "Dos Mac por licencia",
@@ -115,8 +115,8 @@
  "it": {
   "app": {
    "settings": "Impostazioni",
-   "about": "Informazioni",
-   "license": "Licenza",
+   "about": "Dormer Pro",
+   "license": "Chiave di licenza",
    "paste": "Incolla",
    "activate": "Attiva",
    "remove": "Rimuovi da questo Mac"
@@ -128,7 +128,7 @@
   "s1h": "Copia la chiave",
   "s1p": "La trovi nell’email di Polar, il servizio che gestisce i nostri pagamenti. Di solito arriva entro un minuto.",
   "s2h": "Apri le impostazioni",
-  "s2p": "Nelle Impostazioni di Dormer, la licenza è nella pagina Informazioni, sotto gli aggiornamenti.",
+  "s2p": "Nelle Impostazioni di Dormer, la licenza è nella pagina Dormer Pro.",
   "s3h": "Incolla, poi Attiva",
   "s3p": "Tutte le funzioni Pro si sbloccano subito su questo Mac.",
   "f1h": "Due Mac per licenza",
@@ -143,8 +143,8 @@
  "pt-BR": {
   "app": {
    "settings": "Ajustes",
-   "about": "Sobre",
-   "license": "Licença",
+   "about": "Dormer Pro",
+   "license": "Chave de licença",
    "paste": "Colar",
    "activate": "Ativar",
    "remove": "Remover deste Mac"
@@ -156,7 +156,7 @@
   "s1h": "Copie sua chave",
   "s1p": "Ela está no e-mail da Polar, o serviço que cuida dos nossos pagamentos. Costuma chegar em menos de um minuto.",
   "s2h": "Abra os ajustes",
-  "s2p": "Nos Ajustes do Dormer, a licença fica na página Sobre, abaixo das atualizações.",
+  "s2p": "Nos Ajustes do Dormer, a licença fica na página Dormer Pro.",
   "s3h": "Cole e clique em Ativar",
   "s3p": "Todos os recursos Pro são liberados na hora neste Mac.",
   "f1h": "Dois Macs por licença",
@@ -171,8 +171,8 @@
  "ru": {
   "app": {
    "settings": "Настройки",
-   "about": "О программе",
-   "license": "Лицензия",
+   "about": "Dormer Pro",
+   "license": "Лицензионный ключ",
    "paste": "Вставить",
    "activate": "Активировать",
    "remove": "Удалить с этого Mac"
@@ -184,7 +184,7 @@
   "s1h": "Скопируй ключ",
   "s1p": "Он в письме от Polar — сервиса, который принимает наши платежи. Обычно письмо приходит в течение минуты.",
   "s2h": "Открой настройки",
-  "s2p": "В настройках Dormer лицензия находится на странице «О программе», под обновлениями.",
+  "s2p": "В настройках Dormer лицензия находится на странице «Dormer Pro».",
   "s3h": "Вставь и нажми «Активировать»",
   "s3p": "Все функции Pro сразу откроются на этом Mac.",
   "f1h": "Два Mac на лицензию",
@@ -199,8 +199,8 @@
  "ja": {
   "app": {
    "settings": "設定",
-   "about": "情報",
-   "license": "ライセンス",
+   "about": "Dormer Pro",
+   "license": "ライセンスキー",
    "paste": "ペースト",
    "activate": "有効化",
    "remove": "このMacから削除"
@@ -212,7 +212,7 @@
   "s1h": "キーをコピー",
   "s1p": "決済を担当する Polar からのメールに記載されています。通常1分以内に届きます。",
   "s2h": "設定を開く",
-  "s2p": "Dormer の設定の「情報」ページ、アップデートの下にライセンスがあります。",
+  "s2p": "Dormer の設定の「Dormer Pro」ページにライセンスがあります。",
   "s3h": "ペーストして有効化",
   "s3p": "この Mac ですべての Pro 機能がすぐに使えるようになります。",
   "f1h": "1ライセンスで Mac 2台",
@@ -227,8 +227,8 @@
  "zh-Hans": {
   "app": {
    "settings": "设置",
-   "about": "关于",
-   "license": "许可证",
+   "about": "Dormer Pro",
+   "license": "许可证密钥",
    "paste": "粘贴",
    "activate": "激活",
    "remove": "从这台 Mac 移除"
@@ -240,7 +240,7 @@
   "s1h": "复制密钥",
   "s1p": "密钥在 Polar 发来的邮件里，Polar 是为我们处理付款的服务。邮件通常一分钟内送达。",
   "s2h": "打开设置",
-  "s2p": "在 Dormer 的设置中，许可证位于“关于”页面的更新部分下方。",
+  "s2p": "在 Dormer 的设置中，许可证位于“Dormer Pro”页面。",
   "s3h": "粘贴，然后激活",
   "s3p": "这台 Mac 上的所有 Pro 功能会立即解锁。",
   "f1h": "一个许可证，两台 Mac",
@@ -255,8 +255,8 @@
  "hi": {
   "app": {
    "settings": "सेटिंग्ज़",
-   "about": "परिचय",
-   "license": "लाइसेंस",
+   "about": "Dormer Pro",
+   "license": "लाइसेंस कुंजी",
    "paste": "पेस्ट करें",
    "activate": "सक्रिय करें",
    "remove": "इस Mac से हटाएँ"
@@ -268,7 +268,7 @@
   "s1h": "अपनी कुंजी कॉपी करें",
   "s1p": "यह Polar के ईमेल में है, जो हमारे भुगतान संभालने वाली सेवा है। ईमेल आमतौर पर एक मिनट में आ जाता है।",
   "s2h": "सेटिंग्ज़ खोलें",
-  "s2p": "Dormer की सेटिंग्ज़ में लाइसेंस “परिचय” पेज पर, अपडेट के नीचे है।",
+  "s2p": "Dormer की सेटिंग्ज़ में लाइसेंस “Dormer Pro” पेज पर है।",
   "s3h": "पेस्ट करें, फिर सक्रिय करें",
   "s3p": "इस Mac पर सभी Pro सुविधाएँ तुरंत खुल जाती हैं।",
   "f1h": "एक लाइसेंस, दो Mac",
@@ -283,8 +283,8 @@
  "ar": {
   "app": {
    "settings": "الإعدادات",
-   "about": "حول",
-   "license": "الترخيص",
+   "about": "Dormer Pro",
+   "license": "مفتاح الترخيص",
    "paste": "لصق",
    "activate": "تفعيل",
    "remove": "إزالة من هذا الـ Mac"
@@ -296,7 +296,7 @@
   "s1h": "انسخ مفتاحك",
   "s1p": "ستجده في رسالة Polar، الخدمة التي تتولى مدفوعاتنا. تصل الرسالة عادةً خلال دقيقة.",
   "s2h": "افتح الإعدادات",
-  "s2p": "في إعدادات Dormer، تجد الترخيص في صفحة «حول»، أسفل التحديثات.",
+  "s2p": "في إعدادات Dormer، تجد الترخيص في صفحة «Dormer Pro».",
   "s3h": "الصق ثم اضغط تفعيل",
   "s3p": "تُفتح كل ميزات Pro فورًا على هذا الـ Mac.",
   "f1h": "جهازا Mac لكل ترخيص",
