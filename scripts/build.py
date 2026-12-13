@@ -143,7 +143,7 @@ TEXT = {
     },
     "fr": {
         "title": "Dormer : une Dynamic Island pour ton MacBook | Gratuit",
-        "desc": ("App gratuite pour l’encoche du Mac : musique et paroles, historique du presse-papiers, volume par app, étagère AirDrop, minuteur, téléprompteur, IA et un chat en pixels."),
+        "desc": ("App gratuite pour l’encoche du Mac : musique et paroles, historique du presse-papiers, volume par app, étagère AirDrop, téléprompteur, IA et chat en pixels."),
         "keywords": ("app encoche MacBook, Dynamic Island Mac, notch Mac, encoche Mac musique, étagère AirDrop, "
                      "presse-papiers Mac, volume par application, alternative à NotchNook"),
         "og_title": "Dormer : ta notch, enfin réveillée",
