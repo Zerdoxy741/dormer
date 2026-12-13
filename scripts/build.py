@@ -115,6 +115,7 @@ def set_pro_price(page: str) -> str:
 
 
 import i18n  # les 9 langues ajoutées
+import compare_duels
 import pages  # Confidentialité, Mentions légales, Versions
 import blog  # docs/blog/ (English only)
 
@@ -551,6 +552,72 @@ footer .wrap{display:flex;gap:20px;flex-wrap:wrap}
 footer a:hover{color:var(--ink)}
 @media (max-width:640px){.cards{grid-template-columns:1fr}header{padding-top:56px}.wrap{padding:0 18px}.brand span{display:none}nav .wrap{gap:12px}.cmp tbody th{min-width:150px;font-size:14px}.cmp th,.cmp td{padding:11px 9px}}"""
 
+# The comparison page only (ALT_CSS is shared with the blog).
+DUEL_CSS = """header{padding:26px 0 0;text-align:center}
+h1{font-size:clamp(30px,4.2vw,50px);line-height:1.08;margin:10px auto 0;max-width:22ch}
+.tablewrap{margin-top:22px}
+.final{padding:40px 0 90px}
+main.wrap{max-width:1060px}
+section{padding:0}
+.crumb{font-size:13px;color:var(--faint)}.crumb a:hover{color:var(--ink)}
+.chips{display:flex;gap:8px;justify-content:center;margin-top:22px;flex-wrap:wrap}
+.chips a{display:flex;align-items:center;gap:8px;white-space:nowrap;border:1px solid var(--line2);border-radius:99px;padding:7px 15px 7px 8px;font-size:14px;font-weight:600;color:var(--mist)}
+.chips a:hover{color:var(--ink);border-color:var(--ink)}
+.chips a[aria-current]{background:var(--lamp);border-color:var(--lamp);color:var(--lamp-ink)}
+.chips img{width:22px;height:22px;object-fit:contain}
+.duel{scroll-margin-top:80px;padding-top:34px}
+.vs-h{text-align:center;margin:0;font-size:clamp(26px,3.2vw,38px)}
+.short{text-align:center;color:var(--mist);max-width:66ch;margin:8px auto 0;font-size:16.5px}
+.vs{display:grid;grid-template-columns:1fr 64px 1fr;gap:14px;align-items:stretch;margin-top:26px}
+.side{border:1px solid var(--line);border-radius:18px;padding:0 20px 18px;text-align:center;background:rgba(243,234,216,.03);display:flex;flex-direction:column;align-items:center;justify-content:flex-end;min-width:0}
+.side.us{border-color:rgba(255,207,112,.45);background:rgba(255,207,112,.08)}
+.side h3{font:400 26px var(--serif);margin:8px 0 2px;overflow-wrap:anywhere}
+.side .p{font-size:30px;font-weight:600;color:var(--ink)}.side.us .p{color:var(--lamp)}
+.side small{color:var(--faint);display:block;font-size:13.5px;line-height:1.4}
+.side .logo{width:72px;height:72px;object-fit:contain;margin-top:20px}
+.vsm{align-self:center;font:30px var(--serif);color:var(--faint);text-align:center}
+.rf{display:block;position:relative;width:100%;max-width:340px;margin:12px auto 0}.rf img{width:100%;height:auto;display:block;image-rendering:pixelated}.rf img+img{position:absolute;inset:0}
+.screen{margin-top:14px;border:1px solid var(--line2);border-bottom:0;border-radius:22px 22px 0 0;background:radial-gradient(120% 100% at 50% 100%,#6b4a5a 0,#2b2a5c 45%,#161a3c 100%);display:flex;justify-content:center;padding-bottom:34px}
+.screen img{width:min(640px,94%);height:auto;border-radius:0 0 30px 30px;filter:drop-shadow(0 18px 30px rgba(0,0,0,.45))}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:14px}
+.stat{border:1px solid var(--line);border-radius:14px;padding:12px 14px}.stat small{display:block;color:var(--faint);font-size:12.5px;line-height:1.35}.stat b{color:var(--lamp);font-size:19px;margin-inline-end:8px}.stat span{color:var(--mist);font-size:14px;display:inline-block}
+.duel .gh{font:400 clamp(22px,2.4vw,28px) var(--serif);text-align:center;margin:42px 0 18px}
+.gal{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.f{border:1px solid var(--line);border-radius:16px;overflow:hidden;background:rgba(243,234,216,.03);min-width:0}
+.f .pic{aspect-ratio:2.6;background:linear-gradient(180deg,#2d3166,#1d2249);display:flex;justify-content:center;align-items:flex-start;padding:0 14px}
+.f .pic img{width:100%;height:100%;object-fit:contain;object-position:top;padding-bottom:10px}
+.duel .f h3{margin:0;padding:12px 14px 2px;font-size:16px}.f p{padding:0 14px 14px;color:var(--mist);font-size:14px;line-height:1.45}
+.more{margin-top:14px;border:1px solid var(--line2);border-radius:12px}
+.more summary{cursor:pointer;text-align:center;padding:12px;font-weight:600;color:var(--lamp)}
+.more ul{columns:2;column-gap:36px;padding:4px 20px 16px 38px;color:var(--mist);font-size:15px}.more li{break-inside:avoid;padding:3px 0}
+.pk{display:grid;grid-template-columns:1fr 1fr;gap:14px}.pk div{border:1px solid var(--line);border-radius:16px;padding:16px 20px}.pk div:first-child{border-color:rgba(255,207,112,.45)}
+.pk h4{margin-bottom:6px;font-size:17px}.pk ul{padding-inline-start:18px;color:var(--mist);font-size:15px}
+.folds{margin-top:48px;border-top:1px solid var(--line)}
+.fold{border-bottom:1px solid var(--line)}
+.fold>summary{display:flex;justify-content:space-between;align-items:center;gap:14px;cursor:pointer;padding:15px 2px;list-style:none}
+.fold>summary::-webkit-details-marker{display:none}
+.fold>summary h2{font:600 17px var(--sans);letter-spacing:0;margin:0;color:var(--ink)}
+.fold>summary::after{content:"+";color:var(--lamp);font-size:22px;line-height:1}.fold[open]>summary::after{content:"−"}
+.fold[open]{padding-bottom:24px}.fold>p{color:var(--mist)}.fold>h2{margin:18px 0 6px;font:600 17px var(--sans);letter-spacing:0}.fold>h2+p{color:var(--mist)}
+.fold>.lead{margin-top:4px;font-size:17px}
+.final .rf{max-width:520px;margin:0 auto 14px}
+@media (max-width:900px){.gal{grid-template-columns:1fr 1fr}.chips{gap:6px}.chips a{padding:6px 10px 6px 6px;font-size:13px}.chips img{width:20px;height:20px}}
+@media (max-width:640px){header{padding-top:18px}
+.chips{flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;margin-inline:-18px;padding:0 18px 4px;scrollbar-width:none}
+.vs{grid-template-columns:1fr 24px 1fr;gap:6px}.side{padding:0 8px 14px}.side .logo{width:52px;height:52px}.side .p{font-size:21px}.side h3{font-size:19px}.side small{font-size:12.5px}.vsm{font-size:19px}
+.screen{padding-bottom:18px}.screen img{border-radius:0 0 16px 16px}
+.stats{grid-template-columns:1fr 1fr;gap:8px}.stat span{display:block}
+.gal{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:-18px;padding:0 18px 6px;scroll-padding-inline:18px}.f{flex:0 0 82%;scroll-snap-align:start}
+.more ul{columns:1}.pk{grid-template-columns:1fr}
+table.cmp{font-size:12.5px;table-layout:fixed;width:738px;min-width:0}.cmp th,.cmp td{padding:9px 4px;overflow-wrap:anywhere}.cmp thead th{width:88px;font-size:11.5px}.cmp thead th.us{font-size:15px}.cmp thead th:first-child{width:122px}.cmp tbody th{min-width:0;font-size:12px;padding-inline:8px}.cmp tr.grp th{font-size:13.5px}}"""
+
+# Without JavaScript the six duels follow each other; with it, one at a time, chosen by the chips (or the #vs-… link).
+ALT_JS = """(function(){var d=[].slice.call(document.querySelectorAll('.duel')),c=[].slice.call(document.querySelectorAll('.chips a'));
+if(!d.length)return;function show(id){var i=d.findIndex(function(s){return s.id===id});if(i<0)i=0;
+d.forEach(function(s,n){s.hidden=n!==i});c.forEach(function(a,n){if(n===i)a.setAttribute('aria-current','true');else a.removeAttribute('aria-current')})}
+c.forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();var id=a.getAttribute('href').slice(1);history.replaceState(null,'','#'+id);show(id)})});
+addEventListener('hashchange',function(){show(location.hash.slice(1))});show(location.hash.slice(1))})();"""
+
 
 def day(iso: str, lang: str) -> str:
     import datetime
@@ -575,6 +642,15 @@ def alt_page(lang: str) -> str:
     ld += '</script>\n<script type="application/ld+json">' + json.dumps(
         {"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": lang,
          "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in t["faq"]]},
+        ensure_ascii=False)
+
+    ld += '</script>\n<script type="application/ld+json">' + json.dumps(
+        {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": "Dormer", "item": SITE + home},
+            {"@type": "ListItem", "position": 2, "name": t["nav"], "item": url}]}, ensure_ascii=False)
+    ld += '</script>\n<script type="application/ld+json">' + json.dumps(
+        {"@context": "https://schema.org", "@type": "ItemList", "numberOfItems": len(APPS), "itemListElement": [
+            {"@type": "ListItem", "position": n + 1, "name": a, "url": SOURCES.get(a, SITE + home)} for n, a in enumerate(APPS)]},
         ensure_ascii=False)
 
     def cell(key, v, i):
@@ -630,6 +706,7 @@ def alt_page(lang: str) -> str:
 {pages.FONT_HEAD}
 <style>
 {ALT_CSS}
+{DUEL_CSS}
 </style>
 </head>
 <body>
@@ -640,25 +717,33 @@ def alt_page(lang: str) -> str:
   <a class="navlink" href="{home}">{e(t['nav_home'])}</a>
   <a class="btn sm" href="{DOWNLOAD}">{e(t['download'])}</a>
 </div></nav>
-<header><div class="wrap">
-  <h1>{e(t['h1'])}</h1>
-  <p class="lead">{e(t['lead'])}</p>
-  <p class="tldr">{e(t['tldr'])} {e(t['updated'].format(date=UPDATED[lang]))}</p>
-  <div class="tablewrap" role="region" aria-label="{e(t['nav'])}" tabindex="0">
-    <table class="cmp"><thead><tr>{head}</tr></thead><tbody>{body}</tbody></table>
+<main class="wrap">
+  <header>
+    <!--crumb-->
+    <h1>{e(t['h1'])}</h1>
+  </header>
+  <!--duels-->
+  <div class="folds">
+    <details class="fold"><summary><h2><!--s:table--></h2></summary>
+      <p class="lead">{e(t['lead'])}</p>
+      <p class="tldr">{e(t['tldr'])} {e(t['updated'].format(date=UPDATED[lang]))}</p>
+      <div class="tablewrap" role="region" aria-label="{e(t['nav'])}" tabindex="0">
+        <table class="cmp"><thead><tr>{head}</tr></thead><tbody>{body}</tbody></table>
+      </div>
+      <p class="note">{e(t['note'].format(date=CHECKED[lang]))} {e(t['price_note'].format(auto=AUTO_TOKEN, manual=day(min(a['checked'] for a in PRICES.values() if not a.get('sync')), lang)))}</p>
+    </details>
+    <details class="fold"><summary><h2>{e(t['only_h'])}</h2></summary><div class="cards">{only}</div></details>
+    <details class="fold"><summary><h2>{e(t['faq_h'])}</h2></summary>{faq_html}<p>{t['vol'].format(a=f'<a href="{vol}">', z='</a>')}</p>
+      <h2>{e(t['pick_h'])}</h2><p>{e(t['pick'])}</p></details>
+    <details class="fold"><summary><h2><!--s:sources--></h2></summary><p class="src">{t['sources']}{' :' if lang == 'fr' else ':'} {sources}</p></details>
   </div>
-  <p class="note">{e(t['note'].format(date=CHECKED[lang]))} {e(t['price_note'].format(auto=AUTO_TOKEN, manual=day(min(a['checked'] for a in PRICES.values() if not a.get('sync')), lang)))}</p>
-  <p class="src">{t['sources']}{' :' if lang == 'fr' else ':'} {sources}</p>
-</div></header>
-<main class="wrap narrow">
-  <section><h2>{e(t['only_h'])}</h2><div class="cards">{only}</div></section>
-  <section><h2>{e(t['faq_h'])}</h2>{faq_html}<p>{t['vol'].format(a=f'<a href="{vol}">', z='</a>')}</p></section>
-  <section class="pick"><h2>{e(t['pick_h'])}</h2><p>{e(t['pick'])}</p></section>
   <div class="final">
+    <!--roof-->
     <a class="btn" href="{DOWNLOAD}">{e(t['cta'])}</a>
     <p class="meta">{e(t['meta'])}</p>
   </div>
 </main>
+<script>{ALT_JS}</script>
 <footer><div class="wrap">
   <span>© 2026 Dormer</span>
   <a href="{home}">{e(t['home'])}</a>
@@ -720,6 +805,23 @@ def note_date(iso: str, lang: str) -> str:
         y, m, d = (int(x) for x in iso.split("-"))
         return f"{y} 年 {m} 月 {d} 日"
     return i18n.fmt_date(iso, lang).removesuffix(" г.")
+
+
+def fill_duels(rel: str, content: str) -> str:
+    """The comparison page's duels, written in the page's language after translation."""
+    if "<!--duels-->" not in content:
+        return content
+    first = rel.split("/")[0]
+    lang = first if first in compare_duels.LANGS else "en"
+    # the feature names as the translated table writes them, in the same order as MATRIX
+    labels = [html.unescape(x) for x in re.findall(r'<th scope="row">(.*?)</th>', content)]
+    keys = [k for _, rows in MATRIX for k, _ in rows]
+    assert len(labels) == len(keys), (rel, len(labels), len(keys))
+    for marker, block in compare_duels.build(lang, apps=APPS, matrix=MATRIX, prices=PRICES, money=money,
+                                             row_labels=dict(zip(keys, labels))).items():
+        content = content.replace(marker, block)
+    home = PAGES["home"][lang] if lang in ("en", "fr") else f"/{lang}/"
+    return content.replace("<!--crumb-->", compare_duels.crumb(lang, home))
 
 
 def fill_pro_amount(rel: str, content: str) -> str:
@@ -792,7 +894,7 @@ def write(rel: str, content: str, serve=None):
     GENERATED[rel] = content
     path = ROOT / rel
     path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text(fill_pro_amount(rel, fill_toc(rel, serve(content) if serve else content)))  # GENERATED keeps the token
+    path.write_text(fill_pro_amount(rel, fill_duels(rel, fill_toc(rel, serve(content) if serve else content))))  # GENERATED keeps the token
     print("wrote", path.relative_to(ROOT.parent))
 
 
