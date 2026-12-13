@@ -26,6 +26,7 @@ The home page follows one day of a MacBook notch, from 9:38 in the morning to 23
 - In the Pure style, Claude, Codex, downloads and the timer show as bubbles beside the closed notch.
 - The shelf: drop a file, send it with AirDrop, compress, convert or archive it (5 files for free).
 - Drag a window onto the notch to place it in a half, third or quarter of the screen.
+- The Tools tab gathers captures, screen tools, text tools and window layouts in one place. A teleprompter scrolls under the camera and a round magnifier shows the HEX color under the pointer (free).
 - ⌥Tab shows every window in the notch (Pro).
 - One volume per app, and the audio output in the same place (Pro).
 - Live scores with the match stats (Pro).
