@@ -273,8 +273,8 @@ def french(page: str) -> str:
 # ───────────────────────── comparison page ("Comparatif") ─────────────────────────
 # Facts about other apps come from their official websites, checked on CHECKED.
 # "—" means "not mentioned on their site", never "proven missing": say so on the page.
-CHECKED = {"en": "December 8, 2026", "fr": "8 décembre 2026"}
-UPDATED = {"en": "December 9, 2026", "fr": "9 décembre 2026"}  # last day the page text itself was edited
+CHECKED = {"en": "December 13, 2026", "fr": "13 décembre 2026"}
+UPDATED = {"en": "December 13, 2026", "fr": "13 décembre 2026"}  # last day the page text itself was edited
 APPS = ["Dormer", "NotchNook", "Alcove", "DynamicLake", "DynamicHorizon", "Boring Notch", "Atoll"]
 SOURCES = {"NotchNook": "https://lo.cafe/notchnook", "Alcove": "https://tryalcove.com",
            "DynamicLake": "https://www.dynamiclake.com", "DynamicHorizon": "https://www.dynamichorizon.app",
@@ -284,7 +284,6 @@ Y, N = True, False
 MATRIX = [
     ("only", [
         ("light",     [Y, N, N, N, N, N, N]),
-        ("agents",    [Y, N, N, N, N, N, N]),
         ("pet",       [Y, N, N, N, N, N, N]),
         ("party",     [Y, N, N, N, N, N, N]),
         ("codes",     [Y, N, N, N, N, N, N]),
@@ -300,14 +299,15 @@ MATRIX = [
         ("prayer",    [Y, N, N, N, N, N, N]),
     ]),
     ("common", [
+        ("agents",    [Y, Y, N, N, N, N, N]),
         ("switcher",  [Y, N, N, "apps", N, N, N]),
         ("attach",    [Y, N, N, N, N, N, Y]),
         ("aiscreen",  [Y, N, N, N, N, N, Y]),
         ("claude",    [Y, Y, N, N, N, N, N]),
         ("reply",     [Y, Y, N, Y, N, N, N]),
-        ("mixvol",    [Y, N, N, N, N, N, Y]),
+        ("mixvol",    [Y, Y, N, N, N, N, Y]),
         ("scores",    [Y, N, N, "iphone", N, N, N]),
-        ("private",   [Y, N, N, N, N, "hide", N]),
+        ("private",   [Y, N, N, N, N, "hide", "hide"]),
         ("dictation", [Y, N, N, "audio", N, N, N]),
         ("music",     [Y, Y, Y, Y, Y, Y, Y]),
         ("lyrics",    [Y, Y, N, N, Y, "beta", Y]),
@@ -316,15 +316,15 @@ MATRIX = [
         ("clip",      [Y, Y, N, "plugin", Y, N, Y]),
         ("notifs",    [Y, Y, Y, Y, Y, "beta", N]),
         ("calls",     [Y, N, N, Y, N, N, N]),
-        ("cal",       [Y, Y, N, Y, Y, Y, Y]),
+        ("cal",       [Y, Y, Y, Y, Y, Y, Y]),
         ("weather",   [Y, Y, Y, Y, Y, N, Y]),
         ("battery",   [Y, Y, Y, Y, Y, Y, Y]),
         ("timer",     [Y, Y, N, Y, Y, N, Y]),
-        ("mirror",    [Y, Y, N, N, N, Y, Y]),
-        ("downloads", [Y, Y, N, N, Y, N, Y]),
+        ("mirror",    [Y, Y, N, "call", N, Y, Y]),
+        ("downloads", [Y, Y, N, Y, Y, N, Y]),
         ("shortcuts", [Y, Y, N, N, N, N, N]),
-        ("perf",      [Y, N, N, N, N, N, Y]),
-        ("calc",      [Y, N, N, N, N, N, Y]),
+        ("perf",      [Y, Y, N, N, N, N, Y]),
+        ("calc",      [Y, N, N, N, N, N, N]),
         ("picker",    [Y, N, N, N, N, N, Y]),
         ("convert",   [Y, Y, N, Y, N, N, Y]),
         ("lock",      [Y, Y, Y, Y, Y, N, Y]),
@@ -333,7 +333,7 @@ MATRIX = [
         ("free",    [Y, N, N, N, N, Y, Y]),
         ("price",   ["$price"] * 7),
         ("trial",   ["14 d", "48 h", "72 h", "yes", N, "—", "—"]),
-        ("macos",   ["14.2+", "14.6+", "15+", N, "14.6+", "14+", "14.6+"]),
+        ("macos",   ["14.2+", "14.6+", "15+", "14+", "14.6+", "14+", "14.6+"]),
     ]),
 ]
 
@@ -373,7 +373,7 @@ ALT = {
                  "dictation": "Dictation & meeting notes on your Mac", "cleanup": "Disk cleanup & app uninstaller", "prayer": "Prayer times",
                  "convert": "Convert & compress files", "lock": "Widgets on the lock screen",
                  "free": "Free version", "price": "Price of the full version", "trial": "Free trial of the paid version", "macos": "Works from macOS"},
-        "trial_words": {"14 d": "14 days", "yes": "Yes", "beta": "Beta", "plugin": "Plugin", "apps": "Apps only", "iphone": "Via iPhone", "hide": "Hides the notch", "audio": "Audio files"},
+        "trial_words": {"14 d": "14 days", "yes": "Yes", "beta": "Beta", "plugin": "Plugin", "apps": "Apps only", "iphone": "Via iPhone", "hide": "Hides the notch", "audio": "Audio files", "call": "Before a call"},
         "tiers": {"switcher": "Pro", "attach": "Pro", "agents": "Pro", "claude": "Pro", "pet": "Pro", "party": "Pro", "aiscreen": "Pro", "mixvol": "Pro", "scores": "Pro", "anki": "Pro", "calls": "Pro", "twofa": "Pro", "private": "Pro", "record": "Pro", "dictation": "Pro", "cleanup": "Pro",
                   "light": "Color: Free · Progress: Pro", "shelf": "5 files free · More: Pro", "clip": "25 copies free · More: Pro",
                   "hud": "Standard: Free · Custom styles: Pro", "calc": "Free · Sheet: Pro", "notifs": "Free · History: Pro",
@@ -447,7 +447,7 @@ ALT = {
                  "dictation": "Dictée et notes de réunion sur ton Mac", "cleanup": "Ménage du disque et désinstallation", "prayer": "Horaires de prière",
                  "convert": "Convertir et compresser des fichiers", "lock": "Widgets sur l’écran verrouillé",
                  "free": "Version gratuite", "price": "Prix de la version complète", "trial": "Essai gratuit de la version payante", "macos": "Marche à partir de macOS"},
-        "trial_words": {"14 d": "14 jours", "yes": "Oui", "beta": "Bêta", "plugin": "Extension", "apps": "Apps seulement", "iphone": "Via iPhone", "hide": "Cache la notch", "audio": "Fichiers audio"},
+        "trial_words": {"14 d": "14 jours", "yes": "Oui", "beta": "Bêta", "plugin": "Extension", "apps": "Apps seulement", "iphone": "Via iPhone", "hide": "Cache la notch", "audio": "Fichiers audio", "call": "Avant un appel"},
         "tiers": {"switcher": "Pro", "attach": "Pro", "agents": "Pro", "claude": "Pro", "pet": "Pro", "party": "Pro", "aiscreen": "Pro", "mixvol": "Pro", "scores": "Pro", "anki": "Pro", "calls": "Pro", "twofa": "Pro", "private": "Pro", "record": "Pro", "dictation": "Pro", "cleanup": "Pro",
                   "light": "Couleur gratuite · Progression Pro", "shelf": "5 fichiers gratuits · Plus : Pro", "clip": "25 copies gratuites · Plus : Pro",
                   "hud": "Indicateurs gratuits · Styles Pro", "calc": "Gratuit · Feuille : Pro", "notifs": "Gratuit · Historique : Pro",
