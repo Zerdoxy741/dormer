@@ -13,24 +13,8 @@ def both(en, fr):
 
 
 CHANGES = [
-    ("docs/index.html",
-     both("Your download has started. Dormer.zip will be in your Downloads folder in a few seconds, then follow these three steps.",
-          "Ton téléchargement a commencé. Dormer.zip sera dans ton dossier Téléchargements dans quelques secondes, puis suis ces trois étapes."),
-     both("Your download has started. Dormer.dmg will be in your Downloads folder in a few seconds, then follow these three steps.",
-          "Ton téléchargement a commencé. Dormer.dmg sera dans ton dossier Téléchargements dans quelques secondes, puis suis ces trois étapes.")),
-    ("docs/index.html",
-     both("Download &amp; unzip", "Télécharge et décompresse") + "</h3><p>"
-     + both("Drag <b>Dormer.app</b> into your Applications folder.", "Glisse <b>Dormer.app</b> dans le dossier Applications."),
-     both("Download &amp; open", "Télécharge et ouvre") + "</h3><p>"
-     + both("Open <b>Dormer.dmg</b>, then drag <b>Dormer</b> onto the Applications folder.",
-            "Ouvre <b>Dormer.dmg</b>, puis glisse <b>Dormer</b> sur le dossier Applications.")),
-    ("docs/index.html",
-     both("Open it once", "Ouvre-le une fois") + "</h3><p>"
-     + both("Dormer is made by one independent developer and isn't on the App Store or notarized by Apple yet, so macOS asks first. Open it once, then go to System Settings › Privacy &amp; Security and click <b>Open Anyway</b>. <a href=\"/changelog/\">Check your download</a> if you like.",
-            "Dormer est fait par un développeur indépendant et n'est pas encore sur l'App Store ni notarisé par Apple, macOS demande donc d'abord. Ouvre-le une fois, puis va dans Réglages Système › Confidentialité et sécurité et clique sur <b>Ouvrir quand même</b>. Tu peux aussi <a href=\"/fr/versions/\">vérifier ton téléchargement</a>."),
-     both("Open it", "Ouvre-le") + "</h3><p>"
-     + both("Dormer is made by one independent developer and notarized by Apple. If macOS asks to confirm, click <b>Open</b>. <a href=\"/changelog/\">Check your download</a> if you like.",
-            "Dormer est fait par un développeur indépendant et notarisé par Apple. Si macOS demande de confirmer, clique sur <b>Ouvrir</b>. Tu peux aussi <a href=\"/fr/versions/\">vérifier ton téléchargement</a>.")),
+    # L'accueil (docs/index.html) est généré depuis data/home.src.html, qui parle déjà du DMG notarisé :
+    # ses trois anciens remplacements n'ont plus de texte à trouver (ils faisaient échouer release.sh).
     ("docs/llms.txt",
      "It is downloaded from GitHub or with Homebrew (`brew install --cask zerdoxy741/dormer/dormer`). It is signed but not notarized by Apple, so macOS shows a warning on first launch; the versions page explains how to check the download.",
      "It is downloaded as a disk image from https://dormernotch.com/download or installed with Homebrew (`brew install --cask zerdoxy741/dormer/dormer`). It is signed and notarized by Apple; the versions page explains how to check the download."),
