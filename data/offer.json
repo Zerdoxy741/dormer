@@ -1,6 +1,6 @@
 {
   "_about": "Offre de lancement affichée sous le prix de Dormer Pro. Rien ne s'affiche tant que 'code' est vide. Montrée du jour 'from' au jour 'until' inclus : la construction la retire hors de ces dates et la page la masque d'elle-même après 'until'. Le code doit exister dans Polar avec les mêmes dates.",
-  "code": "",
+  "code": "LAUNCH",
   "amount": 10.99,
   "currency": "EUR",
   "from": "2026-12-14",
