@@ -1123,5 +1123,6 @@ function f(c){c=(c||'').toLowerCase();for(var i=0;i<L.length;i++){if(L[i].toLowe
 var l=f(p);(navigator.languages||[navigator.language]).forEach(function(x){l=l||f(x)});l=l||'en';
 var s=document.querySelector('section[lang="'+l+'"]');document.querySelectorAll('body>section').forEach(function(x){x.hidden=x!==s});
 document.documentElement.lang=s.lang;if(s.dir)document.documentElement.dir=s.dir;document.title=s.dataset.title;})();</script>
+<script src="/price.js" defer></script>
 </body>
 </html>

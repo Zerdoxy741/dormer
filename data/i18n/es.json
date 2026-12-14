@@ -2508,5 +2508,6 @@
  "site.releases.5214ae1913": "Prueba: todo Dormer Pro durante 14 días, sin cuenta ni tarjeta.",
  "site.releases.e3a996c6b6": "Lupa redonda: sigue al puntero, amplía hasta 12 veces y te da el color del píxel.",
  "site.releases.a2893610dc": "Modo privado: al compartir pantalla, el notch oculta lo que elijas.",
- "site.releases.b26ff9045d": "Volumen por app: ajusta cada app, también desde el botón de sonido."
+ "site.releases.b26ff9045d": "Volumen por app: ajusta cada app, también desde el botón de sonido.",
+ "site.home.eb3091a9fb": "<a href=\"#pricing\">Oferta de lanzamiento: <b>@OFFERAMT@ €</b> con el código <b>@OFFERCODE@</b> hasta el @OFFERUNTIL@, después 19,99 €. <strong>Ver Pro →</strong></a>"
 }

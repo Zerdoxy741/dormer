@@ -2508,5 +2508,6 @@
  "site.releases.5214ae1913": "Prova: tutto Dormer Pro per 14 giorni, senza account né carta.",
  "site.releases.e3a996c6b6": "Lente rotonda: segue il puntatore, ingrandisce fino a 12 volte e ti dà il colore del pixel.",
  "site.releases.a2893610dc": "Modalità privata: mentre condividi lo schermo, il notch nasconde ciò che scegli.",
- "site.releases.b26ff9045d": "Volume per app: regola ogni app, anche dal pulsante Audio."
+ "site.releases.b26ff9045d": "Volume per app: regola ogni app, anche dal pulsante Audio.",
+ "site.home.eb3091a9fb": "<a href=\"#pricing\">Offerta di lancio: <b>@OFFERAMT@ €</b> con il codice <b>@OFFERCODE@</b> fino al @OFFERUNTIL@, poi 19,99 €. <strong>Scopri Pro →</strong></a>"
 }

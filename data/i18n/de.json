@@ -2508,5 +2508,6 @@
  "site.releases.5214ae1913": "Test: ganz Dormer Pro 14 Tage lang, ohne Konto und ohne Karte.",
  "site.releases.e3a996c6b6": "Runde Lupe: Sie folgt dem Zeiger, zoomt bis 12-fach und zeigt dir die Farbe des Pixels.",
  "site.releases.a2893610dc": "Privater Modus: Beim Bildschirmteilen verbirgt die Notch, was du auswählst.",
- "site.releases.b26ff9045d": "Lautstärke pro App: Stell jede App einzeln ein, auch über den Ton-Knopf."
+ "site.releases.b26ff9045d": "Lautstärke pro App: Stell jede App einzeln ein, auch über den Ton-Knopf.",
+ "site.home.eb3091a9fb": "<a href=\"#pricing\">Startangebot: <b>@OFFERAMT@ €</b> mit dem Code <b>@OFFERCODE@</b> bis zum @OFFERUNTIL@, danach 19,99 €. <strong>Pro ansehen →</strong></a>"
 }

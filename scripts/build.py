@@ -86,6 +86,28 @@ def offer_on() -> bool:
     return bool(o.get("code")) and o["from"] <= datetime.date.today().isoformat() <= o["until"]
 
 
+def launch_bar() -> str:
+    """Golden strip above the menu of the home page while the launch code runs. Same tokens as offer_tag()."""
+    if not offer_on():
+        return ""
+    o, p = OFFER, PRICES["Dormer"]["lifetime"]
+    code, amt = html.escape(o["code"]), money(o["amount"], o["currency"], "fr")
+    hide = (f"<script>(function(s){{var n=Date.now();if(n<Date.parse('{o['from']}T00:00:00')||"
+            f"n>Date.parse('{o['until']}T23:59:59'))s.parentNode.remove()}})(document.currentScript)</script>")
+    return (f'<div id="launchbar"><a href="#pricing">'
+            f'<span lang="en">Launch offer: <b>€{OFFER_AMT}</b> with the code <b>{OFFER_CODE}</b> until {OFFER_UNTIL}, '
+            f'then {money(p, "EUR", "en")}. <strong>See Pro →</strong></span>'
+            f'<span lang="fr">Offre de lancement : <b>{amt}</b> avec le code <b>{code}</b> jusqu’au {day(o["until"], "fr")}, '
+            f'puis {money(p, "EUR", "fr")}. <strong>Voir Pro →</strong></span></a>{hide}</div>')
+
+
+def set_launch_bar(src: str) -> str:
+    out, n = re.subn(r"<!--launchbar-->.*?<!--/launchbar-->",
+                     lambda m: f"<!--launchbar-->{launch_bar()}<!--/launchbar-->", src, flags=re.S)
+    assert n == 1, "data/home.src.html needs one <!--launchbar--><!--/launchbar--> before <nav>"
+    return out
+
+
 def offer_tag() -> str:
     """The launch code under the Pro price. No "instead of": the 30-day reference price rule (Omnibus) would apply.
     English keeps tokens so its translations survive a new code or date; the page hides it itself after 'until'."""
@@ -891,12 +913,49 @@ def finish_blog():
             (base / slug / "index.html").write_text(page)
 
 
+PRICE_JS = '<script src="/price.js" defer></script>'
+BAR_CSS = ('<style>#launchbar a{display:block;background:#ffcf70;color:#241c33;text-align:center;padding:11px 16px;'
+           'font:15px/1.4 "Figtree",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;text-decoration:none}'
+           '#launchbar b{font-weight:700}#launchbar strong{margin-inline-start:10px;white-space:nowrap}</style>')
+
+
+def page_launch_bar(rel: str) -> str:
+    """The home page's launch strip, for the comparison and blog pages: same words, already translated for the home page,
+    with the link going to the pricing of the home page in the page's language."""
+    bar = launch_bar()
+    if not bar:
+        return ""
+    first = rel.split("/")[0]
+    lang = PATH_LANG.get(first, "en")
+    home = "/" if lang == "en" else f"/{first}/"
+    hide = bar[bar.index("<script>"):-len("</div>")]
+    if lang in ("en", "fr"):
+        end = '</span><span lang="fr">' if lang == "en" else "</span></a>"
+        inner = re.search(rf'<span lang="{lang}">(.*?){re.escape(end)}', bar, re.S).group(1)
+        link = f'<a href="{home}#pricing">{inner}</a>'
+    else:
+        t = json.loads((ROOT.parent / "data" / "i18n" / f"{lang}.json").read_text()).get("site.home.eb3091a9fb")
+        if not t:
+            return ""
+        link = t.replace('href="#pricing"', f'href="{home}#pricing"')
+    return f'{BAR_CSS}<div id="launchbar">{link}{hide}</div>'
+
+
+def with_launch_bar(rel: str, c: str) -> str:
+    if not (rel.split("/")[-2:-1] == ["compare"] or "/blog/" in f"/{rel}") or 'id="launchbar"' in c:
+        return c
+    return c.replace("<body>", "<body>\n" + page_launch_bar(rel), 1)
+
+
 def write(rel: str, content: str, serve=None):
     """GENERATED keeps `content` (the translations are made from it); the file served is `serve(content)` when given."""
     if "<!--langmenu-->" in content and 'id="lm-css"' not in content:
         content = content.replace("</head>", i18n.MENU_CSS + "\n</head>", 1)
     GENERATED[rel] = content
     path = ROOT / rel
+    if rel.endswith(".html"):  # prices follow the visitor's currency on every page (docs/price.js)
+        plain = serve
+        serve = lambda c: with_launch_bar(rel, (plain(c) if plain else c)).replace("</body>", PRICE_JS + "\n</body>", 1)
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(fill_pro_amount(rel, fill_duels(rel, fill_toc(rel, serve(content) if serve else content))))  # GENERATED keeps the token
     print("wrote", path.relative_to(ROOT.parent))
@@ -952,7 +1011,7 @@ def main():
     if '<meta property="og:locale"' not in src:
         src = src.replace('<meta property="og:site_name" content="Dormer">',
                           '<meta property="og:site_name" content="Dormer">\n<meta property="og:locale" content="en_US">', 1)
-    src = set_fonts(set_pro_price(src))
+    src = set_fonts(set_launch_bar(set_pro_price(src)))
     HOME_SRC.write_text(src)  # keep the source in sync with the price
     en = set_menu(set_seo(src, "en"), "home", "en")
     write("index.html", en, lambda c: only_lang(c, "en"))

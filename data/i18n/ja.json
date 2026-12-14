@@ -2508,5 +2508,6 @@
  "site.releases.5214ae1913": "体験：Dormer Proのすべてを14日間。アカウントもカードも不要です。",
  "site.releases.e3a996c6b6": "丸いルーペ：ポインタを追い、最大12倍に拡大してピクセルの色を表示します。",
  "site.releases.a2893610dc": "プライベートモード：画面共有中は選んだ内容をノッチが隠します。",
- "site.releases.b26ff9045d": "アプリごとの音量：サウンドボタンからも調整できます。"
+ "site.releases.b26ff9045d": "アプリごとの音量：サウンドボタンからも調整できます。",
+ "site.home.eb3091a9fb": "<a href=\"#pricing\">発売記念：@OFFERUNTIL@まではコード <b>@OFFERCODE@</b> で <b>€@OFFERAMT@</b>、その後は €19.99。 <strong>Pro を見る →</strong></a>"
 }

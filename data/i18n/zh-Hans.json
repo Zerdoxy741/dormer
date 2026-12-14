@@ -2508,5 +2508,6 @@
  "site.releases.5214ae1913": "试用：Dormer Pro 全部功能 14 天，无需账户和银行卡。",
  "site.releases.e3a996c6b6": "圆形放大镜：跟随指针，最高放大 12 倍，并显示像素颜色。",
  "site.releases.a2893610dc": "隐私模式：共享屏幕时，刘海隐藏你选择的内容。",
- "site.releases.b26ff9045d": "分应用音量：单独调节每个应用，也可从声音按钮进入。"
+ "site.releases.b26ff9045d": "分应用音量：单独调节每个应用，也可从声音按钮进入。",
+ "site.home.eb3091a9fb": "<a href=\"#pricing\">发布优惠：@OFFERUNTIL@前使用代码 <b>@OFFERCODE@</b> 仅需 <b>€@OFFERAMT@</b>，之后 €19.99。 <strong>了解 Pro →</strong></a>"
 }

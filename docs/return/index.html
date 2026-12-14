@@ -1011,5 +1011,6 @@ if(L&&n>=Date.parse(L.dataset.from+'T00:00:00')&&n<=Date.parse(L.dataset.until+'
 fetch('/api/codes-left').then(function(r){return r.ok?r.json():null}).then(function(d){if(!d||typeof d.left!=='number')return;
 if(d.left<=0||!d.active){['.row','.small','.left'].forEach(function(q){var e=C.querySelector(q);if(e)e.hidden=true});O.hidden=true;if(d.left<=0)C.querySelector('.gone').hidden=false;C.querySelector('.pct').hidden=true;var a=C.querySelector('.btn');a.href=a.dataset.buy;a.textContent=a.dataset.buyLabel;return}
 var e=C.querySelector('.left');e.querySelector('span').innerHTML=e.dataset.t.replace('{n}','<b>'+d.left+'</b>').replace('{max}',d.max);e.querySelector('.bar i').style.width=(100*d.left/d.max)+'%';e.hidden=false}).catch(function(){})})();</script>
+<script src="/price.js" defer></script>
 </body>
 </html>

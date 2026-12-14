@@ -77,5 +77,6 @@ html:lang(ru) body{font-family:-apple-system,system-ui,sans-serif}html:lang(ja) 
 var l=m[location.pathname.split('/')[1]]||p||'en',s=document.querySelector('section[lang="'+l+'"]');if(!s){s=document.querySelector('section[lang="en"]')}
 document.querySelectorAll('main section').forEach(function(x){x.hidden=x!==s});document.documentElement.lang=s.lang;
 if(s.dir)document.documentElement.dir=s.dir;document.title=s.dataset.title;})();</script>
+<script src="/price.js" defer></script>
 </body>
 </html>
