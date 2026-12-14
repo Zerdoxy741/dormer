@@ -1,5 +1,57 @@
 [
   {
+    "slug": "best-mac-notch-apps",
+    "title": "Best Mac Notch Apps in 2026, Compared",
+    "desc": "Seven Mac notch apps compared: Dormer (ours), NotchNook, Alcove, Boring Notch, DynamicLake, MediaMate and TopNotch. Prices checked December 2026.",
+    "date": "2026-12-14",
+    "cover": "cover.jpg",
+    "cover_alt": "A MacBook notch above seven app cards, with a sleeping cat",
+    "cover_size": [
+      1260,
+      720
+    ],
+    "seo_title": "Best Mac Notch Apps in 2026"
+  },
+  {
+    "slug": "notchnook-alternative",
+    "title": "NotchNook Alternative: Dormer vs NotchNook",
+    "desc": "Looking for a NotchNook alternative? Dormer and NotchNook compared: price, trial, macOS, features, and when NotchNook is the better pick.",
+    "date": "2026-12-14",
+    "cover": "cover.jpg",
+    "cover_alt": "Two app cards under a MacBook notch: Dormer vs NotchNook",
+    "cover_size": [
+      1260,
+      720
+    ],
+    "seo_title": "NotchNook Alternative: Dormer vs NotchNook"
+  },
+  {
+    "slug": "alcove-alternative",
+    "title": "Alcove Alternative: Dormer vs Alcove",
+    "desc": "An honest Alcove alternative for Mac: Dormer and Alcove compared on price, trial, macOS version and features in the MacBook notch.",
+    "date": "2026-12-14",
+    "cover": "cover.jpg",
+    "cover_alt": "Two app cards under a MacBook notch: Dormer vs Alcove",
+    "cover_size": [
+      1260,
+      720
+    ],
+    "seo_title": "Alcove Alternative: Dormer vs Alcove"
+  },
+  {
+    "slug": "boring-notch-alternative",
+    "title": "Boring Notch Alternative: Dormer vs Boring Notch",
+    "desc": "A Boring Notch alternative for MacBook: Dormer and Boring Notch compared on price, signing, macOS, features and Intel support.",
+    "date": "2026-12-14",
+    "cover": "cover.jpg",
+    "cover_alt": "Two app cards under a MacBook notch: Dormer vs Boring Notch",
+    "cover_size": [
+      1260,
+      720
+    ],
+    "seo_title": "Boring Notch Alternative for Mac"
+  },
+  {
     "slug": "mac-desktop-widgets",
     "title": "Mac Desktop Widgets: Add Them and Keep Them in View",
     "desc": "Mac desktop widgets: how to add, move and remove them, use iPhone widgets, fix faded colors and see your info when windows cover the desktop.",
