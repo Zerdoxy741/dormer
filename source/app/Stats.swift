@@ -43,14 +43,11 @@ enum Stats {
 		defaults.object(forKey: enabledKey) as? Bool ?? true
 	}
 
-	/// Version de développement (lancée depuis Xcode, ou sans numéro de version) : on n'envoie rien,
-	/// pour que les tests du développeur ne gonflent pas les chiffres (ils sortaient en « v0 »).
-	/// Pour tester les statistiques depuis Xcode : variable d'environnement `DORMER_STATS_TEST=1`.
-	private static var isDevelopmentBuild: Bool {
-		if ProcessInfo.processInfo.environment["DORMER_STATS_TEST"] == "1" { return false }
-		let hasVersion = Bundle.main.infoDictionary?["CFBundleShortVersionString"] is String
-		return !hasVersion || Bundle.main.bundlePath.contains("/DerivedData/")
-	}
+	/// Build de développement (`dev.sh`, Xcode, sans numéro de version) : rien n'est envoyé, ni installation, ni mise à jour,
+	/// ni jour d'utilisation, ni avis. Pour tester l'envoi : variable d'environnement `DORMER_STATS_TEST=1`.
+	static let isDevelopmentBuild = StatsGate.isDevelopmentBuild(env: ProcessInfo.processInfo.environment,
+	                                                             infoDictionary: Bundle.main.infoDictionary,
+	                                                             bundlePath: Bundle.main.bundlePath)
 
 	private static var canSend: Bool { isEnabled && !isDevelopmentBuild }
 
@@ -113,22 +110,23 @@ enum Stats {
 		defaults.set(true, forKey: feedbackDoneKey)  // on ne redemande jamais, même sans réponse
 
 		let fr = Locale.preferredLanguages.first?.hasPrefix("fr") ?? false
-		let alert = NSAlert()
-		alert.messageText = fr ? "Tout marche bien avec Dormer ?" : "Is everything working with Dormer?"
-		alert.informativeText =
-			fr
-			? "Ta réponse est anonyme : elle ajoute juste 1 à un compteur 👍 ou 👎."
-			: "Your answer is anonymous: it just adds 1 to a 👍 or 👎 counter."
-		alert.addButton(withTitle: fr ? "👍 Oui" : "👍 Yes")
-		alert.addButton(withTitle: fr ? "👎 Pas vraiment" : "👎 Not really")
-		alert.addButton(withTitle: fr ? "Plus tard" : "Not now")
-		NSApp.activate(ignoringOtherApps: true)
-		switch alert.runModal() {
-		case .alertFirstButtonReturn: sendFeedback(ok: true)
-		case .alertSecondButtonReturn:
-			sendFeedback(ok: false)
-			reportProblem?()  // propose d'envoyer un diagnostic pour comprendre ce qui ne va pas
-		default: break
+		// Carte non modale sous l'encoche : Échap = « Plus tard »
+		let card = DialogRequest(
+			key: "feedback",
+			title: L10n.pick(french: fr, "Tout marche bien avec Dormer ?", "Is everything working with Dormer?"),
+			message: L10n.pick(french: fr, "Ta réponse est anonyme : elle ajoute juste 1 à un compteur 👍 ou 👎.",
+				"Your answer is anonymous: it just adds 1 to a 👍 or 👎 counter."),
+			choices: [.init(title: L10n.pick(french: fr, "👍 Oui", "👍 Yes")), .init(title: L10n.pick(french: fr, "👎 Pas vraiment", "👎 Not really")),
+				.init(title: L10n.pick(french: fr, "Plus tard", "Not now"))],
+			cancel: 2)
+		DialogCenter.shared.ask(card, place: .notch) { reply in
+			switch reply.choice {
+			case 0: sendFeedback(ok: true)
+			case 1:
+				sendFeedback(ok: false)
+				reportProblem?()  // propose d'envoyer un diagnostic pour comprendre ce qui ne va pas
+			default: break
+			}
 		}
 	}
 
@@ -144,6 +142,8 @@ enum Stats {
 	}
 
 	private static func post(_ path: String, _ body: [String: Any], done: @escaping @MainActor (Bool) -> Void) {
+		// Deuxième garde : aucun envoi ne part d'un build de développement, même par un nouvel appel
+		guard !isDevelopmentBuild else { return }
 		var req = URLRequest(url: base.appendingPathComponent(path))
 		req.httpMethod = "POST"
 		req.timeoutInterval = 15

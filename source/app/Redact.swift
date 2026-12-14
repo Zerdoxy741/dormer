@@ -52,7 +52,7 @@ enum Redact {
 
     /// Valeur d'un réglage : seuls les nombres, booléens et petits mots-clés passent ; le reste est masqué.
     static func settingValue(key: String, _ value: Any) -> String? {
-        let personal = ["path", "directory", "track", "city", "name", "history", "ask", "pet", "topics", "anki", "shelf", "notifknown", "appoutputs", "volumes", "sender"]
+        let personal = ["path", "directory", "track", "city", "name", "history", "ask", "pet", "topics", "anki", "shelf", "notifknown", "appoutputs", "volumes", "sender", "place", "team", "album", "camera"]
         let low = key.lowercased()
         switch value {
         case is Data: return nil
