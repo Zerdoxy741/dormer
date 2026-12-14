@@ -887,10 +887,11 @@ RELATED_TITLE = {"en": "Related guides", "fr": "Guides liés", "de": "Weitere An
 def finish_blog():
     """On every written article, in each language: links to every other article, and FAQPage structured data
     made from the questions of the page, so both stay in step with the text without anything to translate."""
-    slugs = [p["slug"] for p in blog.POSTS]
+    every = [p["slug"] for p in blog.POSTS]
     plain = lambda s: " ".join(html.unescape(re.sub(r"<[^>]+>", "", s)).split())
     for folder, lang in {"": "en", **PATH_LANG}.items():
         base = ROOT / folder / "blog"
+        slugs = [s for s in every if i18n.path(f"blog:{s}", lang)]
         pages_ = {s: (base / s / "index.html").read_text() for s in slugs}
         titles = {s: re.search(r"<h1[^>]*>(.*?)</h1>", c, re.S).group(1) for s, c in pages_.items()}
         pre = f"/{folder}" if folder else ""
@@ -970,6 +971,8 @@ def build_languages():
         for rel, key in keys.items():
             if lang == "fr" and not key.startswith("blog"):  # the other French pages are written by build.py itself
                 continue
+            if not i18n.path(key, lang):  # "en_only" posts have no translated page yet
+                continue
             page = GENERATED[rel]
             en_rels = pages._releases("en") if key == "changelog" else None
             if en_rels:
@@ -1006,6 +1009,7 @@ def return_page_data():
 
 def main():
     i18n.BLOG_POSTS[:] = [p["slug"] for p in blog.POSTS]
+    i18n.EN_ONLY.update(f"blog:{p['slug']}" for p in blog.POSTS if p.get("en_only"))
     src = HOME_SRC.read_text()
     assert "<!--seo-->" in src, "data/home.src.html needs a <!--seo--><!--/seo--> block in <head>"
     if '<meta property="og:locale"' not in src:

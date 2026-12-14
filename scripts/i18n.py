@@ -41,6 +41,7 @@ EN_PATHS = {"home": "/", "compare": "/compare/", "privacy": "/privacy/", "legal"
 FR_PATHS = {"home": "/fr/", "compare": "/fr/compare/", "privacy": "/fr/confidentialite/", "legal": "/fr/mentions-legales/",
             "terms": "/fr/conditions/", "changelog": "/fr/versions/"}
 BLOG_POSTS: list = []          # rempli par build.py : slugs des articles
+EN_ONLY: set = set()           # rempli par build.py : articles pas encore traduits, publiés en anglais seulement
 LEGAL = ("privacy", "terms", "legal")
 
 
@@ -52,6 +53,8 @@ def path(key: str, lang: str):
     """Chemin de la page `key` dans la langue `lang`, ou None si elle n'existe pas."""
     if lang == "en":
         return en_path(key)
+    if key in EN_ONLY:
+        return None
     if lang == "fr":
         return "/fr" + en_path(key) if key.startswith("blog") else FR_PATHS.get(key)
     return "/" + LANGS[lang][0] + en_path(key)
