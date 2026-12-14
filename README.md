@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://dormernotch.com/download"><img src="https://img.shields.io/github/v/release/Zerdoxy741/dormer?label=Download&style=for-the-badge&color=8b5cff" alt="Download"></a>
+  <a href="https://dormernotch.com/download"><img src="https://img.shields.io/github/v/release/Zerdoxy741/dormer?label=Download&sort=semver&style=for-the-badge&color=8b5cff" alt="Download"></a>
   <a href="https://dormernotch.com/"><img src="https://img.shields.io/badge/Website-dormer-ff5fa2?style=for-the-badge" alt="Website"></a>
   <img src="https://img.shields.io/badge/macOS-14.2%2B-111?style=for-the-badge&logo=apple" alt="macOS 14.2+">
 </p>
