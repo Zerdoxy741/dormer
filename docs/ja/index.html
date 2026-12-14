@@ -98,6 +98,9 @@ nav .links a:hover{color:var(--ink)}
 .hero h1{font-size:clamp(44px,5.4vw,76px);line-height:1}
 .intro .side p{color:var(--mist);font-size:18px;text-wrap:pretty}
 .ctas{display:flex;align-items:center;gap:22px;margin-top:26px;flex-wrap:wrap}
+.phunt{display:block;width:250px;max-width:100%;margin-top:20px;border-radius:12px;transition:transform .2s}
+.phunt:hover{transform:translateY(-1px)}
+.phunt img{display:block;width:100%;height:auto}
 .meta{margin-top:16px;font-size:14px;color:var(--faint)}
 
 /* ───── the story: the house's Mac stays on screen while you scroll, and its notch moves through a day ─────
@@ -1476,6 +1479,7 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
         <div class="ctas">
           <a class="btn pri" href="/download"> <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3a1 1 0 0 1 1 1v9.6l3.3-3.3a1 1 0 1 1 1.4 1.4l-5 5a1 1 0 0 1-1.4 0l-5-5a1 1 0 1 1 1.4-1.4L11 13.6V4a1 1 0 0 1 1-1zM5 19h14a1 1 0 1 1 0 2H5a1 1 0 1 1 0-2z"/></svg> Mac版をダウンロード</a> <a class="tlink" href="#pricing">Proを14日間無料で</a>
         </div>
+        <a class="phunt" href="https://www.producthunt.com/products/dormer?embed=true&amp;utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-dormer" target="_blank" rel="noopener noreferrer"><img alt="Dormer：AIエージェントと35以上のMacアプリを、すべてノッチに | Product Hunt" width="250" height="54" src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1333480&amp;theme=dark&amp;t=1797251752435"></a>
         <p class="meta">Dormer はノッチ付き MacBook 向けの macOS アプリです。音楽、ファイル、メッセージがノッチの中で動きます。</p>
         <p class="meta">Apple シリコン搭載で macOS 14.2 以降の Mac に対応。ノッチがない？Dormer が描きます。アカウントは不要です。</p>
       </div>
