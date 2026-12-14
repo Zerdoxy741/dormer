@@ -2612,5 +2612,12 @@
  "site.blog-mac-desktop-widgets.8fb65ac746": "<a href=\"https://support.apple.com/guide/mac-help/change-desktop-dock-settings-mchlp1119/mac\">Modificare le impostazioni Scrivania e Dock sul Mac, Supporto Apple</a>",
  "site.blog-mac-desktop-widgets.c3c50213b5": "<strong>Prova Dormer gratis.</strong> Per MacBook con chip Apple e notch, con macOS 14.2 o successivo. La prova di 14 giorni di Dormer Pro inizia alla prima apertura di Dormer. Nessun account, nessuna carta.",
  "site.blog-mac-desktop-widgets.d75ac97287": "<a class=\"btn\" href=\"/\">Scarica Dormer</a>",
- "site.blog-mac-desktop-widgets.40a74e1a2f": "<span>© 2026 Dormer</span> <a href=\"/\">Torna a Dormer</a> <a href=\"/blog/\">Blog</a> <a href=\"/compare/\">Confronta le app per il notch</a> <a href=\"/changelog/\">Versioni</a> <a href=\"/privacy/\">Privacy</a> <a href=\"https://github.com/Zerdoxy741/dormer\">GitHub</a>"
+ "site.blog-mac-desktop-widgets.40a74e1a2f": "<span>© 2026 Dormer</span> <a href=\"/\">Torna a Dormer</a> <a href=\"/blog/\">Blog</a> <a href=\"/compare/\">Confronta le app per il notch</a> <a href=\"/changelog/\">Versioni</a> <a href=\"/privacy/\">Privacy</a> <a href=\"https://github.com/Zerdoxy741/dormer\">GitHub</a>",
+ "site.home.729feee67e": "<svg/> Claude 62 % <span class=\"s-mut\"><svg/> 1 h 12</span> <svg/> Codex 27 % <span class=\"s-mut\"><svg/> 4 j</span> <span class=\"s-lamp\" style=\"font-size:1.3em\"><svg/></span>",
+ "site.home.7112cf0e02": "<svg/> Finito in 18 min",
+ "site.home.dee765e004": "<svg/> Ferma e conserva",
+ "site.home.a1b5dee0bb": "<svg/> <b>118 GB</b> <span class=\"s-mut\">liberi su 494</span>",
+ "site.home.af105abf5d": "<span class=\"s-lamp\"><svg/></span> Misurato al tuo clic",
+ "site.home.ce6821bb99": "<span class=\"s-lamp\"><svg/></span> Annullabile per 30 giorni",
+ "site.home.c843b7a2d4": "<svg/> Analizza <span class=\"s-kb\">⌘R</span>"
 }

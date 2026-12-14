@@ -2612,5 +2612,12 @@
  "site.blog-mac-desktop-widgets.8fb65ac746": "<a href=\"https://support.apple.com/guide/mac-help/change-desktop-dock-settings-mchlp1119/mac\">Изменение настроек «Рабочий стол и Dock» на Mac, Поддержка Apple</a>",
  "site.blog-mac-desktop-widgets.c3c50213b5": "<strong>Попробуй Dormer бесплатно.</strong> Для MacBook с чипом Apple и вырезом, на macOS 14.2 или новее. 14-дневный пробный период Dormer Pro начинается при первом открытии Dormer. Без учётной записи и без карты.",
  "site.blog-mac-desktop-widgets.d75ac97287": "<a class=\"btn\" href=\"/\">Получить Dormer</a>",
- "site.blog-mac-desktop-widgets.40a74e1a2f": "<span>© 2026 Dormer</span> <a href=\"/\">Назад к Dormer</a> <a href=\"/blog/\">Блог</a> <a href=\"/compare/\">Сравнить приложения для выреза</a> <a href=\"/changelog/\">Версии</a> <a href=\"/privacy/\">Конфиденциальность</a> <a href=\"https://github.com/Zerdoxy741/dormer\">GitHub</a>"
+ "site.blog-mac-desktop-widgets.40a74e1a2f": "<span>© 2026 Dormer</span> <a href=\"/\">Назад к Dormer</a> <a href=\"/blog/\">Блог</a> <a href=\"/compare/\">Сравнить приложения для выреза</a> <a href=\"/changelog/\">Версии</a> <a href=\"/privacy/\">Конфиденциальность</a> <a href=\"https://github.com/Zerdoxy741/dormer\">GitHub</a>",
+ "site.home.729feee67e": "<svg/> Claude 62 % <span class=\"s-mut\"><svg/> 1 h 12</span> <svg/> Codex 27 % <span class=\"s-mut\"><svg/> 4 j</span> <span class=\"s-lamp\" style=\"font-size:1.3em\"><svg/></span>",
+ "site.home.7112cf0e02": "<svg/> Готово за 18 мин",
+ "site.home.dee765e004": "<svg/> Остановить и сохранить",
+ "site.home.a1b5dee0bb": "<svg/> <b>118 GB</b> <span class=\"s-mut\">свободно из 494</span>",
+ "site.home.af105abf5d": "<span class=\"s-lamp\"><svg/></span> Измеряется по щелчку",
+ "site.home.ce6821bb99": "<span class=\"s-lamp\"><svg/></span> Отмена в течение 30 дней",
+ "site.home.c843b7a2d4": "<svg/> Анализировать <span class=\"s-kb\">⌘R</span>"
 }

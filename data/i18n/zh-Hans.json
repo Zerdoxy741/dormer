@@ -2612,5 +2612,12 @@
  "site.blog-mac-desktop-widgets.8fb65ac746": "<a href=\"https://support.apple.com/guide/mac-help/change-desktop-dock-settings-mchlp1119/mac\">在 Mac 上更改“桌面与程序坞”设置，Apple 支持</a>",
  "site.blog-mac-desktop-widgets.c3c50213b5": "<strong>免费试用 Dormer。</strong>适用于搭载 Apple 芯片、带刘海并运行 macOS 14.2 或更高版本的 MacBook。14 天 Dormer Pro 试用从你首次打开 Dormer 时开始。无需账户，无需银行卡。",
  "site.blog-mac-desktop-widgets.d75ac97287": "<a class=\"btn\" href=\"/\">获取 Dormer</a>",
- "site.blog-mac-desktop-widgets.40a74e1a2f": "<span>© 2026 Dormer</span> <a href=\"/\">返回 Dormer</a> <a href=\"/blog/\">博客</a> <a href=\"/compare/\">对比刘海应用</a> <a href=\"/changelog/\">版本</a> <a href=\"/privacy/\">隐私</a> <a href=\"https://github.com/Zerdoxy741/dormer\">GitHub</a>"
+ "site.blog-mac-desktop-widgets.40a74e1a2f": "<span>© 2026 Dormer</span> <a href=\"/\">返回 Dormer</a> <a href=\"/blog/\">博客</a> <a href=\"/compare/\">对比刘海应用</a> <a href=\"/changelog/\">版本</a> <a href=\"/privacy/\">隐私</a> <a href=\"https://github.com/Zerdoxy741/dormer\">GitHub</a>",
+ "site.home.729feee67e": "<svg/> Claude 62 % <span class=\"s-mut\"><svg/> 1 h 12</span> <svg/> Codex 27 % <span class=\"s-mut\"><svg/> 4 j</span> <span class=\"s-lamp\" style=\"font-size:1.3em\"><svg/></span>",
+ "site.home.7112cf0e02": "<svg/> 18 分钟完成",
+ "site.home.dee765e004": "<svg/> 停止并保留",
+ "site.home.a1b5dee0bb": "<svg/> <b>118 GB</b> <span class=\"s-mut\">可用，共 494</span>",
+ "site.home.af105abf5d": "<span class=\"s-lamp\"><svg/></span> 点击时才测量",
+ "site.home.ce6821bb99": "<span class=\"s-lamp\"><svg/></span> 30 天内可撤销",
+ "site.home.c843b7a2d4": "<svg/> 分析 <span class=\"s-kb\">⌘R</span>"
 }
