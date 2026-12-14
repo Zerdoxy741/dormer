@@ -1,5 +1,18 @@
 [
   {
+    "slug": "mac-desktop-widgets",
+    "title": "Mac Desktop Widgets: Add Them and Keep Them in View",
+    "desc": "Mac desktop widgets: how to add, move and remove them, use iPhone widgets, fix faded colors and see your info when windows cover the desktop.",
+    "date": "2026-12-14",
+    "cover": "cover.jpg",
+    "cover_alt": "A Mac desktop with widgets on the wallpaper, a window partly covering them, and a sleeping cat",
+    "cover_size": [
+      1260,
+      720
+    ],
+    "seo_title": "Mac Desktop Widgets: How to Add and Use Them"
+  },
+  {
     "slug": "macbook-notch-customization",
     "title": "MacBook Notch Customization: Layouts, Widgets and Colors",
     "desc": "MacBook notch customization: what macOS can change, and how to add widgets, pick a layout and set colors with a notch app.",
