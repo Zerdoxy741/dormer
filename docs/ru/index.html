@@ -101,6 +101,14 @@ nav .links a:hover{color:var(--ink)}
 .phunt{display:block;width:250px;max-width:100%;margin-top:20px;border-radius:12px;transition:transform .2s}
 .phunt:hover{transform:translateY(-1px)}
 .phunt img{display:block;width:100%;height:auto}
+@font-face{font-family:'Roboto M4E';font-weight:700;font-display:swap;src:url(/fonts/roboto-latin-700-normal.woff2) format('woff2')}
+.m4e{display:flex;align-items:center;gap:12px;width:250px;max-width:100%;height:54px;box-sizing:border-box;margin-top:12px;padding:0 14px;border-radius:12px;background:#000;border:1px solid #3a3a42;color:#fff;text-decoration:none;transition:transform .2s}
+.m4e:hover{transform:translateY(-1px)}
+.m4e img{width:34px;height:34px;object-fit:contain;filter:brightness(0) invert(1);flex:none}
+.m4e .t{display:flex;flex-direction:column;line-height:1.15}
+.m4e small{font-size:9.5px;letter-spacing:.14em;font-weight:700;color:#a0a0ab;text-transform:uppercase}
+.m4e b{font:700 19px/1.15 'Roboto M4E',Roboto,sans-serif;text-transform:uppercase}
+.m4e svg{margin-left:auto;flex:none}
 .meta{margin-top:16px;font-size:14px;color:var(--faint)}
 
 /* ───── the story: the house's Mac stays on screen while you scroll, and its notch moves through a day ─────
@@ -1480,6 +1488,7 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
           <a class="btn pri" href="/download"> <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3a1 1 0 0 1 1 1v9.6l3.3-3.3a1 1 0 1 1 1.4 1.4l-5 5a1 1 0 0 1-1.4 0l-5-5a1 1 0 1 1 1.4-1.4L11 13.6V4a1 1 0 0 1 1-1zM5 19h14a1 1 0 1 1 0 2H5a1 1 0 1 1 0-2z"/></svg> Скачать для Mac</a> <a class="tlink" href="#pricing">14 дней Pro бесплатно</a>
         </div>
         <a class="phunt" href="https://www.producthunt.com/products/dormer?embed=true&amp;utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-dormer" target="_blank" rel="noopener noreferrer"><img alt="Dormer: ИИ-агенты и более 35 приложений для Mac — всё в вырезе экрана | Product Hunt" width="250" height="54" src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1333480&amp;theme=dark&amp;t=1797251752435"></a>
+        <a class="m4e" href="https://www.mac4ever.com/divers/199698-les-apps-des-lecteurs-du-jour-listopia-everthen-et-dormer" target="_blank" rel="noopener noreferrer"><img src="/m4e-logo.png" alt="" width="34" height="34"><span class="t"><small>Seen on</small><b>Mac4Ever</b></span><svg width="26" height="26" viewBox="0 0 26 26" fill="none" stroke="#a0a0ab" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3.5" width="16" height="19" rx="3"/><path d="M9 9h8M9 13h8M9 17h5"/></svg></a>
         <p class="meta">Dormer — приложение для Mac, которое превращает чёлку MacBook в полезное место: музыка, буфер обмена, таймер, полка, календарь, ИИ… На Mac без чёлки это капсула вверху экрана.</p>
         <p class="meta">Dormer бесплатен. Dormer Pro стоит 19,99 € один раз и навсегда: одна лицензия на 2 Mac и 14 дней бесплатного пробного периода. Для Mac с чипом Apple и macOS 14.2 или новее. Без аккаунта.</p>
       </div>
