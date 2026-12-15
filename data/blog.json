@@ -1,5 +1,18 @@
 [
   {
+    "slug": "mac-desktop-pets",
+    "title": "Desktop Pets for Mac: Free Apps and a Pet in Your Notch",
+    "desc": "Desktop pets for Mac: the apps worth trying, how to install them safely, whether they slow your Mac, and a pixel pet that lives in the MacBook notch.",
+    "date": "2026-12-15",
+    "cover": "cover.jpg",
+    "cover_alt": "A pixel cat perched on a window edge on a Mac desktop, with a ball on the desk and hearts floating below the notch",
+    "cover_size": [
+      1260,
+      720
+    ],
+    "seo_title": "Desktop Pets for Mac: Free Apps and a Notch Pet"
+  },
+  {
     "slug": "best-mac-notch-apps", "en_only": true,
     "title": "Best Mac Notch Apps in 2026, Compared",
     "desc": "Seven Mac notch apps compared: Dormer (ours), NotchNook, Alcove, Boring Notch, DynamicLake, MediaMate and TopNotch. Prices checked December 2026.",
