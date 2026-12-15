@@ -382,6 +382,8 @@ ALT = {
         "updated": "Updated {date}.",
         "faq_h": "Questions",
         "vol": "Also looking at volume control? Read our {a}Mac volume mixer comparison{z}.",
+        # English only (no French article): the blog post and this table answer different searches, linked both ways
+        "best": "Prefer a guide with our picks? Read {a}the best Mac notch apps in 2026{z}.",
         "faq": [("Which Mac notch app is best?", "It depends on what you need. All the apps in this table play music in the notch. Check the rows you care about, then the price and the macOS version each one needs."),
                 ("Is there a free Mac notch app?", "Yes. Boring Notch and Atoll are free, and Dormer has a free version. The price rows show what the full versions cost."),
                 ("Is there a free NotchNook alternative?", "Yes. Dormer has a free version, and Boring Notch and Atoll are free and open source. NotchNook is paid, with a 48-hour trial."),
@@ -708,6 +710,8 @@ def alt_page(lang: str) -> str:
         for key, vals in rows:
             body += f'<tr><th scope="row">{e(t["rows"][key])}</th>' + "".join(cell(key, v, i) for i, v in enumerate(vals)) + "</tr>"
     vol = ("/blog/mac-volume-mixer/" if lang == "en" else "/fr/blog/mac-volume-mixer/")
+    best_a = '<a href="/blog/best-mac-notch-apps/">'
+    best = f"<p>{t['best'].format(a=best_a, z='</a>')}</p>" if "best" in t else ""
     faq_html = "".join(f"<h3>{e(q)}</h3><p>{e(a)}</p>" for q, a in t["faq"])
     only = "".join(f'<div class="card"><h3>{e(a)}</h3><p>{e(b)}</p></div>' for a, b in t["only"])
     sources = ", ".join(f'<a href="{u}" rel="nofollow noopener">{e(n)}</a>' for n, u in SOURCES.items())
@@ -766,7 +770,7 @@ def alt_page(lang: str) -> str:
       <p class="note">{e(t['note'].format(date=CHECKED[lang]))} {e(t['price_note'].format(auto=AUTO_TOKEN, manual=day(min(a['checked'] for a in PRICES.values() if not a.get('sync')), lang)))}</p>
     </details>
     <details class="fold"><summary><h2>{e(t['only_h'])}</h2></summary><div class="cards">{only}</div></details>
-    <details class="fold"><summary><h2>{e(t['faq_h'])}</h2></summary>{faq_html}<p>{t['vol'].format(a=f'<a href="{vol}">', z='</a>')}</p>
+    <details class="fold"><summary><h2>{e(t['faq_h'])}</h2></summary>{faq_html}<p>{t['vol'].format(a=f'<a href="{vol}">', z='</a>')}</p>{best}
       <h2>{e(t['pick_h'])}</h2><p>{e(t['pick'])}</p></details>
     <details class="fold"><summary><h2><!--s:sources--></h2></summary><p class="src">{t['sources']}{' :' if lang == 'fr' else ':'} {sources}</p></details>
   </div>
