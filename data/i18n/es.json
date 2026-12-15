@@ -2745,5 +2745,6 @@
  "site.home.483dec59ec": "Dormer en Mac App Index",
  "site.home.83f49d8151": "Dormer en Mac App Index",
  "site.home.71bfc75680": "Insignia de Fazier",
- "site.compare.f4aee616e6": "¿Prefieres una guía con nuestra selección? Lee <a href=\"/blog/best-mac-notch-apps/\">las mejores apps de notch para Mac en 2026</a> (en inglés)."
+ "site.compare.f4aee616e6": "¿Prefieres una guía con nuestra selección? Lee <a href=\"/blog/best-mac-notch-apps/\">las mejores apps de notch para Mac en 2026</a> (en inglés).",
+ "site.home.be7abfcb81": "<a class=\"hfilm\" id=\"hfilm\" href=\"#film\"> <img src=\"/film/poster-768.jpg\" alt=\"\" width=\"768\" height=\"432\" loading=\"lazy\"> <span class=\"play\"><svg/>Ver el vídeo</span> </a>"
 }

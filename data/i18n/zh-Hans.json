@@ -2745,5 +2745,6 @@
  "site.home.483dec59ec": "Mac App Index 上的 Dormer",
  "site.home.83f49d8151": "Mac App Index 上的 Dormer",
  "site.home.71bfc75680": "Fazier 徽章",
- "site.compare.f4aee616e6": "想看我们的推荐指南？请阅读<a href=\"/blog/best-mac-notch-apps/\">2026 年最佳 Mac 刘海应用</a>（英文）。"
+ "site.compare.f4aee616e6": "想看我们的推荐指南？请阅读<a href=\"/blog/best-mac-notch-apps/\">2026 年最佳 Mac 刘海应用</a>（英文）。",
+ "site.home.be7abfcb81": "<a class=\"hfilm\" id=\"hfilm\" href=\"#film\"> <img src=\"/film/poster-768.jpg\" alt=\"\" width=\"768\" height=\"432\" loading=\"lazy\"> <span class=\"play\"><svg/>观看影片</span> </a>"
 }

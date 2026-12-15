@@ -2745,5 +2745,6 @@
  "site.home.483dec59ec": "Dormer на Mac App Index",
  "site.home.83f49d8151": "Dormer на Mac App Index",
  "site.home.71bfc75680": "Значок Fazier",
- "site.compare.f4aee616e6": "Нужен обзор с нашим выбором? Прочитай <a href=\"/blog/best-mac-notch-apps/\">лучшие приложения для чёлки Mac в 2026 году</a> (на английском)."
+ "site.compare.f4aee616e6": "Нужен обзор с нашим выбором? Прочитай <a href=\"/blog/best-mac-notch-apps/\">лучшие приложения для чёлки Mac в 2026 году</a> (на английском).",
+ "site.home.be7abfcb81": "<a class=\"hfilm\" id=\"hfilm\" href=\"#film\"> <img src=\"/film/poster-768.jpg\" alt=\"\" width=\"768\" height=\"432\" loading=\"lazy\"> <span class=\"play\"><svg/>Смотреть фильм</span> </a>"
 }
