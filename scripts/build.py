@@ -160,6 +160,7 @@ TEXT = {
         "locale": "en_US",
         "app_desc": "A Dynamic Island for your MacBook notch with a free music player, file shelf and clipboard history, plus optional Pro features.",
         "offer": "Free version, plus a 14-day free trial of Dormer Pro",
+        "pro_offer": "One-time purchase, yours for life: one license for 2 Macs, after a 14-day free trial",
         "film_name": "Dormer: everything, right in your notch",
         "film_desc": "A two-minute film showing Dormer on a MacBook: files, clipboard, palette, windows, music, notifications and AI, all in the notch.",
     },
@@ -173,6 +174,7 @@ TEXT = {
         "locale": "fr_FR",
         "app_desc": "Une Dynamic Island pour l’encoche de ton MacBook avec lecteur, étagère et presse-papiers gratuits, et des fonctions Pro en option.",
         "offer": "Version gratuite, plus 14 jours d'essai gratuit de Dormer Pro",
+        "pro_offer": "Achat unique, à vie : une licence pour 2 Mac, après 14 jours d'essai gratuit",
         "film_name": "Dormer : tout, dans ta notch",
         "film_desc": "Un film de deux minutes qui montre Dormer sur un MacBook : fichiers, presse-papiers, palette, fenêtres, musique, notifications et IA, tout dans l'encoche.",
     },
@@ -246,7 +248,10 @@ def seo_block(page: str, lang: str) -> str:
          "publisher": {"@id": SITE + "/#organization"}, "sameAs": pages.SAME_AS,
          "offers": [{"@type": "Offer", "price": "0", "priceCurrency": "EUR", "description": t["offer"]},
                     {"@type": "Offer", "name": "Dormer Pro", "price": f'{PRICES["Dormer"]["lifetime"]:.2f}',
-                     "priceCurrency": PRICES["Dormer"]["currency"], "url": BUY, **pro_price_spec()}]},
+                     "priceCurrency": PRICES["Dormer"]["currency"], "url": BUY, "description": t["pro_offer"], **pro_price_spec()},
+                    # Polar sells it at the same figure in USD and CHF (see price_text)
+                    *({"@type": "Offer", "name": "Dormer Pro", "price": f'{PRICES["Dormer"]["lifetime"]:.2f}',
+                       "priceCurrency": c, "url": BUY, "description": t["pro_offer"]} for c in ("USD", "CHF"))]},
         {**pages.ORG, "@id": SITE + "/#organization"},
         {"@type": "WebSite", "@id": SITE + "/#website", "name": "Dormer", "url": SITE + "/", "inLanguage": lang,
          "publisher": {"@id": SITE + "/#organization"}},
@@ -365,9 +370,11 @@ MATRIX = [
 ALT = {
     "en": {
         "nav": "Compare", "nav_home": "Home",
-        "title": "Best Mac Notch Apps & NotchNook Alternatives Compared",
+        # Like the French title: the comparison table's own query, not "best … apps" / "… alternative",
+        # which the English blog posts (best-mac-notch-apps, notchnook-alternative) already target.
+        "title": "Mac Notch App Comparison: Features & Prices",
         "desc": ("Compare Dormer, NotchNook, Alcove, DynamicLake, DynamicHorizon, Boring Notch and Atoll: free Mac notch apps, features, prices and macOS support."),
-        "h1": "Dormer next to the other notch apps.",
+        "h1": "Dormer vs. the other Mac notch apps.",
         "lead": ("Every notch app plays your music. Here's how the best-known ones compare, feature by feature, "
                  "including live sports scores and highlights from Dormer."),
         "tldr": ("Short answer: all seven apps play your music in the notch. Dormer is the only one of them whose official site mentions "
