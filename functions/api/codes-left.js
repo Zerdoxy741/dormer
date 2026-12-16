@@ -18,7 +18,11 @@ export async function onRequestGet({ request, env, waitUntil }) {
   let d;
   try {
     const r = await fetch(`https://api.polar.sh/v1/discounts/${DISCOUNT_ID}`, {
-      headers: { authorization: `Bearer ${env.POLAR_DISCOUNTS_TOKEN}`, accept: "application/json" },
+      headers: {
+        authorization: `Bearer ${env.POLAR_DISCOUNTS_TOKEN}`,
+        accept: "application/json",
+        "polar-version": "2026-10", // figée, comme dans pro-price.js
+      },
     });
     if (!r.ok) return reply({ error: `polar ${r.status}` }, 502, 30);
     d = await r.json();

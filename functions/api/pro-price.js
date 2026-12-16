@@ -12,6 +12,8 @@ const PRODUCT_ID = "b7c81bb9-b807-46da-b618-b20a12aea518"; // Dormer, voir data/
 const LAUNCH_CODE = "LAUNCH";
 const CURRENCIES = ["EUR", "USD", "CHF"];
 const POLAR = "https://api.polar.sh/v1";
+// Version de l'API figée : sans elle, Polar passe à la suivante tout seul (2027-01 le 11/01/2027).
+const POLAR_VERSION = "2026-10";
 
 const reply = (body, status, maxAge) =>
   new Response(JSON.stringify(body), {
@@ -21,7 +23,7 @@ const reply = (body, status, maxAge) =>
 
 async function polar(path, token) {
   const r = await fetch(`${POLAR}${path}`, {
-    headers: { authorization: `Bearer ${token}`, accept: "application/json" },
+    headers: { authorization: `Bearer ${token}`, accept: "application/json", "polar-version": POLAR_VERSION },
   });
   if (!r.ok) throw new Error(`polar ${r.status}`);
   return r.json();

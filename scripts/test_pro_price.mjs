@@ -25,6 +25,7 @@ let polar, calls;
 globalThis.fetch = async (url, init) => {
   calls.push(url);
   assert.equal(init.headers.authorization, "Bearer test-token");
+  assert.equal(init.headers["polar-version"], "2026-10");
   return polar(url);
 };
 const json = (body, status = 200) => new Response(JSON.stringify(body), { status });

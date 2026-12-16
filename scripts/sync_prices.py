@@ -36,7 +36,8 @@ def polar(app):
     if not token:
         return None, "POLAR_TOKEN not set, Dormer price left as is"
     d = json.loads(get(f"https://api.polar.sh/v1/products/{app['product_id']}",
-                       {"Authorization": f"Bearer {token}", "Accept": "application/json"}))
+                       {"Authorization": f"Bearer {token}", "Accept": "application/json",
+                        "Polar-Version": "2026-10"}))  # figée : voir functions/api/pro-price.js
     eur = [p for p in d.get("prices", []) if p.get("amount_type") == "fixed"
            and p.get("price_currency") == "eur" and not p.get("is_archived")]
     if not eur:
