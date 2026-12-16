@@ -1,5 +1,18 @@
 [
   {
+    "slug": "mac-menu-bar-calendar",
+    "title": "Mac Menu Bar Calendar: How to See Your Day at a Glance",
+    "desc": "Mac menu bar calendar: what macOS already shows, the free and paid apps worth trying, how to join meetings, and a calendar in the MacBook notch.",
+    "date": "2026-12-16",
+    "cover": "cover.jpg",
+    "cover_alt": "A Mac menu bar with the date open into a month calendar, next to a small desk calendar and a clock",
+    "cover_size": [
+      1260,
+      720
+    ],
+    "seo_title": "Mac Menu Bar Calendar: Apps and Built-In Options"
+  },
+  {
     "slug": "mac-desktop-pets",
     "title": "Desktop Pets for Mac: Free Apps and a Pet in Your Notch",
     "desc": "Desktop pets for Mac: the apps worth trying, how to install them safely, whether they slow your Mac, and a pixel pet that lives in the MacBook notch.",
