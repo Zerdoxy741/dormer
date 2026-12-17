@@ -8,6 +8,12 @@ import { env } from "cloudflare:workers";
 const MAX_TITLE = 200;
 const MAX_BODY = 60_000;
 const KEEP_DAYS = 365; // durée de conservation annoncée sur la page de confidentialité
+const MAX_IMAGES = 10;
+const MAX_IMAGE_BYTES = 1_500_000; // décodée
+// 10 images de 1,5 Mo en base64 font un peu plus de 20 Mo : marge pour le JSON autour
+const MAX_REQUEST = 21_500_000;
+const MAX_REPLY = 5000;
+const USER_MARKER = "<!-- dormer-user -->";
 
 const gh = (path: string, init: RequestInit = {}) =>
 	fetch(`https://api.github.com${path}`, {
@@ -24,6 +30,89 @@ const gh = (path: string, init: RequestInit = {}) =>
 const json = (data: unknown, status = 200) =>
 	new Response(JSON.stringify(data), { status, headers: { "Content-Type": "application/json" } });
 
+type Upload = { type: string; data: string };
+type Prepared = { ext: "jpg" | "png"; data: string };
+
+const EXT: Record<string, "jpg" | "png"> = { "image/jpeg": "jpg", "image/png": "png" };
+const BASE64 = /^[A-Za-z0-9+/]+={0,2}$/;
+
+/// Vérifie le champ `images` (≤10, jpeg/png, ≤1,5 Mo décodée, signature du fichier) avant tout envoi.
+function checkImages(value: unknown): Prepared[] | Response {
+	if (value === undefined || value === null) return [];
+	if (!Array.isArray(value)) return json({ error: "images" }, 400);
+	if (value.length > MAX_IMAGES) return json({ error: "images-count" }, 413);
+	const out: Prepared[] = [];
+	for (const item of value as Partial<Upload>[]) {
+		if (!item || typeof item.type !== "string" || typeof item.data !== "string")
+			return json({ error: "images" }, 400);
+		const ext = EXT[item.type];
+		const data = item.data;
+		if (!ext || data.length < 16 || data.length % 4 !== 0 || !BASE64.test(data))
+			return json({ error: "image-type" }, 400);
+		const pad = data.endsWith("==") ? 2 : data.endsWith("=") ? 1 : 0;
+		if ((data.length / 4) * 3 - pad > MAX_IMAGE_BYTES) return json({ error: "image-size" }, 413);
+		const head = Array.from(atob(data.slice(0, 16)), (c) => c.charCodeAt(0));
+		const ok =
+			ext === "jpg"
+				? head[0] === 0xff && head[1] === 0xd8 && head[2] === 0xff
+				: head[0] === 0x89 && head[1] === 0x50 && head[2] === 0x4e && head[3] === 0x47;
+		if (!ok) return json({ error: "image-type" }, 400);
+		out.push({ ext, data });
+	}
+	return out;
+}
+
+/// Range les images dans le dépôt privé et renvoie la section « ### Captures » (ou "" sans image).
+async function storeImages(images: Prepared[]): Promise<string | null> {
+	if (!images.length) return "";
+	const dir = `images/${crypto.randomUUID()}`;
+	const lines: string[] = [];
+	for (const [i, img] of images.entries()) {
+		const path = `${dir}/${i + 1}.${img.ext}`;
+		const res = await gh(`/repos/${env.REPO}/contents/${path}`, {
+			method: "PUT",
+			body: JSON.stringify({ message: "capture", content: img.data }),
+		});
+		if (res.status !== 201 && res.status !== 200) return null;
+		lines.push(`![capture ${i + 1}](https://github.com/${env.REPO}/blob/main/${path}?raw=true)`);
+	}
+	return `\n\n### Captures\n\n${lines.join("\n")}`;
+}
+
+const hex = (bytes: Uint8Array) =>
+	Array.from(bytes, (b) => b.toString(16).padStart(2, "0")).join("");
+const sha256 = async (text: string) =>
+	hex(new Uint8Array(await crypto.subtle.digest("SHA-256", new TextEncoder().encode(text))));
+
+function sameHash(a: string, b: string): boolean {
+	let diff = a.length ^ b.length;
+	for (let i = 0; i < Math.max(a.length, b.length); i++)
+		diff |= (a.charCodeAt(i) || 0) ^ (b.charCodeAt(i) || 0);
+	return diff === 0;
+}
+
+let threadsReady = false;
+async function threadsTable(): Promise<void> {
+	if (threadsReady) return;
+	await env.STATS.exec(
+		"CREATE TABLE IF NOT EXISTS threads (token_hash TEXT PRIMARY KEY, issue INTEGER NOT NULL, created TEXT NOT NULL)",
+	);
+	threadsReady = true;
+}
+
+/// Contrôles communs : méthode, User-Agent, limite par adresse (clé propre à chaque route).
+async function guard(request: Request, method: string, route: string): Promise<Response | null> {
+	if (request.method !== method) return json({ error: "method" }, 405);
+	if (!request.headers.get("User-Agent")?.startsWith("Dormer"))
+		return json({ error: "client" }, 403);
+	const ip = request.headers.get("CF-Connecting-IP") ?? "?";
+	// Lectures (fil et images) : limite plus large, une réponse peut porter 10 images
+	const limiter = method === "GET" ? env.READ_LIMIT : env.LIMIT;
+	const { success } = await limiter.limit({ key: `${route}:${ip}` });
+	if (!success) return json({ error: "rate" }, 429);
+	return null;
+}
+
 async function receive(request: Request): Promise<Response> {
 	if (request.method !== "POST") return json({ error: "method" }, 405);
 	if (!request.headers.get("User-Agent")?.startsWith("Dormer-Diagnostics"))
@@ -35,8 +124,8 @@ async function receive(request: Request): Promise<Response> {
 	if (!success) return json({ error: "rate" }, 429);
 
 	const raw = await request.text();
-	if (raw.length > MAX_BODY + MAX_TITLE + 1000) return json({ error: "size" }, 413);
-	let data: { title?: unknown; body?: unknown };
+	if (raw.length > MAX_REQUEST) return json({ error: "size" }, 413);
+	let data: { title?: unknown; body?: unknown; images?: unknown; replies?: unknown };
 	try {
 		data = JSON.parse(raw);
 	} catch {
@@ -47,14 +136,200 @@ async function receive(request: Request): Promise<Response> {
 		return json({ error: "fields" }, 400);
 	if (title.length > MAX_TITLE || body.length > MAX_BODY) return json({ error: "size" }, 413);
 	if (!body.startsWith("## Diagnostic Dormer")) return json({ error: "format" }, 400);
+	const images = checkImages(data.images);
+	if (images instanceof Response) return images;
+
+	const captures = await storeImages(images);
+	if (captures === null) return json({ error: "github" }, 502);
 
 	const res = await gh(`/repos/${env.REPO}/issues`, {
 		method: "POST",
-		body: JSON.stringify({ title, body }),
+		body: JSON.stringify({ title, body: body + captures }),
 	});
 	if (res.status !== 201) return json({ error: "github", status: res.status }, 502);
 	const issue = (await res.json()) as { number?: number };
-	return json({ number: issue.number ?? 0 }, 201);
+	const number = issue.number ?? 0;
+	if (data.replies !== true) return json({ number }, 201);
+
+	const token = hex(crypto.getRandomValues(new Uint8Array(32)));
+	try {
+		await threadsTable();
+		await env.STATS.prepare("INSERT INTO threads (token_hash, issue, created) VALUES (?1, ?2, ?3)")
+			.bind(await sha256(token), number, new Date().toISOString())
+			.run();
+	} catch {
+		return json({ error: "storage" }, 502);
+	}
+	return json({ number, token }, 201);
+}
+
+// ── Réponses aux rapports (voir REPONSES.md) ───────────────────────────────────────────────
+
+type Thread = { issue: number };
+type Comment = {
+	id: number;
+	body?: string;
+	body_html?: string;
+	created_at: string;
+	author_association?: string;
+	user?: { login?: string };
+	issue_url?: string;
+};
+
+/// Code secret (Bearer) → ticket. 401 si le code est inconnu, 410 si le ticket est fermé ou effacé.
+async function authenticate(request: Request): Promise<Thread | Response> {
+	const token = /^Bearer ([0-9a-f]{64})$/.exec(request.headers.get("Authorization") ?? "")?.[1];
+	if (!token) return json({ error: "auth" }, 401);
+	await threadsTable();
+	const hash = await sha256(token);
+	const row = await env.STATS.prepare("SELECT token_hash, issue FROM threads WHERE token_hash = ?1")
+		.bind(hash)
+		.first<{ token_hash: string; issue: number }>();
+	if (!row || !sameHash(row.token_hash, hash)) return json({ error: "auth" }, 401);
+	const res = await gh(`/repos/${env.REPO}/issues/${row.issue}`);
+	if (res.status === 404 || res.status === 410) return json({ error: "gone" }, 410);
+	if (!res.ok) return json({ error: "github" }, 502);
+	const issue = (await res.json()) as { state?: string; title?: string };
+	if (issue.state !== "open" || issue.title === "[effacé]") return json({ error: "gone" }, 410);
+	return { issue: row.issue };
+}
+
+/// "dormer" (propriétaire du dépôt), "user" (écrit par le Worker, marqué) ou null (tout le reste).
+function kindOf(c: Comment): "dormer" | "user" | null {
+	if ((c.body ?? "").startsWith(USER_MARKER)) return "user";
+	const owner = env.REPO.split("/")[0].toLowerCase();
+	if (c.author_association === "OWNER" && c.user?.login?.toLowerCase() === owner) return "dormer";
+	return null;
+}
+
+const IMG_LINE =
+	/^\s*(?:!\[[^\]]*\]\([^)]*\)|<img\b[^>]*>)(?:\s*(?:!\[[^\]]*\]\([^)]*\)|<img\b[^>]*>))*\s*$/;
+
+function cleanBody(body: string): string {
+	return body
+		.replace(USER_MARKER, "")
+		.split(/\r?\n/)
+		.filter((l) => !IMG_LINE.test(l) && !/^#{1,6}\s*Captures\s*$/i.test(l.trim()))
+		.join("\n")
+		.replace(/\n{3,}/g, "\n\n")
+		.trim();
+}
+
+const imageSources = (html: string) =>
+	Array.from(html.matchAll(/<img\b[^>]*?\bsrc="([^"]+)"/gi), (m) => m[1].replaceAll("&amp;", "&"));
+
+const FULL = { Accept: "application/vnd.github.full+json" };
+
+/// GET /replies
+async function readReplies(request: Request): Promise<Response> {
+	const denied = await guard(request, "GET", "replies");
+	if (denied) return denied;
+	const thread = await authenticate(request);
+	if (thread instanceof Response) return thread;
+
+	const messages: unknown[] = [];
+	for (let page = 1; page <= 5; page++) {
+		const res = await gh(
+			`/repos/${env.REPO}/issues/${thread.issue}/comments?per_page=100&page=${page}`,
+			{
+				headers: FULL,
+			},
+		);
+		if (!res.ok) return json({ error: "github" }, 502);
+		const list = (await res.json()) as Comment[];
+		for (const c of list) {
+			const from = kindOf(c);
+			if (!from) continue;
+			messages.push({
+				id: c.id,
+				from,
+				body: cleanBody(c.body ?? ""),
+				created: c.created_at,
+				images: imageSources(c.body_html ?? "").length,
+			});
+		}
+		if (list.length < 100) break;
+	}
+	return json({ number: thread.issue, messages });
+}
+
+const SIGNED_HOST = /(^|\.)(github\.com|githubusercontent\.com)$/;
+
+/// GET /replies/image?comment=<id>&n=<index>
+async function readImage(request: Request): Promise<Response> {
+	const denied = await guard(request, "GET", "replies-image");
+	if (denied) return denied;
+	const thread = await authenticate(request);
+	if (thread instanceof Response) return thread;
+
+	const url = new URL(request.url);
+	const id = url.searchParams.get("comment") ?? "";
+	const n = url.searchParams.get("n") ?? "";
+	if (!/^\d{1,20}$/.test(id) || !/^\d{1,3}$/.test(n)) return json({ error: "params" }, 404);
+	const res = await gh(`/repos/${env.REPO}/issues/comments/${id}`, { headers: FULL });
+	if (!res.ok) return json({ error: "notfound" }, 404);
+	const c = (await res.json()) as Comment;
+	if (!c.issue_url?.endsWith(`/issues/${thread.issue}`) || !kindOf(c))
+		return json({ error: "notfound" }, 404);
+	const src = imageSources(c.body_html ?? "")[Number(n)];
+	if (!src) return json({ error: "notfound" }, 404);
+
+	let target: URL;
+	try {
+		target = new URL(src);
+	} catch {
+		return json({ error: "notfound" }, 404);
+	}
+	if (target.protocol !== "https:" || !SIGNED_HOST.test(target.hostname))
+		return json({ error: "notfound" }, 404);
+
+	// Images rangées par le Worker lui-même : on les relit avec la clé, par l'API du contenu
+	const own = new RegExp(
+		`^/${env.REPO}/(?:blob|raw)/[^/]+/(images/[0-9a-f-]{36}/\\d{1,2}\\.(?:jpg|png))$`,
+	).exec(target.pathname);
+	const img = own
+		? await gh(`/repos/${env.REPO}/contents/${own[1]}`, {
+				headers: { Accept: "application/vnd.github.raw+json" },
+			})
+		: await fetch(target, { headers: { "User-Agent": "Dormer-Diagnostics" } });
+	if (!img.ok) return json({ error: "notfound" }, 404);
+	let type = img.headers.get("Content-Type") ?? "";
+	if (own) type = own[1].endsWith(".png") ? "image/png" : "image/jpeg";
+	if (!type.startsWith("image/")) return json({ error: "notfound" }, 404);
+	return new Response(img.body, {
+		headers: { "Content-Type": type, "Cache-Control": "private, max-age=86400" },
+	});
+}
+
+/// POST /replies
+async function writeReply(request: Request): Promise<Response> {
+	const denied = await guard(request, "POST", "replies-post");
+	if (denied) return denied;
+	const raw = await request.text();
+	if (raw.length > MAX_REQUEST) return json({ error: "size" }, 413);
+	let data: { body?: unknown; images?: unknown };
+	try {
+		data = JSON.parse(raw);
+	} catch {
+		return json({ error: "json" }, 400);
+	}
+	const text = typeof data.body === "string" ? data.body.trim() : "";
+	if (!text) return json({ error: "fields" }, 400);
+	if (text.length > MAX_REPLY) return json({ error: "size" }, 413);
+	const images = checkImages(data.images);
+	if (images instanceof Response) return images;
+	const thread = await authenticate(request);
+	if (thread instanceof Response) return thread;
+
+	const captures = await storeImages(images);
+	if (captures === null) return json({ error: "github" }, 502);
+	const res = await gh(`/repos/${env.REPO}/issues/${thread.issue}/comments`, {
+		method: "POST",
+		body: JSON.stringify({ body: `${USER_MARKER}\n${text}${captures}` }),
+	});
+	if (res.status !== 201) return json({ error: "github", status: res.status }, 502);
+	const { id } = (await res.json()) as { id?: number };
+	return json({ id: id ?? 0 }, 201);
 }
 
 /// Une fois par jour : supprime les diagnostics de plus d'un an.
@@ -63,8 +338,16 @@ async function purge(): Promise<void> {
 	const q = encodeURIComponent(`repo:${env.REPO} is:issue created:<${before}`);
 	const res = await gh(`/search/issues?q=${q}&per_page=50`);
 	if (!res.ok) return;
-	const { items = [] } = (await res.json()) as { items?: { number: number; node_id: string }[] };
+	const { items = [] } = (await res.json()) as {
+		items?: { number: number; node_id: string; body?: string | null }[];
+	};
 	for (const issue of items) {
+		await purgeImages(issue.number, issue.body ?? "");
+		await threadsTable()
+			.then(() =>
+				env.STATS.prepare("DELETE FROM threads WHERE issue = ?1").bind(issue.number).run(),
+			)
+			.catch(() => {});
 		const del = await gh("/graphql", {
 			method: "POST",
 			body: JSON.stringify({
@@ -83,6 +366,31 @@ async function purge(): Promise<void> {
 				state: "closed",
 			}),
 		});
+	}
+}
+
+/// Supprime du dépôt les dossiers `images/<uuid>/` cités dans le ticket et ses commentaires.
+async function purgeImages(issue: number, body: string): Promise<void> {
+	const texts = [body];
+	for (let page = 1; page <= 5; page++) {
+		const res = await gh(`/repos/${env.REPO}/issues/${issue}/comments?per_page=100&page=${page}`);
+		if (!res.ok) break;
+		const list = (await res.json()) as Comment[];
+		for (const c of list) texts.push(c.body ?? "");
+		if (list.length < 100) break;
+	}
+	const dirs = new Set(
+		texts.flatMap((t) => Array.from(t.matchAll(/images\/([0-9a-f-]{36})\//g), (m) => m[1])),
+	);
+	for (const dir of dirs) {
+		const res = await gh(`/repos/${env.REPO}/contents/images/${dir}`);
+		if (!res.ok) continue;
+		const files = (await res.json()) as { path: string; sha: string }[];
+		for (const f of Array.isArray(files) ? files : [])
+			await gh(`/repos/${env.REPO}/contents/${f.path}`, {
+				method: "DELETE",
+				body: JSON.stringify({ message: "effacé", sha: f.sha }),
+			});
 	}
 }
 
@@ -185,6 +493,9 @@ export default {
 		if (url.pathname === "/hello") return hello(request);
 		if (url.pathname === "/feedback") return feedback(request);
 		if (url.pathname === "/stats") return stats(request);
+		if (url.pathname === "/replies")
+			return request.method === "POST" ? writeReply(request) : readReplies(request);
+		if (url.pathname === "/replies/image") return readImage(request);
 		return new Response("Dormer diagnostics", { status: 404 });
 	},
 	async scheduled(_event, _env, ctx) {
