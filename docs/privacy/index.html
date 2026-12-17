@@ -105,7 +105,7 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
 <header><div class="wrap narrow">
   <h1>Privacy</h1>
   <p class="lead">Dormer keeps almost everything on your Mac. Here is exactly what leaves it, and when.</p>
-  <p class="updated">Updated December 13, 2026</p>
+  <p class="updated">Updated December 17, 2026</p>
 </div></header>
 <main class="wrap narrow doc">
 <section>
@@ -159,17 +159,19 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
 <p>When you click <strong>Settings › About › Report a problem…</strong> and then <strong>Send</strong>, Dormer sends a diagnostic to its creator. Nothing leaves without that click, and you can read everything before it's sent.</p>
 <p><strong>What's sent:</strong></p>
 <ul>
-<li>what you write, and your first name if you give it (optional);</li>
+<li>what you write, your email (so you can get a reply), and your first name if you give it (optional);</li>
+<li>the screenshots or images you add yourself (10 at most), shrunk before sending;</li>
 <li>Dormer and macOS versions, Mac model, language;</li>
 <li>permissions granted to Dormer (Accessibility, Calendar);</li>
 <li>Dormer's settings: numbers, switches and short keywords only;</li>
 <li>Dormer's recent logs and a summary of its last crash, if any.</li>
 </ul>
-<p><strong>Removed before sending:</strong> file names, paths, your user name and full name, email addresses, links, Bluetooth and IP addresses, first names in device names ("Anna's AirPods"), the content of your images and of on-screen text, clipboard content, and free text in settings (city, song, companion name…). <a href="https://github.com/Zerdoxy741/dormer/tree/main/source">The code that does this cleaning is public.</a></p>
+<p><strong>Removed before sending:</strong> file names, paths, your user name and full name, other email addresses, links, Bluetooth and IP addresses, first names in device names ("Anna's AirPods"), the content of your images and of on-screen text, clipboard content, and free text in settings (city, song, companion name…). <a href="https://github.com/Zerdoxy741/dormer/tree/main/source">The code that does this cleaning is public.</a></p>
 <p><strong>The signature:</strong> each diagnostic carries a signature like <code>D-7F3A-91C2</code>. It's drawn at random on your Mac and only groups your diagnostics together. It has no link to your Mac or to you.</p>
 <p><strong>Where it goes:</strong> the diagnostic passes through <code>diag.dormernotch.com</code>, a small service hosted by Cloudflare that keeps nothing and doesn't log the content. It's then stored in a private GitHub repository (GitHub, Inc., United States) that only Dormer's creator can read. Your IP address is only used to limit sends per minute against spam. It isn't stored with the diagnostic.</p>
-<p><strong>How long:</strong> each diagnostic is deleted automatically one year after it was sent, or sooner if you ask.</p>
-<p><strong>Why:</strong> to understand and fix the problem you report. That's its only use, with the consent you give by clicking Send.</p>
+<p><strong>Replies:</strong> if you leave “Get the reply in Dormer” checked, the service gives your Mac a secret code tied to your diagnostic. Every hour, for 14 days after the last message, Dormer uses it to ask whether there's a reply. Only messages from Dormer's creator and your own come back. The service keeps only a fingerprint of this code, which has no other use.</p>
+<p><strong>How long:</strong> each diagnostic is deleted automatically one year after it was sent, with its images and replies, or sooner if you ask.</p>
+<p><strong>Why:</strong> to understand and fix the problem you report, and to reply to you. That's its only use, with the consent you give by clicking Send. Your email is used for nothing else: never ads or a mailing list.</p>
 
 <h2 id="statistics">Anonymous statistics</h2>
 <p>To know how many people use Dormer, the app sends to <code>diag.dormernotch.com</code>:</p>
@@ -210,7 +212,7 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
 </ul>
 
 <h2>Your rights</h2>
-<p>You can ask to see, correct or delete your diagnostics at any time. Email <a href="mailto:info@dormernotch.com">info@dormernotch.com</a> with your signature (shown in the diagnostic window). To get a new signature, reset Dormer's settings. You can also complain to your data protection authority.</p>
+<p>You can ask to see, correct or delete your diagnostics at any time. Email <a href="mailto:info@dormernotch.com">info@dormernotch.com</a> with your signature (shown in the diagnostic window) or the email you used. To get a new signature, reset Dormer's settings. You can also complain to your data protection authority.</p>
 <p>You can also object to a processing, ask to restrict it or get your data in a portable format, by writing to the same address.</p>
 <p>The controller of this data is Dormer's publisher: see the <a href="/legal/">legal notice</a>.</p>
 

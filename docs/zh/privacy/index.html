@@ -104,7 +104,7 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
 <header><div class="wrap narrow">
   <h1>隐私</h1>
   <p class="lead">Dormer 把几乎所有内容都留在你的 Mac 上。下面准确说明哪些内容会离开，以及何时离开。</p>
-  <p class="updated">更新于 2026年12月13日</p>
+  <p class="updated">更新于 2026 年 12 月 17 日</p>
 </div></header>
 <main class="wrap narrow doc">
 <section>
@@ -158,17 +158,19 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
 <p>当你点按<strong>设置 › 关于 › 报告问题…</strong>，然后点按<strong>发送</strong>时，Dormer 会把诊断信息发送给开发者。没有这一步就不会发送任何内容，发送前你可以查看全部内容。</p>
 <p><strong>发送的内容：</strong></p>
 <ul>
-<li>你写的内容，以及你提供的名字（可选）；</li>
+<li>你写的内容、你的邮箱（用于回复你），以及你填写的名字（可选）；</li>
+<li>你自己添加的截图或图片（最多 10 张），发送前会缩小；</li>
 <li>Dormer 和 macOS 的版本、Mac 型号、语言；</li>
 <li>授予 Dormer 的权限（辅助功能、日历）；</li>
 <li>Dormer 的设置：仅限数字、开关和简短关键词；</li>
 <li>Dormer 最近的日志，以及最近一次崩溃的摘要（如果有）。</li>
 </ul>
-<p><strong>发送前删除的内容：</strong>文件名、路径、你的用户名和全名、电子邮件地址、链接、蓝牙和 IP 地址、设备名称中的名字（“Anna 的 AirPods”）、你图片和屏幕文字的内容、剪贴板内容，以及设置中的自由文本（城市、歌曲、桌宠名字…）。<a href="https://github.com/Zerdoxy741/dormer/tree/main/source">执行这些清理的代码是公开的。</a></p>
+<p><strong>发送前会移除：</strong>文件名、路径、你的用户名和全名、其他邮箱地址、链接、蓝牙和 IP 地址、设备名称中的名字（“Anna 的 AirPods”）、你的图片和屏幕文字的内容、剪贴板内容，以及设置中的自由文本（城市、歌曲、伙伴名字……）。<a href="https://github.com/Zerdoxy741/dormer/tree/main/source">做这项清理的代码是公开的。</a></p>
 <p><strong>签名：</strong>每份诊断都带有类似 <code>D-7F3A-91C2</code> 的签名。它在你的 Mac 上随机生成，只用来把你的诊断归在一起。它与你的 Mac 或你本人没有任何关联。</p>
 <p><strong>发往哪里：</strong>诊断信息经过 <code>diag.dormernotch.com</code>，这是由 Cloudflare 托管的小型服务，不保存任何内容，也不记录内容。随后它被存入一个私有的 GitHub 仓库（GitHub, Inc.，美国），只有 Dormer 的开发者可以读取。你的 IP 地址只用于限制每分钟的发送次数以防垃圾信息，不会和诊断一起保存。</p>
-<p><strong>保存多久：</strong>每份诊断在发送一年后自动删除，如你要求则更早。</p>
-<p><strong>用途：</strong>用于理解和修复你报告的问题。这是它唯一的用途，依据是你点按“发送”时给出的同意。</p>
+<p><strong>回复：</strong>如果你保持勾选“在 Dormer 中接收回复”，服务会给你的 Mac 一个与你的诊断关联的密码。在最后一条消息之后的 14 天内，Dormer 每小时用它询问是否有回复。只有 Dormer 作者的消息和你自己的消息会传回。服务只保存这个密码的指纹，不作其他用途。</p>
+<p><strong>保存多久：</strong>每份诊断在发送一年后会连同其图片和回复一起自动删除，如果你要求，也可以更早删除。</p>
+<p><strong>用途：</strong>为了理解并修复你报告的问题，并回复你。这是唯一的用途，你点击“发送”即表示同意。你的邮箱不作他用：绝不用于广告或邮件列表。</p>
 
 <h2 id="statistics">匿名统计</h2>
 <p>为了了解有多少人在使用 Dormer，应用会向 <code>diag.dormernotch.com</code> 发送：</p>
@@ -209,7 +211,7 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
 </ul>
 
 <h2>你的权利</h2>
-<p>你可以随时要求查看、更正或删除你的诊断信息。请带上你的签名（显示在诊断窗口中）发邮件到 <a href="mailto:info@dormernotch.com">info@dormernotch.com</a>。要获得新的签名，请重置 Dormer 的设置。你也可以向所在地的数据保护机构投诉。</p>
+<p>你可以随时要求查看、更正或删除你的诊断。写信到 <a href="mailto:info@dormernotch.com">info@dormernotch.com</a>，并提供你的签名（显示在诊断窗口中）或你使用的邮箱。如需新的签名，请重置 Dormer 的设置。你也可以向数据保护机构投诉。</p>
 <p>你也可以写信到同一地址，反对某项处理、要求限制处理，或以可携带的格式获取你的数据。</p>
 <p>这些数据的控制者是 Dormer 的发布者：见<a href="/zh/legal/">法律声明</a>。</p>
 

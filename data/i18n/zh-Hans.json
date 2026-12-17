@@ -2956,5 +2956,13 @@
  "site.blog-mac-weather-widget.d5b2643695": "<a href=\"https://open-meteo.com/\">Open-Meteo</a>",
  "site.blog-mac-weather-widget.c3c50213b5": "<strong>免费试用 Dormer。</strong>适用于搭载 Apple 芯片、带刘海并运行 macOS 14.2 或更高版本的 MacBook。14 天 Dormer Pro 试用从你首次打开 Dormer 时开始。无需账户，无需银行卡。",
  "site.blog-mac-weather-widget.d75ac97287": "<a class=\"btn\" href=\"/\">获取 Dormer</a>",
- "site.blog-mac-weather-widget.40a74e1a2f": "<span>© 2026 Dormer</span> <a href=\"/\">返回 Dormer</a> <a href=\"/blog/\">博客</a> <a href=\"/compare/\">对比刘海应用</a> <a href=\"/changelog/\">版本</a> <a href=\"/privacy/\">隐私</a> <a href=\"https://github.com/Zerdoxy741/dormer\">GitHub</a>"
+ "site.blog-mac-weather-widget.40a74e1a2f": "<span>© 2026 Dormer</span> <a href=\"/\">返回 Dormer</a> <a href=\"/blog/\">博客</a> <a href=\"/compare/\">对比刘海应用</a> <a href=\"/changelog/\">版本</a> <a href=\"/privacy/\">隐私</a> <a href=\"https://github.com/Zerdoxy741/dormer\">GitHub</a>",
+ "site.privacy.c905302776": "更新于 2026 年 12 月 17 日",
+ "site.privacy.b2d64048d4": "你写的内容、你的邮箱（用于回复你），以及你填写的名字（可选）；",
+ "site.privacy.dd1152ffab": "你自己添加的截图或图片（最多 10 张），发送前会缩小；",
+ "site.privacy.098bd576dc": "<strong>发送前会移除：</strong>文件名、路径、你的用户名和全名、其他邮箱地址、链接、蓝牙和 IP 地址、设备名称中的名字（“Anna 的 AirPods”）、你的图片和屏幕文字的内容、剪贴板内容，以及设置中的自由文本（城市、歌曲、伙伴名字……）。<a href=\"https://github.com/Zerdoxy741/dormer/tree/main/source\">做这项清理的代码是公开的。</a>",
+ "site.privacy.00b5e23457": "<strong>回复：</strong>如果你保持勾选“在 Dormer 中接收回复”，服务会给你的 Mac 一个与你的诊断关联的密码。在最后一条消息之后的 14 天内，Dormer 每小时用它询问是否有回复。只有 Dormer 作者的消息和你自己的消息会传回。服务只保存这个密码的指纹，不作其他用途。",
+ "site.privacy.29f7bf4dfb": "<strong>保存多久：</strong>每份诊断在发送一年后会连同其图片和回复一起自动删除，如果你要求，也可以更早删除。",
+ "site.privacy.ee1706b563": "<strong>用途：</strong>为了理解并修复你报告的问题，并回复你。这是唯一的用途，你点击“发送”即表示同意。你的邮箱不作他用：绝不用于广告或邮件列表。",
+ "site.privacy.8a99b48324": "你可以随时要求查看、更正或删除你的诊断。写信到 <a href=\"mailto:info@dormernotch.com\">info@dormernotch.com</a>，并提供你的签名（显示在诊断窗口中）或你使用的邮箱。如需新的签名，请重置 Dormer 的设置。你也可以向数据保护机构投诉。"
 }

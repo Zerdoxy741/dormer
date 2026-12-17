@@ -104,7 +104,7 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
 <header><div class="wrap narrow">
   <h1>プライバシー</h1>
   <p class="lead">Dormer はほとんどすべてを Mac の中に留めます。何がいつ外に出るのかを、ここに正確に書きます。</p>
-  <p class="updated">2026年12月13日更新</p>
+  <p class="updated">2026年12月17日更新</p>
 </div></header>
 <main class="wrap narrow doc">
 <section>
@@ -158,17 +158,19 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
 <p><strong>設定 › 情報 › 問題を報告…</strong>をクリックしてから<strong>送信</strong>を押すと、Dormerは開発者に診断情報を送ります。この操作がなければ何も送られず、送信前に内容をすべて確認できます。</p>
 <p><strong>送信されるもの:</strong></p>
 <ul>
-<li>あなたが書いた内容と、入力した場合は名前（任意）</li>
+<li>あなたが書いた内容、メールアドレス（返信のため）、名前（任意、入力した場合）；</li>
+<li>あなた自身が追加したスクリーンショットや画像（最大 10 枚、送信前に縮小）；</li>
 <li>Dormer と macOS のバージョン、Mac のモデル、言語</li>
 <li>Dormer に付与された権限（アクセシビリティ、カレンダー）</li>
 <li>Dormer の設定: 数値、スイッチ、短いキーワードのみ</li>
 <li>Dormer の最近のログと、直近の予期しない終了の概要（ある場合）</li>
 </ul>
-<p><strong>送信前に削除されるもの:</strong> ファイル名、パス、ユーザ名とフルネーム、メールアドレス、リンク、Bluetooth と IP アドレス、デバイス名に含まれる名前（「Anna の AirPods」）、画像や画面上のテキストの内容、クリップボードの内容、設定の自由入力テキスト（都市、曲、ペットの名前など）。<a href="https://github.com/Zerdoxy741/dormer/tree/main/source">この処理を行うコードは公開されています。</a></p>
+<p><strong>送信前に取り除くもの：</strong>ファイル名、パス、ユーザー名とフルネーム、その他のメールアドレス、リンク、Bluetooth と IP アドレス、デバイス名に含まれる名前（「Anna の AirPods」）、画像や画面上のテキストの内容、クリップボードの内容、設定の自由入力テキスト（都市、曲、コンパニオンの名前など）。<a href="https://github.com/Zerdoxy741/dormer/tree/main/source">この処理のコードは公開されています。</a></p>
 <p><strong>署名:</strong> 各診断情報には <code>D-7F3A-91C2</code> のような署名が付きます。これは Mac 上でランダムに作られ、あなたの診断情報をまとめるためだけに使われます。あなたの Mac や、あなた自身とは結びつきません。</p>
 <p><strong>送信先:</strong> 診断情報は <code>diag.dormernotch.com</code> を通ります。これは Cloudflare 上の小さなサービスで、何も保存せず、内容も記録しません。その後、Dormer の作者だけが読める GitHub の非公開リポジトリ（GitHub, Inc.、米国）に保存されます。IP アドレスは、スパム対策として 1 分あたりの送信数を制限するためだけに使われ、診断情報とは一緒に保存されません。</p>
-<p><strong>保存期間:</strong> 各診断情報は、送信から 1 年後に自動的に削除されます。ご希望があればそれより早く削除します。</p>
-<p><strong>目的:</strong> あなたが報告した問題を理解し、修正するためです。それが唯一の用途であり、「送信」をクリックすることで同意したものとみなします。</p>
+<p><strong>返信：</strong>「返信を Dormer で受け取る」をオンのままにすると、サービスがあなたの診断に結びついた秘密のコードを Mac に渡します。最後のメッセージから 14 日間、1 時間ごとに Dormer はこのコードで返信があるか確認します。戻ってくるのは Dormer の作者のメッセージとあなた自身のメッセージだけです。サービスはこのコードの指紋だけを保存し、ほかの用途には使いません。</p>
+<p><strong>保存期間：</strong>各診断は送信から 1 年後に、画像や返信とともに自動で削除されます。依頼があればそれより早く削除します。</p>
+<p><strong>目的：</strong>報告された問題を理解して修正し、あなたに返信するためです。用途はそれだけで、「送信」をクリックすることで同意したことになります。メールアドレスはほかには使いません。広告やメーリングリストには決して使いません。</p>
 
 <h2 id="statistics">匿名の統計</h2>
 <p>Dormer を使っている人数を把握するため、アプリは <code>diag.dormernotch.com</code> に次を送ります。</p>
@@ -209,7 +211,7 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
 </ul>
 
 <h2>あなたの権利</h2>
-<p>診断情報の閲覧、訂正、削除をいつでも求めることができます。署名（診断ウィンドウに表示されます）を添えて <a href="mailto:info@dormernotch.com">info@dormernotch.com</a> までご連絡ください。新しい署名がほしい場合は、Dormer の設定をリセットしてください。お住まいの国のデータ保護当局に苦情を申し立てることもできます。</p>
+<p>診断の閲覧・訂正・削除はいつでも依頼できます。<a href="mailto:info@dormernotch.com">info@dormernotch.com</a> に、署名（診断ウィンドウに表示）または使用したメールアドレスを添えて連絡してください。新しい署名が必要なら、Dormer の設定をリセットしてください。データ保護当局に苦情を申し立てることもできます。</p>
 <p>同じアドレスに連絡すれば、処理への異議、処理の制限、持ち運びできる形式でのデータの受け取りも求められます。</p>
 <p>これらのデータの管理者は Dormer の発行者です。<a href="/ja/legal/">法的表示</a>をご覧ください。</p>
 

@@ -2956,5 +2956,13 @@
  "site.blog-mac-weather-widget.d5b2643695": "<a href=\"https://open-meteo.com/\">Open-Meteo</a>",
  "site.blog-mac-weather-widget.c3c50213b5": "<strong>Dormer を無料で試す。</strong>Apple シリコン搭載でノッチがあり、macOS 14.2 以降の MacBook 向け。14 日間の Dormer Pro 試用は、Dormer を初めて開いたときに始まります。アカウントもカードも不要です。",
  "site.blog-mac-weather-widget.d75ac97287": "<a class=\"btn\" href=\"/\">Dormer を入手</a>",
- "site.blog-mac-weather-widget.40a74e1a2f": "<span>© 2026 Dormer</span> <a href=\"/\">Dormer に戻る</a> <a href=\"/blog/\">ブログ</a> <a href=\"/compare/\">ノッチ App を比較</a> <a href=\"/changelog/\">バージョン</a> <a href=\"/privacy/\">プライバシー</a> <a href=\"https://github.com/Zerdoxy741/dormer\">GitHub</a>"
+ "site.blog-mac-weather-widget.40a74e1a2f": "<span>© 2026 Dormer</span> <a href=\"/\">Dormer に戻る</a> <a href=\"/blog/\">ブログ</a> <a href=\"/compare/\">ノッチ App を比較</a> <a href=\"/changelog/\">バージョン</a> <a href=\"/privacy/\">プライバシー</a> <a href=\"https://github.com/Zerdoxy741/dormer\">GitHub</a>",
+ "site.privacy.c905302776": "2026年12月17日更新",
+ "site.privacy.b2d64048d4": "あなたが書いた内容、メールアドレス（返信のため）、名前（任意、入力した場合）；",
+ "site.privacy.dd1152ffab": "あなた自身が追加したスクリーンショットや画像（最大 10 枚、送信前に縮小）；",
+ "site.privacy.098bd576dc": "<strong>送信前に取り除くもの：</strong>ファイル名、パス、ユーザー名とフルネーム、その他のメールアドレス、リンク、Bluetooth と IP アドレス、デバイス名に含まれる名前（「Anna の AirPods」）、画像や画面上のテキストの内容、クリップボードの内容、設定の自由入力テキスト（都市、曲、コンパニオンの名前など）。<a href=\"https://github.com/Zerdoxy741/dormer/tree/main/source\">この処理のコードは公開されています。</a>",
+ "site.privacy.00b5e23457": "<strong>返信：</strong>「返信を Dormer で受け取る」をオンのままにすると、サービスがあなたの診断に結びついた秘密のコードを Mac に渡します。最後のメッセージから 14 日間、1 時間ごとに Dormer はこのコードで返信があるか確認します。戻ってくるのは Dormer の作者のメッセージとあなた自身のメッセージだけです。サービスはこのコードの指紋だけを保存し、ほかの用途には使いません。",
+ "site.privacy.29f7bf4dfb": "<strong>保存期間：</strong>各診断は送信から 1 年後に、画像や返信とともに自動で削除されます。依頼があればそれより早く削除します。",
+ "site.privacy.ee1706b563": "<strong>目的：</strong>報告された問題を理解して修正し、あなたに返信するためです。用途はそれだけで、「送信」をクリックすることで同意したことになります。メールアドレスはほかには使いません。広告やメーリングリストには決して使いません。",
+ "site.privacy.8a99b48324": "診断の閲覧・訂正・削除はいつでも依頼できます。<a href=\"mailto:info@dormernotch.com\">info@dormernotch.com</a> に、署名（診断ウィンドウに表示）または使用したメールアドレスを添えて連絡してください。新しい署名が必要なら、Dormer の設定をリセットしてください。データ保護当局に苦情を申し立てることもできます。"
 }

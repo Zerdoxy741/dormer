@@ -12,7 +12,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent / "docs"
 SITE = "https://dormernotch.com"
 UPDATED = {"en": "Updated November 26, 2026", "fr": "Mis à jour le 26 novembre 2026"}
-UPDATED_PRIVACY = {"en": "Updated December 13, 2026", "fr": "Mis à jour le 13 décembre 2026"}
+UPDATED_PRIVACY = {"en": "Updated December 17, 2026", "fr": "Mis à jour le 17 décembre 2026"}
 UPDATED_TERMS = {"en": "Updated December 13, 2026", "fr": "Mis à jour le 13 décembre 2026"}
 UPDATED_LEGAL = {"en": "Updated December 8, 2026", "fr": "Mis à jour le 8 décembre 2026"}
 CONTACT = '<a href="mailto:info@dormernotch.com">info@dormernotch.com</a>'
@@ -193,17 +193,19 @@ PRIVACY = {
 <p>Quand tu cliques sur <strong>Réglages › À propos › Signaler un problème…</strong>, puis sur <strong>Envoyer</strong>, Dormer envoie un diagnostic à son créateur. Rien ne part sans ce clic, et tu peux relire tout le contenu avant l'envoi.</p>
 <p><strong>Ce qui part :</strong></p>
 <ul>
-<li>ce que tu écris, et ton prénom si tu le donnes (c'est facultatif) ;</li>
+<li>ce que tu écris, ton e-mail (pour pouvoir te répondre), et ton prénom si tu le donnes (c'est facultatif) ;</li>
+<li>les captures ou images que tu ajoutes toi-même (10 au plus), réduites avant l'envoi ;</li>
 <li>les versions de Dormer et de macOS, le modèle du Mac, la langue ;</li>
 <li>les autorisations accordées à Dormer (Accessibilité, Calendrier) ;</li>
 <li>les réglages de Dormer : nombres, interrupteurs et petits mots-clés seulement ;</li>
 <li>les derniers journaux de Dormer et le résumé de son dernier plantage, s'il y en a un.</li>
 </ul>
-<p><strong>Ce qui est retiré avant l'envoi :</strong> les noms de fichiers, les chemins, ton nom d'utilisateur et ton nom complet, les adresses e-mail, les liens, les adresses Bluetooth et IP, les prénoms dans les noms d'appareils (« AirPods de… »), le contenu de tes images et du texte lu à l'écran, le contenu du presse-papiers, et les textes libres des réglages (ville, morceau, nom du compagnon…). <a href="{SOURCE}">Le code qui fait ce nettoyage est public.</a></p>
+<p><strong>Ce qui est retiré avant l'envoi :</strong> les noms de fichiers, les chemins, ton nom d'utilisateur et ton nom complet, les autres adresses e-mail, les liens, les adresses Bluetooth et IP, les prénoms dans les noms d'appareils (« AirPods de… »), le contenu de tes images et du texte lu à l'écran, le contenu du presse-papiers, et les textes libres des réglages (ville, morceau, nom du compagnon…). <a href="{SOURCE}">Le code qui fait ce nettoyage est public.</a></p>
 <p><strong>La signature :</strong> chaque diagnostic porte une signature comme <code>D-7F3A-91C2</code>. Elle est tirée au hasard sur ton Mac et sert seulement à regrouper tes diagnostics. Elle n'a aucun lien avec ton Mac ni avec toi.</p>
 <p><strong>Où il va :</strong> le diagnostic passe par <code>diag.dormernotch.com</code>, un petit service hébergé chez Cloudflare qui ne garde rien et ne journalise pas le contenu. Il est ensuite rangé dans un dépôt privé sur GitHub (GitHub, Inc., États-Unis), que seul le créateur de Dormer peut lire. Ton adresse IP sert seulement à limiter le nombre d'envois par minute, contre le spam. Elle n'est pas enregistrée avec le diagnostic.</p>
-<p><strong>Combien de temps :</strong> chaque diagnostic est effacé automatiquement un an après son envoi, ou plus tôt si tu le demandes.</p>
-<p><strong>Pourquoi :</strong> pour comprendre et corriger le problème que tu signales. C'est la seule utilisation, avec ton accord, que tu donnes en cliquant sur Envoyer.</p>
+<p><strong>Les réponses :</strong> si tu laisses cochée la case « Recevoir la réponse dans Dormer », le service donne à ton Mac un code secret lié à ton diagnostic. Toutes les heures, pendant 14 jours après le dernier message, Dormer s'en sert pour demander s'il y a une réponse. Seuls les messages du créateur de Dormer et les tiens reviennent. Le service ne garde qu'une empreinte de ce code, qui ne sert à rien d'autre.</p>
+<p><strong>Combien de temps :</strong> chaque diagnostic est effacé automatiquement un an après son envoi, avec ses images et ses réponses, ou plus tôt si tu le demandes.</p>
+<p><strong>Pourquoi :</strong> pour comprendre et corriger le problème que tu signales, et te répondre. C'est la seule utilisation, avec ton accord, que tu donnes en cliquant sur Envoyer. Ton e-mail ne sert qu'à ça : jamais de publicité ni de liste de diffusion.</p>
 
 <h2 id="statistiques">Statistiques anonymes</h2>
 <p>Pour savoir combien de personnes utilisent Dormer, l'app envoie à <code>diag.dormernotch.com</code> :</p>
@@ -244,7 +246,7 @@ PRIVACY = {
 </ul>
 
 <h2>Tes droits</h2>
-<p>Tu peux demander à voir, corriger ou effacer tes diagnostics à tout moment. Écris à {CONTACT} en donnant ta signature (affichée dans la fenêtre du diagnostic). Pour obtenir une nouvelle signature, efface les réglages de Dormer. Tu peux aussi adresser une réclamation à la CNIL.</p>
+<p>Tu peux demander à voir, corriger ou effacer tes diagnostics à tout moment. Écris à {CONTACT} en donnant ta signature (affichée dans la fenêtre du diagnostic) ou l'e-mail que tu as utilisé. Pour obtenir une nouvelle signature, efface les réglages de Dormer. Tu peux aussi adresser une réclamation à la CNIL.</p>
 <p>Tu peux aussi t'opposer à un traitement, demander à le limiter ou recevoir tes données dans un format lisible, en écrivant à la même adresse.</p>
 <p>Le responsable de ces données est l'éditeur de Dormer : voir les <a href="{PATHS['legal']['fr']}">mentions légales</a>.</p>
 
@@ -303,17 +305,19 @@ PRIVACY = {
 <p>When you click <strong>Settings › About › Report a problem…</strong> and then <strong>Send</strong>, Dormer sends a diagnostic to its creator. Nothing leaves without that click, and you can read everything before it's sent.</p>
 <p><strong>What's sent:</strong></p>
 <ul>
-<li>what you write, and your first name if you give it (optional);</li>
+<li>what you write, your email (so you can get a reply), and your first name if you give it (optional);</li>
+<li>the screenshots or images you add yourself (10 at most), shrunk before sending;</li>
 <li>Dormer and macOS versions, Mac model, language;</li>
 <li>permissions granted to Dormer (Accessibility, Calendar);</li>
 <li>Dormer's settings: numbers, switches and short keywords only;</li>
 <li>Dormer's recent logs and a summary of its last crash, if any.</li>
 </ul>
-<p><strong>Removed before sending:</strong> file names, paths, your user name and full name, email addresses, links, Bluetooth and IP addresses, first names in device names ("Anna's AirPods"), the content of your images and of on-screen text, clipboard content, and free text in settings (city, song, companion name…). <a href="{SOURCE}">The code that does this cleaning is public.</a></p>
+<p><strong>Removed before sending:</strong> file names, paths, your user name and full name, other email addresses, links, Bluetooth and IP addresses, first names in device names ("Anna's AirPods"), the content of your images and of on-screen text, clipboard content, and free text in settings (city, song, companion name…). <a href="{SOURCE}">The code that does this cleaning is public.</a></p>
 <p><strong>The signature:</strong> each diagnostic carries a signature like <code>D-7F3A-91C2</code>. It's drawn at random on your Mac and only groups your diagnostics together. It has no link to your Mac or to you.</p>
 <p><strong>Where it goes:</strong> the diagnostic passes through <code>diag.dormernotch.com</code>, a small service hosted by Cloudflare that keeps nothing and doesn't log the content. It's then stored in a private GitHub repository (GitHub, Inc., United States) that only Dormer's creator can read. Your IP address is only used to limit sends per minute against spam. It isn't stored with the diagnostic.</p>
-<p><strong>How long:</strong> each diagnostic is deleted automatically one year after it was sent, or sooner if you ask.</p>
-<p><strong>Why:</strong> to understand and fix the problem you report. That's its only use, with the consent you give by clicking Send.</p>
+<p><strong>Replies:</strong> if you leave “Get the reply in Dormer” checked, the service gives your Mac a secret code tied to your diagnostic. Every hour, for 14 days after the last message, Dormer uses it to ask whether there's a reply. Only messages from Dormer's creator and your own come back. The service keeps only a fingerprint of this code, which has no other use.</p>
+<p><strong>How long:</strong> each diagnostic is deleted automatically one year after it was sent, with its images and replies, or sooner if you ask.</p>
+<p><strong>Why:</strong> to understand and fix the problem you report, and to reply to you. That's its only use, with the consent you give by clicking Send. Your email is used for nothing else: never ads or a mailing list.</p>
 
 <h2 id="statistics">Anonymous statistics</h2>
 <p>To know how many people use Dormer, the app sends to <code>diag.dormernotch.com</code>:</p>
@@ -354,7 +358,7 @@ PRIVACY = {
 </ul>
 
 <h2>Your rights</h2>
-<p>You can ask to see, correct or delete your diagnostics at any time. Email {CONTACT} with your signature (shown in the diagnostic window). To get a new signature, reset Dormer's settings. You can also complain to your data protection authority.</p>
+<p>You can ask to see, correct or delete your diagnostics at any time. Email {CONTACT} with your signature (shown in the diagnostic window) or the email you used. To get a new signature, reset Dormer's settings. You can also complain to your data protection authority.</p>
 <p>You can also object to a processing, ask to restrict it or get your data in a portable format, by writing to the same address.</p>
 <p>The controller of this data is Dormer's publisher: see the <a href="{PATHS['legal']['en']}">legal notice</a>.</p>
 

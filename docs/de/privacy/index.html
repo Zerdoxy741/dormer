@@ -104,7 +104,7 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
 <header><div class="wrap narrow">
   <h1>Datenschutz</h1>
   <p class="lead">Dormer behält fast alles auf deinem Mac. Hier steht genau, was ihn verlässt und wann.</p>
-  <p class="updated">Stand: 13. Dezember 2026</p>
+  <p class="updated">Aktualisiert am 17. Dezember 2026</p>
 </div></header>
 <main class="wrap narrow doc">
 <section>
@@ -158,17 +158,19 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
 <p>Wenn du auf <strong>Einstellungen › Über › Problem melden…</strong> und dann auf <strong>Senden</strong> klickst, schickt Dormer eine Diagnose an seinen Entwickler. Ohne diesen Klick geht nichts raus, und du kannst vor dem Senden alles lesen.</p>
 <p><strong>Was gesendet wird:</strong></p>
 <ul>
-<li>was du schreibst, und dein Vorname, wenn du ihn angibst (optional);</li>
+<li>was du schreibst, deine E-Mail (damit du eine Antwort bekommst) und deinen Vornamen, wenn du ihn angibst (optional);</li>
+<li>die Screenshots oder Bilder, die du selbst hinzufügst (höchstens 10), vor dem Senden verkleinert;</li>
 <li>Versionen von Dormer und macOS, Mac-Modell, Sprache;</li>
 <li>Berechtigungen, die Dormer erteilt wurden (Bedienungshilfen, Kalender);</li>
 <li>Einstellungen von Dormer: nur Zahlen, Schalter und kurze Schlüsselwörter;</li>
 <li>die letzten Protokolle von Dormer und eine Zusammenfassung des letzten Absturzes, falls vorhanden.</li>
 </ul>
-<p><strong>Vor dem Senden entfernt:</strong> Dateinamen, Pfade, dein Benutzername und vollständiger Name, E-Mail-Adressen, Links, Bluetooth- und IP-Adressen, Vornamen in Gerätenamen („Annas AirPods“), der Inhalt deiner Bilder und von Text auf dem Bildschirm, Zwischenablage-Inhalte und Freitext in den Einstellungen (Stadt, Song, Name des Begleiters…). <a href="https://github.com/Zerdoxy741/dormer/tree/main/source">Der Code, der diese Bereinigung durchführt, ist öffentlich.</a></p>
+<p><strong>Vor dem Senden entfernt:</strong> Dateinamen, Pfade, dein Benutzername und vollständiger Name, andere E-Mail-Adressen, Links, Bluetooth- und IP-Adressen, Vornamen in Gerätenamen („Annas AirPods“), der Inhalt deiner Bilder und des Bildschirmtexts, der Inhalt der Zwischenablage sowie freie Texte in den Einstellungen (Stadt, Song, Name des Begleiters …). <a href="https://github.com/Zerdoxy741/dormer/tree/main/source">Der Code für diese Bereinigung ist öffentlich.</a></p>
 <p><strong>Die Signatur:</strong> Jede Diagnose trägt eine Signatur wie <code>D-7F3A-91C2</code>. Sie wird auf deinem Mac zufällig gezogen und fasst nur deine Diagnosen zusammen. Sie hat keinen Bezug zu deinem Mac oder zu dir.</p>
 <p><strong>Wohin sie geht:</strong> Die Diagnose läuft über <code>diag.dormernotch.com</code>, einen kleinen, von Cloudflare gehosteten Dienst, der nichts speichert und den Inhalt nicht protokolliert. Danach wird sie in einem privaten GitHub-Repository (GitHub, Inc., USA) abgelegt, das nur der Entwickler von Dormer lesen kann. Deine IP-Adresse dient nur dazu, Sendungen pro Minute gegen Spam zu begrenzen. Sie wird nicht mit der Diagnose gespeichert.</p>
-<p><strong>Wie lange:</strong> Jede Diagnose wird ein Jahr nach dem Senden automatisch gelöscht, auf Wunsch auch früher.</p>
-<p><strong>Wozu:</strong> um das gemeldete Problem zu verstehen und zu beheben. Das ist ihre einzige Verwendung, mit der Einwilligung, die du durch Klick auf Senden gibst.</p>
+<p><strong>Antworten:</strong> Wenn du „Antwort in Dormer erhalten“ angehakt lässt, gibt der Dienst deinem Mac einen geheimen Code, der mit deiner Diagnose verknüpft ist. Stündlich, 14 Tage lang nach der letzten Nachricht, fragt Dormer damit nach, ob es eine Antwort gibt. Nur Nachrichten vom Entwickler von Dormer und deine eigenen kommen zurück. Der Dienst speichert nur einen Fingerabdruck dieses Codes, der keinem anderen Zweck dient.</p>
+<p><strong>Wie lange:</strong> Jede Diagnose wird ein Jahr nach dem Senden automatisch gelöscht, mit ihren Bildern und Antworten, oder früher, wenn du es verlangst.</p>
+<p><strong>Warum:</strong> um das gemeldete Problem zu verstehen und zu beheben und dir zu antworten. Das ist die einzige Verwendung, mit der Zustimmung, die du durch Klicken auf Senden gibst. Deine E-Mail wird für nichts anderes verwendet: nie für Werbung oder einen Newsletter.</p>
 
 <h2 id="statistics">Anonyme Statistiken</h2>
 <p>Um zu wissen, wie viele Menschen Dormer nutzen, sendet die App an <code>diag.dormernotch.com</code>:</p>
@@ -209,7 +211,7 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
 </ul>
 
 <h2>Deine Rechte</h2>
-<p>Du kannst jederzeit verlangen, deine Diagnosen einzusehen, zu berichtigen oder zu löschen. Schreib an <a href="mailto:info@dormernotch.com">info@dormernotch.com</a> mit deiner Signatur (im Diagnosefenster angezeigt). Für eine neue Signatur setz die Einstellungen von Dormer zurück. Du kannst dich auch bei deiner Datenschutzbehörde beschweren.</p>
+<p>Du kannst jederzeit verlangen, deine Diagnosen einzusehen, zu berichtigen oder zu löschen. Schreib an <a href="mailto:info@dormernotch.com">info@dormernotch.com</a> mit deiner Signatur (im Diagnosefenster angezeigt) oder der verwendeten E-Mail. Für eine neue Signatur setzt du die Einstellungen von Dormer zurück. Du kannst dich auch bei deiner Datenschutzbehörde beschweren.</p>
 <p>Du kannst auch einer Verarbeitung widersprechen, ihre Einschränkung verlangen oder deine Daten in einem übertragbaren Format erhalten, indem du an dieselbe Adresse schreibst.</p>
 <p>Verantwortlich für diese Daten ist der Herausgeber von Dormer: siehe das <a href="/de/legal/">Impressum</a>.</p>
 

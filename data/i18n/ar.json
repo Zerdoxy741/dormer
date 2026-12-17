@@ -2956,5 +2956,13 @@
  "site.blog-mac-weather-widget.d5b2643695": "<a href=\"https://open-meteo.com/\">Open-Meteo</a>",
  "site.blog-mac-weather-widget.c3c50213b5": "<strong>جرّب Dormer مجانًا.</strong> لأجهزة MacBook بشريحة Apple ونوتش، مع macOS 14.2 أو أحدث. تبدأ تجربة Dormer Pro لمدة 14 يومًا عند فتح Dormer أول مرة. بلا حساب وبلا بطاقة.",
  "site.blog-mac-weather-widget.d75ac97287": "<a class=\"btn\" href=\"/\">احصل على Dormer</a>",
- "site.blog-mac-weather-widget.40a74e1a2f": "<span>© 2026 Dormer</span> <a href=\"/\">العودة إلى Dormer</a> <a href=\"/blog/\">المدونة</a> <a href=\"/compare/\">قارن تطبيقات النوتش</a> <a href=\"/changelog/\">الإصدارات</a> <a href=\"/privacy/\">الخصوصية</a> <a href=\"https://github.com/Zerdoxy741/dormer\">GitHub</a>"
+ "site.blog-mac-weather-widget.40a74e1a2f": "<span>© 2026 Dormer</span> <a href=\"/\">العودة إلى Dormer</a> <a href=\"/blog/\">المدونة</a> <a href=\"/compare/\">قارن تطبيقات النوتش</a> <a href=\"/changelog/\">الإصدارات</a> <a href=\"/privacy/\">الخصوصية</a> <a href=\"https://github.com/Zerdoxy741/dormer\">GitHub</a>",
+ "site.privacy.c905302776": "آخر تحديث: 17 ديسمبر 2026",
+ "site.privacy.b2d64048d4": "ما تكتبه، وبريدك الإلكتروني (لتلقي الرد)، واسمك الأول إن أعطيته (اختياري)؛",
+ "site.privacy.dd1152ffab": "لقطات الشاشة أو الصور التي تضيفها بنفسك (10 كحد أقصى)، بعد تصغيرها قبل الإرسال؛",
+ "site.privacy.098bd576dc": "<strong>ما يُحذف قبل الإرسال:</strong> أسماء الملفات، والمسارات، واسم المستخدم والاسم الكامل، وعناوين البريد الإلكتروني الأخرى، والروابط، وعناوين Bluetooth وIP، والأسماء الواردة في أسماء الأجهزة («AirPods آنا»)، ومحتوى صورك والنص الظاهر على الشاشة، ومحتوى الحافظة، والنصوص الحرة في الإعدادات (المدينة، الأغنية، اسم الرفيق…). <a href=\"https://github.com/Zerdoxy741/dormer/tree/main/source\">الكود الذي يقوم بهذا التنظيف عام.</a>",
+ "site.privacy.00b5e23457": "<strong>الردود:</strong> إذا تركت خيار «تلقي الرد في Dormer» محددًا، تعطي الخدمة جهاز Mac رمزًا سريًا مرتبطًا بتشخيصك. كل ساعة، طوال 14 يومًا بعد آخر رسالة، يستخدمه Dormer للسؤال إن كان هناك رد. لا يعود إلا رسائل منشئ Dormer ورسائلك أنت. لا تحتفظ الخدمة إلا ببصمة هذا الرمز، ولا تُستخدم لأي شيء آخر.",
+ "site.privacy.29f7bf4dfb": "<strong>إلى متى:</strong> يُحذف كل تشخيص تلقائيًا بعد عام من إرساله، مع صوره وردوده، أو قبل ذلك إن طلبت.",
+ "site.privacy.ee1706b563": "<strong>لماذا:</strong> لفهم المشكلة التي تبلغ عنها وإصلاحها، والرد عليك. هذا هو الاستخدام الوحيد، بموافقتك التي تعطيها بالنقر على إرسال. لا يُستخدم بريدك الإلكتروني لأي شيء آخر: لا إعلانات ولا قوائم بريدية أبدًا.",
+ "site.privacy.8a99b48324": "يمكنك في أي وقت طلب الاطلاع على تشخيصاتك أو تصحيحها أو حذفها. راسل <a href=\"mailto:info@dormernotch.com\">info@dormernotch.com</a> مع ذكر توقيعك (الظاهر في نافذة التشخيص) أو البريد الإلكتروني الذي استخدمته. للحصول على توقيع جديد، أعد ضبط إعدادات Dormer. ويمكنك أيضًا تقديم شكوى إلى سلطة حماية البيانات."
 }

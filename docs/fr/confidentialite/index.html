@@ -105,7 +105,7 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
 <header><div class="wrap narrow">
   <h1>Confidentialité</h1>
   <p class="lead">Dormer garde presque tout sur ton Mac. Voici exactement ce qui en sort, et quand.</p>
-  <p class="updated">Mis à jour le 13 décembre 2026</p>
+  <p class="updated">Mis à jour le 17 décembre 2026</p>
 </div></header>
 <main class="wrap narrow doc">
 <section>
@@ -159,17 +159,19 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
 <p>Quand tu cliques sur <strong>Réglages › À propos › Signaler un problème…</strong>, puis sur <strong>Envoyer</strong>, Dormer envoie un diagnostic à son créateur. Rien ne part sans ce clic, et tu peux relire tout le contenu avant l'envoi.</p>
 <p><strong>Ce qui part :</strong></p>
 <ul>
-<li>ce que tu écris, et ton prénom si tu le donnes (c'est facultatif) ;</li>
+<li>ce que tu écris, ton e-mail (pour pouvoir te répondre), et ton prénom si tu le donnes (c'est facultatif) ;</li>
+<li>les captures ou images que tu ajoutes toi-même (10 au plus), réduites avant l'envoi ;</li>
 <li>les versions de Dormer et de macOS, le modèle du Mac, la langue ;</li>
 <li>les autorisations accordées à Dormer (Accessibilité, Calendrier) ;</li>
 <li>les réglages de Dormer : nombres, interrupteurs et petits mots-clés seulement ;</li>
 <li>les derniers journaux de Dormer et le résumé de son dernier plantage, s'il y en a un.</li>
 </ul>
-<p><strong>Ce qui est retiré avant l'envoi :</strong> les noms de fichiers, les chemins, ton nom d'utilisateur et ton nom complet, les adresses e-mail, les liens, les adresses Bluetooth et IP, les prénoms dans les noms d'appareils (« AirPods de… »), le contenu de tes images et du texte lu à l'écran, le contenu du presse-papiers, et les textes libres des réglages (ville, morceau, nom du compagnon…). <a href="https://github.com/Zerdoxy741/dormer/tree/main/source">Le code qui fait ce nettoyage est public.</a></p>
+<p><strong>Ce qui est retiré avant l'envoi :</strong> les noms de fichiers, les chemins, ton nom d'utilisateur et ton nom complet, les autres adresses e-mail, les liens, les adresses Bluetooth et IP, les prénoms dans les noms d'appareils (« AirPods de… »), le contenu de tes images et du texte lu à l'écran, le contenu du presse-papiers, et les textes libres des réglages (ville, morceau, nom du compagnon…). <a href="https://github.com/Zerdoxy741/dormer/tree/main/source">Le code qui fait ce nettoyage est public.</a></p>
 <p><strong>La signature :</strong> chaque diagnostic porte une signature comme <code>D-7F3A-91C2</code>. Elle est tirée au hasard sur ton Mac et sert seulement à regrouper tes diagnostics. Elle n'a aucun lien avec ton Mac ni avec toi.</p>
 <p><strong>Où il va :</strong> le diagnostic passe par <code>diag.dormernotch.com</code>, un petit service hébergé chez Cloudflare qui ne garde rien et ne journalise pas le contenu. Il est ensuite rangé dans un dépôt privé sur GitHub (GitHub, Inc., États-Unis), que seul le créateur de Dormer peut lire. Ton adresse IP sert seulement à limiter le nombre d'envois par minute, contre le spam. Elle n'est pas enregistrée avec le diagnostic.</p>
-<p><strong>Combien de temps :</strong> chaque diagnostic est effacé automatiquement un an après son envoi, ou plus tôt si tu le demandes.</p>
-<p><strong>Pourquoi :</strong> pour comprendre et corriger le problème que tu signales. C'est la seule utilisation, avec ton accord, que tu donnes en cliquant sur Envoyer.</p>
+<p><strong>Les réponses :</strong> si tu laisses cochée la case « Recevoir la réponse dans Dormer », le service donne à ton Mac un code secret lié à ton diagnostic. Toutes les heures, pendant 14 jours après le dernier message, Dormer s'en sert pour demander s'il y a une réponse. Seuls les messages du créateur de Dormer et les tiens reviennent. Le service ne garde qu'une empreinte de ce code, qui ne sert à rien d'autre.</p>
+<p><strong>Combien de temps :</strong> chaque diagnostic est effacé automatiquement un an après son envoi, avec ses images et ses réponses, ou plus tôt si tu le demandes.</p>
+<p><strong>Pourquoi :</strong> pour comprendre et corriger le problème que tu signales, et te répondre. C'est la seule utilisation, avec ton accord, que tu donnes en cliquant sur Envoyer. Ton e-mail ne sert qu'à ça : jamais de publicité ni de liste de diffusion.</p>
 
 <h2 id="statistiques">Statistiques anonymes</h2>
 <p>Pour savoir combien de personnes utilisent Dormer, l'app envoie à <code>diag.dormernotch.com</code> :</p>
@@ -210,7 +212,7 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
 </ul>
 
 <h2>Tes droits</h2>
-<p>Tu peux demander à voir, corriger ou effacer tes diagnostics à tout moment. Écris à <a href="mailto:info@dormernotch.com">info@dormernotch.com</a> en donnant ta signature (affichée dans la fenêtre du diagnostic). Pour obtenir une nouvelle signature, efface les réglages de Dormer. Tu peux aussi adresser une réclamation à la CNIL.</p>
+<p>Tu peux demander à voir, corriger ou effacer tes diagnostics à tout moment. Écris à <a href="mailto:info@dormernotch.com">info@dormernotch.com</a> en donnant ta signature (affichée dans la fenêtre du diagnostic) ou l'e-mail que tu as utilisé. Pour obtenir une nouvelle signature, efface les réglages de Dormer. Tu peux aussi adresser une réclamation à la CNIL.</p>
 <p>Tu peux aussi t'opposer à un traitement, demander à le limiter ou recevoir tes données dans un format lisible, en écrivant à la même adresse.</p>
 <p>Le responsable de ces données est l'éditeur de Dormer : voir les <a href="/fr/mentions-legales/">mentions légales</a>.</p>
 
