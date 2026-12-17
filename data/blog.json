@@ -167,6 +167,7 @@
     "title": "Mac Volume Mixer: Set the Volume of Each App",
     "desc": "macOS has no volume mixer. Compare four Mac sound mixer apps, free and paid, and set a different volume for each app.",
     "date": "2026-11-27",
+    "modified": "2026-12-15",
     "cover": "cover.jpg",
     "cover_alt": "Abstract volume sliders arranged around a MacBook notch",
     "cover_size": [
