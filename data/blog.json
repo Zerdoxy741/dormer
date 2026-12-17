@@ -1,5 +1,18 @@
 [
   {
+    "slug": "mac-weather-widget",
+    "title": "Mac Weather Widget: Desktop, Menu Bar and Notch",
+    "desc": "Mac weather widget: add one to the desktop, show the weather in the menu bar, try free apps, and get rain alerts in the MacBook notch.",
+    "date": "2026-12-17",
+    "cover": "cover.jpg",
+    "cover_alt": "A Mac menu bar with a weather chip open into an hourly forecast, next to a desk card showing a sun, a cloud and rain",
+    "cover_size": [
+      1260,
+      720
+    ],
+    "seo_title": "Mac Weather Widget: Desktop, Menu Bar, Notch"
+  },
+  {
     "slug": "mac-menu-bar-calendar",
     "title": "Mac Menu Bar Calendar: How to See Your Day at a Glance",
     "desc": "Mac menu bar calendar: what macOS already shows, the free and paid apps worth trying, how to join meetings, and a calendar in the MacBook notch.",
@@ -26,7 +39,8 @@
     "seo_title": "Desktop Pets for Mac: Free Apps and a Notch Pet"
   },
   {
-    "slug": "best-mac-notch-apps", "en_only": true,
+    "slug": "best-mac-notch-apps",
+    "en_only": true,
     "title": "Best Mac Notch Apps in 2026, Compared",
     "desc": "Seven Mac notch apps compared: Dormer (ours), NotchNook, Alcove, Boring Notch, DynamicLake, MediaMate and TopNotch. Prices checked December 2026.",
     "date": "2026-12-14",
@@ -39,7 +53,8 @@
     "seo_title": "Best Mac Notch Apps in 2026"
   },
   {
-    "slug": "notchnook-alternative", "en_only": true,
+    "slug": "notchnook-alternative",
+    "en_only": true,
     "title": "NotchNook Alternative: Dormer vs NotchNook",
     "desc": "Looking for a NotchNook alternative? Dormer and NotchNook compared: price, trial, macOS, features, and when NotchNook is the better pick.",
     "date": "2026-12-14",
@@ -52,7 +67,8 @@
     "seo_title": "NotchNook Alternative: Dormer vs NotchNook"
   },
   {
-    "slug": "alcove-alternative", "en_only": true,
+    "slug": "alcove-alternative",
+    "en_only": true,
     "title": "Alcove Alternative: Dormer vs Alcove",
     "desc": "An honest Alcove alternative for Mac: Dormer and Alcove compared on price, trial, macOS version and features in the MacBook notch.",
     "date": "2026-12-14",
@@ -65,7 +81,8 @@
     "seo_title": "Alcove Alternative: Dormer vs Alcove"
   },
   {
-    "slug": "boring-notch-alternative", "en_only": true,
+    "slug": "boring-notch-alternative",
+    "en_only": true,
     "title": "Boring Notch Alternative: Dormer vs Boring Notch",
     "desc": "A Boring Notch alternative for MacBook: Dormer and Boring Notch compared on price, signing, macOS, features and Intel support.",
     "date": "2026-12-14",

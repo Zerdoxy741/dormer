@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Widget météo Mac : bureau, barre des menus, encoche · Dormer</title>
+<meta name="description" content="Widget météo Mac : ajoute-en un au bureau, affiche la météo dans la barre des menus, essaie des apps gratuites et reçois des alertes de pluie dans l&#x27;encoche du MacBook.">
+<meta name="theme-color" content="#1b2147">
+<link rel="icon" href="/favicon.ico?v=3" sizes="48x48">
+<link rel="icon" href="/favicon-96.png?v=3" type="image/png" sizes="96x96">
+<link rel="icon" href="/logo.svg?v=3" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3">
+<link rel="canonical" href="https://dormernotch.com/fr/blog/mac-weather-widget/">
+<link rel="alternate" hreflang="en" href="https://dormernotch.com/blog/mac-weather-widget/">
+<link rel="alternate" hreflang="fr" href="https://dormernotch.com/fr/blog/mac-weather-widget/">
+<link rel="alternate" hreflang="de" href="https://dormernotch.com/de/blog/mac-weather-widget/">
+<link rel="alternate" hreflang="es" href="https://dormernotch.com/es/blog/mac-weather-widget/">
+<link rel="alternate" hreflang="it" href="https://dormernotch.com/it/blog/mac-weather-widget/">
+<link rel="alternate" hreflang="pt-BR" href="https://dormernotch.com/pt-br/blog/mac-weather-widget/">
+<link rel="alternate" hreflang="ru" href="https://dormernotch.com/ru/blog/mac-weather-widget/">
+<link rel="alternate" hreflang="ja" href="https://dormernotch.com/ja/blog/mac-weather-widget/">
+<link rel="alternate" hreflang="zh-Hans" href="https://dormernotch.com/zh/blog/mac-weather-widget/">
+<link rel="alternate" hreflang="hi" href="https://dormernotch.com/hi/blog/mac-weather-widget/">
+<link rel="alternate" hreflang="ar" href="https://dormernotch.com/ar/blog/mac-weather-widget/">
+<link rel="alternate" hreflang="x-default" href="https://dormernotch.com/blog/mac-weather-widget/">
+<link rel="alternate" type="application/rss+xml" title="Blog Dormer" href="https://dormernotch.com/blog/feed.xml">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Widget météo Mac : bureau, barre des menus et encoche">
+<meta property="og:description" content="Widget météo Mac : ajoute-en un au bureau, affiche la météo dans la barre des menus, essaie des apps gratuites et reçois des alertes de pluie dans l&#x27;encoche du MacBook.">
+<meta property="og:image" content="https://dormernotch.com/blog/mac-weather-widget/cover.jpg">
+<meta property="og:url" content="https://dormernotch.com/fr/blog/mac-weather-widget/">
+<meta property="og:site_name" content="Dormer">
+<meta property="article:published_time" content="2026-12-17">
+<meta property="article:modified_time" content="2026-12-17">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Widget météo Mac : bureau, barre des menus et encoche", "description": "Widget météo Mac : ajoute-en un au bureau, affiche la météo dans la barre des menus, essaie des apps gratuites et reçois des alertes de pluie dans l'encoche du MacBook.", "image": "https://dormernotch.com/blog/mac-weather-widget/cover.jpg", "datePublished": "2026-12-17", "dateModified": "2026-12-17", "inLanguage": "fr", "mainEntityOfPage": "https://dormernotch.com/fr/blog/mac-weather-widget/", "author": {"@type": "Organization", "name": "Dormer", "url": "https://dormernotch.com/fr/"}, "publisher": {"@type": "Organization", "name": "Dormer", "logo": {"@type": "ImageObject", "url": "https://dormernotch.com/icon.png"}}}]</script>
+<link rel="preload" href="/fonts/young-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/figtree-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/figtree-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<style>@font-face {font-family: 'Young Serif';font-style: normal;font-weight: 400;font-display: swap;src: url(/fonts/young-serif-latin-400-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}@font-face {font-family: 'Young Serif';font-style: normal;font-weight: 400;font-display: swap;src: url(/fonts/young-serif-latin-ext-400-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 400;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-400-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 400;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-ext-400-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 500;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-500-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 500;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-ext-500-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 600;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-600-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 600;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-ext-600-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 700;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-700-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 700;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-ext-700-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}</style>
+<style>
+:root{--sky:#1b2147;--sky2:#141936;--deep:#0f1330;--lamp:#ffcf70;--lamp-ink:#241c33;--ink:#f3ead8;--mist:#b3b8da;--faint:#8a91bb;--line:rgba(243,234,216,.13);--line2:rgba(243,234,216,.24);--serif:"Young Serif",Georgia,serif;--sans:"Figtree",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{overflow-x:clip;background:var(--deep);scrollbar-color:#6b4a5a var(--deep)}
+body{background:linear-gradient(180deg,var(--sky) 0,var(--sky) 900px,var(--sky2) 2200px,var(--deep) 100%);color:var(--ink);font:17px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
+::selection{background:var(--lamp);color:var(--lamp-ink)}
+:focus-visible{outline:2px solid var(--lamp);outline-offset:3px;border-radius:6px}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+.narrow{max-width:820px}
+nav{position:sticky;top:0;z-index:5;background:rgba(27,33,71,.94);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:16px;height:64px}
+.brand{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-size:21px}
+.brand img{width:30px;height:30px;border-radius:8px}
+.sp{margin-left:auto}
+.lang{display:inline-block;border:1px solid var(--line2);border-radius:8px;padding:4px 9px;font-size:13px;font-weight:600;color:var(--mist)}
+.lang:hover{color:var(--ink);border-color:var(--ink)}
+.navlink{font-size:15px;font-weight:600;color:var(--mist)}
+.navlink:hover,.navlink[aria-current]{color:var(--lamp)}
+.btn{display:inline-flex;align-items:center;gap:9px;border-radius:12px;padding:14px 22px;font-weight:600;font-size:16px;background:var(--lamp);color:var(--lamp-ink);transition:background .2s,box-shadow .2s}
+.btn:hover{background:#ffdb8f;box-shadow:0 10px 28px -8px rgba(255,207,112,.55)}
+.btn.sm{padding:9px 15px;font-size:14.5px;border-radius:10px}
+header{padding:84px 0 20px}
+h1,h2{font-family:var(--serif);font-weight:400;letter-spacing:-.012em;text-wrap:balance}
+h1{font-size:clamp(38px,5.8vw,68px);line-height:1.02;max-width:16ch}
+.lead{color:var(--mist);font-size:19px;margin-top:20px;max-width:62ch}
+section{padding:56px 0}
+h2{font-size:clamp(28px,3.4vw,38px);line-height:1.12;margin-bottom:22px}
+footer{border-top:1px solid var(--line);padding:30px 0 44px;font-size:14.5px;color:var(--faint)}
+footer .wrap{display:flex;gap:20px;flex-wrap:wrap}
+footer a:hover{color:var(--ink)}
+.doc h2{margin-top:44px}.doc h2:first-child{margin-top:0}.doc h3{font-size:18px;font-weight:600;margin-top:22px}
+.doc p,.doc li{color:var(--mist);max-width:68ch}.doc p+p{margin-top:12px}.doc ul{margin:10px 0 0 22px}.doc li{margin-top:6px}
+.doc strong{color:var(--ink);font-weight:600}.doc a{text-decoration:underline;text-underline-offset:3px}.doc a:hover{color:var(--ink)}
+.doc code{font-size:14px;background:rgba(243,234,216,.08);border-radius:6px;padding:2px 6px;word-break:break-all}
+.doc pre{background:rgba(243,234,216,.06);border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-top:10px;overflow-x:auto;font-size:14px;color:var(--ink)}
+.updated{color:var(--faint);font-size:14px;margin-top:14px}
+.rel{border-top:1px solid var(--line);padding-top:22px;margin-top:26px}.rel:first-of-type{border-top:0;margin-top:0;padding-top:0}
+.rel h3{margin-top:0;font-family:var(--serif);font-weight:400;font-size:24px}.rel .when{color:var(--faint);font-size:14px;margin-top:2px}
+.rel h4{margin:18px 0 6px;font-size:16px;font-weight:600;color:var(--lamp)}
+.rel .sum{color:var(--faint);font-size:13.5px;margin-top:10px}
+@media (max-width:640px){header{padding-top:56px}.wrap{padding:0 18px}.brand span{display:none}nav .wrap{gap:12px}}
+.doc h2{scroll-margin-top:80px}.doc ol{margin:10px 0 0 22px}.doc ol li{padding-left:4px}
+.doc figure{margin:28px 0 0}.doc figure img,.cover img{display:block;width:100%;height:auto;border-radius:14px;border:1px solid var(--line)}
+.cover{margin:26px 0 8px}.byline{color:var(--faint);font-size:14px;margin-top:14px}
+.cta{margin-top:44px;padding:22px 24px;border:1px solid var(--line);border-radius:14px;background:rgba(243,234,216,.04)}
+.cta p{margin:0}.cta a.btn{display:inline-block;margin-top:14px;background:var(--lamp,#ffcf70);color:#1b2147;font-weight:600;
+text-decoration:none;padding:10px 18px;border-radius:10px}.cta a.btn:hover{color:#1b2147;filter:brightness(1.05)}
+.posts{list-style:none;margin:0!important;padding:0}.posts li{border-top:1px solid var(--line);padding:22px 0;margin:0!important;max-width:none}
+.posts li:first-child{border-top:0;padding-top:0}.posts a{text-decoration:none!important;color:var(--ink);font-family:var(--serif);font-size:24px;line-height:1.25}
+.doc table{width:100%;border-collapse:collapse;margin-top:18px;font-size:15px}.doc th,.doc td{text-align:left;vertical-align:top;padding:10px 12px;border-bottom:1px solid var(--line)}
+.doc th{color:var(--ink);font-weight:600;border-bottom-color:var(--line2)}.doc .tbl{overflow-x:auto}
+.posts a:hover{text-decoration:underline!important}.posts p{margin-top:6px}.posts .when{color:var(--faint);font-size:14px;margin-top:6px}
+</style>
+<style id="lm-css">
+.lm{position:relative;font-size:13px;font-family:inherit}
+.lm summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:7px;border:1px solid var(--line2,rgba(243,234,216,.24));border-radius:8px;padding:4px 9px;font-weight:600;color:var(--mist,#b3b8da);user-select:none}
+.lm summary::-webkit-details-marker{display:none}
+.lm summary::after{content:"";width:5px;height:5px;border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(45deg) translateY(-2px)}
+.lm summary:hover,.lm[open] summary{color:var(--ink,#f3ead8);border-color:var(--ink,#f3ead8)}
+.lm ul{position:absolute;inset-inline-end:0;top:calc(100% + 8px);z-index:80;list-style:none;margin:0;padding:6px;min-width:200px;max-height:75vh;overflow:auto;background:#141936;border:1px solid var(--line2,rgba(243,234,216,.24));border-radius:12px;box-shadow:0 14px 34px rgba(0,0,0,.45)}
+.lm li{margin:0;padding:0}
+.lm li a{display:block;padding:9px 12px;border-radius:8px;color:var(--ink,#f3ead8);white-space:nowrap;text-decoration:none;font-size:15px}
+.lm li a:hover,.lm li a:focus-visible{background:rgba(243,234,216,.12)}
+.lm li a[aria-current]{color:var(--lamp,#ffcf70);font-weight:600}
+.mt{max-width:1120px;margin:0 auto;padding:12px 24px}
+.mt p{margin:0;padding:10px 14px;border:1px solid var(--line2,rgba(243,234,216,.24));border-inline-start:4px solid var(--lamp,#ffcf70);border-radius:10px;background:rgba(255,207,112,.1);color:var(--ink,#f3ead8);font-size:15px;line-height:1.5}
+.mt a{text-decoration:underline;text-underline-offset:3px}
+</style>
+<script>document.addEventListener('keydown',function(e){if(e.key==='Escape'){var m=document.querySelector('.lm[open]');if(m){m.open=false;m.querySelector('summary').focus()}}});
+document.addEventListener('click',function(e){var m=document.querySelector('.lm[open]');if(m&&!m.contains(e.target))m.open=false});</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "fr", "mainEntity": [{"@type": "Question", "name": "Comment ajouter un widget météo sur le bureau de mon Mac ?", "acceptedAnswer": {"@type": "Answer", "text": "Clique sur le fond d'écran en maintenant la touche Contrôle, choisis Modifier les widgets, sélectionne Météo et clique sur le widget qui te plaît. Clique sur OK quand tu as fini."}}, {"@type": "Question", "name": "Comment afficher la météo dans la barre des menus du Mac ?", "acceptedAnswer": {"@type": "Answer", "text": "Sous macOS 15.2 ou ultérieur, ouvre Réglages Système, clique sur Barre des menus et active Météo sous Commandes de la barre des menus. Sur un macOS plus ancien, utilise une app météo pour la barre des menus."}}, {"@type": "Question", "name": "Existe-t-il un widget météo gratuit pour Mac ?", "acceptedAnswer": {"@type": "Answer", "text": "Oui. Le widget Météo d'Apple est gratuit et intégré. Meteorologist est gratuit, tout comme la météo de Dormer dans l'encoche."}}, {"@type": "Question", "name": "Puis-je voir les prévisions de pluie pour l'heure suivante sur mon Mac ?", "acceptedAnswer": {"@type": "Answer", "text": "L'onglet Pluie de Dormer montre les deux prochaines heures par tranches de 15 minutes, et il peut te prévenir 30 minutes, 1 heure ou 2 heures avant le début de la pluie."}}, {"@type": "Question", "name": "Un widget météo a-t-il besoin de ma position ?", "acceptedAnswer": {"@type": "Answer", "text": "Il lui faut un lieu. Tu peux laisser le Mac partager sa position approximative, ou, dans Dormer, taper une ville et ne partager aucune position."}}]}</script>
+</head>
+<body>
+<style>#launchbar a{display:block;background:#ffcf70;color:#241c33;text-align:center;padding:11px 16px;font:15px/1.4 "Figtree",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;text-decoration:none}#launchbar b{font-weight:700}#launchbar strong{margin-inline-start:10px;white-space:nowrap}</style><div id="launchbar"><a href="/fr/#pricing">Offre de lancement : <b>10,99 €</b> avec le code <b>LAUNCH</b> jusqu’au 25 décembre 2026, puis 19,99 €. <strong>Voir Pro →</strong></a><script>(function(s){var n=Date.now();if(n<Date.parse('2026-12-14T00:00:00')||n>Date.parse('2026-12-25T23:59:59'))s.parentNode.remove()})(document.currentScript)</script></div>
+<nav><div class="wrap">
+  <a class="brand" href="/fr/" aria-label="Dormer"><img src="/icon-64.png?v=2" alt="Logo Dormer" width="32" height="32"><span>Dormer</span></a> <span class="sp"></span> <!--langmenu--><details class="lm"><summary aria-label="Langue : Français">FR</summary><ul><li><a href="/fr/blog/mac-weather-widget/" lang="en" hreflang="en" onclick="try{localStorage.setItem('lang','en')}catch(e){}">English</a></li><li><a href="/fr/blog/mac-weather-widget/" lang="fr" hreflang="fr" aria-current="true" onclick="try{localStorage.setItem('lang','fr')}catch(e){}">Français</a></li><li><a href="/de/blog/mac-weather-widget/" lang="de" hreflang="de" onclick="try{localStorage.setItem('lang','de')}catch(e){}">Deutsch</a></li><li><a href="/es/blog/mac-weather-widget/" lang="es" hreflang="es" onclick="try{localStorage.setItem('lang','es')}catch(e){}">Español</a></li><li><a href="/it/blog/mac-weather-widget/" lang="it" hreflang="it" onclick="try{localStorage.setItem('lang','it')}catch(e){}">Italiano</a></li><li><a href="/pt-br/blog/mac-weather-widget/" lang="pt-BR" hreflang="pt-BR" onclick="try{localStorage.setItem('lang','pt-BR')}catch(e){}">Português (Brasil)</a></li><li><a href="/ru/blog/mac-weather-widget/" lang="ru" hreflang="ru" onclick="try{localStorage.setItem('lang','ru')}catch(e){}">Русский</a></li><li><a href="/ja/blog/mac-weather-widget/" lang="ja" hreflang="ja" onclick="try{localStorage.setItem('lang','ja')}catch(e){}">日本語</a></li><li><a href="/zh/blog/mac-weather-widget/" lang="zh-Hans" hreflang="zh-Hans" onclick="try{localStorage.setItem('lang','zh-Hans')}catch(e){}">简体中文</a></li><li><a href="/hi/blog/mac-weather-widget/" lang="hi" hreflang="hi" onclick="try{localStorage.setItem('lang','hi')}catch(e){}">हिन्दी</a></li><li><a href="/ar/blog/mac-weather-widget/" lang="ar" hreflang="ar" onclick="try{localStorage.setItem('lang','ar')}catch(e){}">العربية</a></li></ul></details><!--/langmenu--> <a class="navlink" href="/fr/blog/">Blog</a> <a class="navlink" href="/fr/">Accueil</a>
+</div></nav>
+<header><div class="wrap narrow">
+  <h1>Widget météo Mac : bureau, barre des menus et encoche</h1>
+  <p class="byline">Par l'équipe Dormer · <time datetime="2026-12-17">17 décembre 2026</time></p>
+  <figure class="cover"><img src="/blog/mac-weather-widget/cover.jpg" alt="Une barre des menus de Mac avec une pastille météo qui s&#x27;ouvre sur les prévisions heure par heure, à côté d&#x27;une carte de bureau montrant un soleil, un nuage et de la pluie" width="1260" height="720" fetchpriority="high"></figure>
+</div></header>
+<main class="wrap narrow doc">
+<section>
+<p>Un widget météo pour Mac met la température du jour et la prochaine pluie à portée de regard, sur le bureau, dans la barre des menus ou dans l'encoche du MacBook. macOS propose déjà les trois, et quelques petites apps ajoutent ce qui manque. Ce guide explique comment afficher la météo sur l'écran de ton Mac, quelles apps gratuites méritent un coup d'œil et comment être prévenu avant que la pluie ne commence.</p>
+
+<h2 id="tldr">En bref</h2>
+<ul>
+<li>L'app Météo livrée avec macOS te donne un widget de bureau, un widget du Centre de notifications et, sous macOS 15.2 ou ultérieur, l'état de la météo dans la barre des menus.</li>
+<li>Pour un autre rendu dans la barre des menus, essaie Menubar Weather ou Meteorologist, tous deux gratuits au départ. Weather Forecast App: Menu bar est aussi gratuite sur le Mac App Store.</li>
+<li>Dormer, notre app, affiche la température et la prochaine pluie en haut de l'encoche du MacBook ouverte, avec une page météo complète derrière. Elle ne demande ni compte ni clé, et les alertes sont désactivées tant que tu ne les actives pas.</li>
+</ul>
+<h2 id="table-of-contents">Sommaire</h2>
+<ul>
+<li><a href="#built-in">Comment mettre un widget météo sur le bureau de ton Mac ?</a></li>
+<li><a href="#menu-bar">macOS peut-il afficher la météo dans la barre des menus ?</a></li>
+<li><a href="#which-apps">Quelles apps météo valent le coup d'être essayées ?</a></li>
+<li><a href="#which-to-pick">Comment choisir ?</a></li>
+<li><a href="#notch">La météo peut-elle vivre dans l'encoche du MacBook ?</a></li>
+<li><a href="#alerts">Ton Mac peut-il te prévenir avant qu'il pleuve ?</a></li>
+<li><a href="#privacy">Que vérifier avant de donner accès à ta position ?</a></li>
+<li><a href="#faq">Questions fréquentes</a></li>
+<li><a href="#sources">Sources</a></li>
+</ul>
+
+<h2 id="built-in">Comment mettre un widget météo sur le bureau de ton Mac ?</h2>
+<p>L'app Météo d'Apple est présente sur tous les Mac récents, et ses widgets sont à un clic :</p>
+<ol>
+<li>Clique sur le fond d'écran en maintenant la touche Contrôle, puis choisis Modifier les widgets.</li>
+<li>Choisis Météo dans la galerie de widgets et clique sur le widget, ou fais-le glisser où tu veux.</li>
+<li>Clique sur OK en bas à droite.</li>
+</ol>
+<p>Pour le mettre dans le Centre de notifications à la place, clique sur la date et l'heure dans la barre des menus, puis sur Modifier les widgets en bas. Apple explique les deux méthodes dans <a href="https://support.apple.com/guide/mac-help/add-and-customize-widgets-mchl52be5da5/mac">Ajouter et personnaliser des widgets sur Mac</a>. Notre guide des <a href="/fr/blog/mac-desktop-widgets/">widgets de bureau pour Mac</a> présente les autres widgets que tu peux placer à côté.</p>
+<p>Un widget suffit pour un coup d'œil rapide. Le problème, c'est qu'un widget de bureau reste derrière tes fenêtres : tu ne le vois que quand tu dégages l'écran. C'est pour ça que beaucoup de gens déplacent la météo dans la barre des menus.</p>
+
+<figure><img src="/blog/mac-weather-widget/menu-bar-weather.jpg" alt="Une barre des menus de Mac avec une pastille météo indiquant 14 degrés et de la pluie, un panneau de prévisions ouvert avec quatre heures, et un widget météo sur le bureau" width="1600" height="900" loading="lazy" decoding="async"></figure>
+
+<h2 id="menu-bar">macOS peut-il afficher la météo dans la barre des menus ?</h2>
+<p>Oui, sous macOS 15.2 ou ultérieur. Ouvre Réglages Système, clique sur Barre des menus dans la barre latérale, fais défiler jusqu'à Commandes de la barre des menus et active Météo. Les conditions actuelles et la température apparaissent alors dans la barre des menus. Clique dessus et choisis Ouvrir Météo pour voir l'app complète.</p>
+<p>La barre des menus affiche le lieu qui se trouve en haut de ta liste dans l'app Météo. Pour le changer, ouvre l'app Météo et fais glisser un autre lieu tout en haut. La page d'Apple <a href="https://support.apple.com/guide/weather-mac/see-weather-status-in-the-menu-bar-apdwb2768d6e/mac">Afficher l'état de la météo dans la barre des menus sur Mac</a> donne les détails.</p>
+<p>C'est la réponse la plus simple, et elle ne coûte rien. Si tu veux une autre présentation, plus de lieux dans une liste ou ta propre source de données, une app peut t'aider.</p>
+
+<h2 id="which-apps">Quelles apps météo valent le coup d'être essayées ?</h2>
+<p>Des gens ont compté plus d'une douzaine d'apps météo pour la barre des menus du Mac, donc la liste ci-dessous est courte exprès. Voici ce que chacune dit d'elle-même, vérifié le 17 décembre 2026 :</p>
+<ul>
+<li><strong>Menubar Weather.</strong> Une petite app qui affiche les conditions actuelles dans la barre des menus avec les données d'Apple Météo. Elle est open source : tu peux utiliser ta propre clé d'API météo sans rien payer, ou acheter la version du Mac App Store, qui demande une petite somme pour la connexion à Apple Météo et les prévisions à 7 jours.</li>
+<li><strong>Meteorologist.</strong> Une app météo gratuite et réglable qui vit dans la barre des menus. Son entrée Homebrew indique macOS Sonoma comme système minimum.</li>
+<li><strong>Weather Forecast App: Menu bar.</strong> Une app gratuite du Mac App Store avec les conditions actuelles, les prévisions, les cartes météo et les alertes.</li>
+</ul>
+<p>Les prix et la configuration requise changent, alors lis chaque page avant d'installer. Quel que soit ton choix, l'app a besoin de ta position pour te donner la météo là où tu es. Tu peux la désactiver dans Réglages Système, sous Confidentialité et sécurité, puis Services de localisation.</p>
+
+<h2 id="which-to-pick">Comment choisir ?</h2>
+<p>Demande-toi ce que tu veux voir sans rien ouvrir. Si c'est seulement la température, l'élément intégré de la barre des menus suffit. Si ce sont les prochaines heures, la pluie ou la qualité de l'air, cherche une app avec un panneau de prévisions.</p>
+<div class="tbl"><table>
+<thead><tr><th>Solution</th><th>Prix</th><th>Où ça s’affiche</th><th>Pratique pour</th></tr></thead>
+<tbody>
+<tr><td>Widget Apple Météo</td><td>Gratuit, intégré</td><td>Bureau, Centre de notifications</td><td>Un coup d'œil quand le bureau est dégagé</td></tr>
+<tr><td>Apple Météo dans la barre des menus</td><td>Gratuit, macOS 15.2 ou ultérieur</td><td>Barre des menus</td><td>La température actuelle, toujours visible</td></tr>
+<tr><td>Menubar Weather</td><td>Gratuit avec ta propre clé, ou une petite somme sur l'App Store</td><td>Barre des menus</td><td>Un simple relevé des conditions</td></tr>
+<tr><td>Meteorologist</td><td>Gratuit</td><td>Barre des menus</td><td>Régler l'apparence de la météo</td></tr>
+<tr><td><a href="https://dormernotch.com/">Dormer</a></td><td>Gratuit</td><td>Encoche du MacBook, widget de l'accueil</td><td>Pluie, UV et qualité de l'air sans prendre de place dans la barre des menus</td></tr>
+</tbody></table></div>
+<p style="margin-top:14px">Dormer est notre app, alors prends notre avis en conséquence. Elle ne met rien dans la barre des menus pour la météo. Si tu veux la température dans la barre elle-même, utilise l'élément intégré d'Apple ou l'une des apps ci-dessus. Dormer a du sens si tu as une encoche que tu préfères mettre à profit.</p>
+
+<h2 id="notch">La météo peut-elle vivre dans l'encoche du MacBook ?</h2>
+<p>Oui. L'encoche est la bande noire en haut de l'écran. Dormer en fait un petit panneau. Quand l'encoche est ouverte, la barre du haut affiche la température et une ligne sur la prochaine pluie, par exemple « pluie vers 4 h » ou « pas de pluie prévue ». La météo apparaît aussi comme widget sur l'accueil de Dormer.</p>
+<p>Pour la régler, ouvre les Réglages de Dormer et va dans Calendrier et météo. Sous Météo, choisis d'où viennent les prévisions :</p>
+<ul>
+<li><strong>Ma position (automatique).</strong> Dormer utilise la position approximative du Mac, à environ 1 km près. Autorise l'accès à la position quand il le demande.</li>
+<li><strong>Une ville.</strong> Tape un nom, par exemple Lyon. Dormer la cherche et s'en sert pour les prévisions.</li>
+<li><strong>Désactivée.</strong> La météo est masquée.</li>
+</ul>
+<p>Les prévisions et la qualité de l'air viennent d'Open-Meteo, avec des données de qualité de l'air de CAMS. Tu n'as besoin ni de compte ni de clé. Le lieu que tu as choisi, sous forme de nom de ville ou de coordonnées arrondies, est la seule chose envoyée à Open-Meteo. Les prévisions se mettent à jour environ toutes les 30 minutes.</p>
+<p>Clique sur le widget météo de l'accueil et une page complète s'ouvre dans l'encoche, avec quatre parties :</p>
+<ul>
+<li><strong>Heures.</strong> La température et les conditions pour les heures à venir.</li>
+<li><strong>Pluie.</strong> Les deux prochaines heures par tranches de 15 minutes, et le risque de pluie sur 24 heures.</li>
+<li><strong>Jours.</strong> Des prévisions sur 7, 10 ou 16 jours, au choix.</li>
+<li><strong>Air.</strong> L'indice de qualité de l'air, les polluants et les pollens. Tu peux choisir l'échelle européenne ou américaine.</li>
+</ul>
+<p>Sous l'en-tête, tu as aussi la température ressentie, le vent et les rafales, l'humidité, la pression, l'UV, et le lever et le coucher du soleil. Dans les Réglages, tu peux passer la température entre °C et °F, le vent entre km/h, m/s, mph et nœuds, et la pluie entre millimètres et pouces.</p>
+
+<figure><img src="/blog/mac-weather-widget/notch-rain.jpg" alt="Une encoche de MacBook ouverte sur la page météo, montrant l&#x27;onglet Pluie avec des barres pour les deux prochaines heures et de petites cartes pour le vent, l&#x27;UV et l&#x27;air" width="1600" height="900" loading="lazy" decoding="async"></figure>
+
+<h2 id="alerts">Ton Mac peut-il te prévenir avant qu'il pleuve ?</h2>
+<p>L'app Météo d'Apple peut envoyer des notifications ; son guide explique comment <a href="https://support.apple.com/guide/weather-mac/manage-notifications-apdw91a682e7/mac">gérer les notifications de Météo sur Mac</a>. Dormer ajoute des alertes qui sortent de l'encoche. Elles sont désactivées par défaut. Pour les activer, ouvre les Réglages, va dans Calendrier et météo et cherche Alertes météo. Tu choisis chacune :</p>
+<ul>
+<li><strong>Pluie.</strong> Un avertissement 30 minutes, 1 heure ou 2 heures avant son début.</li>
+<li><strong>Orage.</strong> Quand il est prévu dans les 6 prochaines heures.</li>
+<li><strong>Neige.</strong> Quand elle est prévue dans les 12 prochaines heures.</li>
+<li><strong>Vent fort.</strong> Des rafales au-dessus d'une limite que tu fixes, de 30 à 120 km/h.</li>
+<li><strong>UV élevé.</strong> À partir d'un indice que tu choisis, de 3 à 11.</li>
+<li><strong>Mauvaise qualité de l'air, gel et chaleur.</strong> Chacun a sa propre limite.</li>
+</ul>
+<p>Chaque événement n'est annoncé qu'une fois. Par défaut, aucune alerte n'arrive entre 22 h et 8 h, et une alerte toujours valable arrive à la fin des heures calmes. Tu peux changer ces heures ou désactiver la période calme.</p>
+<p>Dormer demande un Mac avec puce Apple et macOS 14.2 ou ultérieur. Sur un Mac sans encoche, il en dessine une, ou une petite pilule. Si ta journée suit aussi ton agenda, lis notre guide d'un <a href="/fr/blog/mac-menu-bar-calendar/">calendrier dans la barre des menus du Mac</a>.</p>
+
+<h2 id="privacy">Que vérifier avant de donner accès à ta position ?</h2>
+<p>Une app météo n'a besoin que d'une position approximative. Avant de l'autoriser, vérifie trois choses. Un : l'app demande-t-elle plus que ta position approximative ? Deux : que dit la page de confidentialité du développeur sur la destination de ta position ? Trois : peux-tu choisir une ville par son nom à la place ? Si tu tapes une ville, l'app n'a jamais besoin de savoir où tu es. Tu peux retirer l'accès à tout moment dans Réglages Système, sous Confidentialité et sécurité, puis Services de localisation.</p>
+
+<h2 id="faq">Questions fréquentes</h2>
+<h3>Comment ajouter un widget météo sur le bureau de mon Mac ?</h3>
+<p>Clique sur le fond d'écran en maintenant la touche Contrôle, choisis Modifier les widgets, sélectionne Météo et clique sur le widget qui te plaît. Clique sur OK quand tu as fini.</p>
+<h3>Comment afficher la météo dans la barre des menus du Mac ?</h3>
+<p>Sous macOS 15.2 ou ultérieur, ouvre Réglages Système, clique sur Barre des menus et active Météo sous Commandes de la barre des menus. Sur un macOS plus ancien, utilise une app météo pour la barre des menus.</p>
+<h3>Existe-t-il un widget météo gratuit pour Mac ?</h3>
+<p>Oui. Le widget Météo d'Apple est gratuit et intégré. Meteorologist est gratuit, tout comme la météo de Dormer dans l'encoche.</p>
+<h3>Puis-je voir les prévisions de pluie pour l'heure suivante sur mon Mac ?</h3>
+<p>L'onglet Pluie de Dormer montre les deux prochaines heures par tranches de 15 minutes, et il peut te prévenir 30 minutes, 1 heure ou 2 heures avant le début de la pluie.</p>
+<h3>Un widget météo a-t-il besoin de ma position ?</h3>
+<p>Il lui faut un lieu. Tu peux laisser le Mac partager sa position approximative, ou, dans Dormer, taper une ville et ne partager aucune position.</p>
+
+<h2 id="sources">Sources</h2>
+<ul>
+<li><a href="https://support.apple.com/guide/mac-help/add-and-customize-widgets-mchl52be5da5/mac">Ajouter et personnaliser des widgets sur Mac, Assistance Apple</a></li>
+<li><a href="https://support.apple.com/guide/weather-mac/see-weather-status-in-the-menu-bar-apdwb2768d6e/mac">Afficher l'état de la météo dans la barre des menus sur Mac, Assistance Apple</a></li>
+<li><a href="https://github.com/Nathan1258/Menubar-Weather">Menubar Weather, Nathan1258 sur GitHub</a></li>
+<li><a href="https://heat-meteo.sourceforge.io/">Meteorologist, SourceForge</a></li>
+<li><a href="https://open-meteo.com/">Open-Meteo</a></li>
+</ul>
+<h2 id="related">Guides liés</h2>
+<ul>
+<li><a href="/fr/blog/mac-menu-bar-calendar/">Calendrier dans la barre des menus sur Mac : voir sa journée d'un coup d'œil</a></li>
+<li><a href="/fr/blog/mac-desktop-pets/">Animaux de bureau pour Mac : apps gratuites et un compagnon dans ta notch</a></li>
+<li><a href="/fr/blog/mac-desktop-widgets/">Widgets sur le bureau du Mac : ajoute-les et garde-les en vue</a></li>
+<li><a href="/fr/blog/macbook-notch-customization/">Personnaliser l’encoche du MacBook : dispositions, widgets et couleurs</a></li>
+<li><a href="/fr/blog/mac-timer-widget/">Minuteur sur Mac : garder le décompte sous les yeux</a></li>
+<li><a href="/fr/blog/mac-file-shelf-airdrop/">Étagère à fichiers sur Mac : AirDrop depuis l’encoche</a></li>
+<li><a href="/fr/blog/mac-alt-tab/">Alt Tab sur Mac : changer de fenêtre comme sous Windows</a></li>
+<li><a href="/fr/blog/mac-volume-mixer/">Mélangeur de volume sur Mac : régler le son de chaque app</a></li>
+<li><a href="/fr/blog/copy-paste-history-mac/">Historique du copier-coller sur Mac : retrouver ce que tu as copié</a></li>
+</ul>
+
+<div class="cta"><p><strong>Essaie Dormer gratuitement.</strong> Pour les MacBook avec puce Apple et encoche, sous macOS 14.2 ou version ultérieure. L’essai de 14 jours de Dormer Pro commence à la première ouverture. Sans compte, sans carte bancaire.</p><a class="btn" href="/fr/">Obtenir Dormer</a></div>
+</section>
+</main>
+<footer><div class="wrap">
+  <span>© 2026 Dormer</span> <a href="/fr/">Retour à Dormer</a> <a href="/fr/blog/">Blog</a> <a href="/fr/compare/">Comparatif des apps de notch</a> <a href="/fr/versions/">Versions</a> <a href="/fr/confidentialite/">Confidentialité</a> <a href="https://github.com/Zerdoxy741/dormer">GitHub</a>
+</div></footer>
+<script src="/price.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,264 @@
+<!doctype html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mac वेदर विजेट: डेस्कटॉप, मेनू बार, नॉच · Dormer</title>
+<meta name="description" content="Mac वेदर विजेट: डेस्कटॉप पर जोड़ें, मेनू बार में मौसम दिखाएँ, मुफ़्त ऐप आज़माएँ, और MacBook के नॉच में बारिश की चेतावनी पाएँ।">
+<meta name="theme-color" content="#1b2147">
+<link rel="icon" href="/favicon.ico?v=3" sizes="48x48">
+<link rel="icon" href="/favicon-96.png?v=3" type="image/png" sizes="96x96">
+<link rel="icon" href="/logo.svg?v=3" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3">
+<link rel="canonical" href="https://dormernotch.com/hi/blog/mac-weather-widget/">
+<link rel="alternate" hreflang="en" href="https://dormernotch.com/blog/mac-weather-widget/">
+<link rel="alternate" hreflang="fr" href="https://dormernotch.com/fr/blog/mac-weather-widget/">
+<link rel="alternate" hreflang="de" href="https://dormernotch.com/de/blog/mac-weather-widget/">
+<link rel="alternate" hreflang="es" href="https://dormernotch.com/es/blog/mac-weather-widget/">
+<link rel="alternate" hreflang="it" href="https://dormernotch.com/it/blog/mac-weather-widget/">
+<link rel="alternate" hreflang="pt-BR" href="https://dormernotch.com/pt-br/blog/mac-weather-widget/">
+<link rel="alternate" hreflang="ru" href="https://dormernotch.com/ru/blog/mac-weather-widget/">
+<link rel="alternate" hreflang="ja" href="https://dormernotch.com/ja/blog/mac-weather-widget/">
+<link rel="alternate" hreflang="zh-Hans" href="https://dormernotch.com/zh/blog/mac-weather-widget/">
+<link rel="alternate" hreflang="hi" href="https://dormernotch.com/hi/blog/mac-weather-widget/">
+<link rel="alternate" hreflang="ar" href="https://dormernotch.com/ar/blog/mac-weather-widget/">
+<link rel="alternate" hreflang="x-default" href="https://dormernotch.com/blog/mac-weather-widget/">
+<link rel="alternate" type="application/rss+xml" title="Dormer ब्लॉग" href="https://dormernotch.com/blog/feed.xml">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Mac वेदर विजेट: डेस्कटॉप, मेनू बार और नॉच">
+<meta property="og:description" content="Mac वेदर विजेट: डेस्कटॉप पर जोड़ें, मेनू बार में मौसम दिखाएँ, मुफ़्त ऐप आज़माएँ, और MacBook के नॉच में बारिश की चेतावनी पाएँ।">
+<meta property="og:image" content="https://dormernotch.com/blog/mac-weather-widget/cover.jpg">
+<meta property="og:url" content="https://dormernotch.com/hi/blog/mac-weather-widget/">
+<meta property="og:site_name" content="Dormer">
+<meta property="article:published_time" content="2026-12-17">
+<meta property="article:modified_time" content="2026-12-17">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Mac वेदर विजेट: डेस्कटॉप, मेनू बार और नॉच", "description": "Mac वेदर विजेट: डेस्कटॉप पर जोड़ें, मेनू बार में मौसम दिखाएँ, मुफ़्त ऐप आज़माएँ, और MacBook के नॉच में बारिश की चेतावनी पाएँ।", "image": "https://dormernotch.com/blog/mac-weather-widget/cover.jpg", "datePublished": "2026-12-17", "dateModified": "2026-12-17", "inLanguage": "hi", "mainEntityOfPage": "https://dormernotch.com/hi/blog/mac-weather-widget/", "author": {"@type": "Organization", "name": "Dormer", "url": "https://dormernotch.com/hi/"}, "publisher": {"@type": "Organization", "name": "Dormer", "logo": {"@type": "ImageObject", "url": "https://dormernotch.com/icon.png"}}}]</script>
+<link rel="preload" href="/fonts/young-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/figtree-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/figtree-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<style>@font-face {font-family: 'Young Serif';font-style: normal;font-weight: 400;font-display: swap;src: url(/fonts/young-serif-latin-400-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}@font-face {font-family: 'Young Serif';font-style: normal;font-weight: 400;font-display: swap;src: url(/fonts/young-serif-latin-ext-400-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 400;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-400-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 400;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-ext-400-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 500;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-500-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 500;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-ext-500-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 600;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-600-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 600;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-ext-600-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 700;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-700-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 700;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-ext-700-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}</style>
+<style>
+:root{--sky:#1b2147;--sky2:#141936;--deep:#0f1330;--lamp:#ffcf70;--lamp-ink:#241c33;--ink:#f3ead8;--mist:#b3b8da;--faint:#8a91bb;--line:rgba(243,234,216,.13);--line2:rgba(243,234,216,.24);--serif:"Young Serif",Georgia,serif;--sans:"Figtree",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{overflow-x:clip;background:var(--deep);scrollbar-color:#6b4a5a var(--deep)}
+body{background:linear-gradient(180deg,var(--sky) 0,var(--sky) 900px,var(--sky2) 2200px,var(--deep) 100%);color:var(--ink);font:17px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
+::selection{background:var(--lamp);color:var(--lamp-ink)}
+:focus-visible{outline:2px solid var(--lamp);outline-offset:3px;border-radius:6px}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+.narrow{max-width:820px}
+nav{position:sticky;top:0;z-index:5;background:rgba(27,33,71,.94);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:16px;height:64px}
+.brand{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-size:21px}
+.brand img{width:30px;height:30px;border-radius:8px}
+.sp{margin-left:auto}
+.lang{display:inline-block;border:1px solid var(--line2);border-radius:8px;padding:4px 9px;font-size:13px;font-weight:600;color:var(--mist)}
+.lang:hover{color:var(--ink);border-color:var(--ink)}
+.navlink{font-size:15px;font-weight:600;color:var(--mist)}
+.navlink:hover,.navlink[aria-current]{color:var(--lamp)}
+.btn{display:inline-flex;align-items:center;gap:9px;border-radius:12px;padding:14px 22px;font-weight:600;font-size:16px;background:var(--lamp);color:var(--lamp-ink);transition:background .2s,box-shadow .2s}
+.btn:hover{background:#ffdb8f;box-shadow:0 10px 28px -8px rgba(255,207,112,.55)}
+.btn.sm{padding:9px 15px;font-size:14.5px;border-radius:10px}
+header{padding:84px 0 20px}
+h1,h2{font-family:var(--serif);font-weight:400;letter-spacing:-.012em;text-wrap:balance}
+h1{font-size:clamp(38px,5.8vw,68px);line-height:1.02;max-width:16ch}
+.lead{color:var(--mist);font-size:19px;margin-top:20px;max-width:62ch}
+section{padding:56px 0}
+h2{font-size:clamp(28px,3.4vw,38px);line-height:1.12;margin-bottom:22px}
+footer{border-top:1px solid var(--line);padding:30px 0 44px;font-size:14.5px;color:var(--faint)}
+footer .wrap{display:flex;gap:20px;flex-wrap:wrap}
+footer a:hover{color:var(--ink)}
+.doc h2{margin-top:44px}.doc h2:first-child{margin-top:0}.doc h3{font-size:18px;font-weight:600;margin-top:22px}
+.doc p,.doc li{color:var(--mist);max-width:68ch}.doc p+p{margin-top:12px}.doc ul{margin:10px 0 0 22px}.doc li{margin-top:6px}
+.doc strong{color:var(--ink);font-weight:600}.doc a{text-decoration:underline;text-underline-offset:3px}.doc a:hover{color:var(--ink)}
+.doc code{font-size:14px;background:rgba(243,234,216,.08);border-radius:6px;padding:2px 6px;word-break:break-all}
+.doc pre{background:rgba(243,234,216,.06);border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-top:10px;overflow-x:auto;font-size:14px;color:var(--ink)}
+.updated{color:var(--faint);font-size:14px;margin-top:14px}
+.rel{border-top:1px solid var(--line);padding-top:22px;margin-top:26px}.rel:first-of-type{border-top:0;margin-top:0;padding-top:0}
+.rel h3{margin-top:0;font-family:var(--serif);font-weight:400;font-size:24px}.rel .when{color:var(--faint);font-size:14px;margin-top:2px}
+.rel h4{margin:18px 0 6px;font-size:16px;font-weight:600;color:var(--lamp)}
+.rel .sum{color:var(--faint);font-size:13.5px;margin-top:10px}
+@media (max-width:640px){header{padding-top:56px}.wrap{padding:0 18px}.brand span{display:none}nav .wrap{gap:12px}}
+.doc h2{scroll-margin-top:80px}.doc ol{margin:10px 0 0 22px}.doc ol li{padding-left:4px}
+.doc figure{margin:28px 0 0}.doc figure img,.cover img{display:block;width:100%;height:auto;border-radius:14px;border:1px solid var(--line)}
+.cover{margin:26px 0 8px}.byline{color:var(--faint);font-size:14px;margin-top:14px}
+.cta{margin-top:44px;padding:22px 24px;border:1px solid var(--line);border-radius:14px;background:rgba(243,234,216,.04)}
+.cta p{margin:0}.cta a.btn{display:inline-block;margin-top:14px;background:var(--lamp,#ffcf70);color:#1b2147;font-weight:600;
+text-decoration:none;padding:10px 18px;border-radius:10px}.cta a.btn:hover{color:#1b2147;filter:brightness(1.05)}
+.posts{list-style:none;margin:0!important;padding:0}.posts li{border-top:1px solid var(--line);padding:22px 0;margin:0!important;max-width:none}
+.posts li:first-child{border-top:0;padding-top:0}.posts a{text-decoration:none!important;color:var(--ink);font-family:var(--serif);font-size:24px;line-height:1.25}
+.doc table{width:100%;border-collapse:collapse;margin-top:18px;font-size:15px}.doc th,.doc td{text-align:left;vertical-align:top;padding:10px 12px;border-bottom:1px solid var(--line)}
+.doc th{color:var(--ink);font-weight:600;border-bottom-color:var(--line2)}.doc .tbl{overflow-x:auto}
+.posts a:hover{text-decoration:underline!important}.posts p{margin-top:6px}.posts .when{color:var(--faint);font-size:14px;margin-top:6px}
+</style>
+<style id="lm-css">
+.lm{position:relative;font-size:13px;font-family:inherit}
+.lm summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:7px;border:1px solid var(--line2,rgba(243,234,216,.24));border-radius:8px;padding:4px 9px;font-weight:600;color:var(--mist,#b3b8da);user-select:none}
+.lm summary::-webkit-details-marker{display:none}
+.lm summary::after{content:"";width:5px;height:5px;border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(45deg) translateY(-2px)}
+.lm summary:hover,.lm[open] summary{color:var(--ink,#f3ead8);border-color:var(--ink,#f3ead8)}
+.lm ul{position:absolute;inset-inline-end:0;top:calc(100% + 8px);z-index:80;list-style:none;margin:0;padding:6px;min-width:200px;max-height:75vh;overflow:auto;background:#141936;border:1px solid var(--line2,rgba(243,234,216,.24));border-radius:12px;box-shadow:0 14px 34px rgba(0,0,0,.45)}
+.lm li{margin:0;padding:0}
+.lm li a{display:block;padding:9px 12px;border-radius:8px;color:var(--ink,#f3ead8);white-space:nowrap;text-decoration:none;font-size:15px}
+.lm li a:hover,.lm li a:focus-visible{background:rgba(243,234,216,.12)}
+.lm li a[aria-current]{color:var(--lamp,#ffcf70);font-weight:600}
+.mt{max-width:1120px;margin:0 auto;padding:12px 24px}
+.mt p{margin:0;padding:10px 14px;border:1px solid var(--line2,rgba(243,234,216,.24));border-inline-start:4px solid var(--lamp,#ffcf70);border-radius:10px;background:rgba(255,207,112,.1);color:var(--ink,#f3ead8);font-size:15px;line-height:1.5}
+.mt a{text-decoration:underline;text-underline-offset:3px}
+</style>
+<script>document.addEventListener('keydown',function(e){if(e.key==='Escape'){var m=document.querySelector('.lm[open]');if(m){m.open=false;m.querySelector('summary').focus()}}});
+document.addEventListener('click',function(e){var m=document.querySelector('.lm[open]');if(m&&!m.contains(e.target))m.open=false});</script>
+<style id="lx">html:lang(hi){--serif:"Kohinoor Devanagari","Devanagari Sangam MN","Noto Serif Devanagari","Nirmala UI",serif;--sans:-apple-system,"Kohinoor Devanagari","Devanagari Sangam MN","Noto Sans Devanagari","Nirmala UI",sans-serif}html:lang(hi) body{line-height:1.75}html:lang(de) body,html:lang(ru) body,html:lang(hi) body{overflow-wrap:break-word;hyphens:auto}html:lang(de) :is(h1,h2,h3,h4,.btn,.card,li,td,th),html:lang(ru) :is(h1,h2,h3,h4,.btn,.card,li,td,th),html:lang(hi) :is(h1,h2,h3,h4,.btn,.card,li,td,th){overflow-wrap:break-word;hyphens:auto;min-width:0}html:lang(de) h1,html:lang(ru) h1,html:lang(de) h2,html:lang(ru) h2{font-size-adjust:none}html:lang(ar) *,html:lang(hi) *{letter-spacing:0!important}html:lang(ar) :is(code,pre,kbd,samp,.ltr){direction:ltr;unicode-bidi:isolate;text-align:left}</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "hi", "mainEntity": [{"@type": "Question", "name": "Mac के डेस्कटॉप पर वेदर विजेट कैसे जोड़ूँ?", "acceptedAnswer": {"@type": "Answer", "text": "वॉलपेपर पर Control-क्लिक करें, \"विजेट संपादित करें\" चुनें, \"मौसम\" चुनें और अपनी पसंद के विजेट पर क्लिक करें। काम हो जाने पर \"पूर्ण\" पर क्लिक करें।"}}, {"@type": "Question", "name": "Mac के मेनू बार में मौसम कैसे दिखाऊँ?", "acceptedAnswer": {"@type": "Answer", "text": "macOS 15.2 या उसके बाद के संस्करण पर \"सिस्टम सेटिंग्ज़\" खोलें, \"मेनू बार\" पर क्लिक करें, और \"मेनू बार कंट्रोल\" के नीचे \"मौसम\" चालू करें। पुराने macOS पर मेनू बार मौसम ऐप इस्तेमाल करें।"}}, {"@type": "Question", "name": "क्या Mac के लिए मुफ़्त वेदर विजेट है?", "acceptedAnswer": {"@type": "Answer", "text": "हाँ। Apple का मौसम विजेट मुफ़्त और बिल्ट-इन है। Meteorologist मुफ़्त है, और नॉच में Dormer का मौसम भी मुफ़्त है।"}}, {"@type": "Question", "name": "क्या मैं अपने Mac पर अगले घंटे की बारिश का पूर्वानुमान देख सकता हूँ?", "acceptedAnswer": {"@type": "Answer", "text": "Dormer का \"बारिश\" टैब अगले दो घंटे 15-मिनट के चरणों में दिखाता है, और बारिश शुरू होने से 30 मिनट, 1 घंटा या 2 घंटे पहले चेतावनी दे सकता है।"}}, {"@type": "Question", "name": "क्या वेदर विजेट को मेरा स्थान चाहिए?", "acceptedAnswer": {"@type": "Answer", "text": "उसे एक जगह चाहिए। आप Mac को अपना अनुमानित स्थान साझा करने दे सकते हैं, या Dormer में कोई शहर लिख सकते हैं और कोई स्थान साझा ही न करें।"}}]}</script>
+</head>
+<body>
+<style>#launchbar a{display:block;background:#ffcf70;color:#241c33;text-align:center;padding:11px 16px;font:15px/1.4 "Figtree",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;text-decoration:none}#launchbar b{font-weight:700}#launchbar strong{margin-inline-start:10px;white-space:nowrap}</style><div id="launchbar"><a href="/hi/#pricing">लॉन्च ऑफ़र: 25 दिसंबर 2026 तक कोड <b>LAUNCH</b> के साथ <b>€10.99</b>, उसके बाद €19.99। <strong>Pro देखें →</strong></a><script>(function(s){var n=Date.now();if(n<Date.parse('2026-12-14T00:00:00')||n>Date.parse('2026-12-25T23:59:59'))s.parentNode.remove()})(document.currentScript)</script></div>
+<nav><div class="wrap">
+  <a class="brand" href="/hi/" aria-label="Dormer"><img src="/icon-64.png?v=2" alt="Dormer लोगो" width="32" height="32"><span>Dormer</span></a> <span class="sp"></span> <!--langmenu--><details class="lm"><summary aria-label="भाषा: हिन्दी">HI</summary><ul><li><a href="/hi/blog/mac-weather-widget/" lang="en" hreflang="en" onclick="try{localStorage.setItem('lang','en')}catch(e){}">English</a></li><li><a href="/fr/blog/mac-weather-widget/" lang="fr" hreflang="fr" onclick="try{localStorage.setItem('lang','fr')}catch(e){}">Français</a></li><li><a href="/de/blog/mac-weather-widget/" lang="de" hreflang="de" onclick="try{localStorage.setItem('lang','de')}catch(e){}">Deutsch</a></li><li><a href="/es/blog/mac-weather-widget/" lang="es" hreflang="es" onclick="try{localStorage.setItem('lang','es')}catch(e){}">Español</a></li><li><a href="/it/blog/mac-weather-widget/" lang="it" hreflang="it" onclick="try{localStorage.setItem('lang','it')}catch(e){}">Italiano</a></li><li><a href="/pt-br/blog/mac-weather-widget/" lang="pt-BR" hreflang="pt-BR" onclick="try{localStorage.setItem('lang','pt-BR')}catch(e){}">Português (Brasil)</a></li><li><a href="/ru/blog/mac-weather-widget/" lang="ru" hreflang="ru" onclick="try{localStorage.setItem('lang','ru')}catch(e){}">Русский</a></li><li><a href="/ja/blog/mac-weather-widget/" lang="ja" hreflang="ja" onclick="try{localStorage.setItem('lang','ja')}catch(e){}">日本語</a></li><li><a href="/zh/blog/mac-weather-widget/" lang="zh-Hans" hreflang="zh-Hans" onclick="try{localStorage.setItem('lang','zh-Hans')}catch(e){}">简体中文</a></li><li><a href="/hi/blog/mac-weather-widget/" lang="hi" hreflang="hi" aria-current="true" onclick="try{localStorage.setItem('lang','hi')}catch(e){}">हिन्दी</a></li><li><a href="/ar/blog/mac-weather-widget/" lang="ar" hreflang="ar" onclick="try{localStorage.setItem('lang','ar')}catch(e){}">العربية</a></li></ul></details><!--/langmenu--> <a class="navlink" href="/hi/blog/">ब्लॉग</a> <a class="navlink" href="/hi/">होम</a>
+</div></nav>
+<header><div class="wrap narrow">
+  <h1>Mac वेदर विजेट: डेस्कटॉप, मेनू बार और नॉच</h1>
+  <p class="byline">Dormer टीम की ओर से · <time datetime="2026-12-17">17 दिसंबर 2026</time></p>
+  <figure class="cover"><img src="/blog/mac-weather-widget/cover.jpg" alt="Mac का मेनू बार, जिसमें मौसम का चिप घंटे-दर-घंटे के पूर्वानुमान में खुला है, और बगल में धूप, बादल और बारिश वाला डेस्क कार्ड" width="1260" height="720" fetchpriority="high"></figure>
+</div></header>
+<main class="wrap narrow doc">
+<section>
+<p>Mac वेदर विजेट आज का तापमान और अगली बारिश बस एक नज़र में दिखा देता है, चाहे डेस्कटॉप पर हो, मेनू बार में या MacBook के नॉच में। macOS में ये तीनों पहले से हैं, और कुछ छोटे ऐप वह जोड़ देते हैं जो उसमें नहीं है। यह गाइड बताती है कि Mac की स्क्रीन पर मौसम कैसे लाएँ, कौन-से मुफ़्त ऐप देखने लायक हैं, और बारिश शुरू होने से पहले चेतावनी कैसे पाएँ।</p>
+
+<h2 id="tldr">संक्षेप में</h2>
+<ul>
+<li>macOS के साथ आने वाला मौसम ऐप आपको डेस्कटॉप विजेट, सूचना केंद्र विजेट और, macOS 15.2 या उसके बाद के संस्करण पर, मेनू बार में मौसम की स्थिति देता है।</li>
+<li>मेनू बार में अलग रूप के लिए Menubar Weather या Meteorologist आज़माएँ, दोनों शुरू में मुफ़्त हैं। Weather Forecast App: Menu bar भी Mac App Store पर मुफ़्त है।</li>
+<li>हमारा ऐप Dormer खुले MacBook नॉच के ऊपरी हिस्से में तापमान और अगली बारिश दिखाता है, और उसके पीछे मौसम का पूरा पेज है। इसके लिए न खाता चाहिए, न कुंजी, और चेतावनियाँ तब तक बंद रहती हैं जब तक आप उन्हें चालू न करें।</li>
+</ul>
+<h2 id="table-of-contents">विषय-सूची</h2>
+<ul>
+<li><a href="#built-in">Mac के डेस्कटॉप पर वेदर विजेट कैसे लगाएँ?</a></li>
+<li><a href="#menu-bar">क्या macOS मेनू बार में मौसम दिखा सकता है?</a></li>
+<li><a href="#which-apps">कौन-से मौसम ऐप आज़माने लायक हैं?</a></li>
+<li><a href="#which-to-pick">कैसे चुनें?</a></li>
+<li><a href="#notch">क्या मौसम MacBook के नॉच में दिख सकता है?</a></li>
+<li><a href="#alerts">क्या आपका Mac बारिश से पहले चेतावनी दे सकता है?</a></li>
+<li><a href="#privacy">स्थान की अनुमति देने से पहले क्या जाँचें?</a></li>
+<li><a href="#faq">अक्सर पूछे जाने वाले सवाल</a></li>
+<li><a href="#sources">स्रोत</a></li>
+</ul>
+
+<h2 id="built-in">Mac के डेस्कटॉप पर वेदर विजेट कैसे लगाएँ?</h2>
+<p>Apple का मौसम ऐप हर हाल के Mac के साथ आता है, और उसके विजेट बस एक क्लिक दूर हैं:</p>
+<ol>
+<li>वॉलपेपर पर Control-क्लिक करें, फिर "विजेट संपादित करें" चुनें।</li>
+<li>विजेट गैलरी में "मौसम" चुनें और विजेट पर क्लिक करें, या उसे अपनी पसंद की जगह पर खींचें।</li>
+<li>नीचे दाईं ओर "पूर्ण" पर क्लिक करें।</li>
+</ol>
+<p>इसे सूचना केंद्र में रखना हो, तो मेनू बार में तारीख़ और समय पर क्लिक करें, फिर नीचे "विजेट संपादित करें" पर क्लिक करें। Apple दोनों तरीक़े <a href="https://support.apple.com/guide/mac-help/add-and-customize-widgets-mchl52be5da5/mac">Mac पर विजेट जोड़ना और कस्टमाइज़ करना</a> में समझाता है। इसके बगल में कौन-से और विजेट रखे जा सकते हैं, यह हमारी <a href="/hi/blog/mac-desktop-widgets/">Mac डेस्कटॉप विजेट</a> गाइड में है।</p>
+<p>झटपट नज़र के लिए विजेट ठीक है। दिक़्क़त यह है कि डेस्कटॉप विजेट आपकी विंडो के पीछे रहता है, इसलिए वह तभी दिखता है जब आप स्क्रीन साफ़ करें। इसी वजह से कई लोग मौसम को मेनू बार में ले जाते हैं।</p>
+
+<figure><img src="/blog/mac-weather-widget/menu-bar-weather.jpg" alt="Mac का मेनू बार, जिसमें 14 डिग्री और बारिश दिखाता मौसम चिप है, चार घंटों वाला खुला पूर्वानुमान पैनल है, और डेस्कटॉप पर एक वेदर विजेट है" width="1600" height="900" loading="lazy" decoding="async"></figure>
+
+<h2 id="menu-bar">क्या macOS मेनू बार में मौसम दिखा सकता है?</h2>
+<p>हाँ, macOS 15.2 या उसके बाद के संस्करण पर। "सिस्टम सेटिंग्ज़" खोलें, साइडबार में "मेनू बार" पर क्लिक करें, "मेनू बार कंट्रोल" तक स्क्रॉल करें और "मौसम" चालू करें। इसके बाद मौजूदा स्थिति और तापमान मेनू बार में दिखने लगते हैं। उन पर क्लिक करें और पूरा ऐप देखने के लिए "मौसम खोलें" चुनें।</p>
+<p>मेनू बार में वह जगह दिखती है जो मौसम ऐप की स्थान-सूची में सबसे ऊपर है। इसे बदलने के लिए मौसम ऐप खोलें और कोई दूसरी जगह खींचकर ऊपर ले आएँ। ब्योरा Apple के पेज <a href="https://support.apple.com/guide/weather-mac/see-weather-status-in-the-menu-bar-apdwb2768d6e/mac">Mac पर मेनू बार में मौसम की स्थिति देखें</a> में है।</p>
+<p>यह सबसे सीधा जवाब है, और इसमें कोई ख़र्च नहीं। अगर आपको अलग लेआउट, सूची में ज़्यादा जगहें या अपना डेटा स्रोत चाहिए, तो कोई ऐप काम आ सकता है।</p>
+
+<h2 id="which-apps">कौन-से मौसम ऐप आज़माने लायक हैं?</h2>
+<p>लोगों ने Mac के लिए एक दर्जन से ज़्यादा मेनू बार मौसम ऐप गिने हैं, इसलिए नीचे की सूची जान-बूझकर छोटी है। हर ऐप अपने बारे में जो कहता है, वह यहाँ है, 17 दिसंबर 2026 को जाँचा गया:</p>
+<ul>
+<li><strong>Menubar Weather।</strong> एक छोटा ऐप जो Apple Weather के डेटा से मेनू बार में मौजूदा स्थिति दिखाता है। यह ओपन सोर्स है: आप अपनी वेदर API कुंजी लगाकर कुछ भी दिए बिना चला सकते हैं, या Mac App Store वाला संस्करण ख़रीद सकते हैं, जो Apple Weather कनेक्शन और 7 दिन के पूर्वानुमान के लिए थोड़ी फ़ीस लेता है।</li>
+<li><strong>Meteorologist।</strong> एक मुफ़्त, बदलाव-योग्य मौसम ऐप जो मेनू बार में रहता है। इसकी Homebrew एंट्री में न्यूनतम सिस्टम macOS Sonoma लिखा है।</li>
+<li><strong>Weather Forecast App: Menu bar।</strong> Mac App Store का मुफ़्त ऐप, जिसमें मौजूदा स्थिति, पूर्वानुमान, मौसम के नक़्शे और चेतावनियाँ हैं।</li>
+</ul>
+<p>कीमतें और सिस्टम आवश्यकताएँ बदलती रहती हैं, इसलिए इंस्टॉल करने से पहले हर पेज पढ़ लें। जो भी चुनें, ऐप को आपकी जगह का मौसम बताने के लिए आपका स्थान चाहिए। इसे "सिस्टम सेटिंग्ज़" में "गोपनीयता और सुरक्षा" के अंदर "स्थान सेवाएँ" से बंद किया जा सकता है।</p>
+
+<h2 id="which-to-pick">कैसे चुनें?</h2>
+<p>तय करें कि कुछ खोले बिना आप क्या देखना चाहते हैं। अगर सिर्फ़ तापमान, तो मेनू बार का बिल्ट-इन आइटम काफ़ी है। अगर अगले कुछ घंटे, बारिश या हवा की गुणवत्ता, तो पूर्वानुमान पैनल वाला ऐप देखें।</p>
+<div class="tbl"><table>
+<thead><tr><th>विकल्प</th><th>कीमत</th><th>कहाँ दिखता है</th><th>किसके लिए अच्छा</th></tr></thead>
+<tbody>
+<tr><td>Apple Weather विजेट</td><td>मुफ़्त, बिल्ट-इन</td><td>डेस्कटॉप, सूचना केंद्र</td><td>डेस्कटॉप साफ़ होने पर एक नज़र के लिए</td></tr>
+<tr><td>मेनू बार में Apple Weather</td><td>मुफ़्त, macOS 15.2 या उसके बाद का संस्करण</td><td>मेनू बार</td><td>हमेशा दिखता मौजूदा तापमान</td></tr>
+<tr><td>Menubar Weather</td><td>अपनी कुंजी के साथ मुफ़्त, या App Store पर थोड़ी फ़ीस</td><td>मेनू बार</td><td>मौजूदा स्थिति का सीधा-सादा रीडआउट</td></tr>
+<tr><td>Meteorologist</td><td>मुफ़्त</td><td>मेनू बार</td><td>मौसम का रूप अपने हिसाब से ढालना</td></tr>
+<tr><td><a href="https://dormernotch.com/">Dormer</a></td><td>मुफ़्त</td><td>MacBook नॉच, होम विजेट</td><td>मेनू बार की जगह लिए बिना बारिश, UV और हवा की गुणवत्ता</td></tr>
+</tbody></table></div>
+<p style="margin-top:14px">Dormer हमारा ऐप है, इसलिए हमारी राय को उसी हिसाब से तौलें। यह मौसम के लिए मेनू बार में कुछ नहीं रखता। अगर आप तापमान सीधे बार में चाहते हैं, तो Apple का बिल्ट-इन आइटम या ऊपर के कोई ऐप चुनें। अगर आपके पास नॉच है और आप उसका इस्तेमाल करना चाहते हैं, तो Dormer ठीक बैठता है।</p>
+
+<h2 id="notch">क्या मौसम MacBook के नॉच में दिख सकता है?</h2>
+<p>हाँ। नॉच स्क्रीन के ऊपर की काली पट्टी है। Dormer उसे एक छोटे पैनल में बदल देता है। नॉच खुलने पर ऊपरी पट्टी में तापमान और अगली बारिश की एक पंक्ति दिखती है, जैसे "4 बजे के आसपास बारिश" या "बारिश की उम्मीद नहीं"। मौसम Dormer के होम दृश्य पर विजेट के रूप में भी दिखता है।</p>
+<p>सेट करने के लिए Dormer की "सेटिंग्ज़" खोलें और "कैलेंडर और मौसम" में जाएँ। "मौसम" के नीचे चुनें कि पूर्वानुमान कहाँ से आए:</p>
+<ul>
+<li><strong>मेरा स्थान (अपने-आप)।</strong> Dormer Mac की अनुमानित स्थिति इस्तेमाल करता है, लगभग 1 km तक। पूछे जाने पर स्थान की अनुमति दें।</li>
+<li><strong>एक शहर।</strong> कोई नाम लिखें, जैसे Lyon। Dormer उसे खोजता है और पूर्वानुमान के लिए इस्तेमाल करता है।</li>
+<li><strong>बंद।</strong> मौसम छिपा रहता है।</li>
+</ul>
+<p>पूर्वानुमान और हवा की गुणवत्ता Open-Meteo से आते हैं, और हवा की गुणवत्ता का डेटा CAMS का है। इसके लिए खाता या कुंजी नहीं चाहिए। आपने जो जगह चुनी है, शहर के नाम या पूर्णांकित निर्देशांक के रूप में, सिर्फ़ वही Open-Meteo को भेजी जाती है। पूर्वानुमान लगभग हर 30 मिनट में ताज़ा होता है।</p>
+<p>होम दृश्य पर मौसम विजेट पर क्लिक करें, तो नॉच में पूरा पेज खुलता है, जिसमें चार हिस्से हैं:</p>
+<ul>
+<li><strong>घंटावार।</strong> आने वाले घंटों का तापमान और मौसम की स्थिति।</li>
+<li><strong>बारिश।</strong> अगले दो घंटे 15-मिनट के चरणों में, और 24 घंटों में बारिश की संभावना।</li>
+<li><strong>दिन।</strong> 7, 10 या 16 दिन का पूर्वानुमान, जैसा आप चुनें।</li>
+<li><strong>हवा।</strong> वायु गुणवत्ता सूचकांक, प्रदूषक तत्व और पराग। आप यूरोपीय या अमेरिकी पैमाना चुन सकते हैं।</li>
+</ul>
+<p>हेडर के नीचे आपको महसूस होने वाला तापमान, हवा और झोंके, नमी, दबाव, UV, और सूर्योदय व सूर्यास्त भी मिलते हैं। "सेटिंग्ज़" में आप तापमान को °C और °F के बीच, हवा को km/h, m/s, mph और नॉट्स के बीच, और बारिश को मिलीमीटर और इंच के बीच बदल सकते हैं।</p>
+
+<figure><img src="/blog/mac-weather-widget/notch-rain.jpg" alt="मौसम पेज पर खुला MacBook नॉच, जिसमें &quot;बारिश&quot; टैब पर अगले दो घंटों के बार हैं और हवा, UV व वायु गुणवत्ता के छोटे कार्ड हैं" width="1600" height="900" loading="lazy" decoding="async"></figure>
+
+<h2 id="alerts">क्या आपका Mac बारिश से पहले चेतावनी दे सकता है?</h2>
+<p>Apple का मौसम ऐप सूचनाएँ भेज सकता है; उसकी गाइड <a href="https://support.apple.com/guide/weather-mac/manage-notifications-apdw91a682e7/mac">Mac पर मौसम की सूचनाएँ प्रबंधित करें</a> में इसकी जानकारी है। Dormer ऐसी चेतावनियाँ जोड़ता है जो नॉच से बाहर आती हैं। ये डिफ़ॉल्ट रूप से बंद रहती हैं। इन्हें चालू करने के लिए "सेटिंग्ज़" खोलें, "कैलेंडर और मौसम" में जाएँ और "मौसम चेतावनियाँ" देखें। हर चेतावनी आप अलग से चुनते हैं:</p>
+<ul>
+<li><strong>बारिश।</strong> बारिश शुरू होने से 30 मिनट, 1 घंटा या 2 घंटे पहले चेतावनी।</li>
+<li><strong>आँधी-तूफ़ान।</strong> जब अगले 6 घंटों में इसकी संभावना हो।</li>
+<li><strong>बर्फ़।</strong> जब अगले 12 घंटों में इसकी संभावना हो।</li>
+<li><strong>तेज़ हवा।</strong> आपकी तय की हुई सीमा से ऊपर के झोंके, 30 से 120 km/h तक।</li>
+<li><strong>तेज़ UV।</strong> आपके चुने सूचकांक से, 3 से 11 के बीच।</li>
+<li><strong>ख़राब वायु गुणवत्ता, पाला और लू।</strong> हर एक की अपनी सीमा है।</li>
+</ul>
+<p>हर घटना की सूचना एक ही बार दी जाती है। डिफ़ॉल्ट रूप से रात 10 बजे से सुबह 8 बजे के बीच कोई चेतावनी नहीं आती, और जो चेतावनी तब भी लागू हो, वह शांत घंटे ख़त्म होने पर आती है। आप ये घंटे बदल सकते हैं या शांत अवधि बंद कर सकते हैं।</p>
+<p>Dormer को Apple चिप वाला Mac और macOS 14.2 या उसके बाद का संस्करण चाहिए। बिना नॉच वाले Mac पर यह एक नॉच बना देता है, या एक छोटी पिल। अगर आपका दिन कैलेंडर पर भी चलता है, तो हमारी <a href="/hi/blog/mac-menu-bar-calendar/">Mac मेनू बार कैलेंडर</a> गाइड देखें।</p>
+
+<h2 id="privacy">स्थान की अनुमति देने से पहले क्या जाँचें?</h2>
+<p>मौसम ऐप को सिर्फ़ मोटा-मोटा स्थान चाहिए। अनुमति देने से पहले तीन बातें जाँचें। पहली, क्या ऐप आपके अनुमानित स्थान से ज़्यादा माँगता है? दूसरी, डेवलपर के गोपनीयता पेज पर लिखा है कि स्थान कहाँ जाता है? तीसरी, क्या आप शहर का नाम लिखकर चुन सकते हैं? शहर लिखने का मतलब है कि ऐप को कभी जानना ही नहीं पड़ता कि आप कहाँ हैं। आप कभी भी यह अनुमति "सिस्टम सेटिंग्ज़" में "गोपनीयता और सुरक्षा" के अंदर "स्थान सेवाएँ" से वापस ले सकते हैं।</p>
+
+<h2 id="faq">अक्सर पूछे जाने वाले सवाल</h2>
+<h3>Mac के डेस्कटॉप पर वेदर विजेट कैसे जोड़ूँ?</h3>
+<p>वॉलपेपर पर Control-क्लिक करें, "विजेट संपादित करें" चुनें, "मौसम" चुनें और अपनी पसंद के विजेट पर क्लिक करें। काम हो जाने पर "पूर्ण" पर क्लिक करें।</p>
+<h3>Mac के मेनू बार में मौसम कैसे दिखाऊँ?</h3>
+<p>macOS 15.2 या उसके बाद के संस्करण पर "सिस्टम सेटिंग्ज़" खोलें, "मेनू बार" पर क्लिक करें, और "मेनू बार कंट्रोल" के नीचे "मौसम" चालू करें। पुराने macOS पर मेनू बार मौसम ऐप इस्तेमाल करें।</p>
+<h3>क्या Mac के लिए मुफ़्त वेदर विजेट है?</h3>
+<p>हाँ। Apple का मौसम विजेट मुफ़्त और बिल्ट-इन है। Meteorologist मुफ़्त है, और नॉच में Dormer का मौसम भी मुफ़्त है।</p>
+<h3>क्या मैं अपने Mac पर अगले घंटे की बारिश का पूर्वानुमान देख सकता हूँ?</h3>
+<p>Dormer का "बारिश" टैब अगले दो घंटे 15-मिनट के चरणों में दिखाता है, और बारिश शुरू होने से 30 मिनट, 1 घंटा या 2 घंटे पहले चेतावनी दे सकता है।</p>
+<h3>क्या वेदर विजेट को मेरा स्थान चाहिए?</h3>
+<p>उसे एक जगह चाहिए। आप Mac को अपना अनुमानित स्थान साझा करने दे सकते हैं, या Dormer में कोई शहर लिख सकते हैं और कोई स्थान साझा ही न करें।</p>
+
+<h2 id="sources">स्रोत</h2>
+<ul>
+<li><a href="https://support.apple.com/guide/mac-help/add-and-customize-widgets-mchl52be5da5/mac">Mac पर विजेट जोड़ना और कस्टमाइज़ करना, Apple सहायता</a></li>
+<li><a href="https://support.apple.com/guide/weather-mac/see-weather-status-in-the-menu-bar-apdwb2768d6e/mac">Mac पर मेनू बार में मौसम की स्थिति देखें, Apple सहायता</a></li>
+<li><a href="https://github.com/Nathan1258/Menubar-Weather">Menubar Weather, GitHub पर Nathan1258</a></li>
+<li><a href="https://heat-meteo.sourceforge.io/">Meteorologist, SourceForge</a></li>
+<li><a href="https://open-meteo.com/">Open-Meteo</a></li>
+</ul>
+<h2 id="related">मिलती-जुलती गाइड</h2>
+<ul>
+<li><a href="/hi/blog/mac-menu-bar-calendar/">Mac मेनू बार कैलेंडर: पूरे दिन पर एक नज़र कैसे डालें</a></li>
+<li><a href="/hi/blog/mac-desktop-pets/">Mac के लिए डेस्कटॉप पेट: मुफ़्त ऐप और आपकी नॉच में एक पेट</a></li>
+<li><a href="/hi/blog/mac-desktop-widgets/">Mac डेस्कटॉप विजेट: जोड़ो और नज़र के सामने रखो</a></li>
+<li><a href="/hi/blog/macbook-notch-customization/">MacBook की नॉच कस्टमाइज़ करें: लेआउट, विजेट और रंग</a></li>
+<li><a href="/hi/blog/mac-timer-widget/">Mac टाइमर विजेट: काउंटडाउन हमेशा सामने</a></li>
+<li><a href="/hi/blog/mac-file-shelf-airdrop/">Mac फ़ाइल शेल्फ़: नॉच से AirDrop करें</a></li>
+<li><a href="/hi/blog/mac-alt-tab/">Mac पर Alt Tab: Windows की तरह विंडो बदलें</a></li>
+<li><a href="/hi/blog/mac-volume-mixer/">Mac वॉल्यूम मिक्सर: हर ऐप की आवाज़ सेट करें</a></li>
+<li><a href="/hi/blog/copy-paste-history-mac/">Mac पर क्लिपबोर्ड इतिहास: देखें कि आपने क्या कॉपी किया</a></li>
+</ul>
+
+<div class="cta"><p><strong>Dormer मुफ़्त आज़माओ।</strong> Apple चिप और नॉच वाले MacBook के लिए, macOS 14.2 या उसके बाद के संस्करण पर। 14 दिन का Dormer Pro ट्रायल तब शुरू होता है जब तुम Dormer पहली बार खोलते हो। कोई खाता नहीं, कोई कार्ड नहीं।</p><a class="btn" href="/hi/">Dormer पाएँ</a></div>
+</section>
+</main>
+<footer><div class="wrap">
+  <span>© 2026 Dormer</span> <a href="/hi/">Dormer पर वापस</a> <a href="/hi/blog/">ब्लॉग</a> <a href="/hi/compare/">नॉच ऐप्स की तुलना</a> <a href="/hi/changelog/">संस्करण</a> <a href="/hi/privacy/">गोपनीयता</a> <a href="https://github.com/Zerdoxy741/dormer">GitHub</a>
+</div></footer>
+<script src="/price.js" defer></script>
+</body>
+</html>

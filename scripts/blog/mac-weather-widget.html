@@ -1,0 +1,104 @@
+<p>A Mac weather widget puts today's temperature and the next rain one glance away, on the desktop, in the menu bar or in the MacBook notch. macOS has all three built in, and a few small apps add what it leaves out. This guide shows how to get the weather on your Mac screen, which free apps are worth a look, and how to get a warning before the rain starts.</p>
+
+<h2 id="tldr">TL;DR</h2>
+<ul>
+<li>The Weather app that comes with macOS gives you a desktop widget, a Notification Center widget and, on macOS 15.2 or later, a weather status in the menu bar.</li>
+<li>For a different look in the menu bar, try Menubar Weather or Meteorologist, both free to start. Weather Forecast App: Menu bar is also free on the Mac App Store.</li>
+<li>Dormer, our app, shows the temperature and the next rain at the top of the open MacBook notch, with a full weather page behind it. It needs no account or key, and alerts are off until you turn them on.</li>
+</ul>
+
+<h2 id="built-in">How do you put a weather widget on your Mac desktop?</h2>
+<p>Apple's Weather app comes with every recent Mac, and its widgets are one click away:</p>
+<ol>
+<li>Control-click the wallpaper, then choose Edit Widgets.</li>
+<li>Pick Weather in the widget gallery and click the widget, or drag it to where you want it.</li>
+<li>Click Done at the bottom right.</li>
+</ol>
+<p>To put it in Notification Center instead, click the date and time in the menu bar, then click Edit Widgets at the bottom. Apple explains both ways in <a href="https://support.apple.com/guide/mac-help/add-and-customize-widgets-mchl52be5da5/mac">Add and customize widgets on Mac</a>. Our guide to <a href="/blog/mac-desktop-widgets/">Mac desktop widgets</a> covers the other widgets you can place next to it.</p>
+<p>A widget is fine for a quick look. The catch is that a desktop widget sits behind your windows, so you only see it when you clear the screen. That is why many people move the weather to the menu bar.</p>
+
+<figure><img src="/blog/mac-weather-widget/menu-bar-weather.jpg" alt="A Mac menu bar with a weather chip reading 14 degrees and rain, an open forecast panel with four hours, and a desktop weather widget" width="1600" height="900" loading="lazy" decoding="async"></figure>
+
+<h2 id="menu-bar">Can macOS show the weather in the menu bar?</h2>
+<p>Yes, on macOS 15.2 or later. Open System Settings, click Menu Bar in the sidebar, scroll to Menu Bar Controls and turn on Weather. The current conditions and temperature then appear in the menu bar. Click them and choose Open Weather to see the full app.</p>
+<p>The menu bar shows the place at the top of your location list in the Weather app. To change it, open the Weather app and drag another place to the top. Apple's page <a href="https://support.apple.com/guide/weather-mac/see-weather-status-in-the-menu-bar-apdwb2768d6e/mac">See weather status in the menu bar on Mac</a> has the details.</p>
+<p>This is the simplest answer, and it costs nothing. If you want a different layout, more places in a list, or your own data source, an app can help.</p>
+
+<h2 id="which-apps">Which weather apps are worth trying?</h2>
+<p>People have counted more than a dozen menu bar weather apps for the Mac, so the list below is short on purpose. What each one says about itself, checked on December 17, 2026:</p>
+<ul>
+<li><strong>Menubar Weather.</strong> A small app that shows the current conditions in the menu bar with Apple Weather data. It is open source: you can use your own weather API key and pay nothing, or buy the Mac App Store version, which charges a small fee for the Apple Weather connection and a 7-day forecast.</li>
+<li><strong>Meteorologist.</strong> A free, adjustable weather app that lives in the menu bar. Its Homebrew entry lists macOS Sonoma as the minimum system.</li>
+<li><strong>Weather Forecast App: Menu bar.</strong> A free Mac App Store app with current conditions, forecasts, weather maps and alerts.</li>
+</ul>
+<p>Prices and system requirements change, so read each page before you install. Whichever you pick, the app needs your location to give you the weather where you are. You can switch it off in System Settings, under Privacy &amp; Security, then Location Services.</p>
+
+<h2 id="which-to-pick">How do you choose?</h2>
+<p>Decide what you want to see without opening anything. If it is only the temperature, the built-in menu bar item is enough. If it is the next hours, the rain or the air quality, look for an app with a forecast panel.</p>
+<div class="tbl"><table>
+<thead><tr><th>Option</th><th>Price</th><th>Where it shows</th><th>Good for</th></tr></thead>
+<tbody>
+<tr><td>Apple Weather widget</td><td>Free, built in</td><td>Desktop, Notification Center</td><td>A glance when the desktop is clear</td></tr>
+<tr><td>Apple Weather in the menu bar</td><td>Free, macOS 15.2 or later</td><td>Menu bar</td><td>The current temperature, always visible</td></tr>
+<tr><td>Menubar Weather</td><td>Free with your own key, or a small fee on the App Store</td><td>Menu bar</td><td>A simple conditions readout</td></tr>
+<tr><td>Meteorologist</td><td>Free</td><td>Menu bar</td><td>Tuning how the weather looks</td></tr>
+<tr><td><a href="https://dormernotch.com/">Dormer</a></td><td>Free</td><td>MacBook notch, home widget</td><td>Rain, UV and air quality without using menu bar space</td></tr>
+</tbody></table></div>
+<p style="margin-top:14px">Dormer is our app, so weigh our view accordingly. It puts nothing in the menu bar for the weather. If you want the temperature in the bar itself, use Apple's built-in item or one of the apps above. Dormer makes sense if you have a notch you would rather put to use.</p>
+
+<h2 id="notch">Can the weather live in the MacBook notch?</h2>
+<p>Yes. The notch is the black strip at the top of the screen. Dormer turns it into a small panel. When the notch is open, the top bar shows the temperature and a line about the next rain, such as "rain around 4h" or "no rain expected". The weather also appears as a widget on Dormer's home view.</p>
+<p>To set it up, open Dormer's Settings and go to Calendar &amp; weather. Under Weather, choose where the forecast comes from:</p>
+<ul>
+<li><strong>My location.</strong> Dormer uses the Mac's approximate position, to about 1 km. Allow location access when it asks.</li>
+<li><strong>A city.</strong> Type a name, such as Lyon. Dormer looks it up and uses it for the forecast.</li>
+<li><strong>Off.</strong> The weather is hidden.</li>
+</ul>
+<p>The forecast and air quality come from Open-Meteo, with air quality data from CAMS. You don't need an account or a key. The place you chose, as a city name or rounded coordinates, is the only thing sent to Open-Meteo. The forecast refreshes about every 30 minutes.</p>
+<p>Click the weather widget on the home view and a full page opens in the notch, with four parts:</p>
+<ul>
+<li><strong>Hourly.</strong> Temperature and conditions for the coming hours.</li>
+<li><strong>Rain.</strong> The next two hours in 15-minute steps, and the chance of rain over 24 hours.</li>
+<li><strong>Days.</strong> A forecast for 7, 10 or 16 days, as you choose.</li>
+<li><strong>Air.</strong> The air quality index, pollutants and pollen. You can pick the European or the US scale.</li>
+</ul>
+<p>Under the header you also get the feels-like temperature, wind and gusts, humidity, pressure, UV, and sunrise and sunset. In Settings you can switch temperature between °C and °F, wind between km/h, m/s, mph and knots, and rain between millimetres and inches.</p>
+
+<figure><img src="/blog/mac-weather-widget/notch-rain.jpg" alt="A MacBook notch opened on the weather page, showing the Rain tab with bars for the next two hours and small cards for wind, UV and air" width="1600" height="900" loading="lazy" decoding="async"></figure>
+
+<h2 id="alerts">Can your Mac warn you before it rains?</h2>
+<p>Apple's Weather app can send notifications; its guide covers <a href="https://support.apple.com/guide/weather-mac/manage-notifications-apdw91a682e7/mac">managing notifications from Weather on Mac</a>. Dormer adds alerts that drop out of the notch. They are off by default. To turn them on, open Settings, go to Calendar &amp; weather and look for Weather alerts. You choose each one:</p>
+<ul>
+<li><strong>Rain.</strong> A warning 30 minutes, 1 hour or 2 hours before it starts.</li>
+<li><strong>Thunderstorm.</strong> When one is expected in the next 6 hours.</li>
+<li><strong>Snow.</strong> When it is expected in the next 12 hours.</li>
+<li><strong>Strong wind.</strong> Gusts above a limit you set, from 30 to 120 km/h.</li>
+<li><strong>High UV.</strong> From an index you choose, from 3 to 11.</li>
+<li><strong>Poor air quality, frost and heat.</strong> Each has its own limit.</li>
+</ul>
+<p>Each event is announced once. By default, no alerts come between 10 pm and 8 am, and an alert that still applies arrives when the quiet hours end. You can change those hours or turn the quiet period off.</p>
+<p>Dormer needs a Mac with Apple silicon and macOS 14.2 or later. On a Mac without a notch, it draws one, or a small pill. If your day also runs on your calendar, see our guide to a <a href="/blog/mac-menu-bar-calendar/">Mac menu bar calendar</a>.</p>
+
+<h2 id="privacy">What should you check before giving location access?</h2>
+<p>A weather app only needs a rough position. Before you allow it, check three things. First, does the app ask for more than your approximate location? Second, what does the developer's privacy page say about where the position goes? Third, can you pick a city by name instead? Typing a city means the app never has to know where you are. You can take access back at any time in System Settings, under Privacy &amp; Security, then Location Services.</p>
+
+<h2 id="faq">FAQ</h2>
+<h3>How do I add a weather widget to my Mac desktop?</h3>
+<p>Control-click the wallpaper, choose Edit Widgets, pick Weather and click the widget you like. Click Done when you finish.</p>
+<h3>How do I show the weather in the Mac menu bar?</h3>
+<p>On macOS 15.2 or later, open System Settings, click Menu Bar, and turn on Weather under Menu Bar Controls. On an older macOS, use a menu bar weather app.</p>
+<h3>Is there a free weather widget for Mac?</h3>
+<p>Yes. Apple's Weather widget is free and built in. Meteorologist is free, and so is Dormer's weather in the notch.</p>
+<h3>Can I see the rain forecast for the next hour on my Mac?</h3>
+<p>Dormer's Rain tab shows the next two hours in 15-minute steps, and it can warn you 30 minutes, 1 hour or 2 hours before rain starts.</p>
+<h3>Does a weather widget need my location?</h3>
+<p>It needs a place. You can let the Mac share its approximate location, or in Dormer you can type a city and share no location at all.</p>
+
+<h2 id="sources">Sources</h2>
+<ul>
+<li><a href="https://support.apple.com/guide/mac-help/add-and-customize-widgets-mchl52be5da5/mac">Add and customize widgets on Mac, Apple Support</a></li>
+<li><a href="https://support.apple.com/guide/weather-mac/see-weather-status-in-the-menu-bar-apdwb2768d6e/mac">See weather status in the menu bar on Mac, Apple Support</a></li>
+<li><a href="https://github.com/Nathan1258/Menubar-Weather">Menubar Weather, Nathan1258 on GitHub</a></li>
+<li><a href="https://heat-meteo.sourceforge.io/">Meteorologist, SourceForge</a></li>
+<li><a href="https://open-meteo.com/">Open-Meteo</a></li>
+</ul>
