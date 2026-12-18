@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Macで一緒に聴くアプリ：SharePlay、Jam、Dormer · Dormer</title>
+<meta name="description" content="Macで一緒に聴く：FaceTimeのSharePlay、Spotify Jam、Discordを使う方法と、近くの2台のMacをSpotifyとApple Musicをまたいで同期する方法。">
+<meta name="theme-color" content="#1b2147">
+<link rel="icon" href="/favicon.ico?v=3" sizes="48x48">
+<link rel="icon" href="/favicon-96.png?v=3" type="image/png" sizes="96x96">
+<link rel="icon" href="/logo.svg?v=3" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3">
+<link rel="canonical" href="https://dormernotch.com/ja/blog/listen-together-mac/">
+<link rel="alternate" hreflang="en" href="https://dormernotch.com/blog/listen-together-mac/">
+<link rel="alternate" hreflang="fr" href="https://dormernotch.com/fr/blog/listen-together-mac/">
+<link rel="alternate" hreflang="de" href="https://dormernotch.com/de/blog/listen-together-mac/">
+<link rel="alternate" hreflang="es" href="https://dormernotch.com/es/blog/listen-together-mac/">
+<link rel="alternate" hreflang="it" href="https://dormernotch.com/it/blog/listen-together-mac/">
+<link rel="alternate" hreflang="pt-BR" href="https://dormernotch.com/pt-br/blog/listen-together-mac/">
+<link rel="alternate" hreflang="ru" href="https://dormernotch.com/ru/blog/listen-together-mac/">
+<link rel="alternate" hreflang="ja" href="https://dormernotch.com/ja/blog/listen-together-mac/">
+<link rel="alternate" hreflang="zh-Hans" href="https://dormernotch.com/zh/blog/listen-together-mac/">
+<link rel="alternate" hreflang="hi" href="https://dormernotch.com/hi/blog/listen-together-mac/">
+<link rel="alternate" hreflang="ar" href="https://dormernotch.com/ar/blog/listen-together-mac/">
+<link rel="alternate" hreflang="x-default" href="https://dormernotch.com/blog/listen-together-mac/">
+<link rel="alternate" type="application/rss+xml" title="Dormerブログ" href="https://dormernotch.com/blog/feed.xml">
+<meta property="og:type" content="article">
+<meta property="og:title" content="MacでSharePlay、Spotify Jamなどで一緒に聴く方法">
+<meta property="og:description" content="Macで一緒に聴く：FaceTimeのSharePlay、Spotify Jam、Discordを使う方法と、近くの2台のMacをSpotifyとApple Musicをまたいで同期する方法。">
+<meta property="og:image" content="https://dormernotch.com/blog/listen-together-mac/cover.jpg">
+<meta property="og:url" content="https://dormernotch.com/ja/blog/listen-together-mac/">
+<meta property="og:site_name" content="Dormer">
+<meta property="article:published_time" content="2026-12-18">
+<meta property="article:modified_time" content="2026-12-18">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "MacでSharePlay、Spotify Jamなどで一緒に聴く方法", "description": "Macで一緒に聴く：FaceTimeのSharePlay、Spotify Jam、Discordを使う方法と、近くの2台のMacをSpotifyとApple Musicをまたいで同期する方法。", "image": "https://dormernotch.com/blog/listen-together-mac/cover.jpg", "datePublished": "2026-12-18", "dateModified": "2026-12-18", "inLanguage": "ja", "mainEntityOfPage": "https://dormernotch.com/ja/blog/listen-together-mac/", "author": {"@type": "Organization", "name": "Dormer", "url": "https://dormernotch.com/ja/"}, "publisher": {"@type": "Organization", "name": "Dormer", "logo": {"@type": "ImageObject", "url": "https://dormernotch.com/icon.png"}}}]</script>
+<link rel="preload" href="/fonts/young-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/figtree-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/figtree-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<style>@font-face {font-family: 'Young Serif';font-style: normal;font-weight: 400;font-display: swap;src: url(/fonts/young-serif-latin-400-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}@font-face {font-family: 'Young Serif';font-style: normal;font-weight: 400;font-display: swap;src: url(/fonts/young-serif-latin-ext-400-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 400;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-400-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 400;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-ext-400-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 500;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-500-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 500;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-ext-500-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 600;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-600-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 600;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-ext-600-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 700;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-700-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 700;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-ext-700-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}</style>
+<style>
+:root{--sky:#1b2147;--sky2:#141936;--deep:#0f1330;--lamp:#ffcf70;--lamp-ink:#241c33;--ink:#f3ead8;--mist:#b3b8da;--faint:#8a91bb;--line:rgba(243,234,216,.13);--line2:rgba(243,234,216,.24);--serif:"Young Serif",Georgia,serif;--sans:"Figtree",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{overflow-x:clip;background:var(--deep);scrollbar-color:#6b4a5a var(--deep)}
+body{background:linear-gradient(180deg,var(--sky) 0,var(--sky) 900px,var(--sky2) 2200px,var(--deep) 100%);color:var(--ink);font:17px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
+::selection{background:var(--lamp);color:var(--lamp-ink)}
+:focus-visible{outline:2px solid var(--lamp);outline-offset:3px;border-radius:6px}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+.narrow{max-width:820px}
+nav{position:sticky;top:0;z-index:5;background:rgba(27,33,71,.94);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:16px;height:64px}
+.brand{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-size:21px}
+.brand img{width:30px;height:30px;border-radius:8px}
+.sp{margin-left:auto}
+.lang{display:inline-block;border:1px solid var(--line2);border-radius:8px;padding:4px 9px;font-size:13px;font-weight:600;color:var(--mist)}
+.lang:hover{color:var(--ink);border-color:var(--ink)}
+.navlink{font-size:15px;font-weight:600;color:var(--mist)}
+.navlink:hover,.navlink[aria-current]{color:var(--lamp)}
+.btn{display:inline-flex;align-items:center;gap:9px;border-radius:12px;padding:14px 22px;font-weight:600;font-size:16px;background:var(--lamp);color:var(--lamp-ink);transition:background .2s,box-shadow .2s}
+.btn:hover{background:#ffdb8f;box-shadow:0 10px 28px -8px rgba(255,207,112,.55)}
+.btn.sm{padding:9px 15px;font-size:14.5px;border-radius:10px}
+header{padding:84px 0 20px}
+h1,h2{font-family:var(--serif);font-weight:400;letter-spacing:-.012em;text-wrap:balance}
+h1{font-size:clamp(38px,5.8vw,68px);line-height:1.02;max-width:16ch}
+.lead{color:var(--mist);font-size:19px;margin-top:20px;max-width:62ch}
+section{padding:56px 0}
+h2{font-size:clamp(28px,3.4vw,38px);line-height:1.12;margin-bottom:22px}
+footer{border-top:1px solid var(--line);padding:30px 0 44px;font-size:14.5px;color:var(--faint)}
+footer .wrap{display:flex;gap:20px;flex-wrap:wrap}
+footer a:hover{color:var(--ink)}
+.doc h2{margin-top:44px}.doc h2:first-child{margin-top:0}.doc h3{font-size:18px;font-weight:600;margin-top:22px}
+.doc p,.doc li{color:var(--mist);max-width:68ch}.doc p+p{margin-top:12px}.doc ul{margin:10px 0 0 22px}.doc li{margin-top:6px}
+.doc strong{color:var(--ink);font-weight:600}.doc a{text-decoration:underline;text-underline-offset:3px}.doc a:hover{color:var(--ink)}
+.doc code{font-size:14px;background:rgba(243,234,216,.08);border-radius:6px;padding:2px 6px;word-break:break-all}
+.doc pre{background:rgba(243,234,216,.06);border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-top:10px;overflow-x:auto;font-size:14px;color:var(--ink)}
+.updated{color:var(--faint);font-size:14px;margin-top:14px}
+.rel{border-top:1px solid var(--line);padding-top:22px;margin-top:26px}.rel:first-of-type{border-top:0;margin-top:0;padding-top:0}
+.rel h3{margin-top:0;font-family:var(--serif);font-weight:400;font-size:24px}.rel .when{color:var(--faint);font-size:14px;margin-top:2px}
+.rel h4{margin:18px 0 6px;font-size:16px;font-weight:600;color:var(--lamp)}
+.rel .sum{color:var(--faint);font-size:13.5px;margin-top:10px}
+@media (max-width:640px){header{padding-top:56px}.wrap{padding:0 18px}.brand span{display:none}nav .wrap{gap:12px}}
+.doc h2{scroll-margin-top:80px}.doc ol{margin:10px 0 0 22px}.doc ol li{padding-left:4px}
+.doc figure{margin:28px 0 0}.doc figure img,.cover img{display:block;width:100%;height:auto;border-radius:14px;border:1px solid var(--line)}
+.cover{margin:26px 0 8px}.byline{color:var(--faint);font-size:14px;margin-top:14px}
+.cta{margin-top:44px;padding:22px 24px;border:1px solid var(--line);border-radius:14px;background:rgba(243,234,216,.04)}
+.cta p{margin:0}.cta a.btn{display:inline-block;margin-top:14px;background:var(--lamp,#ffcf70);color:#1b2147;font-weight:600;
+text-decoration:none;padding:10px 18px;border-radius:10px}.cta a.btn:hover{color:#1b2147;filter:brightness(1.05)}
+.posts{list-style:none;margin:0!important;padding:0}.posts li{border-top:1px solid var(--line);padding:22px 0;margin:0!important;max-width:none}
+.posts li:first-child{border-top:0;padding-top:0}.posts a{text-decoration:none!important;color:var(--ink);font-family:var(--serif);font-size:24px;line-height:1.25}
+.doc table{width:100%;border-collapse:collapse;margin-top:18px;font-size:15px}.doc th,.doc td{text-align:left;vertical-align:top;padding:10px 12px;border-bottom:1px solid var(--line)}
+.doc th{color:var(--ink);font-weight:600;border-bottom-color:var(--line2)}.doc .tbl{overflow-x:auto}
+.posts a:hover{text-decoration:underline!important}.posts p{margin-top:6px}.posts .when{color:var(--faint);font-size:14px;margin-top:6px}
+</style>
+<style id="lm-css">
+.lm{position:relative;font-size:13px;font-family:inherit}
+.lm summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:7px;border:1px solid var(--line2,rgba(243,234,216,.24));border-radius:8px;padding:4px 9px;font-weight:600;color:var(--mist,#b3b8da);user-select:none}
+.lm summary::-webkit-details-marker{display:none}
+.lm summary::after{content:"";width:5px;height:5px;border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(45deg) translateY(-2px)}
+.lm summary:hover,.lm[open] summary{color:var(--ink,#f3ead8);border-color:var(--ink,#f3ead8)}
+.lm ul{position:absolute;inset-inline-end:0;top:calc(100% + 8px);z-index:80;list-style:none;margin:0;padding:6px;min-width:200px;max-height:75vh;overflow:auto;background:#141936;border:1px solid var(--line2,rgba(243,234,216,.24));border-radius:12px;box-shadow:0 14px 34px rgba(0,0,0,.45)}
+.lm li{margin:0;padding:0}
+.lm li a{display:block;padding:9px 12px;border-radius:8px;color:var(--ink,#f3ead8);white-space:nowrap;text-decoration:none;font-size:15px}
+.lm li a:hover,.lm li a:focus-visible{background:rgba(243,234,216,.12)}
+.lm li a[aria-current]{color:var(--lamp,#ffcf70);font-weight:600}
+.mt{max-width:1120px;margin:0 auto;padding:12px 24px}
+.mt p{margin:0;padding:10px 14px;border:1px solid var(--line2,rgba(243,234,216,.24));border-inline-start:4px solid var(--lamp,#ffcf70);border-radius:10px;background:rgba(255,207,112,.1);color:var(--ink,#f3ead8);font-size:15px;line-height:1.5}
+.mt a{text-decoration:underline;text-underline-offset:3px}
+</style>
+<script>document.addEventListener('keydown',function(e){if(e.key==='Escape'){var m=document.querySelector('.lm[open]');if(m){m.open=false;m.querySelector('summary').focus()}}});
+document.addEventListener('click',function(e){var m=document.querySelector('.lm[open]');if(m&&!m.contains(e.target))m.open=false});</script>
+<style id="lx">html:lang(ja){--serif:"Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif;--sans:-apple-system,"Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic",Meiryo,"Noto Sans JP",sans-serif}html:lang(ja) :is(h1,h2,h3,p,li){word-break:auto-phrase}html:lang(de) body,html:lang(ru) body,html:lang(hi) body{overflow-wrap:break-word;hyphens:auto}html:lang(de) :is(h1,h2,h3,h4,.btn,.card,li,td,th),html:lang(ru) :is(h1,h2,h3,h4,.btn,.card,li,td,th),html:lang(hi) :is(h1,h2,h3,h4,.btn,.card,li,td,th){overflow-wrap:break-word;hyphens:auto;min-width:0}html:lang(de) h1,html:lang(ru) h1,html:lang(de) h2,html:lang(ru) h2{font-size-adjust:none}</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "ja", "mainEntity": [{"@type": "Question", "name": "2台のMacで一緒に音楽を聴ける？", "acceptedAnswer": {"@type": "Answer", "text": "はい。Apple MusicならFaceTime通話のSharePlay、Spotify Jam、DiscordのListen Alongが使えます。同じ部屋の2台のMacなら、Dormerが通話なしでWi-FiまたはBluetoothで同期します。"}}, {"@type": "Question", "name": "MacでSharePlayは使える？", "acceptedAnswer": {"@type": "Answer", "text": "はい、macOS 12.1以降で使えます。FaceTime通話を始めて、ミュージックアプリで曲を再生します。Apple Musicを使っている全員に同時に流れます。"}}, {"@type": "Question", "name": "MacアプリからSpotify Jamを始められる？", "acceptedAnswer": {"@type": "Answer", "text": "はい。Spotifyのデスクトップアプリで曲またはプレイリストを右クリックして、Start a Jamを選びます。ホストにはPremiumが必要です。"}}, {"@type": "Question", "name": "私がSpotify、友だちがApple Musicでも一緒に聴ける？", "acceptedAnswer": {"@type": "Answer", "text": "SharePlayとJamは、両側で同じサービスが必要です。Dormerはそれぞれの人のアプリで曲を開くので、片方のMacはSpotify、もう片方はミュージックで再生できます。"}}, {"@type": "Question", "name": "2人とも有料のサブスクリプションが必要？", "acceptedAnswer": {"@type": "Answer", "text": "SharePlayでは、全員が音楽を再生できる必要があり、たいていはApple Musicです。離れた場所のSpotify JamやDiscordのListen Alongでは、聴く側にPremiumが必要です。Dormerでは、両方のMacにDormer Proと、曲を再生できるアカウントが必要です。"}}]}</script>
+</head>
+<body>
+<style>#launchbar a{display:block;background:#ffcf70;color:#241c33;text-align:center;padding:11px 16px;font:15px/1.4 "Figtree",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;text-decoration:none}#launchbar b{font-weight:700}#launchbar strong{margin-inline-start:10px;white-space:nowrap}</style><div id="launchbar"><a href="/ja/#pricing">発売記念：2026年12月25日まではコード <b>LAUNCH</b> で <b>€10.99</b>、その後は €19.99。 <strong>Pro を見る →</strong></a><script>(function(s){var n=Date.now();if(n<Date.parse('2026-12-14T00:00:00')||n>Date.parse('2026-12-25T23:59:59'))s.parentNode.remove()})(document.currentScript)</script></div>
+<nav><div class="wrap">
+  <a class="brand" href="/ja/" aria-label="Dormer"><img src="/icon-64.png?v=2" alt="Dormer logo" width="32" height="32"><span>Dormer</span></a> <span class="sp"></span> <!--langmenu--><details class="lm"><summary aria-label="言語: 日本語">JA</summary><ul><li><a href="/ja/blog/listen-together-mac/" lang="en" hreflang="en" onclick="try{localStorage.setItem('lang','en')}catch(e){}">English</a></li><li><a href="/fr/blog/listen-together-mac/" lang="fr" hreflang="fr" onclick="try{localStorage.setItem('lang','fr')}catch(e){}">Français</a></li><li><a href="/de/blog/listen-together-mac/" lang="de" hreflang="de" onclick="try{localStorage.setItem('lang','de')}catch(e){}">Deutsch</a></li><li><a href="/es/blog/listen-together-mac/" lang="es" hreflang="es" onclick="try{localStorage.setItem('lang','es')}catch(e){}">Español</a></li><li><a href="/it/blog/listen-together-mac/" lang="it" hreflang="it" onclick="try{localStorage.setItem('lang','it')}catch(e){}">Italiano</a></li><li><a href="/pt-br/blog/listen-together-mac/" lang="pt-BR" hreflang="pt-BR" onclick="try{localStorage.setItem('lang','pt-BR')}catch(e){}">Português (Brasil)</a></li><li><a href="/ru/blog/listen-together-mac/" lang="ru" hreflang="ru" onclick="try{localStorage.setItem('lang','ru')}catch(e){}">Русский</a></li><li><a href="/ja/blog/listen-together-mac/" lang="ja" hreflang="ja" aria-current="true" onclick="try{localStorage.setItem('lang','ja')}catch(e){}">日本語</a></li><li><a href="/zh/blog/listen-together-mac/" lang="zh-Hans" hreflang="zh-Hans" onclick="try{localStorage.setItem('lang','zh-Hans')}catch(e){}">简体中文</a></li><li><a href="/hi/blog/listen-together-mac/" lang="hi" hreflang="hi" onclick="try{localStorage.setItem('lang','hi')}catch(e){}">हिन्दी</a></li><li><a href="/ar/blog/listen-together-mac/" lang="ar" hreflang="ar" onclick="try{localStorage.setItem('lang','ar')}catch(e){}">العربية</a></li></ul></details><!--/langmenu--> <a class="navlink" href="/ja/blog/">ブログ</a> <a class="navlink" href="/ja/">ホーム</a>
+</div></nav>
+<header><div class="wrap narrow">
+  <h1>MacでSharePlay、Spotify Jamなどで一緒に聴く方法</h1>
+  <p class="byline">Dormerチーム · <time datetime="2026-12-18">2026年12月18日</time></p>
+  <figure class="cover"><img src="/blog/listen-together-mac/cover.jpg" alt="2台のMacBookが並び、どちらのノッチも同じ曲の同じ位置を表示している。間に電波が飛び、「一緒に聴いています 1:24」というラベルが出ている" width="1260" height="720" fetchpriority="high"></figure>
+</div></header>
+<main class="wrap narrow doc">
+<section>
+<p>Macで一緒に聴くアプリがあれば、それぞれ自分のMacで、同じ曲を同じ瞬間に聴けて、一時停止やスキップも共有されます。Macで使える良い方法は3つあります。FaceTime通話のSharePlay、Spotify Jam、そしてDiscordのListen Alongです。相手がすぐ隣にいるなら、通話もリンクも要らない方法もあります。この記事ではそれぞれを比べて、設定方法を紹介します。</p>
+
+<h2 id="tldr">要点</h2>
+<ul>
+<li>Apple Musicなら、FaceTime通話を始めて曲を再生します。SharePlayが、通話中でApple Musicを使っている全員に再生を始めます。macOS 12.1以降が必要です。</li>
+<li>Spotifyなら、デスクトップアプリで曲を右クリックしてStart a Jamを選び、リンクを共有します。ホストにはPremiumが必要で、離れた場所から参加する場合も同じです。</li>
+<li>私たちのアプリDormerは、近くにある2台のMacをWi-FiまたはBluetoothで同期します。片方がSpotify、もう片方がApple Musicでも大丈夫です。Dormer Proの機能なので、両方のMacにProか14日間の無料体験が必要です。</li>
+</ul>
+<h2 id="table-of-contents">目次</h2>
+<ul>
+<li><a href="#what-it-means">Macで「一緒に聴く」とはどういうこと？</a></li>
+<li><a href="#shareplay">MacのApple Musicで一緒に聴くには？</a></li>
+<li><a href="#spotify-jam">MacでSpotify Jamは使える？</a></li>
+<li><a href="#discord">DiscordのListen Alongは？</a></li>
+<li><a href="#dormer">同じ部屋の2台のMacは、通話なしで一緒に聴ける？</a></li>
+<li><a href="#compare">どの方法を選ぶ？</a></li>
+<li><a href="#requirements">DormerのMacで一緒に聴くには何が必要？</a></li>
+<li><a href="#privacy">相手のMacには何が伝わる？</a></li>
+<li><a href="#faq">よくある質問</a></li>
+<li><a href="#sources">出典</a></li>
+</ul>
+
+<h2 id="what-it-means">Macで「一緒に聴く」とはどういうこと？</h2>
+<p>リンクを送るだけでは、一緒に聴いていることにはなりません。リンクだと、友だちは開いたときに再生を押すので、同じ秒には並べません。本当の「一緒に聴く」は、曲、曲の中の位置、再生中かどうかの3つを揃えます。誰かが一時停止すれば、全員の音楽が止まります。</p>
+<p>それでも、音楽はそれぞれ自分のMacのスピーカーやヘッドフォンから聞こえます。だから、ほとんどの方法で全員が曲を再生できる必要があり、たいていは各自の音楽サブスクリプションが要ります。同じ部屋のスピーカーで鳴らしたいだけなら、これは必要ありません。ミュージックアプリでAirPlayボタンをクリックし、複数のスピーカーにチェックを入れるだけです。Appleのページ<a href="https://support.apple.com/en-gb/105068">AirPlayを使ってオーディオをストリーミングする</a>で説明されています。</p>
+
+<h2 id="shareplay">MacのApple Musicで一緒に聴くには？</h2>
+<p>Appleの方法はSharePlayで、FaceTime通話の中で動きます。</p>
+<ol>
+<li>一緒に聴きたい人とFaceTime通話を始めます。</li>
+<li>ミュージックアプリを開き、曲またはアルバムにポインタを合わせて再生をクリックします。</li>
+<li>初回だけ、SharePlayを使うことを確認します。次からは自動で始まります。</li>
+</ol>
+<p>通話中でApple Musicを使っている全員に、曲が同時に流れ始めます。誰でも一時停止やスキップができ、共有の「次に再生」に曲を追加できます。話しやすいように音楽の音量は少し下がります。終了するには、メニューバーのSharePlayアイコンをクリックして通話から退出します。</p>
+<p>制限は<a href="https://support.apple.com/en-gb/guide/facetime/fctm725416ba/mac">MacのSharePlayガイド（Apple）</a>にはっきり書かれています。どのMacもmacOS 12.1以降が必要です。各自が自分で音楽を再生できる必要があり、Apple Musicボイスプランはシェアプレイでは使えません。SharePlayに対応していない曲もあり、セッション中はずっとFaceTime通話を開いたままにしておく必要があります。</p>
+
+<figure><img src="/blog/listen-together-mac/listen-sync.jpg" alt="2台のMacの音楽プレーヤーが並び、片方はSpotify、もう片方はミュージック。どちらも同じ曲の1:24を再生していて、間に矢印があり「Wi-FiまたはBluetooth、サーバ不要」と書かれている" width="1600" height="900" loading="lazy" decoding="async"></figure>
+
+<h2 id="spotify-jam">MacでSpotify Jamは使える？</h2>
+<p>はい。JamはSpotifyのデスクトップアプリに2024年3月から入っています。Spotifyの言葉では、Jamの参加者は「一緒に聴いて、キューに曲を追加できます」。</p>
+<ol>
+<li>MacのSpotifyアプリで、曲またはプレイリストを右クリックします。</li>
+<li>Start a Jamを選びます。</li>
+<li>Inviteをクリックして、リンクをコピーするか、QRコードを表示します。</li>
+</ol>
+<p>リンクを開いた友だちは、離れた場所から聴くか、同じ部屋で聴くかを選びます。Jamの参加者は誰でもキューに追加でき、ホストは、ゲストが再生中の曲を変えられないようにできます。詳しくはSpotifyの<a href="https://support.spotify.com/uk/article/jam/">Jamのヘルプページ</a>をどうぞ。</p>
+<p>ネックはアカウントの種類です。Jamを始めてホストできるのはPremiumユーザーだけです。無料ユーザーは、ホストのスピーカーで聴く形でその場にいるときしか参加できません。別の場所から自分のMacで聴くにも、Premiumが必要です。Jamはウェブプレーヤーでは動かず、インストールしたアプリだけで使えます。</p>
+
+<h2 id="discord">DiscordのListen Alongは？</h2>
+<p>友だちがいつも夜はDiscordにいるなら、Listen Alongがいちばん手軽です。ユーザー設定の連携サービスでSpotifyを接続します。Spotifyで再生している間に、チャットのプラスボタンをクリックして人を招待するか、友だちのプロフィールでListen Alongをクリックします。</p>
+<p>Discordの<a href="https://support.discord.com/hc/en-us/articles/360000167212-Discord-Spotify-Connection">Spotify連携のページ</a>によると、友だちがListen Alongで聴くにはSpotify Premiumが必要です。Spotifyによると、ボイスチャット中はListen Alongが使えないので、会話はテキストで行います。Spotifyでしか使えません。</p>
+
+<h2 id="dormer">同じ部屋の2台のMacは、通話なしで一緒に聴ける？</h2>
+<p>はい、Dormerなら可能です。DormerはMacBookのノッチを小さなパネルに変えて、そのミュージックプレーヤーには曲名の横に「近くで共有」ボタンがあります。曲版のAirDropのように動きます。Mac同士がWi-FiまたはBluetoothで見つけ合うので、アカウントもサーバもリンクの送信も要りません。</p>
+<p>セッションの始め方：</p>
+<ol>
+<li>Dormerの設定でミュージックとShazamを開き、近くで共有をオンにします。初期状態はオフで、オフの間は誰からもあなたのMacは見えません。</li>
+<li>SpotifyまたはミュージックAppで曲を再生し、ノッチを開いて、曲名の横の電波アイコンをクリックします。</li>
+<li>一緒に聴くをオンにして、聴きたい相手をクリックします。相手のMacにコンパニオンと名前が表示されます。</li>
+<li>相手のノッチにバナーが出ます。相手が「聴く」をクリックすると、あなたと同じ位置から相手のMacで曲が始まります。</li>
+</ol>
+
+<figure><img src="/blog/listen-together-mac/share-nearby.jpg" alt="曲を表示したDormerのノッチ。近くで共有の欄に3人が送信ボタン付きで並び、一緒に聴くのスイッチがオンになっている" width="1600" height="900" loading="lazy" decoding="async"></figure>
+
+<p>それ以降は、2台のMacはつながったままです。一時停止、再生、次の曲、曲内のジャンプは、誰が操作しても両方に反映されます。セッションを始めたMacが正式な状態を持ち、4秒ごとに送り直すので、小さなずれや取りこぼしたメッセージも直ります。ゲストは同じ方法で3台目のMacを招待できます。始めた人は停止をクリックして全員のセッションを終了でき、ゲストは退出をクリックできます。</p>
+<p>それぞれが自分のアプリで曲を再生します。ここがいちばん気に入っているところです。あなたがSpotify、友だちがApple Musicなら、Dormerは友だちのMacでミュージックに曲を開きます。Mac間を行き来するのは曲のカードだけで、曲名、アーティスト、あればSpotifyのリンク、そして位置です。音声そのものをDormerが送ることはありません。曲がApple Musicのもので、相手のMacがSpotifyの場合は、DormerがSpotifyで曲を検索して再生を押します。これにはアクセシビリティの許可が必要です。うまくいかないときは、Spotifyが検索結果で開きます。</p>
+
+<h2 id="compare">どの方法を選ぶ？</h2>
+<div class="tbl"><table>
+<thead><tr><th>方法</th><th>音楽サービス</th><th>距離</th><th>費用</th><th>同時に話せる？</th></tr></thead>
+<tbody>
+<tr><td>FaceTimeのSharePlay</td><td>Apple Music</td><td>どこでも</td><td>各自のApple Music</td><td>はい、通話で</td></tr>
+<tr><td>Spotify Jam</td><td>Spotify</td><td>どこでも、または同じ部屋</td><td>ホストと離れた場所からの参加にPremium</td><td>いいえ、別のアプリで</td></tr>
+<tr><td>DiscordのListen Along</td><td>Spotify</td><td>どこでも</td><td>聴く側にPremium</td><td>テキストチャットのみ</td></tr>
+<tr><td><a href="https://dormernotch.com/">Dormer</a></td><td>SpotifyとミュージックApp、混在OK</td><td>近く、Wi-FiまたはBluetooth</td><td>Dormer Pro、買い切り€19.99、14日間の無料体験</td><td>同じ部屋にいる</td></tr>
+</tbody></table></div>
+<p style="margin-top:14px">Dormerは私たちのアプリなので、その分は差し引いて読んでください。別の街にいる友だちには、SharePlayかJamを使ってください。Dormerが届くのは近くのMacだけです。シェアハウス、オフィス、自習室のように、みんながヘッドフォンをしていて、通話を始めたりリンクを回したりしたくない場面に向いています。</p>
+
+<h2 id="requirements">DormerのMacで一緒に聴くには何が必要？</h2>
+<ul>
+<li><strong>Dormerを入れた2台のMac。</strong>DormerにはAppleシリコン搭載のMacと、macOS 14.2以降が必要です。ノッチのないMacでは、ノッチまたは小さなピルを描画します。</li>
+<li><strong>両方のMacにDormer Pro。</strong>近くで共有はPro機能です。Dormer Proは2台のMacで使える買い切りライセンスで€19.99、14日間の無料体験はDormerを初めて開いたときに始まり、アカウントもカードも要りません。</li>
+<li><strong>Wi-FiまたはBluetooth。</strong>少なくとも片方がオンである必要があります。30秒たっても誰も表示されないときは、相手のMacでDormerが開いているか確認してください。</li>
+<li><strong>SpotifyまたはミュージックApp。</strong>各Macは自分のアプリで曲を再生するので、それぞれ曲を再生できるアカウントが必要です。</li>
+</ul>
+<p>受け取った曲をどのアプリで開くかは、いつも使うAppか常にミュージックかで選べます。設定は近くで共有の中にあります。通話中の音楽の音量も調整したいなら、アプリごとの音量を扱う<a href="/ja/blog/mac-volume-mixer/">Macの音量ミキサー</a>のガイドをご覧ください。</p>
+
+<h2 id="privacy">相手のMacには何が伝わる？</h2>
+<p>SharePlayとJamでは、ほかの人にAppleまたはSpotifyの名前が見えます。Dormerでは、相手のMacにあなたのMacの名前、曲名とアーティスト、曲のSpotifyリンクが伝わります。Mac同士が直接やり取りするので、サーバは通しません。近くで共有がオフのときは、あなたのMacはまったく見えません。一緒に聴くへの招待は、バナーで「聴く」をクリックしたときだけ受け入れられるので、あなたの知らないうちに音楽を鳴らされることはありません。</p>
+
+<h2 id="faq">よくある質問</h2>
+<h3>2台のMacで一緒に音楽を聴ける？</h3>
+<p>はい。Apple MusicならFaceTime通話のSharePlay、Spotify Jam、DiscordのListen Alongが使えます。同じ部屋の2台のMacなら、Dormerが通話なしでWi-FiまたはBluetoothで同期します。</p>
+<h3>MacでSharePlayは使える？</h3>
+<p>はい、macOS 12.1以降で使えます。FaceTime通話を始めて、ミュージックアプリで曲を再生します。Apple Musicを使っている全員に同時に流れます。</p>
+<h3>MacアプリからSpotify Jamを始められる？</h3>
+<p>はい。Spotifyのデスクトップアプリで曲またはプレイリストを右クリックして、Start a Jamを選びます。ホストにはPremiumが必要です。</p>
+<h3>私がSpotify、友だちがApple Musicでも一緒に聴ける？</h3>
+<p>SharePlayとJamは、両側で同じサービスが必要です。Dormerはそれぞれの人のアプリで曲を開くので、片方のMacはSpotify、もう片方はミュージックで再生できます。</p>
+<h3>2人とも有料のサブスクリプションが必要？</h3>
+<p>SharePlayでは、全員が音楽を再生できる必要があり、たいていはApple Musicです。離れた場所のSpotify JamやDiscordのListen Alongでは、聴く側にPremiumが必要です。Dormerでは、両方のMacにDormer Proと、曲を再生できるアカウントが必要です。</p>
+
+<h2 id="sources">出典</h2>
+<ul>
+<li><a href="https://support.apple.com/en-gb/guide/facetime/fctm725416ba/mac">MacのFaceTimeでSharePlayを使って一緒に見る・聴く、Appleサポート</a></li>
+<li><a href="https://support.apple.com/en-gb/guide/music/mus4fa30448a/mac">MacでSharePlayを使って一緒に音楽を聴く、Appleサポート</a></li>
+<li><a href="https://support.apple.com/en-gb/105068">AirPlayを使ってオーディオをストリーミングする、Appleサポート</a></li>
+<li><a href="https://support.spotify.com/uk/article/jam/">Jamを始める・参加する、Spotifyサポート</a></li>
+<li><a href="https://support.discord.com/hc/en-us/articles/360000167212-Discord-Spotify-Connection">DiscordとSpotifyの連携、Discordサポート</a></li>
+<li><a href="https://support.spotify.com/us/article/discord-and-spotify/">DiscordとSpotify、Spotifyサポート</a></li>
+</ul>
+<h2 id="related">関連ガイド</h2>
+<ul>
+<li><a href="/ja/blog/mac-weather-widget/">Mac 天気ウィジェット：デスクトップ、メニューバー、ノッチに天気を表示する</a></li>
+<li><a href="/ja/blog/mac-menu-bar-calendar/">Mac のメニューバーカレンダー：一日の予定をひと目で確認する方法</a></li>
+<li><a href="/ja/blog/mac-desktop-pets/">Macのデスクトップペット：無料アプリとノッチのペット</a></li>
+<li><a href="/ja/blog/mac-desktop-widgets/">Macのデスクトップウィジェット：追加して、いつも見えるようにする</a></li>
+<li><a href="/ja/blog/macbook-notch-customization/">MacBookのノッチをカスタマイズ：レイアウト、ウィジェット、色</a></li>
+<li><a href="/ja/blog/mac-timer-widget/">Macのタイマーウィジェット：残り時間をいつも見える場所に</a></li>
+<li><a href="/ja/blog/mac-file-shelf-airdrop/">Macのファイルシェルフ：ノッチからAirDropで送る</a></li>
+<li><a href="/ja/blog/mac-alt-tab/">Mac の Alt Tab：Windows のようにウインドウを切り替える</a></li>
+<li><a href="/ja/blog/mac-volume-mixer/">Mac音量ミキサー：アプリごとに音量を設定する</a></li>
+<li><a href="/ja/blog/copy-paste-history-mac/">Mac のクリップボード履歴: コピーした内容を確認する方法</a></li>
+</ul>
+
+<div class="cta"><p><strong>Dormerを無料で試す。</strong>Appleシリコン搭載でノッチのあるMacBook、macOS 14.2以降向けです。14日間のDormer Pro無料体験は、Dormerを初めて開いたときに始まります。アカウントもカードも不要です。</p><a class="btn" href="/ja/">Dormerを入手</a></div>
+</section>
+</main>
+<footer><div class="wrap">
+  <span>© 2026 Dormer</span> <a href="/ja/">Dormerに戻る</a> <a href="/ja/blog/">ブログ</a> <a href="/ja/compare/">ノッチアプリを比較</a> <a href="/ja/changelog/">バージョン</a> <a href="/ja/privacy/">プライバシー</a> <a href="https://github.com/Zerdoxy741/dormer">GitHub</a>
+</div></footer>
+<script src="/price.js" defer></script>
+</body>
+</html>
