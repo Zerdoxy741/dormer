@@ -2964,5 +2964,9 @@
  "site.privacy.00b5e23457": "<strong>返信：</strong>「返信を Dormer で受け取る」をオンのままにすると、サービスがあなたの診断に結びついた秘密のコードを Mac に渡します。最後のメッセージから 14 日間、1 時間ごとに Dormer はこのコードで返信があるか確認します。戻ってくるのは Dormer の作者のメッセージとあなた自身のメッセージだけです。サービスはこのコードの指紋だけを保存し、ほかの用途には使いません。",
  "site.privacy.29f7bf4dfb": "<strong>保存期間：</strong>各診断は送信から 1 年後に、画像や返信とともに自動で削除されます。依頼があればそれより早く削除します。",
  "site.privacy.ee1706b563": "<strong>目的：</strong>報告された問題を理解して修正し、あなたに返信するためです。用途はそれだけで、「送信」をクリックすることで同意したことになります。メールアドレスはほかには使いません。広告やメーリングリストには決して使いません。",
- "site.privacy.8a99b48324": "診断の閲覧・訂正・削除はいつでも依頼できます。<a href=\"mailto:info@dormernotch.com\">info@dormernotch.com</a> に、署名（診断ウィンドウに表示）または使用したメールアドレスを添えて連絡してください。新しい署名が必要なら、Dormer の設定をリセットしてください。データ保護当局に苦情を申し立てることもできます。"
+ "site.privacy.8a99b48324": "診断の閲覧・訂正・削除はいつでも依頼できます。<a href=\"mailto:info@dormernotch.com\">info@dormernotch.com</a> に、署名（診断ウィンドウに表示）または使用したメールアドレスを添えて連絡してください。新しい署名が必要なら、Dormer の設定をリセットしてください。データ保護当局に苦情を申し立てることもできます。",
+ "site.compare.13a18c8aea": "Mac ノッチアプリ比較 2026：機能と価格",
+ "site.compare.ac32bf517b": "Mac ノッチアプリ比較 2026：機能と価格",
+ "site.compare.63bd20f045": "NotchNook、Alcove、DynamicLake、Boring Notch、Atoll…どれを選ぶ？機能、価格、対応 macOS を比較。Dormer は無料で、35 以上のアプリの代わりになります。",
+ "site.compare.83db770399": "NotchNook、Alcove、DynamicLake、Boring Notch、Atoll…どれを選ぶ？機能、価格、対応 macOS を比較。Dormer は無料で、35 以上のアプリの代わりになります。"
 }

@@ -2964,5 +2964,9 @@
  "site.privacy.00b5e23457": "<strong>回复：</strong>如果你保持勾选“在 Dormer 中接收回复”，服务会给你的 Mac 一个与你的诊断关联的密码。在最后一条消息之后的 14 天内，Dormer 每小时用它询问是否有回复。只有 Dormer 作者的消息和你自己的消息会传回。服务只保存这个密码的指纹，不作其他用途。",
  "site.privacy.29f7bf4dfb": "<strong>保存多久：</strong>每份诊断在发送一年后会连同其图片和回复一起自动删除，如果你要求，也可以更早删除。",
  "site.privacy.ee1706b563": "<strong>用途：</strong>为了理解并修复你报告的问题，并回复你。这是唯一的用途，你点击“发送”即表示同意。你的邮箱不作他用：绝不用于广告或邮件列表。",
- "site.privacy.8a99b48324": "你可以随时要求查看、更正或删除你的诊断。写信到 <a href=\"mailto:info@dormernotch.com\">info@dormernotch.com</a>，并提供你的签名（显示在诊断窗口中）或你使用的邮箱。如需新的签名，请重置 Dormer 的设置。你也可以向数据保护机构投诉。"
+ "site.privacy.8a99b48324": "你可以随时要求查看、更正或删除你的诊断。写信到 <a href=\"mailto:info@dormernotch.com\">info@dormernotch.com</a>，并提供你的签名（显示在诊断窗口中）或你使用的邮箱。如需新的签名，请重置 Dormer 的设置。你也可以向数据保护机构投诉。",
+ "site.compare.13a18c8aea": "Mac 刘海软件对比 2026：功能与价格",
+ "site.compare.ac32bf517b": "Mac 刘海软件对比 2026：功能与价格",
+ "site.compare.63bd20f045": "NotchNook、Alcove、DynamicLake、Boring Notch、Atoll……该选哪一个？功能、价格与支持的 macOS 版本对比。Dormer 免费，可替代 35 个以上的应用。",
+ "site.compare.83db770399": "NotchNook、Alcove、DynamicLake、Boring Notch、Atoll……该选哪一个？功能、价格与支持的 macOS 版本对比。Dormer 免费，可替代 35 个以上的应用。"
 }

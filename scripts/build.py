@@ -165,11 +165,11 @@ TEXT = {
         "film_desc": "A two-minute film showing Dormer on a MacBook: files, clipboard, palette, windows, music, notifications and AI, all in the notch.",
     },
     "fr": {
-        "title": "Dormer : une Dynamic Island pour ton MacBook | Gratuit",
+        "title": "Dynamic Island pour Mac : ta notch enfin réveillée | Dormer",
         "desc": ("App gratuite pour l’encoche du Mac : musique et paroles, historique du presse-papiers, volume par app, étagère AirDrop, téléprompteur, IA et chat en pixels."),
         "keywords": ("app encoche MacBook, Dynamic Island Mac, notch Mac, encoche Mac musique, étagère AirDrop, "
                      "presse-papiers Mac, volume par application, alternative à NotchNook"),
-        "og_title": "Dormer : ta notch, enfin réveillée",
+        "og_title": "Dynamic Island pour Mac : ta notch enfin réveillée | Dormer",
         "og_desc": "Une Dynamic Island pour l'encoche de ton MacBook, avec un chat en pixels qui vit dedans.",
         "locale": "fr_FR",
         "app_desc": "Une Dynamic Island pour l’encoche de ton MacBook avec lecteur, étagère et presse-papiers gratuits, et des fonctions Pro en option.",
@@ -241,7 +241,7 @@ def seo_block(page: str, lang: str) -> str:
     t = TEXT.get(lang) or i18n.small("jsonld.json")[lang]
     url = SITE + i18n.path("home", lang)
     graph = [
-        {"@type": "SoftwareApplication", "name": "Dormer", "url": url, "image": f"{SITE}/icon.png",
+        {"@type": "SoftwareApplication", "name": "Dormer", "url": url, "image": [f"{SITE}/icon-1024.png", f"{SITE}/icon.png"],
          "operatingSystem": "macOS 14.2+ (Apple silicon)", "applicationCategory": "UtilitiesApplication",
          "description": t["app_desc"], "downloadUrl": DOWNLOAD, "inLanguage": lang,
          "disambiguatingDescription": "Dormer is a macOS app for MacBooks with a notch (not a roof window).",
@@ -253,6 +253,9 @@ def seo_block(page: str, lang: str) -> str:
                     *({"@type": "Offer", "name": "Dormer Pro", "price": f'{PRICES["Dormer"]["lifetime"]:.2f}',
                        "priceCurrency": c, "url": BUY, "description": t["pro_offer"]} for c in ("USD", "CHF"))]},
         {**pages.ORG, "@id": SITE + "/#organization"},
+        {"@type": "WebPage", "@id": url + "#webpage", "url": url, "inLanguage": lang, "isPartOf": {"@id": SITE + "/#website"},
+         "primaryImageOfPage": {"@type": "ImageObject", "url": f"{SITE}/icon-1024.png", "width": 1024, "height": 1024},
+         "image": [f"{SITE}/icon-1024.png", f"{SITE}/banner.png?v=3"]},
         {"@type": "WebSite", "@id": SITE + "/#website", "name": "Dormer", "url": SITE + "/", "inLanguage": lang,
          "publisher": {"@id": SITE + "/#organization"}},
         {"@type": "VideoObject", "name": t["film_name"], "description": t["film_desc"],
@@ -372,8 +375,8 @@ ALT = {
         "nav": "Compare", "nav_home": "Home",
         # Like the French title: the comparison table's own query, not "best … apps" / "… alternative",
         # which the English blog posts (best-mac-notch-apps, notchnook-alternative) already target.
-        "title": "Mac Notch App Comparison: Features & Prices",
-        "desc": ("Compare Dormer, NotchNook, Alcove, DynamicLake, DynamicHorizon, Boring Notch and Atoll: free Mac notch apps, features, prices and macOS support."),
+        "title": "Mac Notch App Comparison 2026: Features & Prices",
+        "desc": ("NotchNook, Alcove, DynamicLake, Boring Notch, Atoll… which one to pick? Features, prices and macOS support compared. Dormer is free and replaces 35+ apps."),
         "h1": "Dormer vs. the other Mac notch apps.",
         "lead": ("Every notch app plays your music. Here's how the best-known ones compare, feature by feature, "
                  "including live sports scores and highlights from Dormer."),
@@ -449,8 +452,8 @@ ALT = {
     },
     "fr": {
         "nav": "Comparatif", "nav_home": "Accueil",
-        "title": "App notch Mac : comparatif, alternative à NotchNook",
-        "desc": ("Compare Dormer, NotchNook, Alcove, DynamicLake, DynamicHorizon, Boring Notch et Atoll : apps notch Mac gratuites, fonctions, prix et versions de macOS."),
+        "title": "App notch Mac : comparatif 2026, alternative à NotchNook",
+        "desc": ("NotchNook, Alcove, DynamicLake, Boring Notch, Atoll… lequel choisir ? Fonctions, prix et macOS comparés. Dormer est gratuit et remplace plus de 35 apps."),
         "h1": "Dormer face aux autres apps de notch.",
         "lead": ("Toutes les apps de notch jouent ta musique. Voici comment les plus connues se comparent, fonction par fonction, "
                  "y compris les scores en direct et les points forts de Dormer."),
