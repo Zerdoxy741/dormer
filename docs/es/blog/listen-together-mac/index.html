@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>App para escuchar música juntos en Mac: SharePlay, Jam, Dormer · Dormer</title>
+<meta name="description" content="Escuchar música juntos en Mac: usa SharePlay en FaceTime, un Spotify Jam o Discord, o sincroniza dos Mac cercanos con Spotify y Apple Music.">
+<meta name="theme-color" content="#1b2147">
+<link rel="icon" href="/favicon.ico?v=3" sizes="48x48">
+<link rel="icon" href="/favicon-96.png?v=3" type="image/png" sizes="96x96">
+<link rel="icon" href="/logo.svg?v=3" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3">
+<link rel="canonical" href="https://dormernotch.com/es/blog/listen-together-mac/">
+<link rel="alternate" hreflang="en" href="https://dormernotch.com/blog/listen-together-mac/">
+<link rel="alternate" hreflang="fr" href="https://dormernotch.com/fr/blog/listen-together-mac/">
+<link rel="alternate" hreflang="de" href="https://dormernotch.com/de/blog/listen-together-mac/">
+<link rel="alternate" hreflang="es" href="https://dormernotch.com/es/blog/listen-together-mac/">
+<link rel="alternate" hreflang="it" href="https://dormernotch.com/it/blog/listen-together-mac/">
+<link rel="alternate" hreflang="pt-BR" href="https://dormernotch.com/pt-br/blog/listen-together-mac/">
+<link rel="alternate" hreflang="ru" href="https://dormernotch.com/ru/blog/listen-together-mac/">
+<link rel="alternate" hreflang="ja" href="https://dormernotch.com/ja/blog/listen-together-mac/">
+<link rel="alternate" hreflang="zh-Hans" href="https://dormernotch.com/zh/blog/listen-together-mac/">
+<link rel="alternate" hreflang="hi" href="https://dormernotch.com/hi/blog/listen-together-mac/">
+<link rel="alternate" hreflang="ar" href="https://dormernotch.com/ar/blog/listen-together-mac/">
+<link rel="alternate" hreflang="x-default" href="https://dormernotch.com/blog/listen-together-mac/">
+<link rel="alternate" type="application/rss+xml" title="Blog de Dormer" href="https://dormernotch.com/blog/feed.xml">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Escuchar música juntos en Mac: SharePlay, Spotify Jam y más">
+<meta property="og:description" content="Escuchar música juntos en Mac: usa SharePlay en FaceTime, un Spotify Jam o Discord, o sincroniza dos Mac cercanos con Spotify y Apple Music.">
+<meta property="og:image" content="https://dormernotch.com/blog/listen-together-mac/cover.jpg">
+<meta property="og:url" content="https://dormernotch.com/es/blog/listen-together-mac/">
+<meta property="og:site_name" content="Dormer">
+<meta property="article:published_time" content="2026-12-18">
+<meta property="article:modified_time" content="2026-12-18">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Escuchar música juntos en Mac: SharePlay, Spotify Jam y más", "description": "Escuchar música juntos en Mac: usa SharePlay en FaceTime, un Spotify Jam o Discord, o sincroniza dos Mac cercanos con Spotify y Apple Music.", "image": "https://dormernotch.com/blog/listen-together-mac/cover.jpg", "datePublished": "2026-12-18", "dateModified": "2026-12-18", "inLanguage": "es", "mainEntityOfPage": "https://dormernotch.com/es/blog/listen-together-mac/", "author": {"@type": "Organization", "name": "Dormer", "url": "https://dormernotch.com/es/"}, "publisher": {"@type": "Organization", "name": "Dormer", "logo": {"@type": "ImageObject", "url": "https://dormernotch.com/icon.png"}}}]</script>
+<link rel="preload" href="/fonts/young-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/figtree-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/figtree-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<style>@font-face {font-family: 'Young Serif';font-style: normal;font-weight: 400;font-display: swap;src: url(/fonts/young-serif-latin-400-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}@font-face {font-family: 'Young Serif';font-style: normal;font-weight: 400;font-display: swap;src: url(/fonts/young-serif-latin-ext-400-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 400;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-400-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 400;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-ext-400-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 500;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-500-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 500;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-ext-500-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 600;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-600-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 600;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-ext-600-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 700;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-700-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 700;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-ext-700-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}</style>
+<style>
+:root{--sky:#1b2147;--sky2:#141936;--deep:#0f1330;--lamp:#ffcf70;--lamp-ink:#241c33;--ink:#f3ead8;--mist:#b3b8da;--faint:#8a91bb;--line:rgba(243,234,216,.13);--line2:rgba(243,234,216,.24);--serif:"Young Serif",Georgia,serif;--sans:"Figtree",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{overflow-x:clip;background:var(--deep);scrollbar-color:#6b4a5a var(--deep)}
+body{background:linear-gradient(180deg,var(--sky) 0,var(--sky) 900px,var(--sky2) 2200px,var(--deep) 100%);color:var(--ink);font:17px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
+::selection{background:var(--lamp);color:var(--lamp-ink)}
+:focus-visible{outline:2px solid var(--lamp);outline-offset:3px;border-radius:6px}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+.narrow{max-width:820px}
+nav{position:sticky;top:0;z-index:5;background:rgba(27,33,71,.94);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:16px;height:64px}
+.brand{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-size:21px}
+.brand img{width:30px;height:30px;border-radius:8px}
+.sp{margin-left:auto}
+.lang{display:inline-block;border:1px solid var(--line2);border-radius:8px;padding:4px 9px;font-size:13px;font-weight:600;color:var(--mist)}
+.lang:hover{color:var(--ink);border-color:var(--ink)}
+.navlink{font-size:15px;font-weight:600;color:var(--mist)}
+.navlink:hover,.navlink[aria-current]{color:var(--lamp)}
+.btn{display:inline-flex;align-items:center;gap:9px;border-radius:12px;padding:14px 22px;font-weight:600;font-size:16px;background:var(--lamp);color:var(--lamp-ink);transition:background .2s,box-shadow .2s}
+.btn:hover{background:#ffdb8f;box-shadow:0 10px 28px -8px rgba(255,207,112,.55)}
+.btn.sm{padding:9px 15px;font-size:14.5px;border-radius:10px}
+header{padding:84px 0 20px}
+h1,h2{font-family:var(--serif);font-weight:400;letter-spacing:-.012em;text-wrap:balance}
+h1{font-size:clamp(38px,5.8vw,68px);line-height:1.02;max-width:16ch}
+.lead{color:var(--mist);font-size:19px;margin-top:20px;max-width:62ch}
+section{padding:56px 0}
+h2{font-size:clamp(28px,3.4vw,38px);line-height:1.12;margin-bottom:22px}
+footer{border-top:1px solid var(--line);padding:30px 0 44px;font-size:14.5px;color:var(--faint)}
+footer .wrap{display:flex;gap:20px;flex-wrap:wrap}
+footer a:hover{color:var(--ink)}
+.doc h2{margin-top:44px}.doc h2:first-child{margin-top:0}.doc h3{font-size:18px;font-weight:600;margin-top:22px}
+.doc p,.doc li{color:var(--mist);max-width:68ch}.doc p+p{margin-top:12px}.doc ul{margin:10px 0 0 22px}.doc li{margin-top:6px}
+.doc strong{color:var(--ink);font-weight:600}.doc a{text-decoration:underline;text-underline-offset:3px}.doc a:hover{color:var(--ink)}
+.doc code{font-size:14px;background:rgba(243,234,216,.08);border-radius:6px;padding:2px 6px;word-break:break-all}
+.doc pre{background:rgba(243,234,216,.06);border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-top:10px;overflow-x:auto;font-size:14px;color:var(--ink)}
+.updated{color:var(--faint);font-size:14px;margin-top:14px}
+.rel{border-top:1px solid var(--line);padding-top:22px;margin-top:26px}.rel:first-of-type{border-top:0;margin-top:0;padding-top:0}
+.rel h3{margin-top:0;font-family:var(--serif);font-weight:400;font-size:24px}.rel .when{color:var(--faint);font-size:14px;margin-top:2px}
+.rel h4{margin:18px 0 6px;font-size:16px;font-weight:600;color:var(--lamp)}
+.rel .sum{color:var(--faint);font-size:13.5px;margin-top:10px}
+@media (max-width:640px){header{padding-top:56px}.wrap{padding:0 18px}.brand span{display:none}nav .wrap{gap:12px}}
+.doc h2{scroll-margin-top:80px}.doc ol{margin:10px 0 0 22px}.doc ol li{padding-left:4px}
+.doc figure{margin:28px 0 0}.doc figure img,.cover img{display:block;width:100%;height:auto;border-radius:14px;border:1px solid var(--line)}
+.cover{margin:26px 0 8px}.byline{color:var(--faint);font-size:14px;margin-top:14px}
+.cta{margin-top:44px;padding:22px 24px;border:1px solid var(--line);border-radius:14px;background:rgba(243,234,216,.04)}
+.cta p{margin:0}.cta a.btn{display:inline-block;margin-top:14px;background:var(--lamp,#ffcf70);color:#1b2147;font-weight:600;
+text-decoration:none;padding:10px 18px;border-radius:10px}.cta a.btn:hover{color:#1b2147;filter:brightness(1.05)}
+.posts{list-style:none;margin:0!important;padding:0}.posts li{border-top:1px solid var(--line);padding:22px 0;margin:0!important;max-width:none}
+.posts li:first-child{border-top:0;padding-top:0}.posts a{text-decoration:none!important;color:var(--ink);font-family:var(--serif);font-size:24px;line-height:1.25}
+.doc table{width:100%;border-collapse:collapse;margin-top:18px;font-size:15px}.doc th,.doc td{text-align:left;vertical-align:top;padding:10px 12px;border-bottom:1px solid var(--line)}
+.doc th{color:var(--ink);font-weight:600;border-bottom-color:var(--line2)}.doc .tbl{overflow-x:auto}
+.posts a:hover{text-decoration:underline!important}.posts p{margin-top:6px}.posts .when{color:var(--faint);font-size:14px;margin-top:6px}
+</style>
+<style id="lm-css">
+.lm{position:relative;font-size:13px;font-family:inherit}
+.lm summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:7px;border:1px solid var(--line2,rgba(243,234,216,.24));border-radius:8px;padding:4px 9px;font-weight:600;color:var(--mist,#b3b8da);user-select:none}
+.lm summary::-webkit-details-marker{display:none}
+.lm summary::after{content:"";width:5px;height:5px;border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(45deg) translateY(-2px)}
+.lm summary:hover,.lm[open] summary{color:var(--ink,#f3ead8);border-color:var(--ink,#f3ead8)}
+.lm ul{position:absolute;inset-inline-end:0;top:calc(100% + 8px);z-index:80;list-style:none;margin:0;padding:6px;min-width:200px;max-height:75vh;overflow:auto;background:#141936;border:1px solid var(--line2,rgba(243,234,216,.24));border-radius:12px;box-shadow:0 14px 34px rgba(0,0,0,.45)}
+.lm li{margin:0;padding:0}
+.lm li a{display:block;padding:9px 12px;border-radius:8px;color:var(--ink,#f3ead8);white-space:nowrap;text-decoration:none;font-size:15px}
+.lm li a:hover,.lm li a:focus-visible{background:rgba(243,234,216,.12)}
+.lm li a[aria-current]{color:var(--lamp,#ffcf70);font-weight:600}
+.mt{max-width:1120px;margin:0 auto;padding:12px 24px}
+.mt p{margin:0;padding:10px 14px;border:1px solid var(--line2,rgba(243,234,216,.24));border-inline-start:4px solid var(--lamp,#ffcf70);border-radius:10px;background:rgba(255,207,112,.1);color:var(--ink,#f3ead8);font-size:15px;line-height:1.5}
+.mt a{text-decoration:underline;text-underline-offset:3px}
+</style>
+<script>document.addEventListener('keydown',function(e){if(e.key==='Escape'){var m=document.querySelector('.lm[open]');if(m){m.open=false;m.querySelector('summary').focus()}}});
+document.addEventListener('click',function(e){var m=document.querySelector('.lm[open]');if(m&&!m.contains(e.target))m.open=false});</script>
+<style id="lx">html:lang(de) body,html:lang(ru) body,html:lang(hi) body{overflow-wrap:break-word;hyphens:auto}html:lang(de) :is(h1,h2,h3,h4,.btn,.card,li,td,th),html:lang(ru) :is(h1,h2,h3,h4,.btn,.card,li,td,th),html:lang(hi) :is(h1,h2,h3,h4,.btn,.card,li,td,th){overflow-wrap:break-word;hyphens:auto;min-width:0}html:lang(de) h1,html:lang(ru) h1,html:lang(de) h2,html:lang(ru) h2{font-size-adjust:none}</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "es", "mainEntity": [{"@type": "Question", "name": "¿Se puede escuchar música juntos en dos Mac?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. Usa SharePlay en una llamada de FaceTime con Apple Music, un Spotify Jam o Listen Along de Discord. Para dos Mac en la misma sala, Dormer los sincroniza por Wi-Fi o Bluetooth sin llamada."}}, {"@type": "Question", "name": "¿Funciona SharePlay en un Mac?", "acceptedAnswer": {"@type": "Answer", "text": "Sí, con macOS 12.1 o posterior. Inicia una llamada de FaceTime y luego reproduce una canción en la app Música. Todos los que tengan Apple Music la oyen a la vez."}}, {"@type": "Question", "name": "¿Puedo iniciar un Spotify Jam desde la app del Mac?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. Haz clic derecho en una canción o una playlist en la app de escritorio de Spotify y elige Iniciar un Jam. Necesitas Premium para organizarlo."}}, {"@type": "Question", "name": "¿Podemos escuchar juntos si yo uso Spotify y mi amigo usa Apple Music?", "acceptedAnswer": {"@type": "Answer", "text": "SharePlay y Jam necesitan cada uno el mismo servicio en ambos lados. Dormer abre la canción en la app de cada persona, así que un Mac puede reproducirla en Spotify y el otro en Música."}}, {"@type": "Question", "name": "¿Las dos personas necesitan una suscripción de pago?", "acceptedAnswer": {"@type": "Answer", "text": "Con SharePlay, todos necesitan acceso a la música, normalmente Apple Music. Para un Spotify Jam a distancia o un Listen Along de Discord, quienes escuchan necesitan Premium. Con Dormer, los dos Mac necesitan Dormer Pro y una cuenta que pueda reproducir la canción."}}]}</script>
+</head>
+<body>
+<style>#launchbar a{display:block;background:#ffcf70;color:#241c33;text-align:center;padding:11px 16px;font:15px/1.4 "Figtree",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;text-decoration:none}#launchbar b{font-weight:700}#launchbar strong{margin-inline-start:10px;white-space:nowrap}</style><div id="launchbar"><a href="/es/#pricing">Oferta de lanzamiento: <b>10,99 €</b> con el código <b>LAUNCH</b> hasta el 25 de diciembre de 2026, después 19,99 €. <strong>Ver Pro →</strong></a><script>(function(s){var n=Date.now();if(n<Date.parse('2026-12-14T00:00:00')||n>Date.parse('2026-12-25T23:59:59'))s.parentNode.remove()})(document.currentScript)</script></div>
+<nav><div class="wrap">
+  <a class="brand" href="/es/" aria-label="Dormer"><img src="/icon-64.png?v=2" alt="Dormer logo" width="32" height="32"><span>Dormer</span></a> <span class="sp"></span> <!--langmenu--><details class="lm"><summary aria-label="Idioma: Español">ES</summary><ul><li><a href="/es/blog/listen-together-mac/" lang="en" hreflang="en" onclick="try{localStorage.setItem('lang','en')}catch(e){}">English</a></li><li><a href="/fr/blog/listen-together-mac/" lang="fr" hreflang="fr" onclick="try{localStorage.setItem('lang','fr')}catch(e){}">Français</a></li><li><a href="/de/blog/listen-together-mac/" lang="de" hreflang="de" onclick="try{localStorage.setItem('lang','de')}catch(e){}">Deutsch</a></li><li><a href="/es/blog/listen-together-mac/" lang="es" hreflang="es" aria-current="true" onclick="try{localStorage.setItem('lang','es')}catch(e){}">Español</a></li><li><a href="/it/blog/listen-together-mac/" lang="it" hreflang="it" onclick="try{localStorage.setItem('lang','it')}catch(e){}">Italiano</a></li><li><a href="/pt-br/blog/listen-together-mac/" lang="pt-BR" hreflang="pt-BR" onclick="try{localStorage.setItem('lang','pt-BR')}catch(e){}">Português (Brasil)</a></li><li><a href="/ru/blog/listen-together-mac/" lang="ru" hreflang="ru" onclick="try{localStorage.setItem('lang','ru')}catch(e){}">Русский</a></li><li><a href="/ja/blog/listen-together-mac/" lang="ja" hreflang="ja" onclick="try{localStorage.setItem('lang','ja')}catch(e){}">日本語</a></li><li><a href="/zh/blog/listen-together-mac/" lang="zh-Hans" hreflang="zh-Hans" onclick="try{localStorage.setItem('lang','zh-Hans')}catch(e){}">简体中文</a></li><li><a href="/hi/blog/listen-together-mac/" lang="hi" hreflang="hi" onclick="try{localStorage.setItem('lang','hi')}catch(e){}">हिन्दी</a></li><li><a href="/ar/blog/listen-together-mac/" lang="ar" hreflang="ar" onclick="try{localStorage.setItem('lang','ar')}catch(e){}">العربية</a></li></ul></details><!--/langmenu--> <a class="navlink" href="/es/blog/">Blog</a> <a class="navlink" href="/es/">Inicio</a>
+</div></nav>
+<header><div class="wrap narrow">
+  <h1>Escuchar música juntos en Mac: SharePlay, Spotify Jam y más</h1>
+  <p class="byline">Por el equipo de Dormer · <time datetime="2026-12-18">18 de diciembre de 2026</time></p>
+  <figure class="cover"><img src="/blog/listen-together-mac/cover.jpg" alt="Dos MacBook uno junto al otro, con el notch abierto en la misma canción y en el mismo punto, con ondas de radio entre ellos y una etiqueta que dice Escuchar juntos, 1:24" width="1260" height="720" fetchpriority="high"></figure>
+</div></header>
+<main class="wrap narrow doc">
+<section>
+<p>Una app para escuchar música juntos en Mac permite que dos personas oigan la misma canción en el mismo momento, cada una en su Mac, con la pausa y el salto compartidos. En un Mac tienes tres buenas formas de hacerlo: SharePlay en una llamada de FaceTime, un Spotify Jam o Listen Along de Discord. Si la otra persona está sentada a tu lado, hay además una forma sin llamada y sin ningún enlace. Esta guía las compara y te enseña a configurar cada una.</p>
+
+<h2 id="tldr">Resumen</h2>
+<ul>
+<li>Con Apple Music, inicia una llamada de FaceTime y reproduce una canción. SharePlay la pone en marcha para todos los que estén en la llamada y tengan Apple Music. Requiere macOS 12.1 o posterior.</li>
+<li>Con Spotify, haz clic derecho en una canción en la app de escritorio y elige Iniciar un Jam; luego comparte el enlace. Crear el Jam requiere Premium, y unirse desde otro lugar también.</li>
+<li>Dormer, nuestra app, sincroniza dos Mac que están cerca por Wi-Fi o Bluetooth, aunque uno use Spotify y el otro Apple Music. Es una función de Dormer Pro, así que los dos Mac necesitan Pro o la prueba de 14 días.</li>
+</ul>
+<h2 id="table-of-contents">Índice</h2>
+<ul>
+<li><a href="#what-it-means">¿Qué significa «escuchar juntos» en un Mac?</a></li>
+<li><a href="#shareplay">¿Cómo se escucha música juntos con Apple Music en un Mac?</a></li>
+<li><a href="#spotify-jam">¿Se puede usar Spotify Jam en un Mac?</a></li>
+<li><a href="#discord">¿Y Listen Along de Discord?</a></li>
+<li><a href="#dormer">¿Pueden dos Mac en la misma sala escuchar juntos sin una llamada?</a></li>
+<li><a href="#compare">¿Cuál deberías elegir?</a></li>
+<li><a href="#requirements">¿Qué necesitas para escuchar juntos con Dormer?</a></li>
+<li><a href="#privacy">¿Qué sabe de ti el otro Mac?</a></li>
+<li><a href="#faq">Preguntas frecuentes</a></li>
+<li><a href="#sources">Fuentes</a></li>
+</ul>
+
+<h2 id="what-it-means">¿Qué significa «escuchar juntos» en un Mac?</h2>
+<p>Enviar un enlace no es lo mismo que escuchar juntos. Con un enlace, tu amigo le da a reproducir cuando llega, y nunca estáis en el mismo segundo. Una sesión de escucha conjunta de verdad mantiene sincronizadas tres cosas: la canción, el punto de la canción y si está sonando o no. Cuando una persona pone pausa, la música se para para todos.</p>
+<p>Cada persona sigue oyendo la música en su propio Mac, con sus propios altavoces o auriculares. Por eso casi todos los métodos piden que todos tengan acceso a la canción, normalmente con su propia suscripción musical. Si solo quieres que una sala entera oiga lo mismo por varios altavoces, no necesitas nada de esto. En la app Música, haz clic en el botón de AirPlay y marca varios altavoces. La página de Apple <a href="https://support.apple.com/en-gb/105068">Usar AirPlay para transmitir audio</a> lo explica.</p>
+
+<h2 id="shareplay">¿Cómo se escucha música juntos con Apple Music en un Mac?</h2>
+<p>La forma de Apple es SharePlay, que funciona dentro de una llamada de FaceTime:</p>
+<ol>
+<li>Inicia una llamada de FaceTime con las personas con las que quieras escuchar.</li>
+<li>Abre la app Música, pasa el puntero sobre una canción o un álbum y haz clic en Reproducir.</li>
+<li>La primera vez, confirma que quieres usar SharePlay. Después puede empezar solo.</li>
+</ol>
+<p>Todos los de la llamada que tengan Apple Music oyen empezar la canción a la vez. Cualquiera puede poner pausa, saltar de canción y añadir canciones a la cola compartida A continuación, y el volumen de la música baja un poco para que podáis seguir hablando. Para parar, haz clic en el icono de SharePlay de la barra de menús y sal de la llamada.</p>
+<p>Los límites están claros en la <a href="https://support.apple.com/en-gb/guide/facetime/fctm725416ba/mac">guía de SharePlay de Apple para Mac</a>. Cada Mac necesita macOS 12.1 o posterior. Cada persona necesita su propio acceso a la música, y el plan Voz de Apple Music no funciona con SharePlay. Algunas canciones no están disponibles para SharePlay, y la llamada de FaceTime tiene que seguir abierta durante toda la sesión.</p>
+
+<figure><img src="/blog/listen-together-mac/listen-sync.jpg" alt="Dos reproductores de música de Mac uno junto al otro, uno en Spotify y otro en Música, los dos en 1:24 de la misma canción, con flechas entre ellos y una nota que dice Wi-Fi o Bluetooth, sin servidor" width="1600" height="900" loading="lazy" decoding="async"></figure>
+
+<h2 id="spotify-jam">¿Se puede usar Spotify Jam en un Mac?</h2>
+<p>Sí. Jam está en la app de escritorio de Spotify desde marzo de 2024. En palabras de Spotify, las personas de un Jam pueden «escuchar y añadir canciones a la cola juntas».</p>
+<ol>
+<li>En la app de Spotify de tu Mac, haz clic derecho en una canción o una playlist.</li>
+<li>Elige Iniciar un Jam.</li>
+<li>Haz clic en Invitar y luego copia el enlace o muestra el código QR.</li>
+</ol>
+<p>Los amigos que abran el enlace eligen si escuchan a distancia o en la misma sala. Cualquiera del Jam puede añadir a la cola, y el anfitrión puede impedir que los invitados cambien lo que suena. La <a href="https://support.spotify.com/uk/article/jam/">página de ayuda de Jam</a> de Spotify da los detalles.</p>
+<p>El problema es el tipo de cuenta. Solo los usuarios Premium pueden iniciar y organizar un Jam. Los usuarios gratuitos solo pueden unirse en persona, escuchando en el altavoz del anfitrión. Para escuchar desde tu propio Mac en otro lugar, también necesitas Premium. Jam no funciona en el reproductor web, solo en la app instalada.</p>
+
+<h2 id="discord">¿Y Listen Along de Discord?</h2>
+<p>Si tus amigos ya pasan las tardes en Discord, Listen Along es la opción más rápida. Conecta Spotify en Ajustes de usuario, en Conexiones. Mientras suena Spotify, haz clic en el botón más de un chat para invitar a gente, o haz clic en Listen Along en el perfil de un amigo.</p>
+<p>La <a href="https://support.discord.com/hc/en-us/articles/360000167212-Discord-Spotify-Connection">página de la conexión con Spotify</a> de Discord dice que los amigos necesitan Spotify Premium para escuchar con Listen Along. Spotify añade que no se puede usar Listen Along mientras se está en un chat de voz, así que hay que hablar por texto. Solo funciona con Spotify.</p>
+
+<h2 id="dormer">¿Pueden dos Mac en la misma sala escuchar juntos sin una llamada?</h2>
+<p>Sí, con Dormer. Dormer convierte el notch del MacBook en un pequeño panel, y su reproductor de música tiene un botón Compartir cerca junto al título de la canción. Funciona como AirDrop para canciones. Los Mac se encuentran por Wi-Fi o Bluetooth, sin cuenta, sin servidor y sin enlace que enviar.</p>
+<p>Para iniciar una sesión:</p>
+<ol>
+<li>En los Ajustes de Dormer, ve a Música y Shazam y activa Compartir cerca. Viene desactivado, y mientras esté desactivado nadie puede ver tu Mac.</li>
+<li>Reproduce una canción en Spotify o Música, abre el notch y haz clic en el icono de ondas junto al título.</li>
+<li>Activa Escuchar juntos y haz clic en la persona que quieras. Su Mac muestra su mascota y su nombre.</li>
+<li>Recibe un aviso en su notch. Cuando hace clic en Escuchar, la canción empieza en su Mac en el punto en que va la tuya.</li>
+</ol>
+
+<figure><img src="/blog/listen-together-mac/share-nearby.jpg" alt="El notch de Dormer abierto en una canción, con una fila Compartir cerca de tres personas con botones Enviar y un interruptor Escuchar juntos activado" width="1600" height="900" loading="lazy" decoding="async"></figure>
+
+<p>A partir de ahí, los dos Mac siguen conectados. La pausa, la reproducción, la siguiente canción y los saltos dentro de la canción se reflejan en ambos lados, los haga quien los haga. El Mac que inició la sesión guarda el estado oficial y lo vuelve a enviar cada 4 segundos, lo que corrige pequeños desajustes y un mensaje perdido. Un invitado puede invitar a un tercer Mac de la misma forma. Quien inició la sesión puede hacer clic en Parar para terminarla para todos, y un invitado puede hacer clic en Salir.</p>
+<p>Cada persona reproduce la canción en su propia app, y esa es la parte que más nos gusta. Si tú usas Spotify y tu amigo usa Apple Music, Dormer abre la canción en Música en su Mac. Entre los Mac solo viaja la ficha de la canción, es decir, el título, el artista, el enlace de Spotify si lo hay y la posición. Dormer nunca envía el audio. Cuando una canción viene de Apple Music y el otro Mac usa Spotify, Dormer la busca en Spotify y pulsa reproducir, lo que requiere acceso de Accesibilidad. Si falla, Spotify se abre en los resultados de la búsqueda.</p>
+
+<h2 id="compare">¿Cuál deberías elegir?</h2>
+<div class="tbl"><table>
+<thead><tr><th>Opción</th><th>Servicio de música</th><th>Distancia</th><th>Cuánto cuesta</th><th>Hablar a la vez</th></tr></thead>
+<tbody>
+<tr><td>SharePlay en FaceTime</td><td>Apple Music</td><td>Donde sea</td><td>Apple Music para cada persona</td><td>Sí, en la llamada</td></tr>
+<tr><td>Spotify Jam</td><td>Spotify</td><td>Donde sea, o en la misma sala</td><td>Premium para organizar y para unirse a distancia</td><td>No, usa otra app</td></tr>
+<tr><td>Discord Listen Along</td><td>Spotify</td><td>Donde sea</td><td>Premium para quien escucha</td><td>Solo chat de texto</td></tr>
+<tr><td><a href="https://dormernotch.com/">Dormer</a></td><td>Spotify y Música, mezclados</td><td>Cerca, por Wi-Fi o Bluetooth</td><td>Dormer Pro, €19,99 una sola vez, prueba de 14 días</td><td>Estáis en la misma sala</td></tr>
+</tbody></table></div>
+<p style="margin-top:14px">Dormer es nuestra app, así que toma nuestra opinión con cautela. Para un amigo que vive en otra ciudad, usa SharePlay o un Jam. Dormer solo llega a los Mac que están cerca del tuyo. Tiene sentido en un piso compartido, una oficina o una sala de estudio, cuando todos llevan auriculares y no quieres iniciar una llamada ni pasar un enlace de mano en mano.</p>
+
+<h2 id="requirements">¿Qué necesitas para escuchar juntos con Dormer?</h2>
+<ul>
+<li><strong>Dos Mac con Dormer.</strong> Dormer necesita un Mac con chip de Apple y macOS 14.2 o posterior. En un Mac sin notch, dibuja uno o una pequeña pastilla.</li>
+<li><strong>Dormer Pro en los dos Mac.</strong> Compartir cerca es una función Pro. Dormer Pro es una licencia de pago único de €19,99 para dos Mac, y la prueba de 14 días empieza la primera vez que abres Dormer, sin cuenta ni tarjeta.</li>
+<li><strong>Wi-Fi o Bluetooth.</strong> Al menos uno debe estar activado. Si no aparece nadie tras 30 segundos, comprueba que el otro Mac tenga Dormer abierto.</li>
+<li><strong>Spotify o Música.</strong> Cada Mac reproduce la canción desde su propia app, así que cada persona necesita una cuenta que pueda reproducirla.</li>
+</ul>
+<p>Puedes elegir qué app abre las canciones recibidas: tu app habitual o siempre Música. El ajuste está en Compartir cerca. Si además quieres controlar el volumen de la música junto a una llamada, nuestra guía del <a href="/es/blog/mac-volume-mixer/">mezclador de volumen para Mac</a> explica el volumen por app.</p>
+
+<h2 id="privacy">¿Qué sabe de ti el otro Mac?</h2>
+<p>Con SharePlay y Jam, las demás personas ven tu nombre de Apple o de Spotify. Con Dormer, el otro Mac ve el nombre de tu Mac, el título y el artista de la canción, y el enlace de Spotify de la canción. Nada pasa por un servidor, porque los Mac hablan directamente. Cuando Compartir cerca está desactivado, tu Mac no se ve en absoluto. Tu Mac solo acepta una invitación para escuchar juntos cuando haces clic en Escuchar en el aviso, así que nadie puede poner música en tu Mac sin ti.</p>
+
+<h2 id="faq">Preguntas frecuentes</h2>
+<h3>¿Se puede escuchar música juntos en dos Mac?</h3>
+<p>Sí. Usa SharePlay en una llamada de FaceTime con Apple Music, un Spotify Jam o Listen Along de Discord. Para dos Mac en la misma sala, Dormer los sincroniza por Wi-Fi o Bluetooth sin llamada.</p>
+<h3>¿Funciona SharePlay en un Mac?</h3>
+<p>Sí, con macOS 12.1 o posterior. Inicia una llamada de FaceTime y luego reproduce una canción en la app Música. Todos los que tengan Apple Music la oyen a la vez.</p>
+<h3>¿Puedo iniciar un Spotify Jam desde la app del Mac?</h3>
+<p>Sí. Haz clic derecho en una canción o una playlist en la app de escritorio de Spotify y elige Iniciar un Jam. Necesitas Premium para organizarlo.</p>
+<h3>¿Podemos escuchar juntos si yo uso Spotify y mi amigo usa Apple Music?</h3>
+<p>SharePlay y Jam necesitan cada uno el mismo servicio en ambos lados. Dormer abre la canción en la app de cada persona, así que un Mac puede reproducirla en Spotify y el otro en Música.</p>
+<h3>¿Las dos personas necesitan una suscripción de pago?</h3>
+<p>Con SharePlay, todos necesitan acceso a la música, normalmente Apple Music. Para un Spotify Jam a distancia o un Listen Along de Discord, quienes escuchan necesitan Premium. Con Dormer, los dos Mac necesitan Dormer Pro y una cuenta que pueda reproducir la canción.</p>
+
+<h2 id="sources">Fuentes</h2>
+<ul>
+<li><a href="https://support.apple.com/en-gb/guide/facetime/fctm725416ba/mac">Usar SharePlay en FaceTime para ver y escuchar juntos en el Mac, Soporte técnico de Apple</a></li>
+<li><a href="https://support.apple.com/en-gb/guide/music/mus4fa30448a/mac">Escuchar música juntos con SharePlay en el Mac, Soporte técnico de Apple</a></li>
+<li><a href="https://support.apple.com/en-gb/105068">Usar AirPlay para transmitir audio, Soporte técnico de Apple</a></li>
+<li><a href="https://support.spotify.com/uk/article/jam/">Iniciar o unirse a un Jam, Soporte de Spotify</a></li>
+<li><a href="https://support.discord.com/hc/en-us/articles/360000167212-Discord-Spotify-Connection">Conexión de Discord con Spotify, Soporte de Discord</a></li>
+<li><a href="https://support.spotify.com/us/article/discord-and-spotify/">Discord y Spotify, Soporte de Spotify</a></li>
+</ul>
+<h2 id="related">Guías relacionadas</h2>
+<ul>
+<li><a href="/es/blog/mac-weather-widget/">Widget del tiempo para Mac: escritorio, barra de menús y notch</a></li>
+<li><a href="/es/blog/mac-menu-bar-calendar/">Calendario en la barra de menús del Mac: ve tu día de un vistazo</a></li>
+<li><a href="/es/blog/mac-desktop-pets/">Mascotas de escritorio para Mac: apps gratis y una mascota en tu notch</a></li>
+<li><a href="/es/blog/mac-desktop-widgets/">Widgets en el escritorio del Mac: añádelos y tenlos a la vista</a></li>
+<li><a href="/es/blog/macbook-notch-customization/">Personalizar el notch del MacBook: disposiciones, widgets y colores</a></li>
+<li><a href="/es/blog/mac-timer-widget/">Widget de temporizador para Mac: la cuenta atrás a la vista</a></li>
+<li><a href="/es/blog/mac-file-shelf-airdrop/">Estante de archivos para Mac: AirDrop desde el notch</a></li>
+<li><a href="/es/blog/mac-alt-tab/">Alt Tab en Mac: cambia de ventana como en Windows</a></li>
+<li><a href="/es/blog/mac-volume-mixer/">Mezclador de volumen para Mac: ajusta el volumen de cada app</a></li>
+<li><a href="/es/blog/copy-paste-history-mac/">Historial del portapapeles en Mac: cómo ver lo que copiaste</a></li>
+</ul>
+
+<div class="cta"><p><strong>Prueba Dormer gratis.</strong> Para MacBook con chip de Apple y notch, con macOS 14.2 o posterior. La prueba de 14 días de Dormer Pro empieza al abrir Dormer por primera vez. Sin cuenta, sin tarjeta.</p><a class="btn" href="/es/">Consigue Dormer</a></div>
+</section>
+</main>
+<footer><div class="wrap">
+  <span>© 2026 Dormer</span> <a href="/es/">Volver a Dormer</a> <a href="/es/blog/">Blog</a> <a href="/es/compare/">Comparar apps para el notch</a> <a href="/es/changelog/">Versiones</a> <a href="/es/privacy/">Privacidad</a> <a href="https://github.com/Zerdoxy741/dormer">GitHub</a>
+</div></footer>
+<script src="/price.js" defer></script>
+</body>
+</html>

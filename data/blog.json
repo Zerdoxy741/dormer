@@ -1,5 +1,18 @@
 [
   {
+    "slug": "listen-together-mac",
+    "title": "Listen Together on Mac: SharePlay, Spotify Jam and More",
+    "desc": "Listen together on Mac: use SharePlay in FaceTime, a Spotify Jam or Discord, or sync two nearby Macs across Spotify and Apple Music.",
+    "date": "2026-12-18",
+    "cover": "cover.jpg",
+    "cover_alt": "Two MacBooks side by side, each notch open on the same song at the same point, with radio waves between them and a label reading Listening together, 1:24",
+    "cover_size": [
+      1260,
+      720
+    ],
+    "seo_title": "Listen Together Mac App: SharePlay, Jam, Dormer"
+  },
+  {
     "slug": "mac-weather-widget",
     "title": "Mac Weather Widget: Desktop, Menu Bar and Notch",
     "desc": "Mac weather widget: add one to the desktop, show the weather in the menu bar, try free apps, and get rain alerts in the MacBook notch.",
