@@ -28,6 +28,10 @@ S = {
         "简单说：两者都能在刘海里播放音乐。Dormer 有 {n} 项功能在 {x} 官网上没有提到。",
         "संक्षेप में: दोनों नॉच में आपका संगीत चलाते हैं। Dormer की {n} सुविधाओं का ज़िक्र {x} की आधिकारिक साइट पर नहीं है।",
         "باختصار: كلاهما يشغّل موسيقاك في النوتش. الموقع الرسمي لـ {x} لا يذكر {n} من ميزات Dormer."],
+    "d_offer": ["with the code {code} until {date}", "avec le code {code} jusqu’au {date}", "mit dem Code {code} bis zum {date}",
+                "con el código {code} hasta el {date}", "con il codice {code} fino al {date}", "com o código {code} até {date}",
+                "с кодом {code} до {date}", "コード {code} 利用で{date}まで", "使用优惠码 {code}，截至{date}",
+                "कोड {code} के साथ {date} तक", "بالرمز {code} حتى {date}"],
     "d_small": ["one-time, free version", "une fois, version gratuite", "einmalig, mit Gratisversion", "pago único, versión gratuita",
                 "una tantum, versione gratuita", "pagamento único, versão grátis", "разовый платёж, есть бесплатная версия", "買い切り、無料版あり",
                 "一次性购买，有免费版", "एक बार भुगतान, मुफ़्त संस्करण", "دفعة واحدة، مع نسخة مجانية"],
@@ -196,7 +200,22 @@ def e(s: str) -> str:
     return html.escape(s, quote=True)
 
 
-def build(lang: str, *, apps, matrix, prices, money, row_labels) -> dict:
+def offer_price(lang: str, *, offer, prices, money, date, plain: str) -> str:
+    """Dormer's price while the launch code runs: regular price struck through, price with the code, the code and its end.
+    The plain price is kept hidden; the page swaps back to it by itself after 'until' (OFFER_JS)."""
+    mlang = "fr" if lang in ("fr", "de", "es", "it", "pt-br", "ru") else "en"
+    was = money(prices["Dormer"]["lifetime"], offer["currency"], mlang)
+    now = money(offer["amount"], offer["currency"], mlang)
+    note = e(S["d_offer"][LANGS.index(lang)].format(code=offer["code"], date=date))
+    return (f'<span class="promo" data-until="{e(offer["until"])}"><del>{was}</del> <ins>{now}</ins>'
+            f'<span class="pnote">{note}</span></span><span class="plain" hidden>{plain}</span>')
+
+
+OFFER_JS = ("<script>document.querySelectorAll('.promo').forEach(function(p){"
+            "if(Date.now()>Date.parse(p.dataset.until+'T23:59:59')){p.nextElementSibling.hidden=false;p.remove()}})</script>")
+
+
+def build(lang: str, *, apps, matrix, prices, money, row_labels, offer=None, date="") -> dict:
     """{marker: HTML} for one language. row_labels: {key: label} in this language, as written in the table."""
     i = LANGS.index(lang)
 
@@ -234,6 +253,8 @@ def build(lang: str, *, apps, matrix, prices, money, row_labels) -> dict:
         return s("days14") if v == "14 d" else e(v.removesuffix("+"))
 
     dprice = money(prices["Dormer"]["lifetime"], "USD", mlang)  # same figure in EUR and USD on Polar
+    if offer:
+        dprice = offer_price(lang, offer=offer, prices=prices, money=money, date=date, plain=dprice)
     chips, duels = "", ""
     for a, x in enumerate(apps[1:], 1):
         sid, logo = slug(x), f"/compare-img/logos/{slug(x)}.webp"

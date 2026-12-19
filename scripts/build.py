@@ -611,6 +611,8 @@ section{padding:0}
 .side.us{border-color:rgba(255,207,112,.45);background:rgba(255,207,112,.08)}
 .side h3{font:400 26px var(--serif);margin:8px 0 2px;overflow-wrap:anywhere}
 .side .p{font-size:30px;font-weight:600;color:var(--ink)}.side.us .p{color:var(--lamp)}
+.promo del{color:var(--faint);font-weight:400;font-size:.85em;text-decoration-thickness:2px;margin-inline-end:4px}.promo ins{text-decoration:none;color:var(--lamp);font-weight:700}
+.pnote{display:block;margin-top:4px;font-size:13px;line-height:1.35;font-weight:400;color:var(--ink)}
 .side small{color:var(--faint);display:block;font-size:13.5px;line-height:1.4}
 .side .logo{width:72px;height:72px;object-fit:contain;margin-top:20px}
 .vsm{align-self:center;font:30px var(--serif);color:var(--faint);text-align:center}
@@ -857,9 +859,17 @@ def fill_duels(rel: str, content: str) -> str:
     labels = [html.unescape(x) for x in re.findall(r'<th scope="row">(.*?)</th>', content)]
     keys = [k for _, rows in MATRIX for k, _ in rows]
     assert len(labels) == len(keys), (rel, len(labels), len(keys))
+    offer = ({"offer": OFFER, "date": note_date(OFFER["until"], PATH_LANG.get(first, "en"))} if offer_on() else {})
     for marker, block in compare_duels.build(lang, apps=APPS, matrix=MATRIX, prices=PRICES, money=money,
-                                             row_labels=dict(zip(keys, labels))).items():
+                                             row_labels=dict(zip(keys, labels)), **offer).items():
         content = content.replace(marker, block)
+    if offer:  # same price in the full table, then the script that puts the regular price back after 'until'
+        regular = money(PRICES["Dormer"]["lifetime"], "USD", "fr" if lang in COMMA_LANGS else "en")
+        cell = compare_duels.offer_price(lang, prices=PRICES, money=money, plain=regular, **offer)
+        row = re.escape(f'<th scope="row">{html.escape(labels[keys.index("price")], quote=False)}</th><td class="us">')
+        content, n = re.subn(f"({row}).*?(</td>)", lambda m: m[1] + f'<span class="txt">{cell}</span>' + m[2], content)
+        assert n == 1, (rel, "price row")
+        content = content.replace("</main>", "</main>\n" + compare_duels.OFFER_JS, 1)
     home = PAGES["home"][lang] if lang in ("en", "fr") else f"/{lang}/"
     return content.replace("<!--crumb-->", compare_duels.crumb(lang, home))
 
