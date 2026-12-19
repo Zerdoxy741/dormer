@@ -1,0 +1,92 @@
+<p>How to hide the notch on a MacBook: you can't remove it, because it is a cutout in the screen that holds the camera. You can make it disappear, though. Give the menu bar a black background and the notch blends into it. Full screen apps hide it too, and macOS has a per-app setting that moves everything below the camera. This guide covers five ways, what each one costs you, and the problem most people actually want to fix: menu bar icons lost behind the notch.</p>
+
+<h2 id="tldr">TL;DR</h2>
+<ul>
+<li>The quickest free way is a wallpaper whose top strip is pure black. On recent macOS, also turn off Show menu bar background in System Settings, then Menu Bar. The notch blends into the black bar.</li>
+<li>For a single app, go full screen with the green button or Fn-F. macOS paints the area around the camera black.</li>
+<li>If the notch covers an app's menus, turn on "Scale to fit below built-in camera" in that app's Get Info window.</li>
+<li>If icons vanish behind the notch, the fix is fewer icons, not a hidden notch. Dormer, our app, warns you when it happens, and Dormer Pro tidies the menu bar.</li>
+</ul>
+
+<h2 id="why">Why would you want to hide the notch?</h2>
+<p>The notch sits in the middle of the menu bar on the 14-inch and 16-inch MacBook Pro since 2021 and on the MacBook Air since 2022. The screen around it is extra space: apps get the full 16:10 rectangle below, and the menu bar moves up beside the camera. Most people stop seeing it after a week.</p>
+<p>Some don't. The usual reasons are a bright wallpaper that makes the black cutout stand out, a screen recording or a demo where it looks odd, and menu bar icons that disappear because they fall behind it. The first two are about looks, and a black menu bar solves them. The third is a space problem, and hiding the notch does nothing for it. We cover it in its own section below.</p>
+
+<h2 id="black-menu-bar">How do you hide the notch with a black menu bar?</h2>
+<p>This is the method that works everywhere and costs nothing. The notch is black, so when the strip around it is black too, your eye can't find its edges.</p>
+<ol>
+<li>Pick a wallpaper whose top part is pure black, or open your own in Preview and paint a black band across the top.</li>
+<li>Set it in System Settings, then Wallpaper.</li>
+<li>On macOS 26 and later, open System Settings, then Menu Bar, and turn off Show menu bar background. With it off, the menu bar shows your wallpaper directly, so the black band sits right behind the notch.</li>
+<li>Check that the band is tall enough. If macOS crops the image, your band can end up above the screen.</li>
+</ol>
+<p>macOS switches the menu bar text to white over a dark background, so your menus stay readable. On the MacBook Pro's mini-LED screen the result is very convincing, because its black is close to the black of the bezel. On a MacBook Air you may see a faint outline in a dark room.</p>
+<p>Dark mode on its own is not enough when Show menu bar background is on. The bar is then a translucent gray, and the notch still shows as a darker shape inside it. Apple lists both settings on its page <a href="https://support.apple.com/guide/mac-help/change-menu-bar-settings-mchlad96d366/mac">Change Menu Bar settings on Mac</a>.</p>
+
+<figure><img src="/blog/hide-the-notch-mac/black-strip.jpg" alt="A wallpaper with a black band at the top, next to the menu bar settings with Show menu bar background turned off, and the notch blending into the black bar" width="1600" height="900" loading="lazy" decoding="async"></figure>
+
+<h2 id="full-screen">Does full screen hide the notch?</h2>
+<p>Yes. Click the green button at the top left of a window, choose View, then Enter Full Screen, or press Fn-F. The app takes the area below the camera and macOS fills the strip around the notch with black. Move the pointer to the top of the screen to see the menu bar again. Apple's guide <a href="https://support.apple.com/guide/mac-help/use-apps-in-full-screen-mchl9c21d2be/mac">Use apps in full screen on Mac</a> has the details.</p>
+<p>This is the right choice for a film, a game or a slideshow. It works one app at a time, and you lose the menu bar while you're in it.</p>
+<p>If you use Dormer, its Hide in full screen setting is on by default, so Dormer gets out of the way as soon as an app goes full screen and doesn't draw anything over the black strip.</p>
+
+<h2 id="scale-to-fit">How do you move an app's menus below the camera?</h2>
+<p>Some older apps don't know about the notch and put menu items or controls behind it. macOS has a setting for those apps:</p>
+<ol>
+<li>Quit the app.</li>
+<li>In the Finder, open the Applications folder and select the app.</li>
+<li>Choose File, then Get Info, or press Command-I.</li>
+<li>Turn on "Scale to fit below built-in camera".</li>
+</ol>
+<p>The next time you open it, the app runs in the rectangle below the camera, with black above it, like a letterbox. Apple explains a side effect on its page <a href="https://support.apple.com/en-us/102125">Adjust an app to appear below the camera area</a>: while that app is open, every app in the same space also moves below the camera. And once a developer updates the app for the notch, the checkbox no longer appears. Keep this method for the one old app that needs it, not as a way to hide the notch all the time.</p>
+
+<h2 id="apps">Can an app hide the notch for you?</h2>
+<p>Yes. <a href="https://topnotch.app/">TopNotch</a> is a free app that makes the menu bar black and hides the notch with one switch, so you don't have to edit your wallpaper. It does the same job as the black band, and it keeps doing it when you change wallpaper or switch spaces. The cost is one more app running in the background. Check that it supports your macOS version before you rely on it.</p>
+<p>Dormer works the other way round. It doesn't hide the notch. It uses it. Hover the notch and it opens into a small panel with your music, a timer, your calendar and a file shelf, then closes back into the black shape. If the notch bothers you because it looks like wasted space, giving it a job is another answer. Our guide to <a href="/blog/macbook-notch-customization/">MacBook notch customization</a> shows what you can put there.</p>
+
+<h2 id="compare">Which way should you pick?</h2>
+<div class="tbl"><table>
+<thead><tr><th>Method</th><th>Hides the notch</th><th>Scope</th><th>Cost</th><th>The catch</th></tr></thead>
+<tbody>
+<tr><td>Black band in the wallpaper</td><td>Yes, blends into a black bar</td><td>Every app</td><td>Free</td><td>Always a black menu bar; redo it when you change wallpaper</td></tr>
+<tr><td>Full screen</td><td>Yes</td><td>One app</td><td>Free</td><td>The menu bar hides too</td></tr>
+<tr><td>Scale to fit below built-in camera</td><td>Yes, below a black band</td><td>One app, and its space while it runs</td><td>Free</td><td>Only for apps not updated for the notch</td></tr>
+<tr><td>TopNotch</td><td>Yes, black menu bar</td><td>Every app</td><td>Free</td><td>One more app running</td></tr>
+<tr><td><a href="https://dormernotch.com/">Dormer</a></td><td>No, it puts the notch to use</td><td>Every app</td><td>Free, Dormer Pro €@PRO@ once</td><td>Doesn't change how the notch looks when closed</td></tr>
+</tbody></table></div>
+<p style="margin-top:14px">One tip you will see often does not work: auto-hiding the menu bar. With the bar gone, the notch sits alone over your wallpaper, and it stands out more than before.</p>
+
+<h2 id="icons">What if the notch hides your menu bar icons?</h2>
+<p>This is the complaint behind many searches for how to hide the notch. When there are too many icons on the right of the menu bar, macOS places the last ones behind the camera. It doesn't warn you, and you can't click them. Hiding the notch doesn't bring them back, because the space behind it is still not usable.</p>
+<p>The fix is to free up room:</p>
+<ul>
+<li>Hold Command and drag an icon out of the menu bar to remove it. This works for many system icons.</li>
+<li>Turn off the menu bar icon in the settings of apps you rarely use.</li>
+<li>Quit apps that only live in the menu bar and that you don't need right now.</li>
+</ul>
+
+<figure><img src="/blog/hide-the-notch-mac/menu-bar-icons.jpg" alt="A menu bar with too many icons, one of them falling behind the notch, and a Dormer banner below saying The notch hides an app's icon, with a Tidy up button" width="1600" height="900" loading="lazy" decoding="async"></figure>
+
+<p>Dormer helps with both halves of the problem. For free, it warns you with a banner in the notch when an app's icon ends up behind the camera, once per app, when an app launches or your displays change. The setting is Icon hidden by the notch, under Settings, then Mac, and it's on by default. On macOS 26 and later, Dormer reads the icon positions through Accessibility access when you have already granted it.</p>
+<p>With Dormer Pro, Tidy up menu bar icons adds an arrow and a line to the menu bar. Hold Command and drag the icons you rarely use to the left of the line. They stay hidden until you click the arrow, and they hide again after a delay you choose. It needs no permission. Dormer Pro is a one-time license of €@PRO@, with a 14-day trial that starts the first time you open Dormer.</p>
+<p>The open notch has the same concern. Dormer's activities can show small wings on each side of the notch, and if those wings would cover menu bar icons, the Shrink wings when space is tight setting turns them into a single small indicator.</p>
+
+<h2 id="faq">FAQ</h2>
+<h3>Can you remove the notch on a MacBook?</h3>
+<p>No. It is a cutout in the screen that holds the camera. You can only make it blend in, with a black menu bar, full screen, or the "Scale to fit below built-in camera" setting.</p>
+<h3>How do I hide the notch for free?</h3>
+<p>Use a wallpaper with a black band at the top and, on macOS 26 or later, turn off Show menu bar background in System Settings, then Menu Bar. The notch disappears into the black bar.</p>
+<h3>Does dark mode hide the notch?</h3>
+<p>Not fully. With the menu bar background on, the bar is a translucent gray in dark mode, and the notch still shows inside it. You need a black wallpaper behind the bar.</p>
+<h3>Why can't I see some menu bar icons on my MacBook?</h3>
+<p>When the menu bar is full, macOS puts the last icons behind the notch. Remove some with Command and drag, or quit apps you don't need. Dormer warns you when an icon falls behind the notch.</p>
+<h3>Does hiding the notch give you more screen space?</h3>
+<p>No. Apps already use the full rectangle below the camera. Hiding the notch changes how the menu bar looks, not how much room your windows get.</p>
+
+<h2 id="sources">Sources</h2>
+<ul>
+<li><a href="https://support.apple.com/en-us/102125">Adjust an app's settings to appear below the camera area, Apple Support</a></li>
+<li><a href="https://support.apple.com/guide/mac-help/change-menu-bar-settings-mchlad96d366/mac">Change Menu Bar settings on Mac, Apple Support</a></li>
+<li><a href="https://support.apple.com/guide/mac-help/use-apps-in-full-screen-mchl9c21d2be/mac">Use apps in full screen on Mac, Apple Support</a></li>
+<li><a href="https://topnotch.app/">TopNotch for macOS</a></li>
+</ul>

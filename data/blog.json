@@ -1,5 +1,18 @@
 [
   {
+    "slug": "hide-the-notch-mac",
+    "title": "How to Hide the Notch on a Mac: 5 Ways That Work",
+    "desc": "How to hide the notch on a MacBook: a black menu bar, full screen, Scale to fit below built-in camera, or an app. Plus what to do about icons behind it.",
+    "date": "2026-12-19",
+    "cover": "cover.jpg",
+    "cover_alt": "Two MacBook screens side by side: on the left a light menu bar with the black notch showing, on the right a black menu bar where the notch disappears",
+    "cover_size": [
+      1260,
+      720
+    ],
+    "seo_title": "How to Hide the Notch on Mac (5 Free Ways)"
+  },
+  {
     "slug": "listen-together-mac",
     "title": "Listen Together on Mac: SharePlay, Spotify Jam and More",
     "desc": "Listen together on Mac: use SharePlay in FaceTime, a Spotify Jam or Discord, or sync two nearby Macs across Spotify and Apple Music.",
