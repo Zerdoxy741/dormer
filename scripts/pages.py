@@ -12,7 +12,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent / "docs"
 SITE = "https://dormernotch.com"
 UPDATED = {"en": "Updated November 26, 2026", "fr": "Mis à jour le 26 novembre 2026"}
-UPDATED_PRIVACY = {"en": "Updated December 17, 2026", "fr": "Mis à jour le 17 décembre 2026"}
+UPDATED_PRIVACY = {"en": "Updated December 19, 2026", "fr": "Mis à jour le 19 décembre 2026"}
 UPDATED_TERMS = {"en": "Updated December 13, 2026", "fr": "Mis à jour le 13 décembre 2026"}
 UPDATED_LEGAL = {"en": "Updated December 8, 2026", "fr": "Mis à jour le 8 décembre 2026"}
 CONTACT = '<a href="mailto:info@dormernotch.com">info@dormernotch.com</a>'
@@ -245,6 +245,8 @@ PRIVACY = {
 <li><strong>Écouter ensemble et partager à proximité :</strong> les Mac se parlent directement, chiffrés, sur le réseau local ou en Bluetooth. Aucun serveur n'est utilisé. Les Mac proches voient le nom de ton Mac, pour savoir qui partage.</li>
 </ul>
 
+<h2 id="nouvelles">Les nouvelles de Dormer</h2>
+<p>Si tu as un compte client (achat ou code Pro) ou si tu t’inscris sur le site, Dormer peut t’envoyer des nouvelles de l’app et te demander ton avis. L’envoi passe par Brevo (société française), qui garde ton adresse e-mail et, si tu l’as donné, ton nom. Chaque message contient un lien pour te désinscrire, et tu peux aussi l’écrire à info@dormernotch.com. L’adresse jointe à un signalement de problème ne sert jamais à ça.</p>
 <h2>Tes droits</h2>
 <p>Tu peux demander à voir, corriger ou effacer tes diagnostics à tout moment. Écris à {CONTACT} en donnant ta signature (affichée dans la fenêtre du diagnostic) ou l'e-mail que tu as utilisé. Pour obtenir une nouvelle signature, efface les réglages de Dormer. Tu peux aussi adresser une réclamation à la CNIL.</p>
 <p>Tu peux aussi t'opposer à un traitement, demander à le limiter ou recevoir tes données dans un format lisible, en écrivant à la même adresse.</p>
@@ -357,6 +359,8 @@ PRIVACY = {
 <li><strong>Listen together and Share nearby:</strong> Macs talk directly, encrypted, over the local network or Bluetooth. No server is used. Nearby Macs see your Mac's name, so they know who is sharing.</li>
 </ul>
 
+<h2 id="news">News from Dormer</h2>
+<p>If you are a customer (purchase or Pro code) or you sign up on the site, Dormer may send you news about the app and ask for your opinion. Emails are sent through Brevo (a French company), which keeps your email address and, if you gave it, your name. Every message has an unsubscribe link, and you can also write to info@dormernotch.com. The address attached to a problem report is never used for this.</p>
 <h2>Your rights</h2>
 <p>You can ask to see, correct or delete your diagnostics at any time. Email {CONTACT} with your signature (shown in the diagnostic window) or the email you used. To get a new signature, reset Dormer's settings. You can also complain to your data protection authority.</p>
 <p>You can also object to a processing, ask to restrict it or get your data in a portable format, by writing to the same address.</p>
