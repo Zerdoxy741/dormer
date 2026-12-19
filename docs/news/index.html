@@ -1,0 +1,918 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dormer news</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#1b2147">
+<link rel="icon" href="/favicon.ico?v=3" sizes="48x48">
+<link rel="icon" href="/logo.svg?v=3" type="image/svg+xml">
+<style>
+@font-face {font-family: 'Young Serif';font-style: normal;font-weight: 400;font-display: swap;src: url(/fonts/young-serif-latin-400-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}
+@font-face {font-family: 'Young Serif';font-style: normal;font-weight: 400;font-display: swap;src: url(/fonts/young-serif-latin-ext-400-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}
+@font-face {font-family: 'Figtree';font-style: normal;font-weight: 400;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-400-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}
+@font-face {font-family: 'Figtree';font-style: normal;font-weight: 400;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-ext-400-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}
+@font-face {font-family: 'Figtree';font-style: normal;font-weight: 500;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-500-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}
+@font-face {font-family: 'Figtree';font-style: normal;font-weight: 500;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-ext-500-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}
+@font-face {font-family: 'Figtree';font-style: normal;font-weight: 600;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-600-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}
+@font-face {font-family: 'Figtree';font-style: normal;font-weight: 600;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-ext-600-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}
+
+:root{
+  --sky:#1b2147;--sky2:#141936;--deep:#0f1330;--room:#232a5a;
+  --lamp:#ffcf70;--lamp-ink:#241c33;
+  --tile:#6b4a5a;--tile-hi:#80596b;--tile-lo:#4f3546;--brick:#7a4b52;
+  --ink:#f3ead8;--mist:#b3b8da;--faint:#8a91bb;
+  --line:rgba(243,234,216,.13);--line2:rgba(243,234,216,.24);
+  --serif:"Young Serif",Georgia,serif;
+  --sans:"Figtree",-apple-system,BlinkMacSystemFont,sans-serif;
+  --ease:cubic-bezier(.22,1,.36,1);
+}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{min-height:100vh;background-color:var(--sky);background-image:linear-gradient(180deg,var(--sky) 0,var(--sky) 55%,var(--sky2) 85%,var(--deep) 100%);color:var(--ink);font:17px/1.6 var(--sans);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit}
+.stars{position:fixed;inset:0;pointer-events:none;background-image:
+  radial-gradient(1.2px 1.2px at 8% 14%,#fff8 50%,transparent),radial-gradient(1px 1px at 22% 38%,#fff6 50%,transparent),
+  radial-gradient(1.4px 1.4px at 37% 9%,#fff9 50%,transparent),radial-gradient(1px 1px at 64% 22%,#fff7 50%,transparent),
+  radial-gradient(1.2px 1.2px at 78% 11%,#fff8 50%,transparent),radial-gradient(1px 1px at 91% 31%,#fff6 50%,transparent),
+  radial-gradient(1px 1px at 13% 63%,#fff5 50%,transparent),radial-gradient(1.2px 1.2px at 86% 58%,#fff6 50%,transparent),
+  radial-gradient(1px 1px at 52% 46%,#fff4 50%,transparent),radial-gradient(1px 1px at 70% 74%,#fff4 50%,transparent)}
+.moon{position:absolute;top:72px;right:9vw;width:46px;height:46px;border-radius:50%;box-shadow:-11px 6px 0 0 #e9e1d2;transform:rotate(-20deg);opacity:.9}
+
+nav{max-width:1080px;margin:0 auto;padding:20px 28px;display:flex;align-items:center;justify-content:space-between;position:relative;z-index:2}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font:22px var(--serif)}
+.brand svg{width:28px;height:28px}
+nav .home{color:var(--mist);text-decoration:none;font-size:15px}
+nav .home:hover{color:var(--ink)}
+
+main{max-width:1080px;margin:0 auto;padding:8px 28px 72px;position:relative}
+.hero{display:grid;justify-items:center;text-align:center}
+
+/* La lucarne : sa fenêtre s'allume quand la page arrive */
+.dormer{width:260px;height:auto;overflow:visible;margin-bottom:6px}
+.dormer .glow{opacity:0;transform-origin:130px 128px;transform:scale(.6);animation:glow 1.4s .35s var(--ease) forwards}
+.dormer .pane{fill:#0b0e22;animation:on .5s .35s ease-out forwards}
+.dormer .cat{opacity:0;animation:cat .6s 1.05s var(--ease) forwards}
+.dormer .tail{transform-origin:138px 168px;animation:tail 3.2s 1.8s ease-in-out infinite}
+@keyframes on{to{fill:var(--lamp)}}
+@keyframes glow{to{opacity:1;transform:none}}
+@keyframes cat{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+@keyframes tail{0%,70%,100%{transform:none}80%{transform:rotate(-14deg)}90%{transform:rotate(4deg)}}
+
+.tag{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:600;color:var(--lamp);letter-spacing:.01em;margin:4px 0 14px}
+.tag i{width:7px;height:7px;border-radius:50%;background:var(--lamp);box-shadow:0 0 0 4px rgba(255,207,112,.18)}
+h1{font:400 clamp(40px,5vw,64px)/1.04 var(--serif);letter-spacing:-.012em;margin:0;text-wrap:balance}
+.lede{max-width:600px;margin:16px auto 0;color:var(--mist);font-size:18px;text-wrap:pretty}
+.rise{opacity:0;transform:translateY(10px);animation:rise .7s var(--ease) forwards}
+@keyframes rise{to{opacity:1;transform:none}}
+
+/* Trois étapes */
+.steps{margin:52px auto 0;max-width:920px;display:grid;grid-template-columns:repeat(3,1fr);gap:14px;counter-reset:s;padding:0;list-style:none}
+.step{position:relative;border-radius:20px;background:rgba(255,255,255,.055);border:1px solid var(--line);padding:22px 22px 24px;min-width:0}
+.step::before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:rgba(255,207,112,.14);color:var(--lamp);font-weight:600;font-size:15px;margin-bottom:14px}
+.step h2{font:600 18px/1.3 var(--sans);margin:0 0 6px;letter-spacing:0}
+.step p{margin:0;color:var(--mist);font-size:15.5px;line-height:1.55}
+.path{display:inline-flex;flex-wrap:wrap;align-items:center;gap:6px 4px;margin-top:12px;font-size:14px;color:var(--ink)}
+.path span{background:rgba(255,255,255,.08);border:1px solid var(--line);border-radius:7px;padding:2px 8px}
+.path i{display:inline-flex;align-items:center;gap:4px;font-style:normal}
+.path b{color:var(--faint);display:inline-flex}
+
+/* Le champ, comme dans les Réglages de Dormer */
+.field{margin-top:14px;display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.field .in{flex:1 1 96px;min-width:96px;height:28px;border-radius:6px;background:#1d1f2b;border:1px solid rgba(255,255,255,.12);font:13px/26px ui-monospace,Menlo,monospace;color:var(--ink);padding:0 8px;white-space:nowrap;overflow:hidden;text-overflow:clip;position:relative}
+.field .bs{display:flex;gap:6px}
+.field .b{height:28px;border-radius:6px;padding:0 10px;font:500 13px/28px -apple-system,var(--sans);background:rgba(255,255,255,.12);color:var(--ink);flex:none}
+.field .b.go{background:var(--lamp);color:var(--lamp-ink)}
+
+/* Bas de page : trois réponses courtes */
+.faq{margin:44px auto 0;max-width:920px;display:grid;grid-template-columns:repeat(3,1fr);gap:28px;border-top:1px solid var(--line);padding-top:28px}
+.faq h3{font:600 15.5px/1.4 var(--sans);margin:0 0 4px}
+.faq p{margin:0;color:var(--mist);font-size:15px;line-height:1.55}
+.faq a{text-underline-offset:3px;text-decoration-color:var(--line2)}
+.faq a:hover{text-decoration-color:var(--lamp)}
+
+.dl{margin:40px auto 0;display:flex;gap:14px;align-items:center;justify-content:center;flex-wrap:wrap;color:var(--mist);font-size:15.5px}
+.btn{display:inline-flex;align-items:center;gap:10px;border-radius:12px;padding:12px 20px;font-weight:600;font-size:15.5px;text-decoration:none;background:var(--lamp);color:var(--lamp-ink);transition:background .2s,transform .2s,box-shadow .2s}
+.btn:hover{background:#ffdb8f;box-shadow:0 10px 28px -8px rgba(255,207,112,.55);transform:translateY(-1px)}
+.btn:active{transform:scale(.98)}
+.btn svg{width:17px;height:17px}
+
+@media (max-width:820px){
+  .steps,.faq{grid-template-columns:1fr}
+  .faq{gap:20px}
+  .moon{right:24px;top:64px;width:34px;height:34px;box-shadow:-8px 5px 0 0 #e9e1d2}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-delay:0s!important;animation-iteration-count:1!important}
+  .btn:hover{transform:none}
+}
+html:lang(ru) body{font-family:-apple-system,system-ui,sans-serif}html:lang(ja) body{font-family:-apple-system,"Hiragino Sans",sans-serif}html:lang(zh-Hans) body{font-family:-apple-system,"PingFang SC",sans-serif}html:lang(hi) body{font-family:-apple-system,"Kohinoor Devanagari",sans-serif;line-height:1.75}html:lang(ar) body{font-family:-apple-system,"Geeza Pro",sans-serif;line-height:1.75}
+html:lang(ru) h1,html:lang(ja) h1,html:lang(zh-Hans) h1,html:lang(hi) h1,html:lang(ar) h1{font-family:inherit;font-weight:700;letter-spacing:0;line-height:1.2}
+html:lang(ru) .brand,html:lang(ja) .brand,html:lang(zh-Hans) .brand,html:lang(hi) .brand,html:lang(ar) .brand{font-family:"Young Serif",Georgia,serif}
+[dir=rtl] .path svg{transform:scaleX(-1)}
+[dir=rtl] .moon{right:auto;left:9vw;transform:scaleX(-1) rotate(-20deg)}
+
+.news{margin:34px auto 0;max-width:460px;text-align:center}
+.news label{display:block;text-align:start;font-weight:600;font-size:14.5px;margin-bottom:8px}
+.news .row{display:flex;gap:10px;flex-wrap:wrap}
+.news input[type=email]{flex:1 1 220px;min-width:0;font:16px var(--sans);color:var(--ink);background:#1d1f2b;border:1px solid var(--line2);border-radius:12px;padding:12px 14px;direction:ltr}
+.news input[type=email]:focus{outline:2px solid var(--lamp);outline-offset:1px}
+.news button.btn{border:0;cursor:pointer;font-family:var(--sans);justify-content:center}
+.news button[disabled]{opacity:.6;cursor:default}
+.news .small{margin:14px 0 0;color:var(--faint);font-size:14px}
+.news .small a{text-underline-offset:3px}
+.news .err{margin:12px 0 0;color:var(--lamp);font-size:15px}
+.news .done h2{font:400 30px/1.2 var(--serif);margin:0 0 8px}
+.news .done p{margin:0 0 22px;color:var(--mist)}
+.news .hp{display:none}
+.news [hidden]{display:none}
+html:lang(ru) .news .done h2,html:lang(ja) .news .done h2,html:lang(zh-Hans) .news .done h2,html:lang(hi) .news .done h2,html:lang(ar) .news .done h2{font-family:inherit;font-weight:700}
+@media (max-width:520px){.news .btn{flex:1 1 100%}}
+</style>
+</head>
+<body>
+<div class="stars" aria-hidden="true"></div>
+<div class="moon" aria-hidden="true"></div>
+<section lang="en" data-title="Dormer news">
+<nav>
+  <a class="brand" href="/">
+    <svg viewBox="0 0 28 28" aria-hidden="true"><path d="M3 13 14 4l11 9v1H3z" fill="#6b4a5a"/><rect x="6" y="13" width="16" height="12" rx="2" fill="#232a5a"/><rect x="10.5" y="16" width="7" height="7" rx="1" fill="#ffcf70"/></svg>
+    Dormer
+  </a>
+  <a class="home" href="/">Dormer home</a>
+</nav>
+<main>
+  <section class="hero">
+    <svg class="dormer" viewBox="0 0 260 210" aria-hidden="true">
+      <defs>
+        <radialGradient id="g-en" cx="50%" cy="50%" r="50%">
+          <stop offset="0" stop-color="#ffcf70" stop-opacity=".55"/>
+          <stop offset=".45" stop-color="#ffcf70" stop-opacity=".16"/>
+          <stop offset="1" stop-color="#ffcf70" stop-opacity="0"/>
+        </radialGradient>
+        <pattern id="t-en" width="14" height="8" patternUnits="userSpaceOnUse">
+          <rect width="14" height="8" fill="#6b4a5a"/>
+          <path d="M0 7.5q3.5-4 7 0t7 0" fill="none" stroke="#4f3546" stroke-width="1.2"/>
+        </pattern>
+      </defs>
+      <ellipse class="glow" cx="130" cy="128" rx="128" ry="92" fill="url(#g-en)"/>
+      <!-- toit en pente derrière -->
+      <path d="M0 200 40 150h180l40 50z" fill="url(#t-en)"/>
+      <!-- cheminée -->
+      <rect x="196" y="112" width="22" height="44" fill="#7a4b52"/><rect x="192" y="106" width="30" height="8" rx="1" fill="#5f3940"/>
+      <!-- la lucarne -->
+      <rect x="78" y="92" width="104" height="94" fill="#232a5a"/>
+      <path d="M62 98 130 40l68 58" fill="none" stroke="#4f3546" stroke-width="10" stroke-linejoin="round"/>
+      <path d="M66 96 130 42l64 54z" fill="url(#t-en)"/>
+      <circle cx="130" cy="74" r="7" fill="#3a2433"/>
+      <!-- fenêtre -->
+      <rect x="98" y="104" width="64" height="72" rx="4" fill="#3a2433"/>
+      <rect class="pane" x="103" y="109" width="54" height="62" rx="2"/>
+      <!-- le chat en pixels, assis sur le rebord -->
+      <g class="cat" fill="#241c33">
+        <rect x="138" y="152" width="14" height="19"/>
+        <rect x="136" y="141" width="18" height="13"/>
+        <rect x="136" y="136" width="4" height="6"/><rect x="150" y="136" width="4" height="6"/>
+        <g class="tail"><rect x="134" y="166" width="6" height="5"/><rect x="132" y="158" width="4" height="10"/></g>
+      </g>
+      <rect x="103" y="138" width="54" height="3" fill="#3a2433"/>
+      <rect x="128.5" y="109" width="3" height="31" fill="#3a2433"/>
+      <rect x="94" y="174" width="72" height="6" rx="1" fill="#4f3546"/>
+    </svg>
+    <h1 class="rise" style="animation-delay:.6s">News from the dormer</h1>
+    <p class="lede rise" style="animation-delay:.68s">New features and offers, by email. Nothing else.</p>
+  </section>
+
+  <div class="news rise" style="animation-delay:.8s">
+    <form method="POST" action="https://b02f8b3e.sibforms.com/serve/MUIFAHf2QKmm9_gszeH2vZ1j4U_wqmgwck0mtNwk1ObM69hcsoQfbVVay5Z4K0eJRlQUNx661d5vqYxJ2iH6dqKJclV_SNQzoHzZMPaJakhRmZKAuYotEmcWsRP4-4Z8pcQfmVm2r0HOx8bYVE8-NKXew46uckSGh9kJH-KpVCQqm2rkQ58PnCR-CHr6bqzrBIhDsjFVZht2FyM4LQ==">
+      <label for="email-en">Your email</label>
+      <div class="row">
+        <input id="email-en" type="email" name="EMAIL" autocomplete="email" required placeholder="name@example.com">
+        <button class="btn" type="submit">Sign up</button>
+      </div>
+      <input class="hp" type="text" name="email_address_check" value="" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <input type="hidden" name="locale" value="en">
+      <p class="err" role="alert" hidden>It didn't work. Please try again in a moment.</p>
+      <p class="small">Unsubscribe anytime. <a href="/privacy/">Privacy</a></p>
+    </form>
+    <div class="done" role="status" tabindex="-1" hidden>
+      <h2>Thank you!</h2>
+      <p>Check your inbox and click the link to confirm.</p>
+      <a class="btn" href="/">Back to Dormer</a>
+    </div>
+  </div>
+</main>
+</section>
+<section lang="fr" data-title="Les nouvelles de Dormer" hidden>
+<nav>
+  <a class="brand" href="/fr/">
+    <svg viewBox="0 0 28 28" aria-hidden="true"><path d="M3 13 14 4l11 9v1H3z" fill="#6b4a5a"/><rect x="6" y="13" width="16" height="12" rx="2" fill="#232a5a"/><rect x="10.5" y="16" width="7" height="7" rx="1" fill="#ffcf70"/></svg>
+    Dormer
+  </a>
+  <a class="home" href="/fr/">Accueil Dormer</a>
+</nav>
+<main>
+  <section class="hero">
+    <svg class="dormer" viewBox="0 0 260 210" aria-hidden="true">
+      <defs>
+        <radialGradient id="g-fr" cx="50%" cy="50%" r="50%">
+          <stop offset="0" stop-color="#ffcf70" stop-opacity=".55"/>
+          <stop offset=".45" stop-color="#ffcf70" stop-opacity=".16"/>
+          <stop offset="1" stop-color="#ffcf70" stop-opacity="0"/>
+        </radialGradient>
+        <pattern id="t-fr" width="14" height="8" patternUnits="userSpaceOnUse">
+          <rect width="14" height="8" fill="#6b4a5a"/>
+          <path d="M0 7.5q3.5-4 7 0t7 0" fill="none" stroke="#4f3546" stroke-width="1.2"/>
+        </pattern>
+      </defs>
+      <ellipse class="glow" cx="130" cy="128" rx="128" ry="92" fill="url(#g-fr)"/>
+      <!-- toit en pente derrière -->
+      <path d="M0 200 40 150h180l40 50z" fill="url(#t-fr)"/>
+      <!-- cheminée -->
+      <rect x="196" y="112" width="22" height="44" fill="#7a4b52"/><rect x="192" y="106" width="30" height="8" rx="1" fill="#5f3940"/>
+      <!-- la lucarne -->
+      <rect x="78" y="92" width="104" height="94" fill="#232a5a"/>
+      <path d="M62 98 130 40l68 58" fill="none" stroke="#4f3546" stroke-width="10" stroke-linejoin="round"/>
+      <path d="M66 96 130 42l64 54z" fill="url(#t-fr)"/>
+      <circle cx="130" cy="74" r="7" fill="#3a2433"/>
+      <!-- fenêtre -->
+      <rect x="98" y="104" width="64" height="72" rx="4" fill="#3a2433"/>
+      <rect class="pane" x="103" y="109" width="54" height="62" rx="2"/>
+      <!-- le chat en pixels, assis sur le rebord -->
+      <g class="cat" fill="#241c33">
+        <rect x="138" y="152" width="14" height="19"/>
+        <rect x="136" y="141" width="18" height="13"/>
+        <rect x="136" y="136" width="4" height="6"/><rect x="150" y="136" width="4" height="6"/>
+        <g class="tail"><rect x="134" y="166" width="6" height="5"/><rect x="132" y="158" width="4" height="10"/></g>
+      </g>
+      <rect x="103" y="138" width="54" height="3" fill="#3a2433"/>
+      <rect x="128.5" y="109" width="3" height="31" fill="#3a2433"/>
+      <rect x="94" y="174" width="72" height="6" rx="1" fill="#4f3546"/>
+    </svg>
+    <h1 class="rise" style="animation-delay:.6s">Des nouvelles de la lucarne</h1>
+    <p class="lede rise" style="animation-delay:.68s">Les nouveautés et les offres, par e-mail. Rien d’autre.</p>
+  </section>
+
+  <div class="news rise" style="animation-delay:.8s">
+    <form method="POST" action="https://b02f8b3e.sibforms.com/serve/MUIFAHf2QKmm9_gszeH2vZ1j4U_wqmgwck0mtNwk1ObM69hcsoQfbVVay5Z4K0eJRlQUNx661d5vqYxJ2iH6dqKJclV_SNQzoHzZMPaJakhRmZKAuYotEmcWsRP4-4Z8pcQfmVm2r0HOx8bYVE8-NKXew46uckSGh9kJH-KpVCQqm2rkQ58PnCR-CHr6bqzrBIhDsjFVZht2FyM4LQ==">
+      <label for="email-fr">Ton adresse e-mail</label>
+      <div class="row">
+        <input id="email-fr" type="email" name="EMAIL" autocomplete="email" required placeholder="name@example.com">
+        <button class="btn" type="submit">S’inscrire</button>
+      </div>
+      <input class="hp" type="text" name="email_address_check" value="" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <input type="hidden" name="locale" value="en">
+      <p class="err" role="alert" hidden>Ça n’a pas marché. Réessaie dans un instant.</p>
+      <p class="small">Désinscription à tout moment. <a href="/fr/confidentialite/">Confidentialité</a></p>
+    </form>
+    <div class="done" role="status" tabindex="-1" hidden>
+      <h2>Merci !</h2>
+      <p>Ouvre ta boîte mail et clique sur le lien pour confirmer.</p>
+      <a class="btn" href="/fr/">Retour à Dormer</a>
+    </div>
+  </div>
+</main>
+</section>
+<section lang="de" data-title="Neues von Dormer" hidden>
+<nav>
+  <a class="brand" href="/de/">
+    <svg viewBox="0 0 28 28" aria-hidden="true"><path d="M3 13 14 4l11 9v1H3z" fill="#6b4a5a"/><rect x="6" y="13" width="16" height="12" rx="2" fill="#232a5a"/><rect x="10.5" y="16" width="7" height="7" rx="1" fill="#ffcf70"/></svg>
+    Dormer
+  </a>
+  <a class="home" href="/de/">Dormer-Startseite</a>
+</nav>
+<main>
+  <section class="hero">
+    <svg class="dormer" viewBox="0 0 260 210" aria-hidden="true">
+      <defs>
+        <radialGradient id="g-de" cx="50%" cy="50%" r="50%">
+          <stop offset="0" stop-color="#ffcf70" stop-opacity=".55"/>
+          <stop offset=".45" stop-color="#ffcf70" stop-opacity=".16"/>
+          <stop offset="1" stop-color="#ffcf70" stop-opacity="0"/>
+        </radialGradient>
+        <pattern id="t-de" width="14" height="8" patternUnits="userSpaceOnUse">
+          <rect width="14" height="8" fill="#6b4a5a"/>
+          <path d="M0 7.5q3.5-4 7 0t7 0" fill="none" stroke="#4f3546" stroke-width="1.2"/>
+        </pattern>
+      </defs>
+      <ellipse class="glow" cx="130" cy="128" rx="128" ry="92" fill="url(#g-de)"/>
+      <!-- toit en pente derrière -->
+      <path d="M0 200 40 150h180l40 50z" fill="url(#t-de)"/>
+      <!-- cheminée -->
+      <rect x="196" y="112" width="22" height="44" fill="#7a4b52"/><rect x="192" y="106" width="30" height="8" rx="1" fill="#5f3940"/>
+      <!-- la lucarne -->
+      <rect x="78" y="92" width="104" height="94" fill="#232a5a"/>
+      <path d="M62 98 130 40l68 58" fill="none" stroke="#4f3546" stroke-width="10" stroke-linejoin="round"/>
+      <path d="M66 96 130 42l64 54z" fill="url(#t-de)"/>
+      <circle cx="130" cy="74" r="7" fill="#3a2433"/>
+      <!-- fenêtre -->
+      <rect x="98" y="104" width="64" height="72" rx="4" fill="#3a2433"/>
+      <rect class="pane" x="103" y="109" width="54" height="62" rx="2"/>
+      <!-- le chat en pixels, assis sur le rebord -->
+      <g class="cat" fill="#241c33">
+        <rect x="138" y="152" width="14" height="19"/>
+        <rect x="136" y="141" width="18" height="13"/>
+        <rect x="136" y="136" width="4" height="6"/><rect x="150" y="136" width="4" height="6"/>
+        <g class="tail"><rect x="134" y="166" width="6" height="5"/><rect x="132" y="158" width="4" height="10"/></g>
+      </g>
+      <rect x="103" y="138" width="54" height="3" fill="#3a2433"/>
+      <rect x="128.5" y="109" width="3" height="31" fill="#3a2433"/>
+      <rect x="94" y="174" width="72" height="6" rx="1" fill="#4f3546"/>
+    </svg>
+    <h1 class="rise" style="animation-delay:.6s">Neues aus der Dachgaube</h1>
+    <p class="lede rise" style="animation-delay:.68s">Neue Funktionen und Angebote per E-Mail. Sonst nichts.</p>
+  </section>
+
+  <div class="news rise" style="animation-delay:.8s">
+    <form method="POST" action="https://b02f8b3e.sibforms.com/serve/MUIFAHf2QKmm9_gszeH2vZ1j4U_wqmgwck0mtNwk1ObM69hcsoQfbVVay5Z4K0eJRlQUNx661d5vqYxJ2iH6dqKJclV_SNQzoHzZMPaJakhRmZKAuYotEmcWsRP4-4Z8pcQfmVm2r0HOx8bYVE8-NKXew46uckSGh9kJH-KpVCQqm2rkQ58PnCR-CHr6bqzrBIhDsjFVZht2FyM4LQ==">
+      <label for="email-de">Deine E-Mail-Adresse</label>
+      <div class="row">
+        <input id="email-de" type="email" name="EMAIL" autocomplete="email" required placeholder="name@example.com">
+        <button class="btn" type="submit">Anmelden</button>
+      </div>
+      <input class="hp" type="text" name="email_address_check" value="" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <input type="hidden" name="locale" value="en">
+      <p class="err" role="alert" hidden>Das hat nicht geklappt. Versuch es gleich noch einmal.</p>
+      <p class="small">Jederzeit abbestellbar. <a href="/de/privacy/">Datenschutz</a></p>
+    </form>
+    <div class="done" role="status" tabindex="-1" hidden>
+      <h2>Danke!</h2>
+      <p>Schau in dein Postfach und klick auf den Link zum Bestätigen.</p>
+      <a class="btn" href="/de/">Zurück zu Dormer</a>
+    </div>
+  </div>
+</main>
+</section>
+<section lang="es" data-title="Novedades de Dormer" hidden>
+<nav>
+  <a class="brand" href="/es/">
+    <svg viewBox="0 0 28 28" aria-hidden="true"><path d="M3 13 14 4l11 9v1H3z" fill="#6b4a5a"/><rect x="6" y="13" width="16" height="12" rx="2" fill="#232a5a"/><rect x="10.5" y="16" width="7" height="7" rx="1" fill="#ffcf70"/></svg>
+    Dormer
+  </a>
+  <a class="home" href="/es/">Inicio de Dormer</a>
+</nav>
+<main>
+  <section class="hero">
+    <svg class="dormer" viewBox="0 0 260 210" aria-hidden="true">
+      <defs>
+        <radialGradient id="g-es" cx="50%" cy="50%" r="50%">
+          <stop offset="0" stop-color="#ffcf70" stop-opacity=".55"/>
+          <stop offset=".45" stop-color="#ffcf70" stop-opacity=".16"/>
+          <stop offset="1" stop-color="#ffcf70" stop-opacity="0"/>
+        </radialGradient>
+        <pattern id="t-es" width="14" height="8" patternUnits="userSpaceOnUse">
+          <rect width="14" height="8" fill="#6b4a5a"/>
+          <path d="M0 7.5q3.5-4 7 0t7 0" fill="none" stroke="#4f3546" stroke-width="1.2"/>
+        </pattern>
+      </defs>
+      <ellipse class="glow" cx="130" cy="128" rx="128" ry="92" fill="url(#g-es)"/>
+      <!-- toit en pente derrière -->
+      <path d="M0 200 40 150h180l40 50z" fill="url(#t-es)"/>
+      <!-- cheminée -->
+      <rect x="196" y="112" width="22" height="44" fill="#7a4b52"/><rect x="192" y="106" width="30" height="8" rx="1" fill="#5f3940"/>
+      <!-- la lucarne -->
+      <rect x="78" y="92" width="104" height="94" fill="#232a5a"/>
+      <path d="M62 98 130 40l68 58" fill="none" stroke="#4f3546" stroke-width="10" stroke-linejoin="round"/>
+      <path d="M66 96 130 42l64 54z" fill="url(#t-es)"/>
+      <circle cx="130" cy="74" r="7" fill="#3a2433"/>
+      <!-- fenêtre -->
+      <rect x="98" y="104" width="64" height="72" rx="4" fill="#3a2433"/>
+      <rect class="pane" x="103" y="109" width="54" height="62" rx="2"/>
+      <!-- le chat en pixels, assis sur le rebord -->
+      <g class="cat" fill="#241c33">
+        <rect x="138" y="152" width="14" height="19"/>
+        <rect x="136" y="141" width="18" height="13"/>
+        <rect x="136" y="136" width="4" height="6"/><rect x="150" y="136" width="4" height="6"/>
+        <g class="tail"><rect x="134" y="166" width="6" height="5"/><rect x="132" y="158" width="4" height="10"/></g>
+      </g>
+      <rect x="103" y="138" width="54" height="3" fill="#3a2433"/>
+      <rect x="128.5" y="109" width="3" height="31" fill="#3a2433"/>
+      <rect x="94" y="174" width="72" height="6" rx="1" fill="#4f3546"/>
+    </svg>
+    <h1 class="rise" style="animation-delay:.6s">Noticias desde la buhardilla</h1>
+    <p class="lede rise" style="animation-delay:.68s">Novedades y ofertas por correo. Nada más.</p>
+  </section>
+
+  <div class="news rise" style="animation-delay:.8s">
+    <form method="POST" action="https://b02f8b3e.sibforms.com/serve/MUIFAHf2QKmm9_gszeH2vZ1j4U_wqmgwck0mtNwk1ObM69hcsoQfbVVay5Z4K0eJRlQUNx661d5vqYxJ2iH6dqKJclV_SNQzoHzZMPaJakhRmZKAuYotEmcWsRP4-4Z8pcQfmVm2r0HOx8bYVE8-NKXew46uckSGh9kJH-KpVCQqm2rkQ58PnCR-CHr6bqzrBIhDsjFVZht2FyM4LQ==">
+      <label for="email-es">Tu correo</label>
+      <div class="row">
+        <input id="email-es" type="email" name="EMAIL" autocomplete="email" required placeholder="name@example.com">
+        <button class="btn" type="submit">Suscribirme</button>
+      </div>
+      <input class="hp" type="text" name="email_address_check" value="" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <input type="hidden" name="locale" value="en">
+      <p class="err" role="alert" hidden>No ha funcionado. Vuelve a intentarlo en un momento.</p>
+      <p class="small">Date de baja cuando quieras. <a href="/es/privacy/">Privacidad</a></p>
+    </form>
+    <div class="done" role="status" tabindex="-1" hidden>
+      <h2>¡Gracias!</h2>
+      <p>Revisa tu correo y haz clic en el enlace para confirmar.</p>
+      <a class="btn" href="/es/">Volver a Dormer</a>
+    </div>
+  </div>
+</main>
+</section>
+<section lang="it" data-title="Novità di Dormer" hidden>
+<nav>
+  <a class="brand" href="/it/">
+    <svg viewBox="0 0 28 28" aria-hidden="true"><path d="M3 13 14 4l11 9v1H3z" fill="#6b4a5a"/><rect x="6" y="13" width="16" height="12" rx="2" fill="#232a5a"/><rect x="10.5" y="16" width="7" height="7" rx="1" fill="#ffcf70"/></svg>
+    Dormer
+  </a>
+  <a class="home" href="/it/">Home di Dormer</a>
+</nav>
+<main>
+  <section class="hero">
+    <svg class="dormer" viewBox="0 0 260 210" aria-hidden="true">
+      <defs>
+        <radialGradient id="g-it" cx="50%" cy="50%" r="50%">
+          <stop offset="0" stop-color="#ffcf70" stop-opacity=".55"/>
+          <stop offset=".45" stop-color="#ffcf70" stop-opacity=".16"/>
+          <stop offset="1" stop-color="#ffcf70" stop-opacity="0"/>
+        </radialGradient>
+        <pattern id="t-it" width="14" height="8" patternUnits="userSpaceOnUse">
+          <rect width="14" height="8" fill="#6b4a5a"/>
+          <path d="M0 7.5q3.5-4 7 0t7 0" fill="none" stroke="#4f3546" stroke-width="1.2"/>
+        </pattern>
+      </defs>
+      <ellipse class="glow" cx="130" cy="128" rx="128" ry="92" fill="url(#g-it)"/>
+      <!-- toit en pente derrière -->
+      <path d="M0 200 40 150h180l40 50z" fill="url(#t-it)"/>
+      <!-- cheminée -->
+      <rect x="196" y="112" width="22" height="44" fill="#7a4b52"/><rect x="192" y="106" width="30" height="8" rx="1" fill="#5f3940"/>
+      <!-- la lucarne -->
+      <rect x="78" y="92" width="104" height="94" fill="#232a5a"/>
+      <path d="M62 98 130 40l68 58" fill="none" stroke="#4f3546" stroke-width="10" stroke-linejoin="round"/>
+      <path d="M66 96 130 42l64 54z" fill="url(#t-it)"/>
+      <circle cx="130" cy="74" r="7" fill="#3a2433"/>
+      <!-- fenêtre -->
+      <rect x="98" y="104" width="64" height="72" rx="4" fill="#3a2433"/>
+      <rect class="pane" x="103" y="109" width="54" height="62" rx="2"/>
+      <!-- le chat en pixels, assis sur le rebord -->
+      <g class="cat" fill="#241c33">
+        <rect x="138" y="152" width="14" height="19"/>
+        <rect x="136" y="141" width="18" height="13"/>
+        <rect x="136" y="136" width="4" height="6"/><rect x="150" y="136" width="4" height="6"/>
+        <g class="tail"><rect x="134" y="166" width="6" height="5"/><rect x="132" y="158" width="4" height="10"/></g>
+      </g>
+      <rect x="103" y="138" width="54" height="3" fill="#3a2433"/>
+      <rect x="128.5" y="109" width="3" height="31" fill="#3a2433"/>
+      <rect x="94" y="174" width="72" height="6" rx="1" fill="#4f3546"/>
+    </svg>
+    <h1 class="rise" style="animation-delay:.6s">Notizie dall’abbaino</h1>
+    <p class="lede rise" style="animation-delay:.68s">Novità e offerte via e-mail. Nient’altro.</p>
+  </section>
+
+  <div class="news rise" style="animation-delay:.8s">
+    <form method="POST" action="https://b02f8b3e.sibforms.com/serve/MUIFAHf2QKmm9_gszeH2vZ1j4U_wqmgwck0mtNwk1ObM69hcsoQfbVVay5Z4K0eJRlQUNx661d5vqYxJ2iH6dqKJclV_SNQzoHzZMPaJakhRmZKAuYotEmcWsRP4-4Z8pcQfmVm2r0HOx8bYVE8-NKXew46uckSGh9kJH-KpVCQqm2rkQ58PnCR-CHr6bqzrBIhDsjFVZht2FyM4LQ==">
+      <label for="email-it">La tua e-mail</label>
+      <div class="row">
+        <input id="email-it" type="email" name="EMAIL" autocomplete="email" required placeholder="name@example.com">
+        <button class="btn" type="submit">Iscriviti</button>
+      </div>
+      <input class="hp" type="text" name="email_address_check" value="" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <input type="hidden" name="locale" value="en">
+      <p class="err" role="alert" hidden>Non ha funzionato. Riprova tra poco.</p>
+      <p class="small">Puoi annullare quando vuoi. <a href="/it/privacy/">Privacy</a></p>
+    </form>
+    <div class="done" role="status" tabindex="-1" hidden>
+      <h2>Grazie!</h2>
+      <p>Controlla la posta e clicca sul link per confermare.</p>
+      <a class="btn" href="/it/">Torna a Dormer</a>
+    </div>
+  </div>
+</main>
+</section>
+<section lang="pt-BR" data-title="Novidades do Dormer" hidden>
+<nav>
+  <a class="brand" href="/pt-br/">
+    <svg viewBox="0 0 28 28" aria-hidden="true"><path d="M3 13 14 4l11 9v1H3z" fill="#6b4a5a"/><rect x="6" y="13" width="16" height="12" rx="2" fill="#232a5a"/><rect x="10.5" y="16" width="7" height="7" rx="1" fill="#ffcf70"/></svg>
+    Dormer
+  </a>
+  <a class="home" href="/pt-br/">Início do Dormer</a>
+</nav>
+<main>
+  <section class="hero">
+    <svg class="dormer" viewBox="0 0 260 210" aria-hidden="true">
+      <defs>
+        <radialGradient id="g-pt-BR" cx="50%" cy="50%" r="50%">
+          <stop offset="0" stop-color="#ffcf70" stop-opacity=".55"/>
+          <stop offset=".45" stop-color="#ffcf70" stop-opacity=".16"/>
+          <stop offset="1" stop-color="#ffcf70" stop-opacity="0"/>
+        </radialGradient>
+        <pattern id="t-pt-BR" width="14" height="8" patternUnits="userSpaceOnUse">
+          <rect width="14" height="8" fill="#6b4a5a"/>
+          <path d="M0 7.5q3.5-4 7 0t7 0" fill="none" stroke="#4f3546" stroke-width="1.2"/>
+        </pattern>
+      </defs>
+      <ellipse class="glow" cx="130" cy="128" rx="128" ry="92" fill="url(#g-pt-BR)"/>
+      <!-- toit en pente derrière -->
+      <path d="M0 200 40 150h180l40 50z" fill="url(#t-pt-BR)"/>
+      <!-- cheminée -->
+      <rect x="196" y="112" width="22" height="44" fill="#7a4b52"/><rect x="192" y="106" width="30" height="8" rx="1" fill="#5f3940"/>
+      <!-- la lucarne -->
+      <rect x="78" y="92" width="104" height="94" fill="#232a5a"/>
+      <path d="M62 98 130 40l68 58" fill="none" stroke="#4f3546" stroke-width="10" stroke-linejoin="round"/>
+      <path d="M66 96 130 42l64 54z" fill="url(#t-pt-BR)"/>
+      <circle cx="130" cy="74" r="7" fill="#3a2433"/>
+      <!-- fenêtre -->
+      <rect x="98" y="104" width="64" height="72" rx="4" fill="#3a2433"/>
+      <rect class="pane" x="103" y="109" width="54" height="62" rx="2"/>
+      <!-- le chat en pixels, assis sur le rebord -->
+      <g class="cat" fill="#241c33">
+        <rect x="138" y="152" width="14" height="19"/>
+        <rect x="136" y="141" width="18" height="13"/>
+        <rect x="136" y="136" width="4" height="6"/><rect x="150" y="136" width="4" height="6"/>
+        <g class="tail"><rect x="134" y="166" width="6" height="5"/><rect x="132" y="158" width="4" height="10"/></g>
+      </g>
+      <rect x="103" y="138" width="54" height="3" fill="#3a2433"/>
+      <rect x="128.5" y="109" width="3" height="31" fill="#3a2433"/>
+      <rect x="94" y="174" width="72" height="6" rx="1" fill="#4f3546"/>
+    </svg>
+    <h1 class="rise" style="animation-delay:.6s">Notícias da janelinha</h1>
+    <p class="lede rise" style="animation-delay:.68s">Novidades e ofertas por e-mail. Nada mais.</p>
+  </section>
+
+  <div class="news rise" style="animation-delay:.8s">
+    <form method="POST" action="https://b02f8b3e.sibforms.com/serve/MUIFAHf2QKmm9_gszeH2vZ1j4U_wqmgwck0mtNwk1ObM69hcsoQfbVVay5Z4K0eJRlQUNx661d5vqYxJ2iH6dqKJclV_SNQzoHzZMPaJakhRmZKAuYotEmcWsRP4-4Z8pcQfmVm2r0HOx8bYVE8-NKXew46uckSGh9kJH-KpVCQqm2rkQ58PnCR-CHr6bqzrBIhDsjFVZht2FyM4LQ==">
+      <label for="email-pt-BR">Seu e-mail</label>
+      <div class="row">
+        <input id="email-pt-BR" type="email" name="EMAIL" autocomplete="email" required placeholder="name@example.com">
+        <button class="btn" type="submit">Inscrever-se</button>
+      </div>
+      <input class="hp" type="text" name="email_address_check" value="" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <input type="hidden" name="locale" value="en">
+      <p class="err" role="alert" hidden>Não deu certo. Tente de novo em instantes.</p>
+      <p class="small">Cancele quando quiser. <a href="/pt-br/privacy/">Privacidade</a></p>
+    </form>
+    <div class="done" role="status" tabindex="-1" hidden>
+      <h2>Obrigado!</h2>
+      <p>Veja sua caixa de entrada e clique no link para confirmar.</p>
+      <a class="btn" href="/pt-br/">Voltar ao Dormer</a>
+    </div>
+  </div>
+</main>
+</section>
+<section lang="ru" data-title="Новости Dormer" hidden>
+<nav>
+  <a class="brand" href="/ru/">
+    <svg viewBox="0 0 28 28" aria-hidden="true"><path d="M3 13 14 4l11 9v1H3z" fill="#6b4a5a"/><rect x="6" y="13" width="16" height="12" rx="2" fill="#232a5a"/><rect x="10.5" y="16" width="7" height="7" rx="1" fill="#ffcf70"/></svg>
+    Dormer
+  </a>
+  <a class="home" href="/ru/">Главная Dormer</a>
+</nav>
+<main>
+  <section class="hero">
+    <svg class="dormer" viewBox="0 0 260 210" aria-hidden="true">
+      <defs>
+        <radialGradient id="g-ru" cx="50%" cy="50%" r="50%">
+          <stop offset="0" stop-color="#ffcf70" stop-opacity=".55"/>
+          <stop offset=".45" stop-color="#ffcf70" stop-opacity=".16"/>
+          <stop offset="1" stop-color="#ffcf70" stop-opacity="0"/>
+        </radialGradient>
+        <pattern id="t-ru" width="14" height="8" patternUnits="userSpaceOnUse">
+          <rect width="14" height="8" fill="#6b4a5a"/>
+          <path d="M0 7.5q3.5-4 7 0t7 0" fill="none" stroke="#4f3546" stroke-width="1.2"/>
+        </pattern>
+      </defs>
+      <ellipse class="glow" cx="130" cy="128" rx="128" ry="92" fill="url(#g-ru)"/>
+      <!-- toit en pente derrière -->
+      <path d="M0 200 40 150h180l40 50z" fill="url(#t-ru)"/>
+      <!-- cheminée -->
+      <rect x="196" y="112" width="22" height="44" fill="#7a4b52"/><rect x="192" y="106" width="30" height="8" rx="1" fill="#5f3940"/>
+      <!-- la lucarne -->
+      <rect x="78" y="92" width="104" height="94" fill="#232a5a"/>
+      <path d="M62 98 130 40l68 58" fill="none" stroke="#4f3546" stroke-width="10" stroke-linejoin="round"/>
+      <path d="M66 96 130 42l64 54z" fill="url(#t-ru)"/>
+      <circle cx="130" cy="74" r="7" fill="#3a2433"/>
+      <!-- fenêtre -->
+      <rect x="98" y="104" width="64" height="72" rx="4" fill="#3a2433"/>
+      <rect class="pane" x="103" y="109" width="54" height="62" rx="2"/>
+      <!-- le chat en pixels, assis sur le rebord -->
+      <g class="cat" fill="#241c33">
+        <rect x="138" y="152" width="14" height="19"/>
+        <rect x="136" y="141" width="18" height="13"/>
+        <rect x="136" y="136" width="4" height="6"/><rect x="150" y="136" width="4" height="6"/>
+        <g class="tail"><rect x="134" y="166" width="6" height="5"/><rect x="132" y="158" width="4" height="10"/></g>
+      </g>
+      <rect x="103" y="138" width="54" height="3" fill="#3a2433"/>
+      <rect x="128.5" y="109" width="3" height="31" fill="#3a2433"/>
+      <rect x="94" y="174" width="72" height="6" rx="1" fill="#4f3546"/>
+    </svg>
+    <h1 class="rise" style="animation-delay:.6s">Новости из слухового окна</h1>
+    <p class="lede rise" style="animation-delay:.68s">Новые функции и предложения по почте. Больше ничего.</p>
+  </section>
+
+  <div class="news rise" style="animation-delay:.8s">
+    <form method="POST" action="https://b02f8b3e.sibforms.com/serve/MUIFAHf2QKmm9_gszeH2vZ1j4U_wqmgwck0mtNwk1ObM69hcsoQfbVVay5Z4K0eJRlQUNx661d5vqYxJ2iH6dqKJclV_SNQzoHzZMPaJakhRmZKAuYotEmcWsRP4-4Z8pcQfmVm2r0HOx8bYVE8-NKXew46uckSGh9kJH-KpVCQqm2rkQ58PnCR-CHr6bqzrBIhDsjFVZht2FyM4LQ==">
+      <label for="email-ru">Ваш e-mail</label>
+      <div class="row">
+        <input id="email-ru" type="email" name="EMAIL" autocomplete="email" required placeholder="name@example.com">
+        <button class="btn" type="submit">Подписаться</button>
+      </div>
+      <input class="hp" type="text" name="email_address_check" value="" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <input type="hidden" name="locale" value="en">
+      <p class="err" role="alert" hidden>Не получилось. Попробуйте ещё раз чуть позже.</p>
+      <p class="small">Отписаться можно в любой момент. <a href="/ru/privacy/">Конфиденциальность</a></p>
+    </form>
+    <div class="done" role="status" tabindex="-1" hidden>
+      <h2>Спасибо!</h2>
+      <p>Проверьте почту и нажмите на ссылку, чтобы подтвердить подписку.</p>
+      <a class="btn" href="/ru/">Вернуться к Dormer</a>
+    </div>
+  </div>
+</main>
+</section>
+<section lang="ja" data-title="Dormer のお知らせ" hidden>
+<nav>
+  <a class="brand" href="/ja/">
+    <svg viewBox="0 0 28 28" aria-hidden="true"><path d="M3 13 14 4l11 9v1H3z" fill="#6b4a5a"/><rect x="6" y="13" width="16" height="12" rx="2" fill="#232a5a"/><rect x="10.5" y="16" width="7" height="7" rx="1" fill="#ffcf70"/></svg>
+    Dormer
+  </a>
+  <a class="home" href="/ja/">Dormer のホーム</a>
+</nav>
+<main>
+  <section class="hero">
+    <svg class="dormer" viewBox="0 0 260 210" aria-hidden="true">
+      <defs>
+        <radialGradient id="g-ja" cx="50%" cy="50%" r="50%">
+          <stop offset="0" stop-color="#ffcf70" stop-opacity=".55"/>
+          <stop offset=".45" stop-color="#ffcf70" stop-opacity=".16"/>
+          <stop offset="1" stop-color="#ffcf70" stop-opacity="0"/>
+        </radialGradient>
+        <pattern id="t-ja" width="14" height="8" patternUnits="userSpaceOnUse">
+          <rect width="14" height="8" fill="#6b4a5a"/>
+          <path d="M0 7.5q3.5-4 7 0t7 0" fill="none" stroke="#4f3546" stroke-width="1.2"/>
+        </pattern>
+      </defs>
+      <ellipse class="glow" cx="130" cy="128" rx="128" ry="92" fill="url(#g-ja)"/>
+      <!-- toit en pente derrière -->
+      <path d="M0 200 40 150h180l40 50z" fill="url(#t-ja)"/>
+      <!-- cheminée -->
+      <rect x="196" y="112" width="22" height="44" fill="#7a4b52"/><rect x="192" y="106" width="30" height="8" rx="1" fill="#5f3940"/>
+      <!-- la lucarne -->
+      <rect x="78" y="92" width="104" height="94" fill="#232a5a"/>
+      <path d="M62 98 130 40l68 58" fill="none" stroke="#4f3546" stroke-width="10" stroke-linejoin="round"/>
+      <path d="M66 96 130 42l64 54z" fill="url(#t-ja)"/>
+      <circle cx="130" cy="74" r="7" fill="#3a2433"/>
+      <!-- fenêtre -->
+      <rect x="98" y="104" width="64" height="72" rx="4" fill="#3a2433"/>
+      <rect class="pane" x="103" y="109" width="54" height="62" rx="2"/>
+      <!-- le chat en pixels, assis sur le rebord -->
+      <g class="cat" fill="#241c33">
+        <rect x="138" y="152" width="14" height="19"/>
+        <rect x="136" y="141" width="18" height="13"/>
+        <rect x="136" y="136" width="4" height="6"/><rect x="150" y="136" width="4" height="6"/>
+        <g class="tail"><rect x="134" y="166" width="6" height="5"/><rect x="132" y="158" width="4" height="10"/></g>
+      </g>
+      <rect x="103" y="138" width="54" height="3" fill="#3a2433"/>
+      <rect x="128.5" y="109" width="3" height="31" fill="#3a2433"/>
+      <rect x="94" y="174" width="72" height="6" rx="1" fill="#4f3546"/>
+    </svg>
+    <h1 class="rise" style="animation-delay:.6s">屋根裏の窓からのお知らせ</h1>
+    <p class="lede rise" style="animation-delay:.68s">新機能とお得な情報をメールでお届けします。それだけです。</p>
+  </section>
+
+  <div class="news rise" style="animation-delay:.8s">
+    <form method="POST" action="https://b02f8b3e.sibforms.com/serve/MUIFAHf2QKmm9_gszeH2vZ1j4U_wqmgwck0mtNwk1ObM69hcsoQfbVVay5Z4K0eJRlQUNx661d5vqYxJ2iH6dqKJclV_SNQzoHzZMPaJakhRmZKAuYotEmcWsRP4-4Z8pcQfmVm2r0HOx8bYVE8-NKXew46uckSGh9kJH-KpVCQqm2rkQ58PnCR-CHr6bqzrBIhDsjFVZht2FyM4LQ==">
+      <label for="email-ja">メールアドレス</label>
+      <div class="row">
+        <input id="email-ja" type="email" name="EMAIL" autocomplete="email" required placeholder="name@example.com">
+        <button class="btn" type="submit">登録する</button>
+      </div>
+      <input class="hp" type="text" name="email_address_check" value="" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <input type="hidden" name="locale" value="en">
+      <p class="err" role="alert" hidden>うまくいきませんでした。少し待ってからもう一度お試しください。</p>
+      <p class="small">いつでも配信停止できます。 <a href="/ja/privacy/">プライバシー</a></p>
+    </form>
+    <div class="done" role="status" tabindex="-1" hidden>
+      <h2>ありがとうございます！</h2>
+      <p>受信トレイを開き、リンクをクリックして登録を確定してください。</p>
+      <a class="btn" href="/ja/">Dormer に戻る</a>
+    </div>
+  </div>
+</main>
+</section>
+<section lang="zh-Hans" data-title="Dormer 消息" hidden>
+<nav>
+  <a class="brand" href="/zh/">
+    <svg viewBox="0 0 28 28" aria-hidden="true"><path d="M3 13 14 4l11 9v1H3z" fill="#6b4a5a"/><rect x="6" y="13" width="16" height="12" rx="2" fill="#232a5a"/><rect x="10.5" y="16" width="7" height="7" rx="1" fill="#ffcf70"/></svg>
+    Dormer
+  </a>
+  <a class="home" href="/zh/">Dormer 首页</a>
+</nav>
+<main>
+  <section class="hero">
+    <svg class="dormer" viewBox="0 0 260 210" aria-hidden="true">
+      <defs>
+        <radialGradient id="g-zh-Hans" cx="50%" cy="50%" r="50%">
+          <stop offset="0" stop-color="#ffcf70" stop-opacity=".55"/>
+          <stop offset=".45" stop-color="#ffcf70" stop-opacity=".16"/>
+          <stop offset="1" stop-color="#ffcf70" stop-opacity="0"/>
+        </radialGradient>
+        <pattern id="t-zh-Hans" width="14" height="8" patternUnits="userSpaceOnUse">
+          <rect width="14" height="8" fill="#6b4a5a"/>
+          <path d="M0 7.5q3.5-4 7 0t7 0" fill="none" stroke="#4f3546" stroke-width="1.2"/>
+        </pattern>
+      </defs>
+      <ellipse class="glow" cx="130" cy="128" rx="128" ry="92" fill="url(#g-zh-Hans)"/>
+      <!-- toit en pente derrière -->
+      <path d="M0 200 40 150h180l40 50z" fill="url(#t-zh-Hans)"/>
+      <!-- cheminée -->
+      <rect x="196" y="112" width="22" height="44" fill="#7a4b52"/><rect x="192" y="106" width="30" height="8" rx="1" fill="#5f3940"/>
+      <!-- la lucarne -->
+      <rect x="78" y="92" width="104" height="94" fill="#232a5a"/>
+      <path d="M62 98 130 40l68 58" fill="none" stroke="#4f3546" stroke-width="10" stroke-linejoin="round"/>
+      <path d="M66 96 130 42l64 54z" fill="url(#t-zh-Hans)"/>
+      <circle cx="130" cy="74" r="7" fill="#3a2433"/>
+      <!-- fenêtre -->
+      <rect x="98" y="104" width="64" height="72" rx="4" fill="#3a2433"/>
+      <rect class="pane" x="103" y="109" width="54" height="62" rx="2"/>
+      <!-- le chat en pixels, assis sur le rebord -->
+      <g class="cat" fill="#241c33">
+        <rect x="138" y="152" width="14" height="19"/>
+        <rect x="136" y="141" width="18" height="13"/>
+        <rect x="136" y="136" width="4" height="6"/><rect x="150" y="136" width="4" height="6"/>
+        <g class="tail"><rect x="134" y="166" width="6" height="5"/><rect x="132" y="158" width="4" height="10"/></g>
+      </g>
+      <rect x="103" y="138" width="54" height="3" fill="#3a2433"/>
+      <rect x="128.5" y="109" width="3" height="31" fill="#3a2433"/>
+      <rect x="94" y="174" width="72" height="6" rx="1" fill="#4f3546"/>
+    </svg>
+    <h1 class="rise" style="animation-delay:.6s">来自阁楼小窗的消息</h1>
+    <p class="lede rise" style="animation-delay:.68s">通过邮件接收新功能和优惠，仅此而已。</p>
+  </section>
+
+  <div class="news rise" style="animation-delay:.8s">
+    <form method="POST" action="https://b02f8b3e.sibforms.com/serve/MUIFAHf2QKmm9_gszeH2vZ1j4U_wqmgwck0mtNwk1ObM69hcsoQfbVVay5Z4K0eJRlQUNx661d5vqYxJ2iH6dqKJclV_SNQzoHzZMPaJakhRmZKAuYotEmcWsRP4-4Z8pcQfmVm2r0HOx8bYVE8-NKXew46uckSGh9kJH-KpVCQqm2rkQ58PnCR-CHr6bqzrBIhDsjFVZht2FyM4LQ==">
+      <label for="email-zh-Hans">你的邮箱</label>
+      <div class="row">
+        <input id="email-zh-Hans" type="email" name="EMAIL" autocomplete="email" required placeholder="name@example.com">
+        <button class="btn" type="submit">订阅</button>
+      </div>
+      <input class="hp" type="text" name="email_address_check" value="" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <input type="hidden" name="locale" value="en">
+      <p class="err" role="alert" hidden>提交失败，请稍后再试。</p>
+      <p class="small">可随时退订。 <a href="/zh/privacy/">隐私</a></p>
+    </form>
+    <div class="done" role="status" tabindex="-1" hidden>
+      <h2>谢谢！</h2>
+      <p>请查看收件箱，点击链接完成确认。</p>
+      <a class="btn" href="/zh/">返回 Dormer</a>
+    </div>
+  </div>
+</main>
+</section>
+<section lang="hi" data-title="Dormer की खबरें" hidden>
+<nav>
+  <a class="brand" href="/hi/">
+    <svg viewBox="0 0 28 28" aria-hidden="true"><path d="M3 13 14 4l11 9v1H3z" fill="#6b4a5a"/><rect x="6" y="13" width="16" height="12" rx="2" fill="#232a5a"/><rect x="10.5" y="16" width="7" height="7" rx="1" fill="#ffcf70"/></svg>
+    Dormer
+  </a>
+  <a class="home" href="/hi/">Dormer का होम</a>
+</nav>
+<main>
+  <section class="hero">
+    <svg class="dormer" viewBox="0 0 260 210" aria-hidden="true">
+      <defs>
+        <radialGradient id="g-hi" cx="50%" cy="50%" r="50%">
+          <stop offset="0" stop-color="#ffcf70" stop-opacity=".55"/>
+          <stop offset=".45" stop-color="#ffcf70" stop-opacity=".16"/>
+          <stop offset="1" stop-color="#ffcf70" stop-opacity="0"/>
+        </radialGradient>
+        <pattern id="t-hi" width="14" height="8" patternUnits="userSpaceOnUse">
+          <rect width="14" height="8" fill="#6b4a5a"/>
+          <path d="M0 7.5q3.5-4 7 0t7 0" fill="none" stroke="#4f3546" stroke-width="1.2"/>
+        </pattern>
+      </defs>
+      <ellipse class="glow" cx="130" cy="128" rx="128" ry="92" fill="url(#g-hi)"/>
+      <!-- toit en pente derrière -->
+      <path d="M0 200 40 150h180l40 50z" fill="url(#t-hi)"/>
+      <!-- cheminée -->
+      <rect x="196" y="112" width="22" height="44" fill="#7a4b52"/><rect x="192" y="106" width="30" height="8" rx="1" fill="#5f3940"/>
+      <!-- la lucarne -->
+      <rect x="78" y="92" width="104" height="94" fill="#232a5a"/>
+      <path d="M62 98 130 40l68 58" fill="none" stroke="#4f3546" stroke-width="10" stroke-linejoin="round"/>
+      <path d="M66 96 130 42l64 54z" fill="url(#t-hi)"/>
+      <circle cx="130" cy="74" r="7" fill="#3a2433"/>
+      <!-- fenêtre -->
+      <rect x="98" y="104" width="64" height="72" rx="4" fill="#3a2433"/>
+      <rect class="pane" x="103" y="109" width="54" height="62" rx="2"/>
+      <!-- le chat en pixels, assis sur le rebord -->
+      <g class="cat" fill="#241c33">
+        <rect x="138" y="152" width="14" height="19"/>
+        <rect x="136" y="141" width="18" height="13"/>
+        <rect x="136" y="136" width="4" height="6"/><rect x="150" y="136" width="4" height="6"/>
+        <g class="tail"><rect x="134" y="166" width="6" height="5"/><rect x="132" y="158" width="4" height="10"/></g>
+      </g>
+      <rect x="103" y="138" width="54" height="3" fill="#3a2433"/>
+      <rect x="128.5" y="109" width="3" height="31" fill="#3a2433"/>
+      <rect x="94" y="174" width="72" height="6" rx="1" fill="#4f3546"/>
+    </svg>
+    <h1 class="rise" style="animation-delay:.6s">रोशनदान से खबरें</h1>
+    <p class="lede rise" style="animation-delay:.68s">नई सुविधाएँ और ऑफ़र, ईमेल से। और कुछ नहीं।</p>
+  </section>
+
+  <div class="news rise" style="animation-delay:.8s">
+    <form method="POST" action="https://b02f8b3e.sibforms.com/serve/MUIFAHf2QKmm9_gszeH2vZ1j4U_wqmgwck0mtNwk1ObM69hcsoQfbVVay5Z4K0eJRlQUNx661d5vqYxJ2iH6dqKJclV_SNQzoHzZMPaJakhRmZKAuYotEmcWsRP4-4Z8pcQfmVm2r0HOx8bYVE8-NKXew46uckSGh9kJH-KpVCQqm2rkQ58PnCR-CHr6bqzrBIhDsjFVZht2FyM4LQ==">
+      <label for="email-hi">आपका ईमेल</label>
+      <div class="row">
+        <input id="email-hi" type="email" name="EMAIL" autocomplete="email" required placeholder="name@example.com">
+        <button class="btn" type="submit">साइन अप करें</button>
+      </div>
+      <input class="hp" type="text" name="email_address_check" value="" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <input type="hidden" name="locale" value="en">
+      <p class="err" role="alert" hidden>यह नहीं हो पाया। थोड़ी देर में फिर कोशिश करें।</p>
+      <p class="small">कभी भी सदस्यता छोड़ें। <a href="/hi/privacy/">गोपनीयता</a></p>
+    </form>
+    <div class="done" role="status" tabindex="-1" hidden>
+      <h2>धन्यवाद!</h2>
+      <p>अपना इनबॉक्स देखें और पुष्टि के लिए लिंक पर क्लिक करें।</p>
+      <a class="btn" href="/hi/">Dormer पर वापस जाएँ</a>
+    </div>
+  </div>
+</main>
+</section>
+<section lang="ar" dir="rtl" data-title="أخبار Dormer" hidden>
+<nav>
+  <a class="brand" href="/ar/">
+    <svg viewBox="0 0 28 28" aria-hidden="true"><path d="M3 13 14 4l11 9v1H3z" fill="#6b4a5a"/><rect x="6" y="13" width="16" height="12" rx="2" fill="#232a5a"/><rect x="10.5" y="16" width="7" height="7" rx="1" fill="#ffcf70"/></svg>
+    Dormer
+  </a>
+  <a class="home" href="/ar/">الصفحة الرئيسية لـ Dormer</a>
+</nav>
+<main>
+  <section class="hero">
+    <svg class="dormer" viewBox="0 0 260 210" aria-hidden="true">
+      <defs>
+        <radialGradient id="g-ar" cx="50%" cy="50%" r="50%">
+          <stop offset="0" stop-color="#ffcf70" stop-opacity=".55"/>
+          <stop offset=".45" stop-color="#ffcf70" stop-opacity=".16"/>
+          <stop offset="1" stop-color="#ffcf70" stop-opacity="0"/>
+        </radialGradient>
+        <pattern id="t-ar" width="14" height="8" patternUnits="userSpaceOnUse">
+          <rect width="14" height="8" fill="#6b4a5a"/>
+          <path d="M0 7.5q3.5-4 7 0t7 0" fill="none" stroke="#4f3546" stroke-width="1.2"/>
+        </pattern>
+      </defs>
+      <ellipse class="glow" cx="130" cy="128" rx="128" ry="92" fill="url(#g-ar)"/>
+      <!-- toit en pente derrière -->
+      <path d="M0 200 40 150h180l40 50z" fill="url(#t-ar)"/>
+      <!-- cheminée -->
+      <rect x="196" y="112" width="22" height="44" fill="#7a4b52"/><rect x="192" y="106" width="30" height="8" rx="1" fill="#5f3940"/>
+      <!-- la lucarne -->
+      <rect x="78" y="92" width="104" height="94" fill="#232a5a"/>
+      <path d="M62 98 130 40l68 58" fill="none" stroke="#4f3546" stroke-width="10" stroke-linejoin="round"/>
+      <path d="M66 96 130 42l64 54z" fill="url(#t-ar)"/>
+      <circle cx="130" cy="74" r="7" fill="#3a2433"/>
+      <!-- fenêtre -->
+      <rect x="98" y="104" width="64" height="72" rx="4" fill="#3a2433"/>
+      <rect class="pane" x="103" y="109" width="54" height="62" rx="2"/>
+      <!-- le chat en pixels, assis sur le rebord -->
+      <g class="cat" fill="#241c33">
+        <rect x="138" y="152" width="14" height="19"/>
+        <rect x="136" y="141" width="18" height="13"/>
+        <rect x="136" y="136" width="4" height="6"/><rect x="150" y="136" width="4" height="6"/>
+        <g class="tail"><rect x="134" y="166" width="6" height="5"/><rect x="132" y="158" width="4" height="10"/></g>
+      </g>
+      <rect x="103" y="138" width="54" height="3" fill="#3a2433"/>
+      <rect x="128.5" y="109" width="3" height="31" fill="#3a2433"/>
+      <rect x="94" y="174" width="72" height="6" rx="1" fill="#4f3546"/>
+    </svg>
+    <h1 class="rise" style="animation-delay:.6s">أخبار من نافذة العلّية</h1>
+    <p class="lede rise" style="animation-delay:.68s">الميزات الجديدة والعروض عبر البريد الإلكتروني، لا غير.</p>
+  </section>
+
+  <div class="news rise" style="animation-delay:.8s">
+    <form method="POST" action="https://b02f8b3e.sibforms.com/serve/MUIFAHf2QKmm9_gszeH2vZ1j4U_wqmgwck0mtNwk1ObM69hcsoQfbVVay5Z4K0eJRlQUNx661d5vqYxJ2iH6dqKJclV_SNQzoHzZMPaJakhRmZKAuYotEmcWsRP4-4Z8pcQfmVm2r0HOx8bYVE8-NKXew46uckSGh9kJH-KpVCQqm2rkQ58PnCR-CHr6bqzrBIhDsjFVZht2FyM4LQ==">
+      <label for="email-ar">بريدك الإلكتروني</label>
+      <div class="row">
+        <input id="email-ar" type="email" name="EMAIL" autocomplete="email" required placeholder="name@example.com">
+        <button class="btn" type="submit">اشترك</button>
+      </div>
+      <input class="hp" type="text" name="email_address_check" value="" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <input type="hidden" name="locale" value="en">
+      <p class="err" role="alert" hidden>لم تنجح العملية. حاول مرة أخرى بعد قليل.</p>
+      <p class="small">يمكنك إلغاء الاشتراك في أي وقت. <a href="/ar/privacy/">الخصوصية</a></p>
+    </form>
+    <div class="done" role="status" tabindex="-1" hidden>
+      <h2>شكرًا لك!</h2>
+      <p>تحقّق من بريدك وانقر الرابط للتأكيد.</p>
+      <a class="btn" href="/ar/">العودة إلى Dormer</a>
+    </div>
+  </div>
+</main>
+</section>
+<script>(function(){var L=["en","fr","de","es","it","pt-BR","ru","ja","zh-Hans","hi","ar"],p=null;try{p=localStorage.getItem('lang')}catch(e){}
+function f(c){c=(c||'').toLowerCase();for(var i=0;i<L.length;i++){if(L[i].toLowerCase()===c)return L[i]}c=c.split('-')[0];if(c==='pt')return'pt-BR';if(c==='zh')return'zh-Hans';return L.indexOf(c)>=0?c:null}
+var l=f(p);(navigator.languages||[navigator.language]).forEach(function(x){l=l||f(x)});l=l||'en';
+var s=document.querySelector('section[lang="'+l+'"]');document.querySelectorAll('body>section').forEach(function(x){x.hidden=x!==s});
+document.documentElement.lang=s.lang;if(s.dir)document.documentElement.dir=s.dir;document.title=s.dataset.title;})();</script>
+<script>(function(){document.querySelectorAll('.news form').forEach(function(f){f.addEventListener('submit',function(e){
+e.preventDefault();var b=f.querySelector('button'),r=f.querySelector('.err'),d=f.parentNode.querySelector('.done');b.disabled=true;r.hidden=true;
+fetch(f.action+'?isAjax=1',{method:'POST',body:new FormData(f)}).then(function(x){return x.json()}).then(function(j){
+if(!j.success)throw 0;f.hidden=true;d.hidden=false;d.focus()}).catch(function(){b.disabled=false;r.hidden=false})})})})();</script>
+<script src="/price.js" defer></script>
+</body>
+</html>

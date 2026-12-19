@@ -426,6 +426,36 @@ def page_thanks() -> str:
     return src.replace(tpl.group(0), "\n".join(blocks) + "\n" + PICK_LANG_JS)
 
 
+NEWS_FORM = "https://b02f8b3e.sibforms.com/serve/MUIFAHf2QKmm9_gszeH2vZ1j4U_wqmgwck0mtNwk1ObM69hcsoQfbVVay5Z4K0eJRlQUNx661d5vqYxJ2iH6dqKJclV_SNQzoHzZMPaJakhRmZKAuYotEmcWsRP4-4Z8pcQfmVm2r0HOx8bYVE8-NKXew46uckSGh9kJH-KpVCQqm2rkQ58PnCR-CHr6bqzrBIhDsjFVZht2FyM4LQ=="
+
+
+def page_news() -> str:
+    """Inscription aux nouvelles (liste « Inscrits » de Brevo, double confirmation) : une seule adresse, le bloc de la
+    langue du visiteur s'affiche ; après l'envoi, un merci remplace le formulaire. Textes dans data/i18n/news.json."""
+    t = small("news.json")
+    src = (Path(__file__).resolve().parent / "news.html").read_text()
+    tpl = re.search(r"<!--section-->\n(.*?)\n<!--/section-->", src, re.S)
+    esc = lambda x: html.escape(x, quote=False)
+    blocks = []
+    for l in ORDER:
+        u = t[l]
+        fill = {"HOME": path("home", l), "HOMELABEL": esc(small("ui.json")[l]["home"]), "LANG": LANGS[l][1],
+                "PRIVACY": path("privacy", l), "PRIVACYLABEL": esc(u["privacy"]), "ACTION": NEWS_FORM,
+                **{k.upper(): esc(u[k]) for k in ("h1", "lede", "label", "button", "small", "error", "thanksh", "thanksp", "back")}}
+        body = re.sub(r"@([A-Z0-9]+)@", lambda m: fill[m.group(1)], tpl.group(1))
+        for i in ("g", "t"):
+            body = body.replace(f'id="{i}"', f'id="{i}-{l}"').replace(f"url(#{i})", f"url(#{i}-{l})")
+        dir_ = ' dir="rtl"' if LANGS[l][3] == "rtl" else ""
+        blocks.append(f'<section lang="{LANGS[l][1]}"{dir_} data-title="{html.escape(u["title"])}"'
+                      f'{"" if l == "en" else " hidden"}>\n{body}\n</section>')
+    # Envoi sans quitter la page (Brevo autorise dormernotch.com) ; sans JavaScript, le formulaire part normalement.
+    js = ("<script>(function(){document.querySelectorAll('.news form').forEach(function(f){f.addEventListener('submit',function(e){\n"
+          "e.preventDefault();var b=f.querySelector('button'),r=f.querySelector('.err'),d=f.parentNode.querySelector('.done');b.disabled=true;r.hidden=true;\n"
+          "fetch(f.action+'?isAjax=1',{method:'POST',body:new FormData(f)}).then(function(x){return x.json()}).then(function(j){\n"
+          "if(!j.success)throw 0;f.hidden=true;d.hidden=false;d.focus()}).catch(function(){b.disabled=false;r.hidden=false})})})})();</script>")
+    return src.replace(tpl.group(0), "\n".join(blocks) + "\n" + PICK_LANG_JS + "\n" + js)
+
+
 CHECKOUT = "https://buy.polar.sh/polar_cl_i0J4wAjf6ZKOnhGaEk4EFbYijV0jW689W7zpv001BK6"
 
 

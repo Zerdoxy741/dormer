@@ -1010,6 +1010,7 @@ def build_languages():
             write(i18n.path(key, lang).strip("/") + "/index.html", out)
     write("404.html", i18n.page_404())
     write("thanks/index.html", i18n.page_thanks())
+    write("news/index.html", i18n.page_news())
     write("return/index.html", i18n.page_return(*return_page_data()))
 
 

@@ -246,7 +246,7 @@ PRIVACY = {
 </ul>
 
 <h2 id="nouvelles">Les nouvelles de Dormer</h2>
-<p>Si tu achètes Dormer Pro, Dormer peut t’envoyer par e-mail ses nouveautés et ses offres, sauf si tu coches la case de refus au paiement. Les messages importants (sécurité, gros problème, licence) sont envoyés aux clients même sans ces nouvelles. L’envoi passe par Brevo (société française), qui garde ton adresse e-mail et, si tu l’as donné, ton nom. Chaque message de nouvelles contient un lien pour te désinscrire, et tu peux aussi l’écrire à info@dormernotch.com. L’adresse jointe à un signalement de problème ne sert jamais à ça.</p>
+<p>Si tu achètes Dormer Pro, Dormer peut t’envoyer par e-mail ses nouveautés et ses offres, sauf si tu coches la case de refus au paiement. Tu peux aussi t’inscrire sur <a href="/news/">le site</a>. Les messages importants (sécurité, gros problème, licence) sont envoyés aux clients même sans ces nouvelles. L’envoi passe par Brevo (société française), qui garde ton adresse e-mail et, si tu l’as donné, ton nom. Chaque message de nouvelles contient un lien pour te désinscrire, et tu peux aussi l’écrire à info@dormernotch.com. L’adresse jointe à un signalement de problème ne sert jamais à ça.</p>
 <h2>Tes droits</h2>
 <p>Tu peux demander à voir, corriger ou effacer tes diagnostics à tout moment. Écris à {CONTACT} en donnant ta signature (affichée dans la fenêtre du diagnostic) ou l'e-mail que tu as utilisé. Pour obtenir une nouvelle signature, efface les réglages de Dormer. Tu peux aussi adresser une réclamation à la CNIL.</p>
 <p>Tu peux aussi t'opposer à un traitement, demander à le limiter ou recevoir tes données dans un format lisible, en écrivant à la même adresse.</p>
@@ -360,7 +360,7 @@ PRIVACY = {
 </ul>
 
 <h2 id="news">News from Dormer</h2>
-<p>If you buy Dormer Pro, Dormer may email you its news and offers, unless you tick the opt-out box at checkout. Important notices (security, a major problem, your licence) are sent to customers even without that news. Emails are sent through Brevo (a French company), which keeps your email address and, if you gave it, your name. Every news email has an unsubscribe link, and you can also write to info@dormernotch.com. The address attached to a problem report is never used for this.</p>
+<p>If you buy Dormer Pro, Dormer may email you its news and offers, unless you tick the opt-out box at checkout. You can also sign up on <a href="/news/">the site</a>. Important notices (security, a major problem, your licence) are sent to customers even without that news. Emails are sent through Brevo (a French company), which keeps your email address and, if you gave it, your name. Every news email has an unsubscribe link, and you can also write to info@dormernotch.com. The address attached to a problem report is never used for this.</p>
 <h2>Your rights</h2>
 <p>You can ask to see, correct or delete your diagnostics at any time. Email {CONTACT} with your signature (shown in the diagnostic window) or the email you used. To get a new signature, reset Dormer's settings. You can also complain to your data protection authority.</p>
 <p>You can also object to a processing, ask to restrict it or get your data in a portable format, by writing to the same address.</p>
