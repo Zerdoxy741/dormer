@@ -1,18 +1,47 @@
-# Code public de Dormer : le diagnostic
+# Diagnostics and usage statistics
 
-Dormer n'est pas open source, mais le code qui touche à tes données quand tu envoies un diagnostic est publié ici, pour que tu puisses vérifier ce que dit la [page de confidentialité](https://dormernotch.com/fr/confidentialite/).
+[Français](#diagnostics-et-statistiques) · [Back to Dormer](../README.md) · [Privacy policy](https://dormernotch.com/privacy/)
 
-- **[app/Redact.swift](app/Redact.swift)** : le nettoyage fait sur ton Mac avant l'envoi. Il retire les chemins, ton nom d'utilisateur, les e-mails, les liens, les adresses Bluetooth et IP, les noms de fichiers, les prénoms dans les noms d'appareils, le contenu des images et les textes libres des réglages. Ses tests sont dans [app/main.swift](app/main.swift) :
-  ```
-  cd app && swiftc Redact.swift main.swift -o redact-tests && ./redact-tests
-  ```
-- **[app/Stats.swift](app/Stats.swift)** : les statistiques anonymes. Au premier lancement, puis au plus une fois par jour, l'app envoie seulement « installé », « mis à jour » ou « actif aujourd'hui » avec la version de Dormer et de macOS, et une seule fois la réponse à « Tout marche bien ? ». Aucun identifiant. Se coupe dans **Réglages › Général**.
-- **[diag-worker/](diag-worker/)** : le petit service Cloudflare de `diag.dormernotch.com`. Il reçoit le diagnostic, crée un ticket dans un dépôt GitHub privé (la clé GitHub reste chez Cloudflare, jamais dans l'app), limite les envois contre le spam, ne journalise rien et efface chaque diagnostic après un an. Pour les statistiques (`/hello`, `/feedback`), il ajoute seulement 1 à des compteurs du jour.
+This folder contains the parts of Dormer you can inspect to understand what happens when you send a report or allow anonymous statistics.
 
-Ce code est copié du dépôt de Dormer à chaque modification. Licence : tous droits réservés, code publié pour être lu et vérifié, pas pour être réutilisé ([LICENSE](LICENSE)).
+| File | What to look for |
+| --- | --- |
+| [Redact.swift](app/Redact.swift) | How the Mac removes details such as user names, file paths and email addresses from diagnostic text |
+| [Tests](app/main.swift) | Examples of the original text and the expected result |
+| [Stats.swift](app/Stats.swift) | Install, update and daily activity counts, plus the optional first-day feedback |
+| [Diagnostic service](diag-worker/src/index.ts) | How the service processes reports and counts events |
+
+Review any screenshots and personal details you attach yourself. To turn off anonymous statistics, go to **Settings › About › Help**.
+
+## Run the redaction tests
+
+From the repository root on a Mac with Swift installed, run the following in Terminal.
+
+```sh
+workdir=$(mktemp -d) &&
+  swiftc source/app/Redact.swift source/app/main.swift -o "$workdir/redact-tests" &&
+  "$workdir/redact-tests"
+```
+
+The code is available for review under the [Dormer license](LICENSE). All rights reserved.
 
 ---
 
-# Dormer's public code: diagnostics
+# Diagnostics et statistiques
 
-Dormer isn't open source, but the code that handles your data when you send a diagnostic is published here so you can check what the [privacy page](https://dormernotch.com/privacy/) says: `app/Redact.swift` (cleaning done on your Mac before sending, with tests), `app/Stats.swift` (anonymous install/update/daily-use counts and the one-time "Is everything working?" answer, no identifier) and `diag-worker/` (the Cloudflare service behind `diag.dormernotch.com`). MIT licensed.
+[Retour à Dormer](../README.fr.md) · [Confidentialité](https://dormernotch.com/fr/confidentialite/)
+
+Tu peux consulter ici le code qui traite tes rapports et les statistiques anonymes.
+
+| Fichier | Ce que tu peux vérifier |
+| --- | --- |
+| [Redact.swift](app/Redact.swift) | Comment ton Mac retire du texte du diagnostic les noms d’utilisateur, chemins de fichiers et adresses e-mail |
+| [Tests](app/main.swift) | Des exemples de texte avant et après nettoyage |
+| [Stats.swift](app/Stats.swift) | Les compteurs d’installation, de mise à jour et d’activité quotidienne, ainsi que l’avis facultatif après le premier jour |
+| [Service de diagnostic](diag-worker/src/index.ts) | Comment le service traite les rapports et compte les événements |
+
+Vérifie les captures et les informations que tu ajoutes toi-même au rapport. Pour couper les statistiques anonymes, va dans **Réglages › À propos › Aide**.
+
+Pour tester le nettoyage, ouvre le Terminal à la racine du dépôt sur un Mac avec Swift et utilise la [commande ci-dessus](#run-the-redaction-tests).
+
+Le code est consultable selon la [licence de Dormer](LICENSE). Tous droits réservés.
