@@ -11,14 +11,19 @@ for r in [json.load(sys.stdin)]:
         continue
     body = r.get("body") or ""
     notes, _, verify = body.partition("<!-- verify -->")
-    sha = re.search(r"\b[0-9a-f]{64}\b", verify)
+    # Match the file name, never the order of hashes or a VirusTotal URL.
+    checksums = {}
+    for ext in ("dmg", "zip"):
+        match = re.search(rf"(?im)^SHA-256[^\n]*?\bDormer\.{ext}\s*:\s*`?([0-9a-f]{{64}})\b", verify)
+        if match:
+            checksums[f"sha256_{ext}"] = match.group(1).lower()
     vt = re.search(r"https://www\.virustotal\.com/gui/file/[0-9a-f]{64}", verify)
     out.append({
         "version": (r.get("name") or "").replace("Dormer", "").strip() or r["tag_name"],
         "build": r["tag_name"],
         "date": (r.get("published_at") or "")[:10],
         "notes": notes.strip(),
-        "sha256": sha.group(0) if sha else None,
+        **checksums,
         "virustotal": vt.group(0) if vt else None,
         "url": r.get("html_url"),
     })

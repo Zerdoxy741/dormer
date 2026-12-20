@@ -14,6 +14,7 @@ SITE = "https://dormernotch.com"
 UPDATED = {"en": "Updated November 26, 2026", "fr": "Mis à jour le 26 novembre 2026"}
 UPDATED_PRIVACY = {"en": "Updated December 19, 2026", "fr": "Mis à jour le 19 décembre 2026"}
 UPDATED_TERMS = {"en": "Updated December 13, 2026", "fr": "Mis à jour le 13 décembre 2026"}
+CHANGELOG_CSS = ".rel .sum code{color:var(--ink);display:block;width:fit-content;max-width:100%;box-sizing:border-box;margin-top:4px;user-select:all}"
 PRESS_CSS = """.shots{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px;margin-top:16px}
 .shots figure{margin:0}.shots img{width:100%;height:auto;border-radius:10px;border:1px solid var(--line);display:block}
 .shots figcaption{font-size:14px;margin-top:6px;color:var(--faint)}
@@ -121,7 +122,7 @@ def _page(key: str, lang: str, title: str, desc: str, h1: str, lead: str, body: 
 {ld_page(title, desc, SITE + p[lang], lang)}
 {FONT_HEAD}
 <style>
-{_css()}{PRESS_CSS if key == "press" else ""}</style>
+{_css()}{PRESS_CSS if key == "press" else CHANGELOG_CSS if key == "changelog" else ""}</style>
 </head>
 <body>
 <nav><div class="wrap">
@@ -525,7 +526,8 @@ VERIFY = {
 <p>Dormer est signé et notarisé par Apple. Voici comment vérifier que ton fichier vient bien de son créateur et n'a pas été modifié.</p>
 <h3>1. L'empreinte du fichier</h3>
 <p>Dans le Terminal, dans le dossier où se trouve le fichier :</p>
-<pre>shasum -a 256 Dormer.dmg</pre>
+<pre dir="ltr">shasum -a 256 Dormer.dmg</pre>
+<pre dir="ltr">shasum -a 256 Dormer.zip</pre>
 <p>Le résultat doit être identique à l'empreinte SHA-256 de ta version ci-dessous. Elle est aussi écrite dans les notes de la version sur GitHub.</p>
 <h3>2. La signature et la notarisation</h3>
 <p>Dormer est signé avec un certificat « Developer ID » d'Apple (équipe <strong>Y7327TVJK6</strong>) et notarisé. Pour le vérifier :</p>
@@ -541,7 +543,8 @@ codesign -dv --verbose=2 /Applications/Dormer.app</pre>
 <p>Dormer is signed and notarized by Apple. Here's how to check that your file comes from its creator and hasn't been changed.</p>
 <h3>1. The file's fingerprint</h3>
 <p>In Terminal, in the folder that holds the file:</p>
-<pre>shasum -a 256 Dormer.dmg</pre>
+<pre dir="ltr">shasum -a 256 Dormer.dmg</pre>
+<pre dir="ltr">shasum -a 256 Dormer.zip</pre>
 <p>The result must match the SHA-256 of your version below. It's also written in the version's notes on GitHub.</p>
 <h3>2. Signature and notarization</h3>
 <p>Dormer is signed with an Apple "Developer ID" certificate (team <strong>Y7327TVJK6</strong>) and notarized. To check:</p>
@@ -619,9 +622,12 @@ def _releases(lang: str, hooks: dict | None = None) -> str:
                 items.append(l.lstrip("•-* ").replace("**", "") if bullets else l)
         if "note" in hooks and shown_en:
             body = f'<div dir="ltr">{body}</div>'  # English inside an Arabic page reads left to right
-        sha = (f'<p class="sum">SHA-256 : <code>{r["sha256"]}</code></p>' if lang == "fr"
-               else f'<p class="sum">SHA-256: <code>{r["sha256"]}</code></p>') if r.get("sha256") else ""
-        vt = (f'<p class="sum"><a href="{r["virustotal"]}">{hooks.get("vt") or ("Analyse antivirus (VirusTotal)" if lang == "fr" else "Antivirus scan (VirusTotal)")}</a></p>'
+        sep = " : " if lang == "fr" else ": "
+        sha = "".join(
+            f'<p class="sum" dir="ltr">Dormer.{ext} · SHA-256{sep}<code>{html.escape(digest)}</code></p>'
+            for ext in ("dmg", "zip") if (digest := r.get(f"sha256_{ext}"))
+        )
+        vt = (f'<p class="sum"><a href="{r["virustotal"]}">ZIP · {hooks.get("vt") or ("Analyse antivirus (VirusTotal)" if lang == "fr" else "Antivirus scan (VirusTotal)")}</a></p>'
               if index == 0 and r.get("virustotal") else "")
         github = f' · <a href="{r["url"]}">GitHub</a>' if index == 0 else ""
         out.append(f'<div class="rel"><h3>Dormer {html.escape(r["version"])}</h3>'
