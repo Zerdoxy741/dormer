@@ -1533,6 +1533,65 @@ body:has(#plan-info[open]){overflow:hidden}
  .plan{padding:23px}
  #pricing{padding:42px 0}
 }
+/* Mobile : conserver le cadre complet des scènes, y compris pendant les transitions. */
+@media(max-width:860px){
+  .s-pn{--w:92cqw}
+  .s-run .s-cam:has(.s-pn) .s-mb>*{visibility:hidden}
+  .s-tpgo .s-cd{display:none}
+  .mvol input{height:28px;min-width:0}
+  .s-ill:is([data-s="calc"],[data-s="tasks"],[data-s="weather"],[data-s="shots"],[data-s="shelf"]) .s-pn{
+    height:auto;min-height:var(--h);padding-top:3.2em;line-height:1.32
+  }
+  .s-ill:is([data-s="calc"],[data-s="tasks"],[data-s="weather"],[data-s="shots"],[data-s="shelf"]) .s-c{position:relative;inset:auto}
+  .s-ill[data-s="clip"] .s-clip{flex-shrink:1;min-width:0}
+  .s-ill[data-s="clip"] [data-row]{line-height:1.25}
+  .s-ill[data-s="shelf"] [data-grid]+div{line-height:1.2}
+  .s-ill[data-s="shelf"] [data-grid]+div>*{overflow-wrap:anywhere}
+  .s-win,.s-bgw,.s-set{bottom:5%}
+  .sc-stage .s-ill:not(.on){transition:none}
+  .sc-stage .s-ill.on{transition:opacity .22s}
+  .js .cap:not(.on){transition:none}
+  .js .cap{width:calc(100% - 32px);overflow-wrap:anywhere}
+  .js .cap.on{transition:opacity .25s,transform .35s}
+  .js .st-view{overflow:hidden}
+  .sc-lay{grid-template-columns:minmax(0,1fr)}
+  .sc-stage{aspect-ratio:16/10;border-radius:16px}
+  .sc-stage.zoom .s-cam{transform:none}
+  .s-ill{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+  .sc-list{position:relative;min-width:0}
+  .sc-it{width:100%;min-width:0;overflow-wrap:anywhere}
+  .sc-it dd{transition:none}
+  #nav .lm ul{inset-inline-end:auto;inset-inline-start:0;max-height:65svh}
+  #nav .wrap{justify-content:space-between;gap:8px}
+  #nav .navlink{white-space:normal;overflow-wrap:anywhere;line-height:1.15}
+  #nav .btn.sm{padding-inline:10px}
+  .wrap,.plan,.plan-title,.ex,.room,.step,.sc-toc a{min-width:0;overflow-wrap:anywhere}
+  .exlist,.duo,.plans,.plan,.plan-columns,.intro,.rest{grid-template-columns:minmax(0,1fr)}
+  .st-dots{max-width:92vw;gap:clamp(3px,1vw,7px)}
+  .st-dots i{flex-shrink:1}
+  #seen .badges a{max-width:100%}
+  #seen .badges img{max-width:100%;object-fit:contain}
+}
+@media(max-height:500px) and (max-width:950px) and (orientation:landscape){
+  .js .st-view{right:52%;bottom:0;overflow:hidden}
+  .js .st-caps{left:48%;top:64px;bottom:30px;height:auto;padding:0}
+  .js .st-caps::before{display:none}
+  .js .cap{top:50%;width:calc(100% - 24px);transform:translate(-50%,-50%)}
+  .cap h3{font-size:20px}
+  .cap p{font-size:14px;line-height:1.35;margin-top:6px}
+  .st-dots{bottom:10px}
+  .sc-stage{width:min(100%,100svh);justify-self:center}
+}
+@media(max-width:370px){
+  .wrap{padding-inline:12px}
+  #nav .wrap{gap:6px}
+  #nav .btn.sm,#nav .navlink{font-size:13px}
+  #nav .lm summary{padding-inline:6px}
+  .hero h1{font-size:clamp(34px,10.6vw,39px)}
+  .plan{padding:18px}
+  .press-pair>a{width:calc(50% - 4px);height:auto;min-height:32px}
+  .eave{padding-inline:4px}
+}
 </style>
 <style id="lx">html:lang(ar){--serif:"Geeza Pro","Noto Naskh Arabic","Segoe UI",Tahoma,serif;--sans:-apple-system,"Geeza Pro","Noto Sans Arabic","Segoe UI",Tahoma,sans-serif}html:lang(ar) body{line-height:1.75}html:lang(de) body,html:lang(ru) body,html:lang(hi) body{overflow-wrap:break-word;hyphens:auto}html:lang(de) :is(h1,h2,h3,h4,.btn,.card,li,td,th),html:lang(ru) :is(h1,h2,h3,h4,.btn,.card,li,td,th),html:lang(hi) :is(h1,h2,h3,h4,.btn,.card,li,td,th){overflow-wrap:break-word;hyphens:auto;min-width:0}html:lang(de) h1,html:lang(ru) h1,html:lang(de) h2,html:lang(ru) h2{font-size-adjust:none}html:lang(ar) *,html:lang(hi) *{letter-spacing:0!important}html:lang(ar) :is(code,pre,kbd,samp,.ltr){direction:ltr;unicode-bidi:isolate;text-align:left}[dir=rtl] :is(.arrow,.chev){transform:scaleX(-1)}[dir=rtl] :is(nav .links,footer .r){margin-left:0;margin-inline-start:auto}
 [dir=rtl] :is(.bdg,.rest .pro){margin-left:0;margin-inline-start:6px}
@@ -2755,6 +2814,13 @@ function drawCat(cv, eyes){ // eyes: 'open' | 'left' | 'right' | 'closed' | 'hap
   let cur = -1, raf = 0, last = 0, visible = true, timers = [], grown = false;
   nt.querySelectorAll('.nbar .comp').forEach(c => { try { drawCat(c, 'open'); } catch (e) {} });
 
+  // Reserve enough room for the longest localized caption, including the progress dots.
+  function fitCaptions(){
+    if (innerWidth <= 860) {
+      const height = Math.max(...caps.map(cap => cap.offsetHeight));
+      sec.style.setProperty('--capH', Math.max(212, height + 58) + 'px');
+    } else sec.style.removeProperty('--capH');
+  }
   function layout(c){
     const W = view.clientWidth, H = sec.querySelector('.st-pin').clientHeight, VH = view.clientHeight, top = 64;
     const phone = W < 700, m = M[c];
@@ -2767,7 +2833,7 @@ function drawCat(cv, eyes){ // eyes: 'open' | 'left' | 'right' | 'closed' | 'hap
     // a moment played on the desktop: frame the top of the screen rather than the notch
     if (m.fit) { const [w, h] = phone ? m.fitm : m.fit, s = Math.min(W * .96 / w, (VH - top - 16) / h, 2.4); return { s, fx:640, fy:h / 2, tx:W/2, ty:top + (VH - top) * .5 }; }
     const big = grown && m.d2, [w, h] = big ? (phone ? m.m2 : m.d2) : (phone ? m.m : m.d), fw = phone ? m.fwm : (big ? m.fw2 : m.fw);
-    const s = Math.min(W * fw / w, (VH - top - 30) * .9 / h, 2.4);
+    const s = Math.min(W * (phone ? Math.min(fw, .88) : fw) / w, (VH - top - 30) * .9 / h, 2.4);
     return { s, fx:640, fy:h / 2, tx:W/2, ty:top + (VH - top) * .5 };
   }
 
@@ -2959,7 +3025,10 @@ function drawCat(cv, eyes){ // eyes: 'open' | 'left' | 'right' | 'closed' | 'hap
   // the page stays night-blue down to the end of the story
   const sky = () => document.body.style.setProperty('--skyEnd', (sec.getBoundingClientRect().bottom + scrollY) + 'px');
   addEventListener('scroll', update, { passive: true });
-  addEventListener('resize', () => { sky(); target(cur); snap(); kick(); });
+  function resizeStory(){ fitCaptions(); sky(); target(cur); snap(); kick(); }
+  addEventListener('resize', resizeStory);
+  fitCaptions();
+  if (document.fonts) document.fonts.ready.then(resizeStory);
   sky();
   if (window.IntersectionObserver) new IntersectionObserver(es => { visible = es[0].isIntersecting; if (visible) kick(); }).observe(sec);
   cur = moment(); enter(cur); target(cur); snap(); kick();
@@ -3196,9 +3265,14 @@ function make(cat){
     if(reduce){run();return}
     try{SC[sid]&&SC[sid](ill,L,$,$$,run,unrun,ptr,ptrAt,ptrBy,click,swipe,seg,type,X,dur,RAF)}catch(e){console.error(e)}
   }
+  function resetScene(index){
+    const scene=ills[index];
+    if(mobile())scene.classList.remove('s-run','s-tpgo','s-darkbg');
+    scene.innerHTML=orig[index];
+  }
   function go(i,user){
     clear();const prev=cur;cur=(i+ills.length)%ills.length;
-    if(prev!==cur){ills[prev].innerHTML=orig[prev]}
+    if(prev!==cur)resetScene(prev);
     ills.forEach((x,j)=>x.classList.toggle('on',j===cur));
     its.forEach((x,j)=>{const on=j===cur;x.classList.toggle('on',on);x.classList.remove('auto');x.setAttribute('aria-selected',on);x.tabIndex=on?0:-1});
     stage.setAttribute('aria-label',its[cur].querySelector('dt').textContent.trim());
@@ -3206,16 +3280,27 @@ function make(cat){
     if(mobile()&&(user||visible)){const it=its[cur];list.scrollTo({left:it.offsetLeft-(list.clientWidth-it.offsetWidth)/2,behavior:reduce?'auto':'smooth'})}
     if(!visible)return;
     const ill=ills[cur],dur=+ill.dataset.dur;
-    if(prev===cur||user){ill.innerHTML=orig[cur]}
+    if(prev===cur||user)resetScene(cur);
     timers.push(setTimeout(()=>play(cur),reduce?0:360));
     if(!reduce){const it=its[cur];it.style.setProperty('--dur',(dur/1000+.6)+'s');it.offsetWidth;it.classList.add('auto');adv=setTimeout(()=>go(cur+1),dur+960)}
   }
   its.forEach((it,j)=>{it.addEventListener('click',()=>go(j,true));
     it.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();go(j,true)}
       const d={ArrowDown:1,ArrowRight:1,ArrowUp:-1,ArrowLeft:-1}[e.key];if(d){e.preventDefault();go(j+(document.dir==='rtl'&&e.key.length>9?-d:d),true);its[cur].focus()}})});
+  // Un balayage des fiches doit aussi sélectionner la scène correspondante.
+  let settle;
+  list.addEventListener('scroll',()=>{
+    clearTimeout(settle);
+    settle=setTimeout(()=>{
+      if(!mobile()||!visible)return;
+      const left=list.getBoundingClientRect().left;
+      const index=its.findIndex(it=>Math.abs(it.getBoundingClientRect().left-left)<2);
+      if(index>=0&&index!==cur)go(index,true);
+    },140);
+  },{passive:true});
   let x0=null,y0=0;stage.addEventListener('pointerdown',e=>{x0=e.clientX;y0=e.clientY});
   stage.addEventListener('pointerup',e=>{if(x0==null)return;const dx=e.clientX-x0,dy=e.clientY-y0;x0=null;if(Math.abs(dx)>40&&Math.abs(dx)>Math.abs(dy)*1.2)go(cur+(dx<0?1:-1),true)});
-  const io=new IntersectionObserver(es=>es.forEach(e=>{const v=e.isIntersecting;if(v===visible)return;visible=v;if(v)go(cur);else{clear();its[cur].classList.remove('auto');ills[cur].innerHTML=orig[cur]}}),{threshold:.5});
+  const io=new IntersectionObserver(es=>es.forEach(e=>{const v=e.isIntersecting;if(v===visible)return;visible=v;if(v)go(cur);else{clear();its[cur].classList.remove('auto');resetScene(cur)}}),{threshold:.5});
   io.observe(stage);
   const o={zoom,minH,heights,pause:()=>{if(visible){clear();its[cur].classList.remove('auto')}},resume:()=>{if(visible)go(cur)}};
   zoom();heights();requestAnimationFrame(minH);

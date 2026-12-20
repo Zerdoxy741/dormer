@@ -1533,6 +1533,65 @@ body:has(#plan-info[open]){overflow:hidden}
  .plan{padding:23px}
  #pricing{padding:42px 0}
 }
+/* Mobile : conserver le cadre complet des scènes, y compris pendant les transitions. */
+@media(max-width:860px){
+  .s-pn{--w:92cqw}
+  .s-run .s-cam:has(.s-pn) .s-mb>*{visibility:hidden}
+  .s-tpgo .s-cd{display:none}
+  .mvol input{height:28px;min-width:0}
+  .s-ill:is([data-s="calc"],[data-s="tasks"],[data-s="weather"],[data-s="shots"],[data-s="shelf"]) .s-pn{
+    height:auto;min-height:var(--h);padding-top:3.2em;line-height:1.32
+  }
+  .s-ill:is([data-s="calc"],[data-s="tasks"],[data-s="weather"],[data-s="shots"],[data-s="shelf"]) .s-c{position:relative;inset:auto}
+  .s-ill[data-s="clip"] .s-clip{flex-shrink:1;min-width:0}
+  .s-ill[data-s="clip"] [data-row]{line-height:1.25}
+  .s-ill[data-s="shelf"] [data-grid]+div{line-height:1.2}
+  .s-ill[data-s="shelf"] [data-grid]+div>*{overflow-wrap:anywhere}
+  .s-win,.s-bgw,.s-set{bottom:5%}
+  .sc-stage .s-ill:not(.on){transition:none}
+  .sc-stage .s-ill.on{transition:opacity .22s}
+  .js .cap:not(.on){transition:none}
+  .js .cap{width:calc(100% - 32px);overflow-wrap:anywhere}
+  .js .cap.on{transition:opacity .25s,transform .35s}
+  .js .st-view{overflow:hidden}
+  .sc-lay{grid-template-columns:minmax(0,1fr)}
+  .sc-stage{aspect-ratio:16/10;border-radius:16px}
+  .sc-stage.zoom .s-cam{transform:none}
+  .s-ill{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+  .sc-list{position:relative;min-width:0}
+  .sc-it{width:100%;min-width:0;overflow-wrap:anywhere}
+  .sc-it dd{transition:none}
+  #nav .lm ul{inset-inline-end:auto;inset-inline-start:0;max-height:65svh}
+  #nav .wrap{justify-content:space-between;gap:8px}
+  #nav .navlink{white-space:normal;overflow-wrap:anywhere;line-height:1.15}
+  #nav .btn.sm{padding-inline:10px}
+  .wrap,.plan,.plan-title,.ex,.room,.step,.sc-toc a{min-width:0;overflow-wrap:anywhere}
+  .exlist,.duo,.plans,.plan,.plan-columns,.intro,.rest{grid-template-columns:minmax(0,1fr)}
+  .st-dots{max-width:92vw;gap:clamp(3px,1vw,7px)}
+  .st-dots i{flex-shrink:1}
+  #seen .badges a{max-width:100%}
+  #seen .badges img{max-width:100%;object-fit:contain}
+}
+@media(max-height:500px) and (max-width:950px) and (orientation:landscape){
+  .js .st-view{right:52%;bottom:0;overflow:hidden}
+  .js .st-caps{left:48%;top:64px;bottom:30px;height:auto;padding:0}
+  .js .st-caps::before{display:none}
+  .js .cap{top:50%;width:calc(100% - 24px);transform:translate(-50%,-50%)}
+  .cap h3{font-size:20px}
+  .cap p{font-size:14px;line-height:1.35;margin-top:6px}
+  .st-dots{bottom:10px}
+  .sc-stage{width:min(100%,100svh);justify-self:center}
+}
+@media(max-width:370px){
+  .wrap{padding-inline:12px}
+  #nav .wrap{gap:6px}
+  #nav .btn.sm,#nav .navlink{font-size:13px}
+  #nav .lm summary{padding-inline:6px}
+  .hero h1{font-size:clamp(34px,10.6vw,39px)}
+  .plan{padding:18px}
+  .press-pair>a{width:calc(50% - 4px);height:auto;min-height:32px}
+  .eave{padding-inline:4px}
+}
 </style>
 <style id="lx">html:lang(de) body,html:lang(ru) body,html:lang(hi) body{overflow-wrap:break-word;hyphens:auto}html:lang(de) :is(h1,h2,h3,h4,.btn,.card,li,td,th),html:lang(ru) :is(h1,h2,h3,h4,.btn,.card,li,td,th),html:lang(hi) :is(h1,h2,h3,h4,.btn,.card,li,td,th){overflow-wrap:break-word;hyphens:auto;min-width:0}html:lang(de) h1,html:lang(ru) h1,html:lang(de) h2,html:lang(ru) h2{font-size-adjust:none}</style>
 <script>window.DT={"Home":"Inicio","Lyrics":"Letra","Clipboard":"Portapapeles","Shelf":"Estante","AI":"IA","Timer":"Temporizador","Volume":"Volumen","Notes":"Notas","Calculator":"Calculadora","Mirror":"Espejo","Notifications":"Notificaciones","Calendar":"Calendario","Music":"Música","Break":"Pausa","Bar":"Barra","Ring":"Anillo","Notches":"Muescas","Drop":"Gota","Light":"Luz","Call":"Llamada","An AI is waiting for you":"Una IA espera tu respuesta","AI · waiting":"IA · espera","Downloading":"Descargando","Play":"Reproducir","Previous":"Anterior","Next":"Siguiente","Listen together":"Escuchar juntos","Weather":"Tiempo","Copied":"Copiado","Send":"Enviar","Paused":"En pausa","Start":"Iniciar","Reset":"Restablecer","Quick note":"Nota rápida","A calculation, a conversion…":"Un cálculo, una conversión…","Camera on while the mirror is open":"Cámara activa mientras el espejo está abierto","Latest":"Recientes","All":"Todas","Reply sent":"Respuesta enviada","Reply":"Responder","Mark as done":"Marcar como hecho","Keep here":"Guardar aquí","Send to a device":"Enviar a un dispositivo","Attached to your next question":"Adjunto a tu próxima pregunta","Last copied":"Último copiado","Copy again":"Copiar otra vez","Drop a file":"Suelta un archivo","is waiting for you":"te está esperando","Unmute":"Activar sonido","Mute":"Silenciar","Hang up":"Colgar","Decline":"Rechazar","Accept":"Aceptar","Deny":"Denegar","Allow":"Permitir","Back to the page, without answering":"Volver a la página sin responder","Later":"Luego","Copy the code":"Copiar el código","Copy":"Copiar","Window switcher":"Selector de ventanas","Brightness":"Brillo","Clear":"Borrar","Delete":"Eliminar","Downloads":"Descargas","Calls":"Llamadas","Live scores":"Marcadores en directo","Latest notifications":"Notificaciones recientes","Volume and brightness":"Volumen y brillo","Notch light":"Luz del notch","Companion":"Mascota","Classic":"Clásico","Tabs":"Pestañas","Launcher":"Lanzador","Live pills":"Pastillas en directo","Free":"Gratis","Play / pause":"Reproducir / pausa","Download":"Descarga","Alerts":"Avisos","Blue":"Azul","Your music and your day, side by side.":"Tu música y tu día, lado a lado.","The words follow the song.":"La letra sigue a la canción.","What you copied lately. Click to copy it again; image titles are Pro.":"Lo que copiaste hace poco. Haz clic para copiarlo de nuevo; los títulos de imagen son Pro.","Leave files there, send them with AirDrop.":"Deja archivos ahí y envíalos con AirDrop.","Ask Claude or ChatGPT, attach files, follow your sessions.":"Pregunta a Claude o ChatGPT, adjunta archivos, sigue tus sesiones.","Focus, break or countdown, with your companion.":"Concentración, descanso o cuenta atrás, con tu compañero.","MixVol: one volume per app.":"MixVol: un volumen por app.","Goes straight into Apple Reminders.":"Va directo a Recordatorios de Apple.","Maths and conversions. Return keeps the result.":"Cálculos y conversiones. Con Return te quedas el resultado.","Your camera, only while the mirror is open. This demo never turns it on.":"Tu cámara, solo mientras el espejo está abierto. Esta demo nunca la enciende.","The latest ones, kept 7 days on your Mac.":"Las más recientes, guardadas 7 días en tu Mac.","now":"ahora","Sunset over the lake":"Puesta de sol sobre el lago","Meeting moved to 3 pm, room B":"Reunión movida a las 15:00, sala B","Are you coming tonight?":"¿Vienes esta noche?","Night Train":"Tren nocturno","Your tickets for Friday":"Tus entradas para el viernes","Photos sent!":"¡Fotos enviadas!","Design review":"Revisión de diseño","In 15 minutes":"En 15 minutos","Night trains":"Trenes nocturnos","Browser":"Navegador","Inbox":"Bandeja de entrada","Documents":"Documentos","Percent":"Porcentaje","Call Sam":"Llamar a Sam","Water the plants":"Regar las plantas","More tabs":"Más pestañas","Back to Home":"Volver al inicio","Throw the ball":"Lanzar la pelota","Batteries, Mac 84 %":"Baterías, Mac 84 %","Position in the song":"Posición en la canción","Sam’s MacBook is listening with you":"El MacBook de Sam está escuchando contigo","Gym":"Gimnasio","Harborville":"Harborville","Rain around 5 pm":"Lluvia hacia las 17:00","Air: good":"Aire: bueno","AI title":"Título de IA","Remove ":"Quitar ","Drag a file from the desktop onto the notch":"Arrastra un archivo del escritorio a la notch","Sent to Sam’s iPhone":"Enviado al iPhone de Sam","Sending…":"Enviando…","files":"archivos","file":"archivo","New question":"Nueva pregunta","waiting for you":"te está esperando","reading index.html":"leyendo index.html","done 4 min ago":"terminó hace 4 min","Attach a file":"Adjuntar un archivo","Switch AI":"Cambiar de IA","Your question":"Tu pregunta","Running: close the notch, it stays visible":"En curso: cierra la notch, sigue visible","Video call":"Videollamada","Volume of ":"Volumen de ","New note":"Nueva nota","Type an idea, Return to add it":"Escribe una idea, Return para añadirla","Calculation":"Cálculo","Demo: no camera used":"Demo: no se usa la cámara","2 new":"2 nuevas","Reply to ":"Responder a ","Reply…":"Responder…","Listening…":"Escuchando…","Music playing nearby":"Suena música cerca","Found":"Encontrada","Where to put ":"¿Dónde poner "," already on the shelf":" ya está en el estante","On the shelf":"En el estante","To the AI":"A la IA","Rain 5 pm":"Lluvia 17:00","Volume per app":"Volumen por app","No call":"Sin llamada","iPhone call":"Llamada del iPhone","Claude wants to use “Bash”":"Claude quiere usar “Bash”","Answer in Claude Code":"Responder en Claude Code","Reply to Léa":"Responder a Léa","Verification code":"Código de verificación","Goal!":"¡Gol!","Restore ":"Restaurar ","Minimize ":"Minimizar ","Close ":"Cerrar ","No window found":"No se encontró ninguna ventana","← → to move · ↩ to open · type to search · esc":"← → para moverte · ↩ para abrir · escribe para buscar · esc","MacBook speakers":"Altavoces del MacBook","Writing…":"Escribiendo…","Ready":"Listo","Done":"Hecho","Square root":"Raíz cuadrada","Power":"Potencia","Divided by":"Dividido entre","Factorial":"Factorial","Times":"Por","Squared":"Al cuadrado","Minus":"Menos","Plus":"Más","Equals":"Igual","Summarize this file":"Resumir este archivo","<b>In short:</b> sample file, sample answer. In Dormer, the file goes with your question to the AI you picked, and nothing leaves before you press Return.":"<b>En resumen:</b> archivo de ejemplo, respuesta de ejemplo. En Dormer, el archivo va con tu pregunta a la IA que elegiste, y nada sale de tu Mac antes de que pulses Return.","What is Dormer?":"¿Qué es Dormer?","An app that turns your Mac’s notch into a little room: <b>music</b>, <b>files</b>, <b>messages</b>, <b>AI</b> and a pixel cat.":"Una app que convierte la notch de tu Mac en una pequeña habitación: <b>música</b>, <b>archivos</b>, <b>mensajes</b>, <b>IA</b> y un gato de píxeles.","A haiku about my notch":"Un haiku sobre mi notch","Black strip, fast asleep.<br>A cat opens one eye:<br>the notch is awake.":"Franja negra, dormida.<br>Un gato abre un ojo:<br>la notch despierta.","This is a demo, so nobody answers. In Dormer, your question goes to the AI you picked.":"Esto es una demo, así que nadie responde. En Dormer, tu pregunta va a la IA que elegiste.","Take ":"Coge "," files":" archivos","Allowed. Claude Code carries on.":"Permitido. Claude Code continúa.","Denied. Claude Code is told.":"Denegado. Se avisa a Claude Code.","The request is now in the terminal.":"La solicitud ya está en el terminal.","What is in it?":"¿Qué contiene?","Mouse":"Ratón","Artwork, controls and position, open or closed.":"Carátula, controles y posición, abierta o cerrada.","Turn the browser down, keep the music up.":"Baja el navegador, deja la música alta.","Macs around you with Dormer hear the same song, in sync.":"Los Mac con Dormer a tu alrededor oyen la misma canción, sincronizados.","Names the song around you.":"Reconoce la canción que suena a tu alrededor.","Keep it on the shelf or send it with AirDrop. Handing it to the AI is Pro.":"Déjalo en el estante o envíalo con AirDrop. Pasarlo a la IA es Pro.","Big targets":"Zonas grandes","While you drag, the whole notch becomes three targets: keep here, AirDrop, to the AI.":"Mientras arrastras, toda la notch se convierte en tres zonas: guardar aquí, AirDrop, a la IA.","Sends what is on the shelf, with its progress.":"Envía lo que hay en el estante, con su progreso.","Followed in the closed notch until they finish.":"Se siguen en la notch cerrada hasta que terminan.","Files for the AI":"Archivos para la IA","A file joined to your question; nothing leaves before you send it.":"Un archivo unido a tu pregunta; nada sale de tu Mac antes de enviarla.","Allow or deny a command without leaving your app. Codex too.":"Permite o deniega un comando sin salir de tu app. También con Codex.","Messages":"Mensajes","Reply from the notch when the app supports it.":"Responde desde la notch cuando la app lo permita.","Verification codes":"Códigos de verificación","One click and it is copied.":"Un clic y queda copiado.","Accept, decline, then follow the call in the notch.":"Acepta, rechaza y sigue la llamada en la notch.","A goal, then the score in the closed notch.":"Un gol, y luego el marcador en la notch cerrada.","Hold ⌥Tab on your Mac. Here: click a window, use the arrows, or type its name.":"Mantén ⌥Tab en tu Mac. Aquí: haz clic en una ventana, usa las flechas o escribe su nombre.","The bar is free and available now. The other five styles come with the next version, in Pro.":"La barra es gratuita y ya está disponible. Los otros cinco estilos llegan con la próxima versión, en Pro.","The color is free. Progress and AI states are Pro.":"El color es gratuito. El progreso y los estados de la IA son Pro.","Forecast, rain, UV and air. Free in the bar; the Home panel is Pro.":"Pronóstico, lluvia, UV y aire. Gratis en la barra; el panel de Inicio es Pro.","It follows your pointer, and likes being petted.":"Sigue tu puntero y le encanta que lo acaricien.","It leaves the notch and jumps from window to window.":"Sale de la notch y salta de ventana en ventana.","Every tab at the top. The one you have today.":"Todas las pestañas arriba. La que tienes hoy.","A few tabs, the rest in More. The layout is free; the tab’s name is Pro.":"Unas pocas pestañas, el resto en Más. El diseño es gratuito; el nombre de la pestaña es Pro.","One tile per feature. The layout is free; tile sizes are Pro.":"Un mosaico por función. El diseño es gratuito; los tamaños de mosaico son Pro.","An AI waiting, a timer, a download: one click opens the page.":"Una IA esperando, un temporizador, una descarga: un clic abre la página.","Urgent things come first":"Lo urgente primero","A call or an AI request takes the open notch; the music stays on one line.":"Una llamada o una petición de IA ocupa la notch abierta; la música queda en una línea.","Coming soon":"Próximamente","Files and AI":"Archivos e IA","A file for the AI":"Un archivo para la IA","Claude Code asks":"Claude Code pregunta","Code":"Código","Incoming call":"Llamada entrante","Volume, brightness":"Volumen, brillo","Pet the cat":"Acariciar al gato","Layouts":"Diseños","In the moment":"En el momento","Urgent first":"Urgente primero","Brightness −":"Brillo −","Brightness +":"Brillo +","Color":"Color","Lamp":"Lámpara","Pink":"Rosa","Green":"Verde","Purple":"Morado","During a download":"Durante una descarga","During a timer":"Durante un temporizador","AI waiting":"IA en espera","Things to try":"Para probar","Dormer’s notch, demo":"La notch de Dormer, demo","Open the notch":"Abrir la notch","City lights are humming low":"Las luces de la ciudad zumban bajito","Every window, a radio":"Cada ventana, una radio","We were running on neon":"Corríamos sobre neón","Chasing echoes till the dawn":"Persiguiendo ecos hasta el alba","Hold the night a little longer":"Retén la noche un poco más","Fireflies over the corner":"Luciérnagas en la esquina","Turn it up and let it glow":"Sube el volumen y deja que brille","Neon nocturne, take it slow":"Nocturno de neón, despacio","Allowed ✓":"Permitido ✓","Denied ×":"Denegado ×","File":"Archivo","Edit":"Edición","View":"Visualización","Go":"Ir"};window.DL="es-ES";window.DCOMMA=true;</script>
@@ -2747,6 +2806,13 @@ function drawCat(cv, eyes){ // eyes: 'open' | 'left' | 'right' | 'closed' | 'hap
   let cur = -1, raf = 0, last = 0, visible = true, timers = [], grown = false;
   nt.querySelectorAll('.nbar .comp').forEach(c => { try { drawCat(c, 'open'); } catch (e) {} });
 
+  // Reserve enough room for the longest localized caption, including the progress dots.
+  function fitCaptions(){
+    if (innerWidth <= 860) {
+      const height = Math.max(...caps.map(cap => cap.offsetHeight));
+      sec.style.setProperty('--capH', Math.max(212, height + 58) + 'px');
+    } else sec.style.removeProperty('--capH');
+  }
   function layout(c){
     const W = view.clientWidth, H = sec.querySelector('.st-pin').clientHeight, VH = view.clientHeight, top = 64;
     const phone = W < 700, m = M[c];
@@ -2759,7 +2825,7 @@ function drawCat(cv, eyes){ // eyes: 'open' | 'left' | 'right' | 'closed' | 'hap
     // a moment played on the desktop: frame the top of the screen rather than the notch
     if (m.fit) { const [w, h] = phone ? m.fitm : m.fit, s = Math.min(W * .96 / w, (VH - top - 16) / h, 2.4); return { s, fx:640, fy:h / 2, tx:W/2, ty:top + (VH - top) * .5 }; }
     const big = grown && m.d2, [w, h] = big ? (phone ? m.m2 : m.d2) : (phone ? m.m : m.d), fw = phone ? m.fwm : (big ? m.fw2 : m.fw);
-    const s = Math.min(W * fw / w, (VH - top - 30) * .9 / h, 2.4);
+    const s = Math.min(W * (phone ? Math.min(fw, .88) : fw) / w, (VH - top - 30) * .9 / h, 2.4);
     return { s, fx:640, fy:h / 2, tx:W/2, ty:top + (VH - top) * .5 };
   }
 
@@ -2951,7 +3017,10 @@ function drawCat(cv, eyes){ // eyes: 'open' | 'left' | 'right' | 'closed' | 'hap
   // the page stays night-blue down to the end of the story
   const sky = () => document.body.style.setProperty('--skyEnd', (sec.getBoundingClientRect().bottom + scrollY) + 'px');
   addEventListener('scroll', update, { passive: true });
-  addEventListener('resize', () => { sky(); target(cur); snap(); kick(); });
+  function resizeStory(){ fitCaptions(); sky(); target(cur); snap(); kick(); }
+  addEventListener('resize', resizeStory);
+  fitCaptions();
+  if (document.fonts) document.fonts.ready.then(resizeStory);
   sky();
   if (window.IntersectionObserver) new IntersectionObserver(es => { visible = es[0].isIntersecting; if (visible) kick(); }).observe(sec);
   cur = moment(); enter(cur); target(cur); snap(); kick();
@@ -3188,9 +3257,14 @@ function make(cat){
     if(reduce){run();return}
     try{SC[sid]&&SC[sid](ill,L,$,$$,run,unrun,ptr,ptrAt,ptrBy,click,swipe,seg,type,X,dur,RAF)}catch(e){console.error(e)}
   }
+  function resetScene(index){
+    const scene=ills[index];
+    if(mobile())scene.classList.remove('s-run','s-tpgo','s-darkbg');
+    scene.innerHTML=orig[index];
+  }
   function go(i,user){
     clear();const prev=cur;cur=(i+ills.length)%ills.length;
-    if(prev!==cur){ills[prev].innerHTML=orig[prev]}
+    if(prev!==cur)resetScene(prev);
     ills.forEach((x,j)=>x.classList.toggle('on',j===cur));
     its.forEach((x,j)=>{const on=j===cur;x.classList.toggle('on',on);x.classList.remove('auto');x.setAttribute('aria-selected',on);x.tabIndex=on?0:-1});
     stage.setAttribute('aria-label',its[cur].querySelector('dt').textContent.trim());
@@ -3198,16 +3272,27 @@ function make(cat){
     if(mobile()&&(user||visible)){const it=its[cur];list.scrollTo({left:it.offsetLeft-(list.clientWidth-it.offsetWidth)/2,behavior:reduce?'auto':'smooth'})}
     if(!visible)return;
     const ill=ills[cur],dur=+ill.dataset.dur;
-    if(prev===cur||user){ill.innerHTML=orig[cur]}
+    if(prev===cur||user)resetScene(cur);
     timers.push(setTimeout(()=>play(cur),reduce?0:360));
     if(!reduce){const it=its[cur];it.style.setProperty('--dur',(dur/1000+.6)+'s');it.offsetWidth;it.classList.add('auto');adv=setTimeout(()=>go(cur+1),dur+960)}
   }
   its.forEach((it,j)=>{it.addEventListener('click',()=>go(j,true));
     it.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();go(j,true)}
       const d={ArrowDown:1,ArrowRight:1,ArrowUp:-1,ArrowLeft:-1}[e.key];if(d){e.preventDefault();go(j+(document.dir==='rtl'&&e.key.length>9?-d:d),true);its[cur].focus()}})});
+  // Un balayage des fiches doit aussi sélectionner la scène correspondante.
+  let settle;
+  list.addEventListener('scroll',()=>{
+    clearTimeout(settle);
+    settle=setTimeout(()=>{
+      if(!mobile()||!visible)return;
+      const left=list.getBoundingClientRect().left;
+      const index=its.findIndex(it=>Math.abs(it.getBoundingClientRect().left-left)<2);
+      if(index>=0&&index!==cur)go(index,true);
+    },140);
+  },{passive:true});
   let x0=null,y0=0;stage.addEventListener('pointerdown',e=>{x0=e.clientX;y0=e.clientY});
   stage.addEventListener('pointerup',e=>{if(x0==null)return;const dx=e.clientX-x0,dy=e.clientY-y0;x0=null;if(Math.abs(dx)>40&&Math.abs(dx)>Math.abs(dy)*1.2)go(cur+(dx<0?1:-1),true)});
-  const io=new IntersectionObserver(es=>es.forEach(e=>{const v=e.isIntersecting;if(v===visible)return;visible=v;if(v)go(cur);else{clear();its[cur].classList.remove('auto');ills[cur].innerHTML=orig[cur]}}),{threshold:.5});
+  const io=new IntersectionObserver(es=>es.forEach(e=>{const v=e.isIntersecting;if(v===visible)return;visible=v;if(v)go(cur);else{clear();its[cur].classList.remove('auto');resetScene(cur)}}),{threshold:.5});
   io.observe(stage);
   const o={zoom,minH,heights,pause:()=>{if(visible){clear();its[cur].classList.remove('auto')}},resume:()=>{if(visible)go(cur)}};
   zoom();heights();requestAnimationFrame(minH);
