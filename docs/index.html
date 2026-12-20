@@ -1161,6 +1161,8 @@ section{padding:110px 0}
 .plan li{display:flex;gap:12px;align-items:baseline}
 .plan li:before{content:"";flex:none;width:11px;height:6px;border-left:2px solid currentColor;border-bottom:2px solid currentColor;transform:translateY(-3px) rotate(-45deg);color:var(--lamp)}
 .plan .btn{margin-top:auto;justify-content:center}
+.plan-review{margin: auto 0 16px;min-height:52px;text-align:center}
+.plan-review + .btn{margin-top:0}
 .plan.free .btn{background:none;border:1px solid var(--line2);color:var(--ink)}
 .plan.free .btn:hover{border-color:var(--ink)}
 .plan.lit{background:var(--lamp);color:var(--lamp-ink);border-color:transparent;box-shadow:0 40px 80px -36px rgba(255,207,112,.55)}
@@ -2490,6 +2492,11 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
           <li><span lang="en">Volume and brightness in the notch, the notch light and updates</span></li>
           <li><span lang="en">The app in 11 languages</span></li>
         </ul>
+        <div class="plan-review">
+          <div class="trustpilot-widget" data-locale="en-US" data-template-id="56278e9abfbbba0bdcd568bc" data-businessunit-id="6b2648687fbf01aead8c1b7c" data-style-height="52px" data-style-width="100%">
+            <a href="https://www.trustpilot.com/review/dormernotch.com" target="_blank" rel="noopener noreferrer">Trustpilot</a>
+          </div>
+        </div>
         <a class="btn" href="/download"><span lang="en">Download</span></a>
       </div>
       <div class="plan lit">
@@ -2514,9 +2521,6 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
         </ul>
         <a class="btn pri" href="https://buy.polar.sh/polar_cl_i0J4wAjf6ZKOnhGaEk4EFbYijV0jW689W7zpv001BK6"><span lang="en">Get Dormer Pro</span></a>
       </div>
-    </div>
-    <div class="trustpilot-widget" data-locale="en-US" data-template-id="56278e9abfbbba0bdcd568bc" data-businessunit-id="6b2648687fbf01aead8c1b7c" data-style-height="52px" data-style-width="100%" style="margin-top:24px;min-height:52px;text-align:center">
-      <a href="https://www.trustpilot.com/review/dormernotch.com" target="_blank" rel="noopener noreferrer">Trustpilot</a>
     </div>
   </div>
 </section>

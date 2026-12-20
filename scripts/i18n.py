@@ -311,7 +311,7 @@ def decorate(s: str, key: str, lang: str) -> str:
     }.get(lang)
     if review and 'class="trustpilot-widget"' in s:
         s = s.replace('<script async src="https://widget.trustpilot.com/bootstrap/v5/tp.widget.bootstrap.min.js"></script>', '')
-        s = re.sub(r'<div class="trustpilot-widget" [^>]+>', '<div style="margin-top:24px;text-align:center">', s)
+        s = re.sub(r'<div class="trustpilot-widget" [^>]+>', '<div>', s)
         s = s.replace('<a href="https://www.trustpilot.com/review/dormernotch.com"', '<a class="btn" href="https://www.trustpilot.com/review/dormernotch.com"').replace('>Trustpilot</a>', f'>{review}</a>')
     else:
         widget_locale = loc.replace("_", "-")
