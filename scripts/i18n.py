@@ -302,6 +302,20 @@ def decorate(s: str, key: str, lang: str) -> str:
     s = re.sub(r'<html lang="[^"]*"[^>]*>', f'<html lang="{hl}"' + (' dir="rtl"' if dirn == "rtl" else "") + ">", s, count=1)
     s = re.sub(r'(<link rel="canonical" href=")[^"]*(")', lambda m: m.group(1) + url + m.group(2), s, count=1)
     s = re.sub(r'(<meta property="og:url" content=")[^"]*(")', lambda m: m.group(1) + url + m.group(2), s, count=1)
+    # Review Collector affiche le bouton en anglais dans ces quatre langues.
+    review = {
+        "ar": "قيّمنا على Trustpilot",
+        "hi": "Trustpilot पर अपनी राय दें",
+        "ru": "Оцените нас на Trustpilot",
+        "zh-Hans": "在 Trustpilot 上评价我们",
+    }.get(lang)
+    if review and 'class="trustpilot-widget"' in s:
+        s = s.replace('<script async src="https://widget.trustpilot.com/bootstrap/v5/tp.widget.bootstrap.min.js"></script>', '')
+        s = re.sub(r'<div class="trustpilot-widget" [^>]+>', '<div style="margin-top:24px;text-align:center">', s)
+        s = s.replace('<a href="https://www.trustpilot.com/review/dormernotch.com"', '<a class="btn" href="https://www.trustpilot.com/review/dormernotch.com"').replace('>Trustpilot</a>', f'>{review}</a>')
+    else:
+        widget_locale = loc.replace("_", "-")
+        s = s.replace('data-locale="en-US"', f'data-locale="{widget_locale}"')
     s = re.sub(r'(<meta property="og:locale" content=")[^"]*(")', lambda m: m.group(1) + loc + m.group(2), s, count=1)
     s = re.sub(r"<!--langmenu-->.*?<!--/langmenu-->", lambda _: menu(key, lang), s, flags=re.S)
     return s

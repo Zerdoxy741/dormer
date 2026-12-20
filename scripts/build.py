@@ -291,6 +291,7 @@ def french(page: str) -> str:
     s = meta(s, "property", "og:description", t["og_desc"])
     s = meta(s, "property", "og:url", f"{SITE}/fr/")
     s = s.replace(f'<link rel="canonical" href="{SITE}/">', f'<link rel="canonical" href="{SITE}/fr/">', 1)
+    s = s.replace('data-locale="en-US"', 'data-locale="fr-FR"')
     s = s.replace('<meta property="og:locale" content="en_US">', '<meta property="og:locale" content="fr_FR">', 1)
     # the French page sits one folder down: make asset paths absolute
     for a, b in [('href="favicon.png?v=3"', 'href="/favicon.png?v=3"'), ('src="icon-64.png?v=2"', 'src="/icon-64.png?v=2"'),
