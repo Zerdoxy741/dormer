@@ -37,9 +37,9 @@ NEW = [l for l in LANGS if l not in ("en", "fr")]
 ORDER = list(LANGS)
 
 EN_PATHS = {"home": "/", "compare": "/compare/", "privacy": "/privacy/", "legal": "/legal/", "terms": "/terms/",
-            "changelog": "/changelog/", "blog": "/blog/"}
+            "changelog": "/changelog/", "press": "/press/", "blog": "/blog/"}
 FR_PATHS = {"home": "/fr/", "compare": "/fr/compare/", "privacy": "/fr/confidentialite/", "legal": "/fr/mentions-legales/",
-            "terms": "/fr/conditions/", "changelog": "/fr/versions/"}
+            "terms": "/fr/conditions/", "changelog": "/fr/versions/", "press": "/fr/presse/"}
 BLOG_POSTS: list = []          # rempli par build.py : slugs des articles
 EN_ONLY: set = set()           # rempli par build.py : articles pas encore traduits, publiés en anglais seulement
 LEGAL = ("privacy", "terms", "legal")

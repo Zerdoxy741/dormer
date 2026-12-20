@@ -14,6 +14,12 @@ SITE = "https://dormernotch.com"
 UPDATED = {"en": "Updated November 26, 2026", "fr": "Mis à jour le 26 novembre 2026"}
 UPDATED_PRIVACY = {"en": "Updated December 19, 2026", "fr": "Mis à jour le 19 décembre 2026"}
 UPDATED_TERMS = {"en": "Updated December 13, 2026", "fr": "Mis à jour le 13 décembre 2026"}
+PRESS_CSS = """.shots{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px;margin-top:16px}
+.shots figure{margin:0}.shots img{width:100%;height:auto;border-radius:10px;border:1px solid var(--line);display:block}
+.shots figcaption{font-size:14px;margin-top:6px;color:var(--faint)}
+.facts{list-style:none;margin:10px 0 0!important}.facts li{margin-top:8px}
+"""
+UPDATED_PRESS = {"en": "Updated December 20, 2026", "fr": "Mis à jour le 20 décembre 2026"}
 UPDATED_LEGAL = {"en": "Updated December 8, 2026", "fr": "Mis à jour le 8 décembre 2026"}
 CONTACT = '<a href="mailto:info@dormernotch.com">info@dormernotch.com</a>'
 # Polices hébergées sur le site (docs/fonts/), déclarées en ligne : rien ne bloque l'affichage.
@@ -37,13 +43,17 @@ PATHS = {
     "legal": {"en": "/legal/", "fr": "/fr/mentions-legales/"},
     "terms": {"en": "/terms/", "fr": "/fr/conditions/"},
     "changelog": {"en": "/changelog/", "fr": "/fr/versions/"},
+    "press": {"en": "/press/", "fr": "/fr/presse/"},
 }
+# La page presse n'est pas ajoutée au pied des autres pages : leurs textes (et leurs traductions) ne changent pas.
+FOOTER_KEYS = ("privacy", "legal", "terms", "changelog")
 
 LABELS = {
     "privacy": {"en": "Privacy", "fr": "Confidentialité"},
     "legal": {"en": "Legal notice", "fr": "Mentions légales"},
     "terms": {"en": "Terms of use", "fr": "Conditions d'utilisation"},
     "changelog": {"en": "Versions", "fr": "Versions"},
+    "press": {"en": "Press kit", "fr": "Espace presse"},
 }
 
 
@@ -92,7 +102,7 @@ def _page(key: str, lang: str, title: str, desc: str, h1: str, lead: str, body: 
     p = PATHS[key]
     if len(title) <= 51:  # « · Dormer » seulement s'il tient dans les 60 caractères
         title += " · Dormer"
-    footer = "".join(f'\n  <a href="{PATHS[k][lang]}">{LABELS[k][lang]}</a>' for k in PATHS if k != key)
+    footer = "".join(f'\n  <a href="{PATHS[k][lang]}">{LABELS[k][lang]}</a>' for k in FOOTER_KEYS if k != key)
     return f"""<!doctype html>
 <html lang="{lang}">
 <head>
@@ -111,7 +121,7 @@ def _page(key: str, lang: str, title: str, desc: str, h1: str, lead: str, body: 
 {ld_page(title, desc, SITE + p[lang], lang)}
 {FONT_HEAD}
 <style>
-{_css()}</style>
+{_css()}{PRESS_CSS if key == "press" else ""}</style>
 </head>
 <body>
 <nav><div class="wrap">
@@ -123,7 +133,7 @@ def _page(key: str, lang: str, title: str, desc: str, h1: str, lead: str, body: 
 <header><div class="wrap narrow">
   <h1>{h1}</h1>
   <p class="lead">{lead}</p>
-  <p class="updated">{(UPDATED_PRIVACY if key == "privacy" else UPDATED_TERMS if key == "terms" else UPDATED_LEGAL if key == "legal" else UPDATED)[lang]}</p>
+  <p class="updated">{(UPDATED_PRIVACY if key == "privacy" else UPDATED_TERMS if key == "terms" else UPDATED_LEGAL if key == "legal" else UPDATED_PRESS if key == "press" else UPDATED)[lang]}</p>
 </div></header>
 <main class="wrap narrow doc">
 <section>
@@ -625,6 +635,121 @@ def _releases(lang: str, hooks: dict | None = None) -> str:
     return note + "\n".join(out)
 
 
+def _press(lang: str) -> str:
+    fr = lang == "fr"
+    rel = json.loads((ROOT.parent / "data" / "releases.json").read_text())
+    rel = rel[0] if isinstance(rel, list) else rel
+    version = rel["version"]
+    shots_en = ["All your little apps, under one roof", "Drop files on the notch, then send them",
+                "Answer your AI coding agent from the notch", "The notch lights up when something happens",
+                "Drag a window to the notch to snap it"]
+    shots_fr = ["Toutes les petites apps sous un même toit", "Déposer des fichiers sur l'encoche, puis les envoyer",
+                "Répondre à son agent de code IA depuis l'encoche", "L'encoche s'allume quand il se passe quelque chose",
+                "Glisser une fenêtre vers l'encoche pour la ranger"]
+    tag = "fr" if fr else "en"
+    figs = "\n".join(
+        f'<figure><a href="/press/dormer-{i}-{tag}.png"><img src="/press/dormer-{i}-{tag}-mini.jpg" width="640" height="383" '
+        f'loading="lazy" alt="{html.escape(t)}"></a><figcaption>{html.escape(t)}</figcaption></figure>'
+        for i, t in enumerate(shots_fr if fr else shots_en, 1))
+    if fr:
+        return f"""<h2>En bref</h2>
+<p><strong>Dormer transforme l'encoche du MacBook en boîte à outils.</strong> Une app Mac qui réunit plus de 35 petits outils (étagère à fichiers, presse-papiers, minuteur, calendrier, musique et paroles, rangement des fenêtres…) au même endroit : sous l'encoche, en haut de l'écran.</p>
+<p>Dormer est développé seul par Yanis Ziani, développeur indépendant en France. La version 1.0 est sortie le 14 décembre 2026.</p>
+
+<h2>Les faits</h2>
+<ul class="facts">
+<li><strong>Prix :</strong> gratuit pour commencer. Dormer Pro est un achat unique, sans abonnement, à {PRICE['fr']} TVA comprise, valable pour 2 Mac. Essai de Pro de 14 jours, sans compte.</li>
+<li><strong>Configuration :</strong> Mac à puce Apple (M1 ou plus récente), macOS 14.2 ou plus récent. Fonctionne aussi sur les Mac sans encoche.</li>
+<li><strong>Langues :</strong> 11 (français, anglais, allemand, espagnol, italien, portugais, japonais, chinois simplifié, arabe, hindi, russe).</li>
+<li><strong>Version actuelle :</strong> {version} (<a href="{PATHS['changelog']['fr']}">notes de version</a>).</li>
+<li><strong>Téléchargement :</strong> <a href="/download">dormernotch.com/download</a>, ou avec Homebrew : <code>{BREW}</code></li>
+</ul>
+
+<h2>Ce qui le distingue</h2>
+<p>Il existe beaucoup d'apps d'encoche. Dormer a des choses plus rares :</p>
+<ul>
+<li>un chat en pixels vit dans l'encoche (Pro) ;</li>
+<li>on écoute la même musique à plusieurs, entre Mac voisins équipés de Dormer (Pro) ;</li>
+<li>quand un agent de code IA veut lancer une commande, on l'accepte ou on la refuse depuis l'encoche (Pro) ;</li>
+<li>un ménage du Mac où rien ne part sans confirmation, des codes de double authentification chiffrés sur le Mac, une alerte quand un workflow GitHub ou un pipeline GitLab échoue (Pro) ;</li>
+<li>les serveurs SSH s'ouvrent depuis la palette de commandes.</li>
+</ul>
+
+<h2>Tous les outils</h2>
+<h3>25 en gratuit</h3>
+<p>Étagère à fichiers, compression et archives, conversion, captures annotées, texte d'une image, loupe et pipette, presse-papiers, palette de commandes, emoji, actions sur le texte sélectionné, outils pour développeurs, rangement des fenêtres, anti-veille, calculatrice, minuteur, notes, calendrier, météo, miroir, téléprompteur, musique et paroles, reconnaissance de chansons, performances du Mac, batterie des accessoires, verrouillage du clavier pour le nettoyer.</p>
+<h3>12 de plus avec Pro</h3>
+<p>⌥Tab comme sous Windows, aperçus des fenêtres au survol, barre des menus rangée, enregistrement d'écran, dictée, volume par app, ménage et désinstallation, codes 2FA, tri automatique des dossiers, scores en direct, bourse, notes de réunion.</p>
+<p>Et aussi : le code reçu par SMS ou e-mail se copie en un clic (gratuit), et les cartes Anki (Pro).</p>
+
+<h2>Images et vidéo</h2>
+<p>Libres d'utilisation pour parler de Dormer. Cliquez sur une image pour la télécharger en grand.</p>
+<div class="shots">
+{figs}
+</div>
+<ul>
+<li><a href="/icon-1024.png">Icône de Dormer (1024 × 1024, PNG)</a></li>
+<li><a href="/banner.png">Bannière (2560 × 1280, PNG)</a></li>
+<li><a href="/film/poster.jpg">Image du film (1920 × 1080, JPG)</a></li>
+<li><a href="https://www.youtube.com/watch?v=lqHJrq4hr7I">Film de lancement sur YouTube (en anglais)</a></li>
+</ul>
+
+<h2>On en parle</h2>
+<p><a href="https://www.mac4ever.com/divers/199698-les-apps-des-lecteurs-du-jour-listopia-everthen-et-dormer">Mac4Ever, « Les apps des lecteurs du jour »</a>, 15 décembre 2026.</p>
+
+<h2>Contact</h2>
+<p>Yanis Ziani : {CONTACT}. Je réponds moi-même, en français ou en anglais.</p>
+<p>Pour un test ou un article, je vous offre une licence Pro : un mot par e-mail suffit.</p>"""
+    return f"""<h2>In short</h2>
+<p><strong>Dormer turns the MacBook notch into a toolbox.</strong> It's a Mac app that brings more than 35 small tools (file shelf, clipboard history, timer, calendar, music and lyrics, window snapping…) into one place: under the notch, at the top of the screen.</p>
+<p>Dormer is built by one person, Yanis Ziani, an independent developer in France. Version 1.0 came out on December 14, 2026.</p>
+
+<h2>Key facts</h2>
+<ul class="facts">
+<li><strong>Price:</strong> free to start. Dormer Pro is a one-time purchase, no subscription, {PRICE['en']} VAT included, for 2 Macs. 14-day Pro trial, no account needed.</li>
+<li><strong>Requirements:</strong> Mac with Apple silicon (M1 or later), macOS 14.2 or later. It also works on Macs without a notch.</li>
+<li><strong>Languages:</strong> 11 (English, French, German, Spanish, Italian, Portuguese, Japanese, Simplified Chinese, Arabic, Hindi, Russian).</li>
+<li><strong>Current version:</strong> {version} (<a href="{PATHS['changelog']['en']}">release notes</a>).</li>
+<li><strong>Download:</strong> <a href="/download">dormernotch.com/download</a>, or with Homebrew: <code>{BREW}</code></li>
+</ul>
+
+<h2>What sets it apart</h2>
+<p>There are plenty of notch apps. Dormer has a few rarer things:</p>
+<ul>
+<li>a pixel cat lives in the notch (Pro);</li>
+<li>listen to the same music together, across nearby Macs running Dormer (Pro);</li>
+<li>when an AI coding agent wants to run a command, allow or deny it from the notch (Pro);</li>
+<li>a Mac cleanup where nothing goes without your OK, two-factor codes encrypted on the Mac, and an alert when a GitHub workflow or a GitLab pipeline fails (Pro);</li>
+<li>SSH servers open from the command palette.</li>
+</ul>
+
+<h2>All the tools</h2>
+<h3>25 free</h3>
+<p>File shelf, compression and archives, file conversion, annotated screenshots, text from images, magnifier and color picker, clipboard history, command palette, emoji, actions on selected text, developer tools, window snapping, keep awake, calculator, timer, notes, calendar, weather, mirror, teleprompter, music and lyrics, song recognition, Mac performance, accessory batteries, keyboard lock for cleaning.</p>
+<h3>12 more with Pro</h3>
+<p>Windows-style ⌥Tab, window previews on hover, tidy menu bar, screen recording, dictation, per-app volume, cleanup and uninstaller, 2FA codes, automatic folder sorting, live scores, stocks, meeting notes.</p>
+<p>Also: codes received by text message or email copy in one click (free), and Anki cards (Pro).</p>
+
+<h2>Images and video</h2>
+<p>Free to use when writing about Dormer. Click an image to download it in full size.</p>
+<div class="shots">
+{figs}
+</div>
+<ul>
+<li><a href="/icon-1024.png">Dormer icon (1024 × 1024, PNG)</a></li>
+<li><a href="/banner.png">Banner (2560 × 1280, PNG)</a></li>
+<li><a href="/film/poster.jpg">Still from the film (1920 × 1080, JPG)</a></li>
+<li><a href="https://www.youtube.com/watch?v=lqHJrq4hr7I">Launch film on YouTube</a></li>
+</ul>
+
+<h2>Coverage</h2>
+<p><a href="https://www.mac4ever.com/divers/199698-les-apps-des-lecteurs-du-jour-listopia-everthen-et-dormer">Mac4Ever, “Les apps des lecteurs du jour”</a> (French), December 15, 2026.</p>
+
+<h2>Contact</h2>
+<p>Yanis Ziani: {CONTACT}. I answer myself, in English or French.</p>
+<p>For a review or an article, I'm glad to give you a Pro license: just send an email.</p>"""
+
+
 def build(write):
     for lang in ("en", "fr"):
         fr = lang == "fr"
@@ -660,3 +785,11 @@ def build(write):
             "Ce qui change à chaque version, et comment vérifier ton téléchargement." if fr else
             "What changed in each version, and how to check your download.",
             VERIFY[lang] + "\n" + _releases(lang)))
+        write(PATHS["press"][lang].strip("/") + "/index.html", _page(
+            "press", lang, "Espace presse : infos, images et contact" if fr else "Dormer Press Kit: Facts, Images and Contact",
+            "Tout pour écrire sur Dormer, l'app d'encoche pour Mac : les faits, la liste des outils, les images à télécharger et le contact." if fr else
+            "Everything to write about Dormer, the Mac notch app: key facts, the full list of tools, images to download and the contact.",
+            LABELS["press"][lang],
+            "Pour les journalistes, blogueurs et vidéastes : tout ce qu'il faut pour parler de Dormer." if fr else
+            "For journalists, bloggers and video makers: everything you need to write about Dormer.",
+            _press(lang)))
