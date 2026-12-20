@@ -1468,6 +1468,72 @@ footer a:hover{color:var(--ink)}
 <script>document.addEventListener('keydown',function(e){if(e.key==='Escape'){var m=document.querySelector('.lm[open]');if(m){m.open=false;m.querySelector('summary').focus()}}});
 document.addEventListener('click',function(e){var m=document.querySelector('.lm[open]');if(m&&!m.contains(e.target))m.open=false});</script>
 
+<style>
+.hero{padding:68px 0 74px}
+.hero .stars{height:100%}
+.hero{margin-bottom:8px}
+#pricing{scroll-margin-top:64px}
+#nav .lm:not([open]) ul{display:none}
+.intro{grid-template-columns:1.13fr 1fr;align-items:center;gap:40px}
+.intro .main{align-self:center;min-width:0}
+.intro .side{min-width:0}
+.hero h1{font-size:clamp(46px,5vw,71px);line-height:1.04}
+.hero h1 em{color:var(--lamp);font-style:normal}
+.intro .side p{margin-top:20px;font-size:19px;line-height:1.55}
+.hero .ctas{gap:18px}
+.mac-spec{display:block;color:var(--mist);margin-top:14px;font-size:14px}
+.press-pair{display:flex;align-items:center;gap:14px;margin-top:30px;flex-wrap:wrap}
+.press-pair>a{margin:0;width:210px;height:46px}
+.press-pair .m4e{gap:8px}
+.press-pair .m4e b{font-size:15px}
+.press-pair .m4e img{width:26px;height:26px}
+.press-pair .m4e svg{width:20px;height:20px}
+#pricing{padding:66px 0 84px}
+#pricing .head{margin:0;max-width:none}
+#pricing .head h2{font-size:clamp(32px,3.3vw,46px)}
+#pricing .lead{margin-top:12px;font-size:18px}
+.plans{max-width:none;margin-top:32px;grid-template-columns:1fr}
+.plan{display:grid;grid-template-columns:1fr 1.2fr .85fr;align-items:center;gap:22px;padding:26px 30px}
+.plan .amount{font-size:35px}
+.plan .amount .offer{text-transform:none;line-height:1.4;letter-spacing:0}
+.plan .pr{font-size:16px;line-height:1.5}
+.plan ul{gap:9px;font-size:16px;line-height:1.45;margin:0}
+.plan-actions{display:flex;flex-direction:column;min-width:0}
+.plan-actions .btn{white-space:normal;text-align:center}
+.plan-review{margin:0 0 16px}
+.plan [data-plan]{font-weight:700;text-decoration:underline;text-underline-offset:4px;color:inherit}
+.plan-columns{display:grid;grid-template-columns:1fr 1fr;gap:28px;padding-block:22px}
+.plan-all{margin-top:28px}
+.plan-all summary{color:var(--lamp);cursor:pointer}
+.plan-columns ul,#plan-info ul{padding-inline-start:20px}
+.plan-columns li,#plan-info li{margin:12px 0;line-height:1.5}
+.plan-columns li::marker,#plan-info li::marker{color:var(--lamp)}
+#plan-info{background:#171d40;color:var(--ink);border:1px solid var(--line2);border-radius:20px;margin:auto;padding:0;width:min(640px,92vw);max-height:82dvh;overscroll-behavior:contain}
+#plan-info::backdrop{background:#060821bd}
+body:has(#plan-info[open]){overflow:hidden}
+#plan-info form{background:#171d40;display:flex;align-items:center;justify-content:space-between;padding:18px 24px;position:sticky;top:0;border-bottom:1px solid var(--line2)}
+#plan-info h3{color:var(--lamp);font-size:25px}
+#plan-info button{background:none;color:inherit;border:1px solid var(--line2);border-radius:50%;width:36px;height:36px;font-size:23px;cursor:pointer}
+.plan-body{padding:10px 24px 24px}
+@media(max-width:980px){
+ .hero{padding:32px 0 42px}
+ .intro,.plan,.plan-columns{grid-template-columns:1fr;gap:26px}
+ .intro .main{order:2}
+ .hfilm{display:block}
+ .hfilm span.play{white-space:nowrap}
+ .hero h1{font-size:44px}
+ .hero .ctas{gap:12px}
+ .press-pair{gap:8px;justify-content:center}
+ .press-pair>a{width:150px;height:33px}
+ .press-pair .m4e{padding:0 6px;gap:5px}
+ .press-pair .m4e b{font-size:12px}
+ .press-pair .m4e small{font-size:7px}
+ .press-pair .m4e img{width:21px;height:21px}
+ .press-pair .m4e svg{width:15px}
+ .plan{padding:23px}
+ #pricing{padding:42px 0}
+}
+</style>
 <style id="lx">html:lang(ru){--serif:Georgia,"Times New Roman",serif;--sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}html:lang(de) body,html:lang(ru) body,html:lang(hi) body{overflow-wrap:break-word;hyphens:auto}html:lang(de) :is(h1,h2,h3,h4,.btn,.card,li,td,th),html:lang(ru) :is(h1,h2,h3,h4,.btn,.card,li,td,th),html:lang(hi) :is(h1,h2,h3,h4,.btn,.card,li,td,th){overflow-wrap:break-word;hyphens:auto;min-width:0}html:lang(de) h1,html:lang(ru) h1,html:lang(de) h2,html:lang(ru) h2{font-size-adjust:none}</style>
 <script>window.DT={"Home":"Главная","Lyrics":"Текст песни","Clipboard":"Буфер обмена","Shelf":"Полка","AI":"ИИ","Timer":"Таймер","Volume":"Громкость","Notes":"Заметки","Calculator":"Калькулятор","Mirror":"Зеркало","Notifications":"Уведомления","Calendar":"Календарь","Music":"Музыка","Break":"Перерыв","Bar":"Полоса","Ring":"Кольцо","Notches":"Деления","Drop":"Капля","Light":"Свет","Call":"Звонок","An AI is waiting for you":"ИИ ждёт твоего ответа","AI · waiting":"ИИ · ждёт","Downloading":"Идёт загрузка","Play":"Играть","Previous":"Назад","Next":"Вперёд","Listen together":"Слушать вместе","Weather":"Погода","Copied":"Скопировано","Send":"Отправить","Paused":"Пауза","Start":"Старт","Reset":"Сбросить","Quick note":"Быстрая заметка","A calculation, a conversion…":"Пример или перевод единиц…","Camera on while the mirror is open":"Камера включена, пока открыто зеркало","Latest":"Последние","All":"Все","Reply sent":"Ответ отправлен","Reply":"Ответить","Mark as done":"Отметить выполненным","Keep here":"Оставить здесь","Send to a device":"Отправить на устройство","Attached to your next question":"Прикреплено к следующему вопросу","Last copied":"Последнее скопированное","Copy again":"Копировать снова","Drop a file":"Перетащи файл","is waiting for you":"ждёт тебя","Unmute":"Включить звук","Mute":"Выключить звук","Hang up":"Завершить","Decline":"Отклонить","Accept":"Принять","Deny":"Запретить","Allow":"Разрешить","Back to the page, without answering":"Вернуться на страницу без ответа","Later":"Позже","Copy the code":"Скопировать код","Copy":"Копировать","Window switcher":"Переключатель окон","Brightness":"Яркость","Clear":"Очистить","Delete":"Удалить","Downloads":"Загрузки","Calls":"Звонки","Live scores":"Счёт матчей в реальном времени","Latest notifications":"Последние уведомления","Volume and brightness":"Громкость и яркость","Notch light":"Свет чёлки","Companion":"Питомец","Classic":"Классика","Tabs":"Вкладки","Launcher":"Лаунчер","Live pills":"Живые капсулы","Free":"Бесплатно","Play / pause":"Воспроизведение / пауза","Download":"Загрузка","Alerts":"Оповещения","Blue":"Синий","Your music and your day, side by side.":"Твоя музыка и твой день, рядом.","The words follow the song.":"Слова идут вместе с песней.","What you copied lately. Click to copy it again; image titles are Pro.":"Что ты копировал недавно. Нажми, чтобы скопировать снова; заголовки изображений есть в Pro.","Leave files there, send them with AirDrop.":"Оставляй файлы здесь и отправляй через AirDrop.","Ask Claude or ChatGPT, attach files, follow your sessions.":"Спроси Claude или ChatGPT, прикрепи файлы, следи за сеансами.","Focus, break or countdown, with your companion.":"Фокус, перерыв или обратный отсчёт, вместе с твоим компаньоном.","MixVol: one volume per app.":"MixVol: своя громкость для каждого приложения.","Goes straight into Apple Reminders.":"Сразу попадает в «Напоминания» Apple.","Maths and conversions. Return keeps the result.":"Вычисления и конвертации. Return сохраняет результат.","Your camera, only while the mirror is open. This demo never turns it on.":"Твоя камера, только пока открыто зеркало. Эта демо её никогда не включает.","The latest ones, kept 7 days on your Mac.":"Последние, хранятся 7 дней на твоём Mac.","now":"сейчас","Sunset over the lake":"Закат над озером","Meeting moved to 3 pm, room B":"Встречу перенесли на 15:00, зал B","Are you coming tonight?":"Придёшь сегодня вечером?","Night Train":"Ночной поезд","Your tickets for Friday":"Твои билеты на пятницу","Photos sent!":"Фото отправлены!","Design review":"Обзор дизайна","In 15 minutes":"Через 15 минут","Night trains":"Ночные поезда","Browser":"Браузер","Inbox":"Входящие","Documents":"Документы","Percent":"Процент","Call Sam":"Позвонить Сэму","Water the plants":"Полить растения","More tabs":"Ещё вкладки","Back to Home":"Назад на главную","Throw the ball":"Бросить мяч","Batteries, Mac 84 %":"Батареи, Mac 84 %","Position in the song":"Позиция в песне","Sam’s MacBook is listening with you":"MacBook Сэма слушает вместе с тобой","Gym":"Спортзал","Harborville":"Harborville","Rain around 5 pm":"Дождь около 17:00","Air: good":"Воздух: хороший","AI title":"Заголовок ИИ","Remove ":"Убрать: ","Drag a file from the desktop onto the notch":"Перетащи файл с рабочего стола на чёлку","Sent to Sam’s iPhone":"Отправлено на iPhone Сэма","Sending…":"Отправка…","files":"файлов","file":"файл","New question":"Новый вопрос","waiting for you":"ждёт тебя","reading index.html":"читает index.html","done 4 min ago":"готово 4 мин назад","Attach a file":"Прикрепить файл","Switch AI":"Сменить ИИ","Your question":"Твой вопрос","Running: close the notch, it stays visible":"Выполняется: закрой чёлку, она останется видна","Video call":"Видеозвонок","Volume of ":"Громкость: ","New note":"Новая заметка","Type an idea, Return to add it":"Введи идею, Return — добавить","Calculation":"Вычисление","Demo: no camera used":"Демо: камера не используется","2 new":"2 новых","Reply to ":"Ответить: ","Reply…":"Ответить…","Listening…":"Слушаю…","Music playing nearby":"Рядом играет музыка","Found":"Найдено","Where to put ":"Куда положить: "," already on the shelf":" уже на полке","On the shelf":"На полке","To the AI":"В ИИ","Rain 5 pm":"Дождь 17:00","Volume per app":"Громкость по приложениям","No call":"Нет звонка","iPhone call":"Звонок на iPhone","Claude wants to use “Bash”":"Claude хочет использовать «Bash»","Answer in Claude Code":"Ответить в Claude Code","Reply to Léa":"Ответить Léa","Verification code":"Код подтверждения","Goal!":"Гол!","Restore ":"Восстановить: ","Minimize ":"Свернуть: ","Close ":"Закрыть: ","No window found":"Окно не найдено","← → to move · ↩ to open · type to search · esc":"← → переместиться · ↩ открыть · печатай для поиска · esc","MacBook speakers":"Динамики MacBook","Writing…":"Пишет…","Ready":"Готово","Done":"Готово","Square root":"Квадратный корень","Power":"Степень","Divided by":"Разделить на","Factorial":"Факториал","Times":"Умножить на","Squared":"В квадрате","Minus":"Минус","Plus":"Плюс","Equals":"Равно","Summarize this file":"Кратко пересказать этот файл","<b>In short:</b> sample file, sample answer. In Dormer, the file goes with your question to the AI you picked, and nothing leaves before you press Return.":"<b>Коротко:</b> пример файла, пример ответа. В Dormer файл уходит вместе с твоим вопросом к выбранному ИИ, и ничего не покидает твой Mac, пока ты не нажмёшь Return.","What is Dormer?":"Что такое Dormer?","An app that turns your Mac’s notch into a little room: <b>music</b>, <b>files</b>, <b>messages</b>, <b>AI</b> and a pixel cat.":"Приложение, которое превращает чёлку твоего Mac в маленькую комнату: <b>музыка</b>, <b>файлы</b>, <b>сообщения</b>, <b>ИИ</b> и пиксельный кот.","A haiku about my notch":"Хайку про мою чёлку","Black strip, fast asleep.<br>A cat opens one eye:<br>the notch is awake.":"Чёрная полоса спит.<br>Кот приоткрыл один глаз:<br>чёлка проснулась.","This is a demo, so nobody answers. In Dormer, your question goes to the AI you picked.":"Это демо, поэтому никто не отвечает. В Dormer твой вопрос уходит выбранному ИИ.","Take ":"Взять: "," files":" файлов","Allowed. Claude Code carries on.":"Разрешено. Claude Code продолжает.","Denied. Claude Code is told.":"Отклонено. Claude Code получает ответ.","The request is now in the terminal.":"Запрос теперь в терминале.","What is in it?":"Что внутри?","Mouse":"Мышь","Artwork, controls and position, open or closed.":"Обложка, управление и позиция, в раскрытом и свёрнутом виде.","Turn the browser down, keep the music up.":"Убавь браузер, оставь музыку погромче.","Macs around you with Dormer hear the same song, in sync.":"Mac с Dormer рядом с тобой слышат ту же песню, синхронно.","Names the song around you.":"Узнаёт песню, которая играет рядом.","Keep it on the shelf or send it with AirDrop. Handing it to the AI is Pro.":"Оставь на полке или отправь через AirDrop. Передать ИИ можно в Pro.","Big targets":"Крупные цели","While you drag, the whole notch becomes three targets: keep here, AirDrop, to the AI.":"Пока ты перетаскиваешь, вся чёлка превращается в три цели: оставить, AirDrop, в ИИ.","Sends what is on the shelf, with its progress.":"Отправляет то, что на полке, с прогрессом.","Followed in the closed notch until they finish.":"Видны в свёрнутой чёлке, пока не закончатся.","Files for the AI":"Файлы для ИИ","A file joined to your question; nothing leaves before you send it.":"Файл прилагается к твоему вопросу; ничто не уходит, пока ты не отправишь.","Allow or deny a command without leaving your app. Codex too.":"Разреши или запрети команду, не выходя из приложения. Codex тоже.","Messages":"Сообщения","Reply from the notch when the app supports it.":"Отвечай из чёлки, если приложение это поддерживает.","Verification codes":"Коды подтверждения","One click and it is copied.":"Один клик — и код скопирован.","Accept, decline, then follow the call in the notch.":"Прими, отклони, а потом следи за звонком в чёлке.","A goal, then the score in the closed notch.":"Гол, затем счёт в свёрнутой чёлке.","Hold ⌥Tab on your Mac. Here: click a window, use the arrows, or type its name.":"Удерживай ⌥Tab на Mac. Здесь: щёлкни окно, используй стрелки или набери его название.","The bar is free and available now. The other five styles come with the next version, in Pro.":"Панель бесплатна и уже доступна. Остальные пять стилей появятся в следующей версии, в Pro.","The color is free. Progress and AI states are Pro.":"Цвет бесплатный. Прогресс и состояния ИИ — в Pro.","Forecast, rain, UV and air. Free in the bar; the Home panel is Pro.":"Прогноз, дождь, УФ и воздух. В панели бесплатно; панель «Главная» — в Pro.","It follows your pointer, and likes being petted.":"Идёт за твоим курсором и любит, когда его гладят.","It leaves the notch and jumps from window to window.":"Выходит из чёлки и прыгает из окна в окно.","Every tab at the top. The one you have today.":"Все вкладки сверху. Тот вариант, что у тебя сегодня.","A few tabs, the rest in More. The layout is free; the tab’s name is Pro.":"Несколько вкладок, остальные в «Ещё». Раскладка бесплатна; название вкладки — в Pro.","One tile per feature. The layout is free; tile sizes are Pro.":"Одна плитка на функцию. Раскладка бесплатна; размеры плиток — в Pro.","An AI waiting, a timer, a download: one click opens the page.":"ИИ ждёт, таймер, загрузка: один клик открывает страницу.","Urgent things come first":"Срочное — вперёд","A call or an AI request takes the open notch; the music stays on one line.":"Звонок или запрос ИИ занимает раскрытую чёлку; музыка остаётся в одной строке.","Coming soon":"Скоро","Files and AI":"Файлы и ИИ","A file for the AI":"Файл для ИИ","Claude Code asks":"Claude Code спрашивает","Code":"Код","Incoming call":"Входящий звонок","Volume, brightness":"Громкость, яркость","Pet the cat":"Погладить кота","Layouts":"Раскладки","In the moment":"В нужный момент","Urgent first":"Срочное — вперёд","Brightness −":"Яркость −","Brightness +":"Яркость +","Color":"Цвет","Lamp":"Лампа","Pink":"Розовый","Green":"Зелёный","Purple":"Фиолетовый","During a download":"Во время загрузки","During a timer":"Во время таймера","AI waiting":"ИИ ждёт","Things to try":"Попробуй","Dormer’s notch, demo":"Чёлка Dormer, демо","Open the notch":"Открыть чёлку","City lights are humming low":"Городские огни тихо гудят","Every window, a radio":"Каждое окно — радио","We were running on neon":"Мы бежали по неону","Chasing echoes till the dawn":"Гнались за эхом до рассвета","Hold the night a little longer":"Удержи ночь ещё немного","Fireflies over the corner":"Светлячки на углу","Turn it up and let it glow":"Сделай громче и пусть сияет","Neon nocturne, take it slow":"Неоновый ноктюрн, не спеша","Allowed ✓":"Разрешено ✓","Denied ×":"Отклонено ×","File":"Файл","Edit":"Правка","View":"Вид","Go":"Переход"};window.DL="ru-RU";window.DCOMMA=true;</script>
 </head>
@@ -1485,14 +1551,18 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
 </nav>
 
 <header class="hero">
-  <svg class="stars" viewBox="0 0 1440 620" preserveAspectRatio="xMidYMin slice" aria-hidden="true"><g fill="#f3ead8"><circle cx="466" cy="302" r="0.8" opacity="0.84"/><circle cx="136" cy="516" r="0.8" opacity="0.37"/><circle cx="624" cy="13" r="1" opacity="0.39"/><circle cx="814" cy="287" r="1.2" opacity="0.92"/><circle cx="831" cy="577" r="0.8" opacity="0.68"/><circle cx="192" cy="224" r="1.2" opacity="0.54"/><circle cx="1175" cy="252" r="1.6" opacity="0.46"/><circle cx="140" cy="240" r="1.2" opacity="0.47"/><circle cx="980" cy="94" r="1.2" opacity="0.9"/><circle cx="521" cy="39" r="0.8" opacity="0.4"/><circle cx="432" cy="109" r="1" opacity="0.52"/><circle cx="1411" cy="149" r="1" opacity="0.44"/><circle cx="704" cy="315" r="1.2" opacity="0.69"/><circle cx="1261" cy="335" r="1.2" opacity="0.65"/><circle cx="1148" cy="14" r="1" opacity="0.63"/><circle cx="956" cy="340" r="1.6" opacity="0.7"/><circle cx="981" cy="352" r="1.6" opacity="0.56"/><circle cx="1355" cy="273" r="1" opacity="0.39"/><circle cx="1106" cy="64" r="1" opacity="0.9"/><circle cx="715" cy="139" r="1" opacity="0.88"/><circle cx="1180" cy="78" r="1" opacity="0.94"/><circle cx="983" cy="57" r="0.8" opacity="0.46"/><circle cx="334" cy="188" r="1.2" opacity="0.46"/><circle cx="406" cy="220" r="1.2" opacity="0.69"/><circle cx="1372" cy="208" r="1.2" opacity="0.74"/><circle cx="1065" cy="481" r="1.6" opacity="0.83"/><circle cx="565" cy="16" r="1.6" opacity="0.59"/><circle cx="274" cy="162" r="0.8" opacity="0.55"/><circle cx="76" cy="29" r="0.8" opacity="0.92"/><circle cx="884" cy="49" r="1" opacity="0.44"/><circle cx="363" cy="119" r="0.8" opacity="0.42"/><circle cx="703" cy="186" r="1" opacity="0.4"/><circle cx="147" cy="72" r="1.6" opacity="0.45"/><circle cx="33" cy="216" r="0.8" opacity="0.76"/><circle cx="1316" cy="87" r="1.6" opacity="0.87"/><circle cx="1003" cy="121" r="0.8" opacity="0.56"/><circle cx="321" cy="200" r="1.6" opacity="0.48"/><circle cx="1169" cy="465" r="0.8" opacity="0.84"/><circle cx="1065" cy="209" r="1" opacity="0.79"/><circle cx="1425" cy="181" r="0.8" opacity="0.77"/><circle cx="1377" cy="541" r="1" opacity="0.92"/><circle cx="525" cy="56" r="0.8" opacity="0.55"/><circle cx="695" cy="272" r="0.8" opacity="0.64"/><circle cx="940" cy="12" r="1.6" opacity="0.42"/><circle cx="559" cy="45" r="0.8" opacity="0.61"/><circle cx="916" cy="549" r="1.6" opacity="0.59"/><circle cx="578" cy="359" r="0.8" opacity="0.95"/><circle cx="40" cy="176" r="1.6" opacity="0.44"/><circle cx="1190" cy="307" r="1" opacity="0.44"/><circle cx="790" cy="419" r="1.6" opacity="0.74"/><circle cx="758" cy="158" r="0.8" opacity="0.85"/><circle cx="304" cy="84" r="0.8" opacity="0.81"/><circle cx="469" cy="449" r="0.8" opacity="0.9"/><circle cx="509" cy="253" r="1.2" opacity="0.6"/><circle cx="1322" cy="218" r="1.2" opacity="0.66"/><circle cx="1257" cy="271" r="0.8" opacity="0.45"/><circle cx="682" cy="235" r="1" opacity="0.76"/><circle cx="764" cy="400" r="1.2" opacity="0.38"/><circle cx="275" cy="15" r="1" opacity="0.69"/><circle cx="1094" cy="163" r="1.2" opacity="0.93"/><circle cx="873" cy="77" r="1.2" opacity="0.67"/><circle cx="688" cy="338" r="1" opacity="0.9"/><circle cx="1286" cy="166" r="1" opacity="0.42"/><circle cx="637" cy="61" r="0.8" opacity="0.48"/><circle cx="436" cy="401" r="1.6" opacity="0.74"/><circle cx="527" cy="25" r="1" opacity="0.48"/><circle cx="1372" cy="190" r="1.6" opacity="0.85"/><circle cx="233" cy="208" r="1" opacity="0.6"/><circle cx="514" cy="120" r="1" opacity="0.68"/><circle cx="634" cy="103" r="1.2" opacity="0.53"/></g><circle cx="1368" cy="70" r="24" fill="#f3ead8" opacity=".9"/><circle cx="1379" cy="62" r="22" fill="#1b2147"/></svg>
+  <svg class="stars" viewBox="0 0 1440 620" preserveAspectRatio="xMidYMin meet" aria-hidden="true"><g fill="#f3ead8"><circle cx="466" cy="302" r="0.8" opacity="0.84"/><circle cx="136" cy="516" r="0.8" opacity="0.37"/><circle cx="624" cy="13" r="1" opacity="0.39"/><circle cx="814" cy="287" r="1.2" opacity="0.92"/><circle cx="831" cy="577" r="0.8" opacity="0.68"/><circle cx="192" cy="224" r="1.2" opacity="0.54"/><circle cx="1175" cy="252" r="1.6" opacity="0.46"/><circle cx="140" cy="240" r="1.2" opacity="0.47"/><circle cx="980" cy="94" r="1.2" opacity="0.9"/><circle cx="521" cy="39" r="0.8" opacity="0.4"/><circle cx="432" cy="109" r="1" opacity="0.52"/><circle cx="1411" cy="149" r="1" opacity="0.44"/><circle cx="704" cy="315" r="1.2" opacity="0.69"/><circle cx="1261" cy="335" r="1.2" opacity="0.65"/><circle cx="1148" cy="14" r="1" opacity="0.63"/><circle cx="956" cy="340" r="1.6" opacity="0.7"/><circle cx="981" cy="352" r="1.6" opacity="0.56"/><circle cx="1355" cy="273" r="1" opacity="0.39"/><circle cx="1106" cy="64" r="1" opacity="0.9"/><circle cx="715" cy="139" r="1" opacity="0.88"/><circle cx="1180" cy="78" r="1" opacity="0.94"/><circle cx="983" cy="57" r="0.8" opacity="0.46"/><circle cx="334" cy="188" r="1.2" opacity="0.46"/><circle cx="406" cy="220" r="1.2" opacity="0.69"/><circle cx="1372" cy="208" r="1.2" opacity="0.74"/><circle cx="1065" cy="481" r="1.6" opacity="0.83"/><circle cx="565" cy="16" r="1.6" opacity="0.59"/><circle cx="274" cy="162" r="0.8" opacity="0.55"/><circle cx="76" cy="29" r="0.8" opacity="0.92"/><circle cx="884" cy="49" r="1" opacity="0.44"/><circle cx="363" cy="119" r="0.8" opacity="0.42"/><circle cx="703" cy="186" r="1" opacity="0.4"/><circle cx="147" cy="72" r="1.6" opacity="0.45"/><circle cx="33" cy="216" r="0.8" opacity="0.76"/><circle cx="1316" cy="87" r="1.6" opacity="0.87"/><circle cx="1003" cy="121" r="0.8" opacity="0.56"/><circle cx="321" cy="200" r="1.6" opacity="0.48"/><circle cx="1169" cy="465" r="0.8" opacity="0.84"/><circle cx="1065" cy="209" r="1" opacity="0.79"/><circle cx="1425" cy="181" r="0.8" opacity="0.77"/><circle cx="1377" cy="541" r="1" opacity="0.92"/><circle cx="525" cy="56" r="0.8" opacity="0.55"/><circle cx="695" cy="272" r="0.8" opacity="0.64"/><circle cx="940" cy="12" r="1.6" opacity="0.42"/><circle cx="559" cy="45" r="0.8" opacity="0.61"/><circle cx="916" cy="549" r="1.6" opacity="0.59"/><circle cx="578" cy="359" r="0.8" opacity="0.95"/><circle cx="40" cy="176" r="1.6" opacity="0.44"/><circle cx="1190" cy="307" r="1" opacity="0.44"/><circle cx="790" cy="419" r="1.6" opacity="0.74"/><circle cx="758" cy="158" r="0.8" opacity="0.85"/><circle cx="304" cy="84" r="0.8" opacity="0.81"/><circle cx="469" cy="449" r="0.8" opacity="0.9"/><circle cx="509" cy="253" r="1.2" opacity="0.6"/><circle cx="1322" cy="218" r="1.2" opacity="0.66"/><circle cx="1257" cy="271" r="0.8" opacity="0.45"/><circle cx="682" cy="235" r="1" opacity="0.76"/><circle cx="764" cy="400" r="1.2" opacity="0.38"/><circle cx="275" cy="15" r="1" opacity="0.69"/><circle cx="1094" cy="163" r="1.2" opacity="0.93"/><circle cx="873" cy="77" r="1.2" opacity="0.67"/><circle cx="688" cy="338" r="1" opacity="0.9"/><circle cx="1286" cy="166" r="1" opacity="0.42"/><circle cx="637" cy="61" r="0.8" opacity="0.48"/><circle cx="436" cy="401" r="1.6" opacity="0.74"/><circle cx="527" cy="25" r="1" opacity="0.48"/><circle cx="1372" cy="190" r="1.6" opacity="0.85"/><circle cx="233" cy="208" r="1" opacity="0.6"/><circle cx="514" cy="120" r="1" opacity="0.68"/><circle cx="634" cy="103" r="1.2" opacity="0.53"/></g><circle cx="1368" cy="70" r="24" fill="#f3ead8" opacity=".9"/><circle cx="1379" cy="62" r="22" fill="#1b2147"/></svg>
   <div class="wrap">
     <div class="intro">
       <div class="main">
-        <a class="hfilm" id="hfilm" href="#film"> <img src="/film/poster-768.jpg" alt="" width="768" height="432" loading="lazy"> <span class="play"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg>Смотреть фильм</span> </a>
-        <h1>Твоя чёлка наконец проснулась.</h1>
+        <a class="hfilm" id="hfilm" href="#film">
+          <img src="/film/poster-768.jpg" alt="" width="768" height="432" fetchpriority="high">
+          <span class="play"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg>Смотреть фильм</span>
+        </a>
+
       </div>
       <div class="side">
+        <h1>Твоя чёлка наконец проснулась.</h1>
         <p>
           Dormer помещает твою музыку, файлы, сообщения и ИИ-агентов в чёлку MacBook. А ещё там живёт пиксельный кот.
           
@@ -1500,10 +1570,11 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
         <div class="ctas">
           <a class="btn pri" href="/download"> <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3a1 1 0 0 1 1 1v9.6l3.3-3.3a1 1 0 1 1 1.4 1.4l-5 5a1 1 0 0 1-1.4 0l-5-5a1 1 0 1 1 1.4-1.4L11 13.6V4a1 1 0 0 1 1-1zM5 19h14a1 1 0 1 1 0 2H5a1 1 0 1 1 0-2z"/></svg> Скачать для Mac</a> <a class="tlink" href="#pricing">14 дней Pro бесплатно</a>
         </div>
+        <small class="mac-spec">Чип Apple · macOS 14.2 и новее · Без регистрации</small>
+        <div class="press-pair">
         <a class="fazier" href="https://fazier.com/launches/dormer" target="_blank" rel="noopener noreferrer"><img src="https://fazier.com/api/v1/public/badges/embed_image.svg?launch_id=21124&amp;badge_type=featured&amp;theme=dark" width="270" alt="Значок Fazier"></a>
-        <a class="m4e" href="https://www.mac4ever.com/divers/199698-les-apps-des-lecteurs-du-jour-listopia-everthen-et-dormer" target="_blank" rel="noopener noreferrer"><img src="/m4e-logo.png" alt="" width="34" height="34"><span class="t"><small>Seen on</small><b>Mac4Ever</b></span><svg width="26" height="26" viewBox="0 0 26 26" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3.5" width="16" height="19" rx="3"/><path d="M9 9h8M9 13h8M9 17h5"/></svg></a>
-        <p class="meta">Dormer — приложение для Mac, которое превращает чёлку MacBook в полезное место: музыка, буфер обмена, таймер, полка, календарь, ИИ… На Mac без чёлки это капсула вверху экрана.</p>
-        <p class="meta">Dormer бесплатен. Dormer Pro стоит 19,99 € один раз и навсегда: одна лицензия на 2 Mac и 14 дней бесплатного пробного периода. Для Mac с чипом Apple и macOS 14.2 или новее. Без аккаунта.</p>
+        <a class="m4e" href="https://www.mac4ever.com/divers/199698-les-apps-des-lecteurs-du-jour-listopia-everthen-et-dormer" target="_blank" rel="noopener noreferrer"><img src="/m4e-logo.png" alt="" width="34" height="34"><span class="t"><small>На</small><b>Mac4Ever</b></span><svg width="26" height="26" viewBox="0 0 26 26" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3.5" width="16" height="19" rx="3"/><path d="M9 9h8M9 13h8M9 17h5"/></svg></a>
+        </div>
       </div>
     </div>
 
@@ -2458,10 +2529,32 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
     </div>
     <div class="plans">
       <div class="plan free">
-        <h3>Dormer</h3>
+        <div class="plan-title"><h3>Dormer</h3>
         <div class="amount">€0</div>
         <div class="pr">Бесплатно, навсегда</div>
-        <ul>
+        </div>
+        <ul><li>Музыка, тексты песен и Shazam</li><li>Полка на 5 файлов и AirDrop</li><li>Последние 25 копий</li><li>Заметки, калькулятор и конвертация</li><li>Календарь, погода и таймер</li><li>Активность Claude Code и Codex</li><li>Уведомления и быстрые ответы</li><li>Батареи и мониторинг Mac</li><li>Палитра команд как в Raycast</li><li>Громкость и яркость</li><li><a href="#all-free" data-plan="all-free" aria-haspopup="dialog">И ещё…</a></li></ul>
+        <div class="plan-actions">
+        <div class="plan-review">
+          <div>
+            <a class="btn" href="https://www.trustpilot.com/review/dormernotch.com" target="_blank" rel="noopener noreferrer">Оцените нас на Trustpilot</a>
+          </div>
+        </div>
+        <a class="btn" href="/download">Скачать</a>
+        </div>
+      </div>
+      <div class="plan lit">
+        <div class="plan-title"><h3>Dormer Pro</h3>
+        <div class="amount"><!--pro-price-->19,99 €<span class="vat">НДС включён</span><div class="offer">10,99 € до 25 декабря 2026 с кодом LAUNCH<script>(function(s){var n=Date.now();if(n<Date.parse('2026-12-14T00:00:00')||n>Date.parse('2026-12-25T23:59:59'))s.parentNode.remove()})(document.currentScript)</script></div><!--/pro-price--></div>
+        <div class="pr">Платишь один раз, и оно твоё. Одна лицензия на два Mac, 14 дней бесплатного пробного периода.</div>
+        </div>
+        <ul><li>Полка и буфер обмена без ограничений</li><li>Пиксельный питомец и игры</li><li>Запись экрана и диктовка</li><li>Настраиваемые виджеты и счёт матчей</li><li>ИИ даёт имена скопированным изображениям</li><li>Заметки и напоминания о встречах</li><li>Перевод и сводки снимков экрана</li><li>Громкость по приложениям</li><li>Зашифрованные коды 2FA и приватный режим</li><li>Автоматизация и Smart Notch</li><li><a href="#all-pro" data-plan="all-pro" aria-haspopup="dialog">И ещё…</a></li></ul>
+        <div class="plan-actions">
+        <a class="btn pri" href="https://buy.polar.sh/polar_cl_i0J4wAjf6ZKOnhGaEk4EFbYijV0jW689W7zpv001BK6">Получить Dormer Pro</a>
+        </div>
+      </div>
+    </div>
+    <details class="plan-all"><summary>Сравнить все функции</summary><div class="plan-columns"><div id="all-free"><h3>Dormer</h3><ul><li>Палитра команд как в Raycast</li><li>Импорт сочетаний клавиш для окон из Raycast и Rectangle</li><li>Видео из браузера с главами, телесуфлёр и лупа</li><li>Мониторинг процессора, графики, памяти, диска, сети и температуры</li><li>Быстрые команды, жесты и запрет сна</li>
           <li>Музыка, тексты, веб-плееры и Shazam</li>
           <li>Полка на 5 файлов, AirDrop и загрузки</li>
           <li>Последние 25 копий, пипетка и пометки на снимках</li>
@@ -2474,19 +2567,7 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
           <li>«Классика», «Вкладки» или «Лаунчер», акцентный цвет и стиль «Чистый»</li>
           <li>Громкость и яркость в чёлке, подсветка чёлки и обновления</li>
           <li>Приложение на 11 языках</li>
-        </ul>
-        <div class="plan-review">
-          <div>
-            <a class="btn" href="https://www.trustpilot.com/review/dormernotch.com" target="_blank" rel="noopener noreferrer">Оцените нас на Trustpilot</a>
-          </div>
-        </div>
-        <a class="btn" href="/download">Download</a>
-      </div>
-      <div class="plan lit">
-        <h3>Dormer Pro</h3>
-        <div class="amount"><!--pro-price-->19,99 €<span class="vat">НДС включён</span><div class="offer">10,99 € до 25 декабря 2026 с кодом LAUNCH<script>(function(s){var n=Date.now();if(n<Date.parse('2026-12-14T00:00:00')||n>Date.parse('2026-12-25T23:59:59'))s.parentNode.remove()})(document.currentScript)</script></div><!--/pro-price--></div>
-        <div class="pr">Платишь один раз, и оно твоё. Одна лицензия на два Mac, 14 дней бесплатного пробного периода.</div>
-        <ul>
+        </ul></div><div id="all-pro"><h3>Dormer Pro</h3><ul><li>Настраиваемые виджеты и счёт матчей</li><li>Запись с системным звуком и названия изображений с помощью ИИ</li><li>Правила для папок, предупреждения о перегреве и нагрузке</li><li>Свои действия, оповещения GitHub, GitLab и Vercel и бета-версии</li>
           <li>Пиксельный питомец, его игры и совместное прослушивание</li>
           <li>Переключатель окон по ⌥Tab, с поиском и превью</li>
           <li>Claude и ChatGPT с твоим экраном, разрешения для Claude Code и Codex, лимиты использования</li>
@@ -2501,10 +2582,28 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
           <li>Заметки со встреч, диктовка, кольцо действий и запись экрана</li>
           <li>Очистка, аккуратная строка меню, превью в Dock и автоматизации</li>
           <li>Стили «Стекло» и «Обложка», профили раскладок и Smart Notch</li>
-        </ul>
-        <a class="btn pri" href="https://buy.polar.sh/polar_cl_i0J4wAjf6ZKOnhGaEk4EFbYijV0jW689W7zpv001BK6">Получить Dormer Pro</a>
-      </div>
-    </div>
+        </ul></div></div></details>
+    <dialog id="plan-info" aria-labelledby="plan-name">
+      <form method="dialog"><h3 id="plan-name"></h3><button aria-label="Закрыть">×</button></form>
+      <div class="plan-body"></div>
+    </dialog>
+    <script>
+    (() => {
+      const dialog = document.getElementById('plan-info');
+      document.querySelectorAll('[data-plan]').forEach(link => {
+        link.addEventListener('click', event => {
+          if (!dialog.showModal) return;
+          event.preventDefault();
+          const source = document.getElementById(link.dataset.plan);
+          dialog.querySelector('h3').textContent = source.querySelector('h3').textContent;
+          dialog.querySelector('.plan-body').replaceChildren(source.querySelector('ul').cloneNode(true));
+          dialog.showModal();
+          dialog.scrollTop = 0;
+        });
+      });
+      dialog.addEventListener('click', e => { if (e.target === dialog) dialog.close(); });
+    })();
+    </script>
   </div>
 </section>
 

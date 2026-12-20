@@ -1468,6 +1468,72 @@ footer a:hover{color:var(--ink)}
 <script>document.addEventListener('keydown',function(e){if(e.key==='Escape'){var m=document.querySelector('.lm[open]');if(m){m.open=false;m.querySelector('summary').focus()}}});
 document.addEventListener('click',function(e){var m=document.querySelector('.lm[open]');if(m&&!m.contains(e.target))m.open=false});</script>
 
+<style>
+.hero{padding:68px 0 74px}
+.hero .stars{height:100%}
+.hero{margin-bottom:8px}
+#pricing{scroll-margin-top:64px}
+#nav .lm:not([open]) ul{display:none}
+.intro{grid-template-columns:1.13fr 1fr;align-items:center;gap:40px}
+.intro .main{align-self:center;min-width:0}
+.intro .side{min-width:0}
+.hero h1{font-size:clamp(46px,5vw,71px);line-height:1.04}
+.hero h1 em{color:var(--lamp);font-style:normal}
+.intro .side p{margin-top:20px;font-size:19px;line-height:1.55}
+.hero .ctas{gap:18px}
+.mac-spec{display:block;color:var(--mist);margin-top:14px;font-size:14px}
+.press-pair{display:flex;align-items:center;gap:14px;margin-top:30px;flex-wrap:wrap}
+.press-pair>a{margin:0;width:210px;height:46px}
+.press-pair .m4e{gap:8px}
+.press-pair .m4e b{font-size:15px}
+.press-pair .m4e img{width:26px;height:26px}
+.press-pair .m4e svg{width:20px;height:20px}
+#pricing{padding:66px 0 84px}
+#pricing .head{margin:0;max-width:none}
+#pricing .head h2{font-size:clamp(32px,3.3vw,46px)}
+#pricing .lead{margin-top:12px;font-size:18px}
+.plans{max-width:none;margin-top:32px;grid-template-columns:1fr}
+.plan{display:grid;grid-template-columns:1fr 1.2fr .85fr;align-items:center;gap:22px;padding:26px 30px}
+.plan .amount{font-size:35px}
+.plan .amount .offer{text-transform:none;line-height:1.4;letter-spacing:0}
+.plan .pr{font-size:16px;line-height:1.5}
+.plan ul{gap:9px;font-size:16px;line-height:1.45;margin:0}
+.plan-actions{display:flex;flex-direction:column;min-width:0}
+.plan-actions .btn{white-space:normal;text-align:center}
+.plan-review{margin:0 0 16px}
+.plan [data-plan]{font-weight:700;text-decoration:underline;text-underline-offset:4px;color:inherit}
+.plan-columns{display:grid;grid-template-columns:1fr 1fr;gap:28px;padding-block:22px}
+.plan-all{margin-top:28px}
+.plan-all summary{color:var(--lamp);cursor:pointer}
+.plan-columns ul,#plan-info ul{padding-inline-start:20px}
+.plan-columns li,#plan-info li{margin:12px 0;line-height:1.5}
+.plan-columns li::marker,#plan-info li::marker{color:var(--lamp)}
+#plan-info{background:#171d40;color:var(--ink);border:1px solid var(--line2);border-radius:20px;margin:auto;padding:0;width:min(640px,92vw);max-height:82dvh;overscroll-behavior:contain}
+#plan-info::backdrop{background:#060821bd}
+body:has(#plan-info[open]){overflow:hidden}
+#plan-info form{background:#171d40;display:flex;align-items:center;justify-content:space-between;padding:18px 24px;position:sticky;top:0;border-bottom:1px solid var(--line2)}
+#plan-info h3{color:var(--lamp);font-size:25px}
+#plan-info button{background:none;color:inherit;border:1px solid var(--line2);border-radius:50%;width:36px;height:36px;font-size:23px;cursor:pointer}
+.plan-body{padding:10px 24px 24px}
+@media(max-width:980px){
+ .hero{padding:32px 0 42px}
+ .intro,.plan,.plan-columns{grid-template-columns:1fr;gap:26px}
+ .intro .main{order:2}
+ .hfilm{display:block}
+ .hfilm span.play{white-space:nowrap}
+ .hero h1{font-size:44px}
+ .hero .ctas{gap:12px}
+ .press-pair{gap:8px;justify-content:center}
+ .press-pair>a{width:150px;height:33px}
+ .press-pair .m4e{padding:0 6px;gap:5px}
+ .press-pair .m4e b{font-size:12px}
+ .press-pair .m4e small{font-size:7px}
+ .press-pair .m4e img{width:21px;height:21px}
+ .press-pair .m4e svg{width:15px}
+ .plan{padding:23px}
+ #pricing{padding:42px 0}
+}
+</style>
 <style id="lx">html:lang(hi){--serif:"Kohinoor Devanagari","Devanagari Sangam MN","Noto Serif Devanagari","Nirmala UI",serif;--sans:-apple-system,"Kohinoor Devanagari","Devanagari Sangam MN","Noto Sans Devanagari","Nirmala UI",sans-serif}html:lang(hi) body{line-height:1.75}html:lang(de) body,html:lang(ru) body,html:lang(hi) body{overflow-wrap:break-word;hyphens:auto}html:lang(de) :is(h1,h2,h3,h4,.btn,.card,li,td,th),html:lang(ru) :is(h1,h2,h3,h4,.btn,.card,li,td,th),html:lang(hi) :is(h1,h2,h3,h4,.btn,.card,li,td,th){overflow-wrap:break-word;hyphens:auto;min-width:0}html:lang(de) h1,html:lang(ru) h1,html:lang(de) h2,html:lang(ru) h2{font-size-adjust:none}html:lang(ar) *,html:lang(hi) *{letter-spacing:0!important}html:lang(ar) :is(code,pre,kbd,samp,.ltr){direction:ltr;unicode-bidi:isolate;text-align:left}</style>
 <script>window.DT={"Home":"होम","Lyrics":"बोल","Clipboard":"क्लिपबोर्ड","Shelf":"शेल्फ़","AI":"AI","Timer":"टाइमर","Volume":"वॉल्यूम","Notes":"नोट्स","Calculator":"कैलकुलेटर","Mirror":"आईना","Notifications":"सूचनाएँ","Calendar":"कैलेंडर","Music":"संगीत","Break":"ब्रेक","Bar":"पट्टी","Ring":"रिंग","Notches":"खाँचे","Drop":"बूँद","Light":"रोशनी","Call":"कॉल","An AI is waiting for you":"एक AI आपके जवाब का इंतज़ार कर रहा है","AI · waiting":"AI · इंतज़ार","Downloading":"डाउनलोड हो रहा है","Play":"चलाएँ","Previous":"पिछला","Next":"अगला","Listen together":"साथ सुनें","Weather":"मौसम","Copied":"कॉपी हो गया","Send":"भेजें","Paused":"रुका हुआ","Start":"शुरू करें","Reset":"रीसेट","Quick note":"झटपट नोट","A calculation, a conversion…":"कोई हिसाब या कन्वर्ज़न…","Camera on while the mirror is open":"आईना खुला रहने तक कैमरा चालू","Latest":"नवीनतम","All":"सभी","Reply sent":"जवाब भेजा","Reply":"जवाब दें","Mark as done":"पूरा चिह्नित करें","Keep here":"यहाँ रखें","Send to a device":"डिवाइस पर भेजें","Attached to your next question":"आपके अगले सवाल से जोड़ा गया","Last copied":"आख़िरी कॉपी","Copy again":"फिर कॉपी करें","Drop a file":"फ़ाइल छोड़ें","is waiting for you":"आपका इंतज़ार कर रहा है","Unmute":"आवाज़ चालू करें","Mute":"म्यूट करें","Hang up":"कॉल काटें","Decline":"अस्वीकार","Accept":"स्वीकार","Deny":"मना करें","Allow":"अनुमति दें","Back to the page, without answering":"बिना जवाब दिए पेज पर लौटें","Later":"बाद में","Copy the code":"कोड कॉपी करें","Copy":"कॉपी करें","Window switcher":"विंडो स्विचर","Brightness":"चमक","Clear":"साफ़ करें","Delete":"मिटाएँ","Downloads":"डाउनलोड","Calls":"कॉल","Live scores":"लाइव स्कोर","Latest notifications":"नवीनतम सूचनाएँ","Volume and brightness":"वॉल्यूम और चमक","Notch light":"नॉच की रोशनी","Companion":"साथी","Classic":"क्लासिक","Tabs":"टैब","Launcher":"लॉन्चर","Live pills":"लाइव पिल","Free":"मुफ़्त","Play / pause":"चलाएँ / रोकें","Download":"डाउनलोड","Alerts":"अलर्ट","Blue":"नीला","Your music and your day, side by side.":"आपका संगीत और आपका दिन, साथ-साथ।","The words follow the song.":"बोल गाने के साथ चलते हैं।","What you copied lately. Click to copy it again; image titles are Pro.":"आपने हाल में जो कॉपी किया। दोबारा कॉपी करने के लिए क्लिक करें; इमेज के शीर्षक Pro में हैं।","Leave files there, send them with AirDrop.":"फ़ाइलें वहाँ छोड़ें और AirDrop से भेजें।","Ask Claude or ChatGPT, attach files, follow your sessions.":"Claude या ChatGPT से पूछें, फ़ाइलें जोड़ें, अपने सत्रों पर नज़र रखें।","Focus, break or countdown, with your companion.":"अपने साथी के साथ फ़ोकस, ब्रेक या काउंटडाउन।","MixVol: one volume per app.":"MixVol: हर ऐप के लिए अलग वॉल्यूम।","Goes straight into Apple Reminders.":"सीधे Apple रिमाइंडर्स में जाता है।","Maths and conversions. Return keeps the result.":"गणित और कन्वर्ज़न। Return दबाने पर नतीजा रह जाता है।","Your camera, only while the mirror is open. This demo never turns it on.":"आपका कैमरा, सिर्फ़ तब तक जब तक शीशा खुला है। यह डेमो उसे कभी चालू नहीं करता।","The latest ones, kept 7 days on your Mac.":"सबसे हाल की, आपके Mac पर 7 दिन तक रखी जाती हैं।","now":"अभी","Sunset over the lake":"झील पर सूर्यास्त","Meeting moved to 3 pm, room B":"मीटिंग दोपहर 3 बजे, कमरा B में","Are you coming tonight?":"क्या आप आज रात आ रहे हैं?","Night Train":"रात की ट्रेन","Your tickets for Friday":"शुक्रवार के आपके टिकट","Photos sent!":"फ़ोटो भेज दिए गए!","Design review":"डिज़ाइन रिव्यू","In 15 minutes":"15 मिनट में","Night trains":"रात की ट्रेनें","Browser":"ब्राउज़र","Inbox":"इनबॉक्स","Documents":"दस्तावेज़","Percent":"प्रतिशत","Call Sam":"सैम को फ़ोन करें","Water the plants":"पौधों को पानी दें","More tabs":"और टैब","Back to Home":"होम पर वापस","Throw the ball":"गेंद फेंकें","Batteries, Mac 84 %":"बैटरियाँ, Mac 84 %","Position in the song":"गाने में स्थिति","Sam’s MacBook is listening with you":"सैम का MacBook आपके साथ सुन रहा है","Gym":"जिम","Harborville":"Harborville","Rain around 5 pm":"शाम 5 बजे के आसपास बारिश","Air: good":"हवा: अच्छी","AI title":"AI शीर्षक","Remove ":"हटाएँ: ","Drag a file from the desktop onto the notch":"डेस्कटॉप से कोई फ़ाइल नॉच पर खींचें","Sent to Sam’s iPhone":"सैम के iPhone पर भेजा गया","Sending…":"भेज रहे हैं…","files":"फ़ाइलें","file":"फ़ाइल","New question":"नया सवाल","waiting for you":"आपका इंतज़ार कर रहा है","reading index.html":"index.html पढ़ रहा है","done 4 min ago":"4 मिनट पहले पूरा हुआ","Attach a file":"फ़ाइल जोड़ें","Switch AI":"AI बदलें","Your question":"आपका सवाल","Running: close the notch, it stays visible":"चल रहा है: नॉच बंद करें, वह दिखता रहेगा","Video call":"वीडियो कॉल","Volume of ":"वॉल्यूम: ","New note":"नया नोट","Type an idea, Return to add it":"कोई विचार लिखें, जोड़ने के लिए Return दबाएँ","Calculation":"गणना","Demo: no camera used":"डेमो: कैमरा इस्तेमाल नहीं हुआ","2 new":"2 नए","Reply to ":"जवाब दें: ","Reply…":"जवाब दें…","Listening…":"सुन रहा है…","Music playing nearby":"आस-पास संगीत बज रहा है","Found":"मिल गया","Where to put ":"कहाँ रखें: "," already on the shelf":" पहले से शेल्फ़ पर है","On the shelf":"शेल्फ़ पर","To the AI":"AI को","Rain 5 pm":"बारिश 5 बजे","Volume per app":"हर ऐप का वॉल्यूम","No call":"कोई कॉल नहीं","iPhone call":"iPhone कॉल","Claude wants to use “Bash”":"Claude “Bash” इस्तेमाल करना चाहता है","Answer in Claude Code":"Claude Code में जवाब दें","Reply to Léa":"Léa को जवाब दें","Verification code":"सत्यापन कोड","Goal!":"गोल!","Restore ":"वापस लाएँ: ","Minimize ":"छोटा करें: ","Close ":"बंद करें: ","No window found":"कोई विंडो नहीं मिली","← → to move · ↩ to open · type to search · esc":"← → से चलें · ↩ से खोलें · खोजने के लिए लिखें · esc","MacBook speakers":"MacBook स्पीकर","Writing…":"लिख रहा है…","Ready":"तैयार","Done":"हो गया","Square root":"वर्गमूल","Power":"घात","Divided by":"भाग","Factorial":"क्रमगुणित","Times":"गुणा","Squared":"वर्ग","Minus":"घटा","Plus":"जोड़","Equals":"बराबर","Summarize this file":"इस फ़ाइल का सार बताओ","<b>In short:</b> sample file, sample answer. In Dormer, the file goes with your question to the AI you picked, and nothing leaves before you press Return.":"<b>संक्षेप में:</b> नमूना फ़ाइल, नमूना जवाब। Dormer में फ़ाइल आपके सवाल के साथ चुने हुए AI के पास जाती है, और Return दबाने से पहले कुछ भी बाहर नहीं जाता।","What is Dormer?":"Dormer क्या है?","An app that turns your Mac’s notch into a little room: <b>music</b>, <b>files</b>, <b>messages</b>, <b>AI</b> and a pixel cat.":"एक ऐप जो आपके Mac के नॉच को एक छोटे से कमरे में बदल देता है: <b>संगीत</b>, <b>फ़ाइलें</b>, <b>संदेश</b>, <b>AI</b> और एक पिक्सेल बिल्ली।","A haiku about my notch":"मेरे नॉच पर एक हाइकु","Black strip, fast asleep.<br>A cat opens one eye:<br>the notch is awake.":"काली पट्टी, गहरी नींद।<br>बिल्ली ने एक आँख खोली:<br>नॉच जाग गया।","This is a demo, so nobody answers. In Dormer, your question goes to the AI you picked.":"यह एक डेमो है, इसलिए कोई जवाब नहीं देता। Dormer में आपका सवाल आपके चुने हुए AI के पास जाता है।","Take ":"लें: "," files":" फ़ाइलें","Allowed. Claude Code carries on.":"अनुमति दी गई। Claude Code आगे बढ़ता है।","Denied. Claude Code is told.":"मना किया गया। Claude Code को बता दिया गया।","The request is now in the terminal.":"अनुरोध अब टर्मिनल में है।","What is in it?":"इसमें क्या है?","Mouse":"माउस","Artwork, controls and position, open or closed.":"आर्टवर्क, कंट्रोल और स्थिति, खुले या बंद नॉच में।","Turn the browser down, keep the music up.":"ब्राउज़र की आवाज़ कम करें, संगीत तेज़ रखें।","Macs around you with Dormer hear the same song, in sync.":"आपके आस-पास Dormer वाले Mac वही गाना सुनते हैं, एक साथ।","Names the song around you.":"आपके आस-पास बज रहे गाने का नाम बताता है।","Keep it on the shelf or send it with AirDrop. Handing it to the AI is Pro.":"इसे शेल्फ़ पर रखें या AirDrop से भेजें। AI को सौंपना Pro में है।","Big targets":"बड़े टारगेट","While you drag, the whole notch becomes three targets: keep here, AirDrop, to the AI.":"खींचते समय पूरा नॉच तीन टारगेट बन जाता है: यहीं रखें, AirDrop, AI को।","Sends what is on the shelf, with its progress.":"शेल्फ़ पर जो है उसे प्रगति के साथ भेजता है।","Followed in the closed notch until they finish.":"पूरा होने तक बंद नॉच में दिखते रहते हैं।","Files for the AI":"AI के लिए फ़ाइलें","A file joined to your question; nothing leaves before you send it.":"आपके सवाल के साथ जुड़ी एक फ़ाइल; भेजने से पहले कुछ भी बाहर नहीं जाता।","Allow or deny a command without leaving your app. Codex too.":"अपना ऐप छोड़े बिना किसी कमांड को अनुमति दें या मना करें। Codex के लिए भी।","Messages":"संदेश","Reply from the notch when the app supports it.":"ऐप साथ दे तो नॉच से ही जवाब दें।","Verification codes":"सत्यापन कोड","One click and it is copied.":"एक क्लिक और वह कॉपी हो जाता है।","Accept, decline, then follow the call in the notch.":"स्वीकार करें, अस्वीकार करें, फिर कॉल को नॉच में देखें।","A goal, then the score in the closed notch.":"एक गोल, फिर बंद नॉच में स्कोर।","Hold ⌥Tab on your Mac. Here: click a window, use the arrows, or type its name.":"अपने Mac पर ⌥Tab दबाए रखें। यहाँ: किसी विंडो पर क्लिक करें, ऐरो इस्तेमाल करें, या उसका नाम लिखें।","The bar is free and available now. The other five styles come with the next version, in Pro.":"बार मुफ़्त है और अभी उपलब्ध है। बाकी पाँच स्टाइल अगले संस्करण के साथ, Pro में आएँगे।","The color is free. Progress and AI states are Pro.":"रंग मुफ़्त है। प्रगति और AI की स्थितियाँ Pro में हैं।","Forecast, rain, UV and air. Free in the bar; the Home panel is Pro.":"पूर्वानुमान, बारिश, UV और हवा। बार में मुफ़्त; होम पैनल Pro में है।","It follows your pointer, and likes being petted.":"यह आपके पॉइंटर के पीछे चलती है, और सहलाया जाना पसंद करती है।","It leaves the notch and jumps from window to window.":"यह नॉच से निकलकर एक विंडो से दूसरी विंडो पर कूदती है।","Every tab at the top. The one you have today.":"सारे टैब ऊपर। वही जो आज आपके पास है।","A few tabs, the rest in More. The layout is free; the tab’s name is Pro.":"कुछ टैब, बाकी “और” में। लेआउट मुफ़्त है; टैब का नाम Pro में है।","One tile per feature. The layout is free; tile sizes are Pro.":"हर सुविधा के लिए एक टाइल। लेआउट मुफ़्त है; टाइल का आकार Pro में है।","An AI waiting, a timer, a download: one click opens the page.":"इंतज़ार करता AI, एक टाइमर, एक डाउनलोड: एक क्लिक में पेज खुल जाता है।","Urgent things come first":"ज़रूरी चीज़ें पहले","A call or an AI request takes the open notch; the music stays on one line.":"कॉल या AI का अनुरोध खुले नॉच को ले लेता है; संगीत एक पंक्ति में रहता है।","Coming soon":"जल्द आ रहा है","Files and AI":"फ़ाइलें और AI","A file for the AI":"AI के लिए एक फ़ाइल","Claude Code asks":"Claude Code पूछता है","Code":"कोड","Incoming call":"आती हुई कॉल","Volume, brightness":"वॉल्यूम, ब्राइटनेस","Pet the cat":"बिल्ली को सहलाएँ","Layouts":"लेआउट","In the moment":"उसी पल","Urgent first":"ज़रूरी पहले","Brightness −":"ब्राइटनेस −","Brightness +":"ब्राइटनेस +","Color":"रंग","Lamp":"लैंप","Pink":"गुलाबी","Green":"हरा","Purple":"बैंगनी","During a download":"डाउनलोड के दौरान","During a timer":"टाइमर के दौरान","AI waiting":"AI इंतज़ार में","Things to try":"आज़माने के लिए","Dormer’s notch, demo":"Dormer का नॉच, डेमो","Open the notch":"नॉच खोलें","City lights are humming low":"शहर की रोशनियाँ धीमे-धीमे गुनगुनाती हैं","Every window, a radio":"हर खिड़की एक रेडियो","We were running on neon":"हम नीयन पर दौड़ रहे थे","Chasing echoes till the dawn":"भोर तक गूँजों का पीछा करते हुए","Hold the night a little longer":"रात को थोड़ी देर और थामे रखो","Fireflies over the corner":"मोड़ पर जुगनू","Turn it up and let it glow":"आवाज़ बढ़ाओ और उसे चमकने दो","Neon nocturne, take it slow":"नीयन की धुन, धीरे-धीरे","Allowed ✓":"अनुमति दी ✓","Denied ×":"मना किया ×","File":"फ़ाइल","Edit":"संपादित करें","View":"देखें","Go":"जाएँ"};window.DL="hi-IN";</script>
 </head>
@@ -1485,14 +1551,18 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
 </nav>
 
 <header class="hero">
-  <svg class="stars" viewBox="0 0 1440 620" preserveAspectRatio="xMidYMin slice" aria-hidden="true"><g fill="#f3ead8"><circle cx="466" cy="302" r="0.8" opacity="0.84"/><circle cx="136" cy="516" r="0.8" opacity="0.37"/><circle cx="624" cy="13" r="1" opacity="0.39"/><circle cx="814" cy="287" r="1.2" opacity="0.92"/><circle cx="831" cy="577" r="0.8" opacity="0.68"/><circle cx="192" cy="224" r="1.2" opacity="0.54"/><circle cx="1175" cy="252" r="1.6" opacity="0.46"/><circle cx="140" cy="240" r="1.2" opacity="0.47"/><circle cx="980" cy="94" r="1.2" opacity="0.9"/><circle cx="521" cy="39" r="0.8" opacity="0.4"/><circle cx="432" cy="109" r="1" opacity="0.52"/><circle cx="1411" cy="149" r="1" opacity="0.44"/><circle cx="704" cy="315" r="1.2" opacity="0.69"/><circle cx="1261" cy="335" r="1.2" opacity="0.65"/><circle cx="1148" cy="14" r="1" opacity="0.63"/><circle cx="956" cy="340" r="1.6" opacity="0.7"/><circle cx="981" cy="352" r="1.6" opacity="0.56"/><circle cx="1355" cy="273" r="1" opacity="0.39"/><circle cx="1106" cy="64" r="1" opacity="0.9"/><circle cx="715" cy="139" r="1" opacity="0.88"/><circle cx="1180" cy="78" r="1" opacity="0.94"/><circle cx="983" cy="57" r="0.8" opacity="0.46"/><circle cx="334" cy="188" r="1.2" opacity="0.46"/><circle cx="406" cy="220" r="1.2" opacity="0.69"/><circle cx="1372" cy="208" r="1.2" opacity="0.74"/><circle cx="1065" cy="481" r="1.6" opacity="0.83"/><circle cx="565" cy="16" r="1.6" opacity="0.59"/><circle cx="274" cy="162" r="0.8" opacity="0.55"/><circle cx="76" cy="29" r="0.8" opacity="0.92"/><circle cx="884" cy="49" r="1" opacity="0.44"/><circle cx="363" cy="119" r="0.8" opacity="0.42"/><circle cx="703" cy="186" r="1" opacity="0.4"/><circle cx="147" cy="72" r="1.6" opacity="0.45"/><circle cx="33" cy="216" r="0.8" opacity="0.76"/><circle cx="1316" cy="87" r="1.6" opacity="0.87"/><circle cx="1003" cy="121" r="0.8" opacity="0.56"/><circle cx="321" cy="200" r="1.6" opacity="0.48"/><circle cx="1169" cy="465" r="0.8" opacity="0.84"/><circle cx="1065" cy="209" r="1" opacity="0.79"/><circle cx="1425" cy="181" r="0.8" opacity="0.77"/><circle cx="1377" cy="541" r="1" opacity="0.92"/><circle cx="525" cy="56" r="0.8" opacity="0.55"/><circle cx="695" cy="272" r="0.8" opacity="0.64"/><circle cx="940" cy="12" r="1.6" opacity="0.42"/><circle cx="559" cy="45" r="0.8" opacity="0.61"/><circle cx="916" cy="549" r="1.6" opacity="0.59"/><circle cx="578" cy="359" r="0.8" opacity="0.95"/><circle cx="40" cy="176" r="1.6" opacity="0.44"/><circle cx="1190" cy="307" r="1" opacity="0.44"/><circle cx="790" cy="419" r="1.6" opacity="0.74"/><circle cx="758" cy="158" r="0.8" opacity="0.85"/><circle cx="304" cy="84" r="0.8" opacity="0.81"/><circle cx="469" cy="449" r="0.8" opacity="0.9"/><circle cx="509" cy="253" r="1.2" opacity="0.6"/><circle cx="1322" cy="218" r="1.2" opacity="0.66"/><circle cx="1257" cy="271" r="0.8" opacity="0.45"/><circle cx="682" cy="235" r="1" opacity="0.76"/><circle cx="764" cy="400" r="1.2" opacity="0.38"/><circle cx="275" cy="15" r="1" opacity="0.69"/><circle cx="1094" cy="163" r="1.2" opacity="0.93"/><circle cx="873" cy="77" r="1.2" opacity="0.67"/><circle cx="688" cy="338" r="1" opacity="0.9"/><circle cx="1286" cy="166" r="1" opacity="0.42"/><circle cx="637" cy="61" r="0.8" opacity="0.48"/><circle cx="436" cy="401" r="1.6" opacity="0.74"/><circle cx="527" cy="25" r="1" opacity="0.48"/><circle cx="1372" cy="190" r="1.6" opacity="0.85"/><circle cx="233" cy="208" r="1" opacity="0.6"/><circle cx="514" cy="120" r="1" opacity="0.68"/><circle cx="634" cy="103" r="1.2" opacity="0.53"/></g><circle cx="1368" cy="70" r="24" fill="#f3ead8" opacity=".9"/><circle cx="1379" cy="62" r="22" fill="#1b2147"/></svg>
+  <svg class="stars" viewBox="0 0 1440 620" preserveAspectRatio="xMidYMin meet" aria-hidden="true"><g fill="#f3ead8"><circle cx="466" cy="302" r="0.8" opacity="0.84"/><circle cx="136" cy="516" r="0.8" opacity="0.37"/><circle cx="624" cy="13" r="1" opacity="0.39"/><circle cx="814" cy="287" r="1.2" opacity="0.92"/><circle cx="831" cy="577" r="0.8" opacity="0.68"/><circle cx="192" cy="224" r="1.2" opacity="0.54"/><circle cx="1175" cy="252" r="1.6" opacity="0.46"/><circle cx="140" cy="240" r="1.2" opacity="0.47"/><circle cx="980" cy="94" r="1.2" opacity="0.9"/><circle cx="521" cy="39" r="0.8" opacity="0.4"/><circle cx="432" cy="109" r="1" opacity="0.52"/><circle cx="1411" cy="149" r="1" opacity="0.44"/><circle cx="704" cy="315" r="1.2" opacity="0.69"/><circle cx="1261" cy="335" r="1.2" opacity="0.65"/><circle cx="1148" cy="14" r="1" opacity="0.63"/><circle cx="956" cy="340" r="1.6" opacity="0.7"/><circle cx="981" cy="352" r="1.6" opacity="0.56"/><circle cx="1355" cy="273" r="1" opacity="0.39"/><circle cx="1106" cy="64" r="1" opacity="0.9"/><circle cx="715" cy="139" r="1" opacity="0.88"/><circle cx="1180" cy="78" r="1" opacity="0.94"/><circle cx="983" cy="57" r="0.8" opacity="0.46"/><circle cx="334" cy="188" r="1.2" opacity="0.46"/><circle cx="406" cy="220" r="1.2" opacity="0.69"/><circle cx="1372" cy="208" r="1.2" opacity="0.74"/><circle cx="1065" cy="481" r="1.6" opacity="0.83"/><circle cx="565" cy="16" r="1.6" opacity="0.59"/><circle cx="274" cy="162" r="0.8" opacity="0.55"/><circle cx="76" cy="29" r="0.8" opacity="0.92"/><circle cx="884" cy="49" r="1" opacity="0.44"/><circle cx="363" cy="119" r="0.8" opacity="0.42"/><circle cx="703" cy="186" r="1" opacity="0.4"/><circle cx="147" cy="72" r="1.6" opacity="0.45"/><circle cx="33" cy="216" r="0.8" opacity="0.76"/><circle cx="1316" cy="87" r="1.6" opacity="0.87"/><circle cx="1003" cy="121" r="0.8" opacity="0.56"/><circle cx="321" cy="200" r="1.6" opacity="0.48"/><circle cx="1169" cy="465" r="0.8" opacity="0.84"/><circle cx="1065" cy="209" r="1" opacity="0.79"/><circle cx="1425" cy="181" r="0.8" opacity="0.77"/><circle cx="1377" cy="541" r="1" opacity="0.92"/><circle cx="525" cy="56" r="0.8" opacity="0.55"/><circle cx="695" cy="272" r="0.8" opacity="0.64"/><circle cx="940" cy="12" r="1.6" opacity="0.42"/><circle cx="559" cy="45" r="0.8" opacity="0.61"/><circle cx="916" cy="549" r="1.6" opacity="0.59"/><circle cx="578" cy="359" r="0.8" opacity="0.95"/><circle cx="40" cy="176" r="1.6" opacity="0.44"/><circle cx="1190" cy="307" r="1" opacity="0.44"/><circle cx="790" cy="419" r="1.6" opacity="0.74"/><circle cx="758" cy="158" r="0.8" opacity="0.85"/><circle cx="304" cy="84" r="0.8" opacity="0.81"/><circle cx="469" cy="449" r="0.8" opacity="0.9"/><circle cx="509" cy="253" r="1.2" opacity="0.6"/><circle cx="1322" cy="218" r="1.2" opacity="0.66"/><circle cx="1257" cy="271" r="0.8" opacity="0.45"/><circle cx="682" cy="235" r="1" opacity="0.76"/><circle cx="764" cy="400" r="1.2" opacity="0.38"/><circle cx="275" cy="15" r="1" opacity="0.69"/><circle cx="1094" cy="163" r="1.2" opacity="0.93"/><circle cx="873" cy="77" r="1.2" opacity="0.67"/><circle cx="688" cy="338" r="1" opacity="0.9"/><circle cx="1286" cy="166" r="1" opacity="0.42"/><circle cx="637" cy="61" r="0.8" opacity="0.48"/><circle cx="436" cy="401" r="1.6" opacity="0.74"/><circle cx="527" cy="25" r="1" opacity="0.48"/><circle cx="1372" cy="190" r="1.6" opacity="0.85"/><circle cx="233" cy="208" r="1" opacity="0.6"/><circle cx="514" cy="120" r="1" opacity="0.68"/><circle cx="634" cy="103" r="1.2" opacity="0.53"/></g><circle cx="1368" cy="70" r="24" fill="#f3ead8" opacity=".9"/><circle cx="1379" cy="62" r="22" fill="#1b2147"/></svg>
   <div class="wrap">
     <div class="intro">
       <div class="main">
-        <a class="hfilm" id="hfilm" href="#film"> <img src="/film/poster-768.jpg" alt="" width="768" height="432" loading="lazy"> <span class="play"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg>फ़िल्म देखें</span> </a>
-        <h1>आपका नॉच, आख़िर जाग उठा।</h1>
+        <a class="hfilm" id="hfilm" href="#film">
+          <img src="/film/poster-768.jpg" alt="" width="768" height="432" fetchpriority="high">
+          <span class="play"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg>फ़िल्म देखें</span>
+        </a>
+
       </div>
       <div class="side">
+        <h1>आपका नॉच, आख़िर जाग उठा।</h1>
         <p>
           Dormer तुम्हारा संगीत, फ़ाइलें, मैसेज और AI एजेंट तुम्हारे MacBook के नॉच में ले आता है। वहाँ ऊपर एक पिक्सेल बिल्ली भी रहती है।
           
@@ -1500,10 +1570,11 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
         <div class="ctas">
           <a class="btn pri" href="/download"> <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3a1 1 0 0 1 1 1v9.6l3.3-3.3a1 1 0 1 1 1.4 1.4l-5 5a1 1 0 0 1-1.4 0l-5-5a1 1 0 1 1 1.4-1.4L11 13.6V4a1 1 0 0 1 1-1zM5 19h14a1 1 0 1 1 0 2H5a1 1 0 1 1 0-2z"/></svg> Mac के लिए डाउनलोड करें</a> <a class="tlink" href="#pricing">14 दिन का Pro मुफ़्त</a>
         </div>
+        <small class="mac-spec">Apple चिप · macOS 14.2 या नया · खाते की ज़रूरत नहीं</small>
+        <div class="press-pair">
         <a class="fazier" href="https://fazier.com/launches/dormer" target="_blank" rel="noopener noreferrer"><img src="https://fazier.com/api/v1/public/badges/embed_image.svg?launch_id=21124&amp;badge_type=featured&amp;theme=dark" width="270" alt="Fazier बैज"></a>
-        <a class="m4e" href="https://www.mac4ever.com/divers/199698-les-apps-des-lecteurs-du-jour-listopia-everthen-et-dormer" target="_blank" rel="noopener noreferrer"><img src="/m4e-logo.png" alt="" width="34" height="34"><span class="t"><small>Seen on</small><b>Mac4Ever</b></span><svg width="26" height="26" viewBox="0 0 26 26" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3.5" width="16" height="19" rx="3"/><path d="M9 9h8M9 13h8M9 17h5"/></svg></a>
-        <p class="meta">Dormer एक Mac ऐप है जो तुम्हारे MacBook के नॉच को काम की जगह बना देता है: संगीत, क्लिपबोर्ड, टाइमर, शेल्फ़, कैलेंडर, AI… बिना नॉच वाले Mac पर यह स्क्रीन के ऊपर एक पिल बन जाता है।</p>
-        <p class="meta">Dormer मुफ़्त है। Dormer Pro एक बार €19.99 में, हमेशा के लिए: एक लाइसेंस 2 Mac के लिए, 14 दिन के मुफ़्त ट्रायल के साथ। Apple सिलिकॉन और macOS 14.2 या नए वाले Mac के लिए। कोई अकाउंट नहीं चाहिए।</p>
+        <a class="m4e" href="https://www.mac4ever.com/divers/199698-les-apps-des-lecteurs-du-jour-listopia-everthen-et-dormer" target="_blank" rel="noopener noreferrer"><img src="/m4e-logo.png" alt="" width="34" height="34"><span class="t"><small>पर</small><b>Mac4Ever</b></span><svg width="26" height="26" viewBox="0 0 26 26" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3.5" width="16" height="19" rx="3"/><path d="M9 9h8M9 13h8M9 17h5"/></svg></a>
+        </div>
       </div>
     </div>
 
@@ -2458,10 +2529,32 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
     </div>
     <div class="plans">
       <div class="plan free">
-        <h3>Dormer</h3>
+        <div class="plan-title"><h3>Dormer</h3>
         <div class="amount">€0</div>
         <div class="pr">हमेशा मुफ़्त</div>
-        <ul>
+        </div>
+        <ul><li>संगीत, गाने के बोल और Shazam</li><li>5 फ़ाइलों की शेल्फ़ और AirDrop</li><li>पिछली 25 कॉपी</li><li>नोट्स, कैलकुलेटर और रूपांतरण</li><li>कैलेंडर, मौसम और टाइमर</li><li>Claude Code और Codex की गतिविधि</li><li>सूचनाएँ और तुरंत जवाब</li><li>बैटरी और Mac की निगरानी</li><li>Raycast जैसा कमांड पैलेट</li><li>आवाज़ और चमक</li><li><a href="#all-free" data-plan="all-free" aria-haspopup="dialog">और भी…</a></li></ul>
+        <div class="plan-actions">
+        <div class="plan-review">
+          <div>
+            <a class="btn" href="https://www.trustpilot.com/review/dormernotch.com" target="_blank" rel="noopener noreferrer">Trustpilot पर अपनी राय दें</a>
+          </div>
+        </div>
+        <a class="btn" href="/download">डाउनलोड</a>
+        </div>
+      </div>
+      <div class="plan lit">
+        <div class="plan-title"><h3>Dormer Pro</h3>
+        <div class="amount"><!--pro-price-->€19.99<span class="vat">VAT सहित</span><div class="offer">25 दिसंबर 2026 तक कोड LAUNCH से €10.99<script>(function(s){var n=Date.now();if(n<Date.parse('2026-12-14T00:00:00')||n>Date.parse('2026-12-25T23:59:59'))s.parentNode.remove()})(document.currentScript)</script></div><!--/pro-price--></div>
+        <div class="pr">एक बार भुगतान, हमेशा तुम्हारा। दो Mac के लिए एक लाइसेंस, 14 दिन के मुफ़्त ट्रायल के साथ।</div>
+        </div>
+        <ul><li>असीमित शेल्फ़ और क्लिपबोर्ड</li><li>पिक्सेल साथी और गेम</li><li>स्क्रीन रिकॉर्डिंग और डिक्टेशन</li><li>मनचाहे विजेट और लाइव स्कोर</li><li>कॉपी की गई तस्वीरों के लिए AI से नाम</li><li>मीटिंग नोट्स और रिमाइंडर</li><li>स्क्रीनशॉट का अनुवाद और सारांश</li><li>हर ऐप की अलग आवाज़</li><li>एन्क्रिप्टेड 2FA कोड और निजी मोड</li><li>ऑटोमेशन और Smart Notch</li><li><a href="#all-pro" data-plan="all-pro" aria-haspopup="dialog">और भी…</a></li></ul>
+        <div class="plan-actions">
+        <a class="btn pri" href="https://buy.polar.sh/polar_cl_i0J4wAjf6ZKOnhGaEk4EFbYijV0jW689W7zpv001BK6">Dormer Pro लें</a>
+        </div>
+      </div>
+    </div>
+    <details class="plan-all"><summary>सभी सुविधाओं की तुलना करें</summary><div class="plan-columns"><div id="all-free"><h3>Dormer</h3><ul><li>Raycast जैसा कमांड पैलेट</li><li>Raycast और Rectangle के विंडो शॉर्टकट आयात करें</li><li>अध्यायों वाले ब्राउज़र वीडियो, टेलीप्रॉम्प्टर और आवर्धक</li><li>CPU, GPU, मेमोरी, डिस्क, नेटवर्क और तापमान की निगरानी</li><li>त्वरित नियंत्रण, जेस्चर और स्लीप रोकना</li>
           <li>संगीत, बोल, वेब प्लेयर और Shazam</li>
           <li>5 फ़ाइलों की शेल्फ़, AirDrop और डाउनलोड</li>
           <li>तुम्हारी आख़िरी 25 कॉपी, कलर पिकर और स्क्रीनशॉट पर निशान</li>
@@ -2474,19 +2567,7 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
           <li>क्लासिक, टैब या लॉन्चर, तुम्हारा एक्सेंट रंग और प्योर स्टाइल</li>
           <li>नॉच में वॉल्यूम और ब्राइटनेस, नॉच की रोशनी और अपडेट</li>
           <li>11 भाषाओं में ऐप</li>
-        </ul>
-        <div class="plan-review">
-          <div>
-            <a class="btn" href="https://www.trustpilot.com/review/dormernotch.com" target="_blank" rel="noopener noreferrer">Trustpilot पर अपनी राय दें</a>
-          </div>
-        </div>
-        <a class="btn" href="/download">Download</a>
-      </div>
-      <div class="plan lit">
-        <h3>Dormer Pro</h3>
-        <div class="amount"><!--pro-price-->€19.99<span class="vat">VAT सहित</span><div class="offer">25 दिसंबर 2026 तक कोड LAUNCH से €10.99<script>(function(s){var n=Date.now();if(n<Date.parse('2026-12-14T00:00:00')||n>Date.parse('2026-12-25T23:59:59'))s.parentNode.remove()})(document.currentScript)</script></div><!--/pro-price--></div>
-        <div class="pr">एक बार भुगतान, हमेशा तुम्हारा। दो Mac के लिए एक लाइसेंस, 14 दिन के मुफ़्त ट्रायल के साथ।</div>
-        <ul>
+        </ul></div><div id="all-pro"><h3>Dormer Pro</h3><ul><li>मनचाहे विजेट और लाइव स्कोर</li><li>Mac की आवाज़ के साथ रिकॉर्डिंग और AI से तस्वीरों के नाम</li><li>फ़ोल्डर नियम, तापमान और अधिक उपयोग की चेतावनी</li><li>कस्टम गतिविधियाँ, GitHub, GitLab और Vercel अलर्ट और बीटा संस्करण</li>
           <li>पिक्सेल साथी और उसके खेल, और साथ सुनना</li>
           <li>⌥Tab के नीचे विंडो स्विचर, खोज और प्रीव्यू के साथ</li>
           <li>तुम्हारी स्क्रीन के साथ Claude और ChatGPT, Claude Code और Codex की मंज़ूरी, इस्तेमाल की सीमाएँ</li>
@@ -2501,10 +2582,28 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
           <li>मीटिंग नोट्स, डिक्टेशन, ऐक्शन रिंग और स्क्रीन रिकॉर्डिंग</li>
           <li>सफ़ाई, साफ़-सुथरी मेन्यू बार, Dock प्रीव्यू और ऑटोमेशन</li>
           <li>शीशा और आर्टवर्क स्टाइल, लेआउट प्रोफ़ाइल और Smart Notch</li>
-        </ul>
-        <a class="btn pri" href="https://buy.polar.sh/polar_cl_i0J4wAjf6ZKOnhGaEk4EFbYijV0jW689W7zpv001BK6">Dormer Pro लें</a>
-      </div>
-    </div>
+        </ul></div></div></details>
+    <dialog id="plan-info" aria-labelledby="plan-name">
+      <form method="dialog"><h3 id="plan-name"></h3><button aria-label="बंद करें">×</button></form>
+      <div class="plan-body"></div>
+    </dialog>
+    <script>
+    (() => {
+      const dialog = document.getElementById('plan-info');
+      document.querySelectorAll('[data-plan]').forEach(link => {
+        link.addEventListener('click', event => {
+          if (!dialog.showModal) return;
+          event.preventDefault();
+          const source = document.getElementById(link.dataset.plan);
+          dialog.querySelector('h3').textContent = source.querySelector('h3').textContent;
+          dialog.querySelector('.plan-body').replaceChildren(source.querySelector('ul').cloneNode(true));
+          dialog.showModal();
+          dialog.scrollTop = 0;
+        });
+      });
+      dialog.addEventListener('click', e => { if (e.target === dialog) dialog.close(); });
+    })();
+    </script>
   </div>
 </section>
 

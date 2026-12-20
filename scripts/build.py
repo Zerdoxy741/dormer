@@ -973,6 +973,44 @@ def with_launch_bar(rel: str, c: str) -> str:
     return c.replace("<body>", "<body>\n" + page_launch_bar(rel), 1)
 
 
+PLAN_COPY = json.loads((HOME_SRC.parent / "i18n" / "plans.json").read_text())
+
+
+def fill_plans(rel, page):
+    """Fill the two home cards after translation, keeping one detailed list per plan."""
+    if '<!--mac-spec-->' not in page:
+        return page
+    lang = PATH_LANG.get(rel.split("/")[0], "en")
+    copy = PLAN_COPY[lang]
+    page = page.replace("<!--mac-spec-->", html.escape(copy["mac"]))
+    page = page.replace("<!--compare-plans-->", html.escape(copy["compare"]))
+    page = page.replace('aria-label="Close"', 'aria-label="' + copy["close"] + '"')
+    if "film" in copy:
+        before, hero = page.split('<header class="hero">', 1)
+        hero, rest = hero.split('</header>', 1)
+        middle, plans = rest.split('<section id="pricing">', 1)
+        plans, after = plans.split('</section>', 1)
+        for original, field in (("Watch the film", "film"), ("Get Dormer Pro", "buy"),
+                                ("Seen on", "seen"), ("Download", "download")):
+            old, new = ">" + original + "<", ">" + html.escape(copy[field]) + "<"
+            hero, plans = hero.replace(old, new), plans.replace(old, new)
+        page = (before + '<header class="hero">' + hero + '</header>' + middle
+                + '<section id="pricing">' + plans + '</section>' + after)
+    for plan in ("free", "pro"):
+        assert len(copy[plan]) == 10
+        rows = "".join(f"<li>{html.escape(label)}</li>" for label in copy[plan])
+        rows += f'<li><a href="#all-{plan}" data-plan="all-{plan}" aria-haspopup="dialog">{html.escape(copy["more"])}</a></li>'
+        page = page.replace(f"<!--{plan}-highlights-->", rows)
+        extras = copy["extra" + plan.title()]
+        page = page.replace(f"<!--{plan}-extras-->", "".join(f"<li>{html.escape(label)}</li>" for label in extras))
+    if lang == "fr":
+        page = page.replace("Ta notch, enfin réveillée.</span></h1>", "Ta notch,<br><em>enfin réveillée.</em></span></h1>")
+        page = page.replace("titres des images copiées", "nommage des images copiées par IA")
+    elif lang == "en":
+        page = page.replace("Your notch, wide awake.</span></h1>", "Your notch,<br><em>wide awake.</em></span></h1>")
+    return page
+
+
 def write(rel: str, content: str, serve=None):
     """GENERATED keeps `content` (the translations are made from it); the file served is `serve(content)` when given."""
     if "<!--langmenu-->" in content and 'id="lm-css"' not in content:
@@ -981,7 +1019,7 @@ def write(rel: str, content: str, serve=None):
     path = ROOT / rel
     if rel.endswith(".html"):  # prices follow the visitor's currency on every page (docs/price.js)
         plain = serve
-        serve = lambda c: with_launch_bar(rel, (plain(c) if plain else c)).replace("</body>", PRICE_JS + "\n</body>", 1)
+        serve = lambda c: with_launch_bar(rel, fill_plans(rel, plain(c) if plain else c)).replace("</body>", PRICE_JS + "\n</body>", 1)
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(fill_pro_amount(rel, fill_duels(rel, fill_toc(rel, serve(content) if serve else content))))  # GENERATED keeps the token
     print("wrote", path.relative_to(ROOT.parent))

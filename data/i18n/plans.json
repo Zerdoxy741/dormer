@@ -1,0 +1,527 @@
+{
+  "fr": {
+    "more": "Et plus…",
+    "compare": "Comparer toutes les fonctions",
+    "mac": "Puce Apple · macOS 14.2 ou plus récent · Sans compte",
+    "free": [
+      "Musique, paroles et Shazam",
+      "Étagère de 5 fichiers et AirDrop",
+      "Historique des 25 dernières copies",
+      "Notes, calculatrice et conversions",
+      "Calendrier, météo et minuteur",
+      "Suivi de Claude Code et Codex",
+      "Notifications et réponses rapides",
+      "Batteries et surveillance du Mac",
+      "Palette de commandes comme dans Raycast",
+      "Volume et luminosité"
+    ],
+    "pro": [
+      "Étagère et presse-papiers illimités",
+      "Compagnon en pixels et jeux",
+      "Enregistrement d’écran et dictée",
+      "Widgets personnalisables et scores en direct",
+      "Nommage des images copiées par IA",
+      "Notes et rappels de réunion",
+      "Captures traduites et résumées",
+      "Volume par app",
+      "Codes 2FA chiffrés et mode privé",
+      "Automatisations et Smart Notch"
+    ],
+    "extraFree": [
+      "Palette de commandes comme dans Raycast. Recherche un fichier ou un réglage, crée une note ou lance un minuteur au clavier.",
+      "Raccourcis de fenêtres prédéfinis et import de tes réglages Raycast ou Rectangle",
+      "Vidéos du navigateur dans la notch, avec vignette, chapitres et commandes. Musique et vidéo peuvent rester visibles ensemble.",
+      "Téléprompteur qui suit ta voix et loupe ronde",
+      "Tâches, numéros de semaine et heure actuelle dans le calendrier",
+      "Gestes de pincement et raccourcis personnalisables pour la notch",
+      "Boutons rapides et mode anti-veille",
+      "Sur un Mac sans encoche, Dormer apparaît dans une pilule en haut de l’écran",
+      "Envoi de rapports avec captures et consultation des réponses dans Dormer",
+      "Surveillance du processeur, du GPU, de la mémoire, du disque, du réseau, de la température et des apps gourmandes"
+    ],
+    "extraPro": [
+      "Toutes les fonctions de Dormer gratuit",
+      "Enregistrement de l’écran avec le son du Mac et alerte si ton micro est coupé en réunion",
+      "Règles automatiques pour ranger les fichiers dans les dossiers",
+      "Alertes de surchauffe et de consommation excessive des apps",
+      "Activités personnalisées et zone de dépôt libre pour les fenêtres",
+      "Alertes GitHub, GitLab et Vercel",
+      "Accès aux versions bêta"
+    ],
+    "close": "Fermer"
+  },
+  "en": {
+    "more": "And more…",
+    "compare": "Compare all features",
+    "mac": "Apple silicon · macOS 14.2 or later · No account needed",
+    "free": [
+      "Music, lyrics and Shazam",
+      "5-file shelf and AirDrop",
+      "Last 25 clipboard items",
+      "Notes, calculator and conversions",
+      "Calendar, weather and timer",
+      "Claude Code and Codex activity",
+      "Notifications and quick replies",
+      "Batteries and Mac monitoring",
+      "Command palette like Raycast",
+      "Volume and brightness"
+    ],
+    "pro": [
+      "Unlimited shelf and clipboard",
+      "Pixel companion and games",
+      "Screen recording and dictation",
+      "Customizable widgets and live scores",
+      "AI naming for copied images",
+      "Meeting notes and reminders",
+      "Screenshot translation and summaries",
+      "Per-app volume",
+      "Encrypted 2FA codes and private mode",
+      "Automations and Smart Notch"
+    ],
+    "extraFree": [
+      "Raycast-style command palette to find files and settings, start timers and create notes",
+      "Window shortcuts and import from Raycast or Rectangle",
+      "Browser videos with chapters and playback controls",
+      "Voice-following teleprompter and magnifier",
+      "Tasks, week numbers and current time in the calendar",
+      "Pinch gestures and custom shortcuts",
+      "Quick controls and keep-awake mode",
+      "Floating pill on Macs without a notch",
+      "Send reports with screenshots and read replies in Dormer",
+      "Monitor CPU, GPU, memory, disk, network, temperature and demanding apps"
+    ],
+    "extraPro": [
+      "Everything in Dormer Free",
+      "Screen recording with Mac audio and muted microphone reminders in meetings",
+      "Automatic folder rules",
+      "Heat and high app usage alerts",
+      "Custom activities and free window drop zone",
+      "GitHub, GitLab and Vercel alerts",
+      "Beta updates"
+    ],
+    "close": "Close"
+  },
+  "de": {
+    "more": "Und mehr…",
+    "compare": "Alle Funktionen vergleichen",
+    "mac": "Apple Chip · ab macOS 14.2 · Ohne Konto",
+    "free": [
+      "Musik, Liedtexte und Shazam",
+      "Ablage für 5 Dateien und AirDrop",
+      "Die letzten 25 Kopien",
+      "Notizen, Rechner und Umrechnungen",
+      "Kalender, Wetter und Timer",
+      "Claude Code und Codex im Blick",
+      "Mitteilungen und Schnellantworten",
+      "Batterien und Systemüberwachung",
+      "Befehlspalette wie bei Raycast",
+      "Lautstärke und Helligkeit"
+    ],
+    "pro": [
+      "Unbegrenzte Ablage und Zwischenablage",
+      "Pixelbegleiter und Spiele",
+      "Bildschirmaufnahme und Diktat",
+      "Anpassbare Widgets und Live-Ergebnisse",
+      "KI-Namen für kopierte Bilder",
+      "Besprechungsnotizen und Erinnerungen",
+      "Screenshots übersetzen und zusammenfassen",
+      "Lautstärke je App",
+      "Verschlüsselte 2FA-Codes und Privatmodus",
+      "Automationen und Smart Notch"
+    ],
+    "extraFree": [
+      "Befehlspalette wie bei Raycast",
+      "Raycast- und Rectangle-Fensterkürzel importieren",
+      "Browser-Videos mit Kapiteln, Teleprompter und Lupe",
+      "CPU, GPU, RAM, Speicher, Netzwerk und Temperatur überwachen",
+      "Schnellzugriff, Ruhezustand verhindern und Gesten"
+    ],
+    "extraPro": [
+      "Anpassbare Widgets und Live-Ergebnisse",
+      "Bildschirmaufnahme mit Systemton, KI-Namen für kopierte Bilder",
+      "Ordnerregeln, Temperatur- und App-Warnungen",
+      "Eigene Aktivitäten, GitHub-, GitLab- und Vercel-Meldungen und Betaversionen"
+    ],
+    "close": "Schließen",
+    "buy": "Dormer Pro holen",
+    "film": "Film ansehen",
+    "download": "Herunterladen",
+    "seen": "Bei"
+  },
+  "es": {
+    "more": "Y más…",
+    "compare": "Comparar todas las funciones",
+    "mac": "Chip de Apple · macOS 14.2 o posterior · Sin cuenta",
+    "free": [
+      "Música, letras y Shazam",
+      "Estante para 5 archivos y AirDrop",
+      "Últimas 25 copias",
+      "Notas, calculadora y conversiones",
+      "Calendario, tiempo y temporizador",
+      "Actividad de Claude Code y Codex",
+      "Notificaciones y respuestas rápidas",
+      "Baterías y rendimiento del Mac",
+      "Paleta de comandos como en Raycast",
+      "Volumen y brillo"
+    ],
+    "pro": [
+      "Estante y portapapeles ilimitados",
+      "Compañero pixelado y juegos",
+      "Grabación de pantalla y dictado",
+      "Widgets personalizables y resultados en directo",
+      "Nombres con IA para imágenes copiadas",
+      "Notas y recordatorios de reuniones",
+      "Traducción y resumen de capturas",
+      "Volumen por app",
+      "Códigos 2FA cifrados y modo privado",
+      "Automatizaciones y Smart Notch"
+    ],
+    "extraFree": [
+      "Paleta de comandos como en Raycast",
+      "Importación de atajos de ventanas de Raycast y Rectangle",
+      "Vídeos del navegador con capítulos, teleprompter y lupa",
+      "Supervisión de CPU, GPU, memoria, disco, red y temperatura",
+      "Accesos rápidos, gestos y bloqueo del reposo"
+    ],
+    "extraPro": [
+      "Widgets personalizables y resultados en directo",
+      "Grabación con audio del Mac y nombres de imágenes con IA",
+      "Reglas de carpetas y alertas de temperatura y consumo",
+      "Actividades personalizadas, avisos de GitHub, GitLab y Vercel y versiones beta"
+    ],
+    "close": "Cerrar",
+    "buy": "Conseguir Dormer Pro",
+    "film": "Ver el vídeo",
+    "download": "Descargar",
+    "seen": "En"
+  },
+  "it": {
+    "more": "E altro…",
+    "compare": "Confronta tutte le funzioni",
+    "mac": "Chip Apple · macOS 14.2 o successivo · Senza account",
+    "free": [
+      "Musica, testi e Shazam",
+      "Scaffale per 5 file e AirDrop",
+      "Ultime 25 copie",
+      "Note, calcolatrice e conversioni",
+      "Calendario, meteo e timer",
+      "Attività di Claude Code e Codex",
+      "Notifiche e risposte rapide",
+      "Batterie e monitoraggio del Mac",
+      "Palette di comandi come in Raycast",
+      "Volume e luminosità"
+    ],
+    "pro": [
+      "Scaffale e appunti illimitati",
+      "Compagno in pixel e giochi",
+      "Registrazione schermo e dettatura",
+      "Widget personalizzabili e risultati in diretta",
+      "Nomi con IA per le immagini copiate",
+      "Note e promemoria delle riunioni",
+      "Traduzione e sintesi degli screenshot",
+      "Volume per app",
+      "Codici 2FA cifrati e modalità privata",
+      "Automazioni e Smart Notch"
+    ],
+    "extraFree": [
+      "Palette di comandi come in Raycast",
+      "Importazione delle scorciatoie per le finestre da Raycast e Rectangle",
+      "Video del browser con capitoli, teleprompter e lente",
+      "Monitoraggio di CPU, GPU, memoria, disco, rete e temperatura",
+      "Comandi rapidi, gesti e blocco dello stop"
+    ],
+    "extraPro": [
+      "Widget personalizzabili e risultati in diretta",
+      "Registrazione con audio del Mac e nomi delle immagini con IA",
+      "Regole per le cartelle e avvisi di temperatura e consumo",
+      "Attività personalizzate, avvisi GitHub, GitLab e Vercel e versioni beta"
+    ],
+    "close": "Chiudi",
+    "buy": "Prendi Dormer Pro",
+    "film": "Guarda il video",
+    "download": "Scarica",
+    "seen": "Su"
+  },
+  "pt-BR": {
+    "more": "E mais…",
+    "compare": "Comparar todos os recursos",
+    "mac": "Chip Apple · macOS 14.2 ou posterior · Sem conta",
+    "free": [
+      "Música, letras e Shazam",
+      "Prateleira para 5 arquivos e AirDrop",
+      "Últimas 25 cópias",
+      "Notas, calculadora e conversões",
+      "Calendário, clima e temporizador",
+      "Atividade do Claude Code e Codex",
+      "Notificações e respostas rápidas",
+      "Baterias e monitoramento do Mac",
+      "Paleta de comandos como no Raycast",
+      "Volume e brilho"
+    ],
+    "pro": [
+      "Prateleira e área de transferência ilimitadas",
+      "Companheiro em pixels e jogos",
+      "Gravação de tela e ditado",
+      "Widgets personalizáveis e placares ao vivo",
+      "Nomes por IA para imagens copiadas",
+      "Notas e lembretes de reuniões",
+      "Tradução e resumo de capturas",
+      "Volume por app",
+      "Códigos 2FA criptografados e modo privado",
+      "Automações e Smart Notch"
+    ],
+    "extraFree": [
+      "Paleta de comandos como no Raycast",
+      "Importação de atalhos de janelas do Raycast e Rectangle",
+      "Vídeos do navegador com capítulos, teleprompter e lupa",
+      "Monitoramento de CPU, GPU, memória, disco, rede e temperatura",
+      "Atalhos, gestos e prevenção de repouso"
+    ],
+    "extraPro": [
+      "Widgets personalizáveis e placares ao vivo",
+      "Gravação com áudio do Mac e nomes de imagens com IA",
+      "Regras de pastas e alertas de temperatura e consumo",
+      "Atividades personalizadas, alertas do GitHub, GitLab e Vercel e versões beta"
+    ],
+    "close": "Fechar",
+    "buy": "Obter o Dormer Pro",
+    "film": "Ver o vídeo",
+    "download": "Baixar",
+    "seen": "Em"
+  },
+  "ru": {
+    "more": "И ещё…",
+    "compare": "Сравнить все функции",
+    "mac": "Чип Apple · macOS 14.2 и новее · Без регистрации",
+    "free": [
+      "Музыка, тексты песен и Shazam",
+      "Полка на 5 файлов и AirDrop",
+      "Последние 25 копий",
+      "Заметки, калькулятор и конвертация",
+      "Календарь, погода и таймер",
+      "Активность Claude Code и Codex",
+      "Уведомления и быстрые ответы",
+      "Батареи и мониторинг Mac",
+      "Палитра команд как в Raycast",
+      "Громкость и яркость"
+    ],
+    "pro": [
+      "Полка и буфер обмена без ограничений",
+      "Пиксельный питомец и игры",
+      "Запись экрана и диктовка",
+      "Настраиваемые виджеты и счёт матчей",
+      "ИИ даёт имена скопированным изображениям",
+      "Заметки и напоминания о встречах",
+      "Перевод и сводки снимков экрана",
+      "Громкость по приложениям",
+      "Зашифрованные коды 2FA и приватный режим",
+      "Автоматизация и Smart Notch"
+    ],
+    "extraFree": [
+      "Палитра команд как в Raycast",
+      "Импорт сочетаний клавиш для окон из Raycast и Rectangle",
+      "Видео из браузера с главами, телесуфлёр и лупа",
+      "Мониторинг процессора, графики, памяти, диска, сети и температуры",
+      "Быстрые команды, жесты и запрет сна"
+    ],
+    "extraPro": [
+      "Настраиваемые виджеты и счёт матчей",
+      "Запись с системным звуком и названия изображений с помощью ИИ",
+      "Правила для папок, предупреждения о перегреве и нагрузке",
+      "Свои действия, оповещения GitHub, GitLab и Vercel и бета-версии"
+    ],
+    "close": "Закрыть",
+    "buy": "Получить Dormer Pro",
+    "film": "Смотреть фильм",
+    "download": "Скачать",
+    "seen": "На"
+  },
+  "ja": {
+    "more": "さらに表示…",
+    "compare": "すべての機能を比較",
+    "mac": "Appleシリコン · macOS 14.2以降 · 登録不要",
+    "free": [
+      "音楽、歌詞、Shazam",
+      "ファイル5件のシェルフとAirDrop",
+      "直近25件のコピー履歴",
+      "メモ、電卓、単位変換",
+      "カレンダー、天気、タイマー",
+      "Claude CodeとCodexの動作状況",
+      "通知とクイック返信",
+      "バッテリーとMacの監視",
+      "Raycastのようなコマンドパレット",
+      "音量と明るさ"
+    ],
+    "pro": [
+      "無制限のシェルフとクリップボード",
+      "ピクセルの仲間とゲーム",
+      "画面収録と音声入力",
+      "カスタマイズ可能なウィジェットと試合速報",
+      "コピーした画像にAIが名前を付ける機能",
+      "会議メモとリマインダー",
+      "スクリーンショットの翻訳と要約",
+      "アプリ別の音量",
+      "暗号化された2FAコードとプライベートモード",
+      "自動化とSmart Notch"
+    ],
+    "extraFree": [
+      "Raycastのようなコマンドパレット",
+      "RaycastとRectangleからウインドウ操作のショートカットを読み込み",
+      "チャプター付きブラウザ動画、プロンプター、拡大鏡",
+      "CPU、GPU、メモリ、ディスク、ネットワーク、温度の監視",
+      "クイック操作、ジェスチャー、スリープ防止"
+    ],
+    "extraPro": [
+      "カスタマイズ可能なウィジェットと試合速報",
+      "Macの音声付き画面収録とAIによる画像の命名",
+      "フォルダのルールと高温・高負荷の警告",
+      "カスタムアクティビティ、GitHub・GitLab・Vercel通知、ベータ版"
+    ],
+    "close": "閉じる",
+    "buy": "Dormer Proを手に入れる",
+    "film": "動画を見る",
+    "download": "ダウンロード",
+    "seen": "掲載"
+  },
+  "zh-Hans": {
+    "more": "更多功能…",
+    "compare": "比较所有功能",
+    "mac": "Apple 芯片 · macOS 14.2 或更高版本 · 无需账户",
+    "free": [
+      "音乐、歌词和 Shazam",
+      "可存放 5 个文件的置物架和隔空投送",
+      "最近 25 条剪贴记录",
+      "笔记、计算器和单位换算",
+      "日历、天气和计时器",
+      "Claude Code 和 Codex 活动",
+      "通知和快速回复",
+      "电池与 Mac 性能监测",
+      "类似 Raycast 的命令面板",
+      "音量和亮度"
+    ],
+    "pro": [
+      "无限置物架和剪贴板",
+      "像素伙伴和游戏",
+      "屏幕录制和听写",
+      "可自定义的小组件和实时比分",
+      "AI 为复制的图片命名",
+      "会议笔记和提醒",
+      "截图翻译和摘要",
+      "单独调节各应用音量",
+      "加密的双重验证码和隐私模式",
+      "自动化和 Smart Notch"
+    ],
+    "extraFree": [
+      "类似 Raycast 的命令面板",
+      "从 Raycast 和 Rectangle 导入窗口快捷键",
+      "浏览器视频和章节、提词器、放大镜",
+      "监测 CPU、GPU、内存、磁盘、网络和温度",
+      "快捷操作、手势和防止休眠"
+    ],
+    "extraPro": [
+      "可自定义的小组件和实时比分",
+      "录制 Mac 系统声音和 AI 图片命名",
+      "文件夹规则、过热和高负载提醒",
+      "自定义活动、GitHub、GitLab 和 Vercel 提醒及测试版"
+    ],
+    "close": "关闭",
+    "buy": "获取 Dormer Pro",
+    "film": "观看影片",
+    "download": "下载",
+    "seen": "报道"
+  },
+  "hi": {
+    "more": "और भी…",
+    "compare": "सभी सुविधाओं की तुलना करें",
+    "mac": "Apple चिप · macOS 14.2 या नया · खाते की ज़रूरत नहीं",
+    "free": [
+      "संगीत, गाने के बोल और Shazam",
+      "5 फ़ाइलों की शेल्फ़ और AirDrop",
+      "पिछली 25 कॉपी",
+      "नोट्स, कैलकुलेटर और रूपांतरण",
+      "कैलेंडर, मौसम और टाइमर",
+      "Claude Code और Codex की गतिविधि",
+      "सूचनाएँ और तुरंत जवाब",
+      "बैटरी और Mac की निगरानी",
+      "Raycast जैसा कमांड पैलेट",
+      "आवाज़ और चमक"
+    ],
+    "pro": [
+      "असीमित शेल्फ़ और क्लिपबोर्ड",
+      "पिक्सेल साथी और गेम",
+      "स्क्रीन रिकॉर्डिंग और डिक्टेशन",
+      "मनचाहे विजेट और लाइव स्कोर",
+      "कॉपी की गई तस्वीरों के लिए AI से नाम",
+      "मीटिंग नोट्स और रिमाइंडर",
+      "स्क्रीनशॉट का अनुवाद और सारांश",
+      "हर ऐप की अलग आवाज़",
+      "एन्क्रिप्टेड 2FA कोड और निजी मोड",
+      "ऑटोमेशन और Smart Notch"
+    ],
+    "extraFree": [
+      "Raycast जैसा कमांड पैलेट",
+      "Raycast और Rectangle के विंडो शॉर्टकट आयात करें",
+      "अध्यायों वाले ब्राउज़र वीडियो, टेलीप्रॉम्प्टर और आवर्धक",
+      "CPU, GPU, मेमोरी, डिस्क, नेटवर्क और तापमान की निगरानी",
+      "त्वरित नियंत्रण, जेस्चर और स्लीप रोकना"
+    ],
+    "extraPro": [
+      "मनचाहे विजेट और लाइव स्कोर",
+      "Mac की आवाज़ के साथ रिकॉर्डिंग और AI से तस्वीरों के नाम",
+      "फ़ोल्डर नियम, तापमान और अधिक उपयोग की चेतावनी",
+      "कस्टम गतिविधियाँ, GitHub, GitLab और Vercel अलर्ट और बीटा संस्करण"
+    ],
+    "close": "बंद करें",
+    "buy": "Dormer Pro लें",
+    "film": "फ़िल्म देखें",
+    "download": "डाउनलोड",
+    "seen": "पर"
+  },
+  "ar": {
+    "more": "والمزيد…",
+    "compare": "قارن كل الميزات",
+    "mac": "شريحة Apple · ‏macOS 14.2 أو أحدث · بلا حساب",
+    "free": [
+      "الموسيقى والكلمات وShazam",
+      "رف لخمسة ملفات وAirDrop",
+      "آخر 25 نسخة",
+      "الملاحظات والحاسبة والتحويلات",
+      "التقويم والطقس والمؤقت",
+      "نشاط Claude Code وCodex",
+      "الإشعارات والردود السريعة",
+      "البطاريات ومراقبة أداء Mac",
+      "لوحة أوامر مثل Raycast",
+      "الصوت والسطوع"
+    ],
+    "pro": [
+      "رف وحافظة بلا حدود",
+      "رفيق بكسل وألعاب",
+      "تسجيل الشاشة والإملاء",
+      "أدوات قابلة للتخصيص ونتائج مباشرة",
+      "تسمية الصور المنسوخة بالذكاء الاصطناعي",
+      "ملاحظات الاجتماعات والتذكيرات",
+      "ترجمة لقطات الشاشة وتلخيصها",
+      "الصوت لكل تطبيق",
+      "رموز مصادقة ثنائية مشفرة ووضع خاص",
+      "الأتمتة وSmart Notch"
+    ],
+    "extraFree": [
+      "لوحة أوامر مثل Raycast",
+      "استيراد اختصارات النوافذ من Raycast وRectangle",
+      "فيديو المتصفح مع الفصول والملقن والعدسة المكبرة",
+      "مراقبة المعالج والرسوميات والذاكرة والقرص والشبكة والحرارة",
+      "تحكم سريع وإيماءات ومنع السكون"
+    ],
+    "extraPro": [
+      "أدوات قابلة للتخصيص ونتائج مباشرة",
+      "التسجيل مع صوت Mac وتسمية الصور بالذكاء الاصطناعي",
+      "قواعد المجلدات وتنبيهات الحرارة والاستهلاك",
+      "أنشطة مخصصة وتنبيهات GitHub وGitLab وVercel وإصدارات تجريبية"
+    ],
+    "close": "إغلاق",
+    "buy": "احصل على Dormer Pro",
+    "film": "شاهد الفيلم",
+    "download": "تنزيل",
+    "seen": "على"
+  }
+}
