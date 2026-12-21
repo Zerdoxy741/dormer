@@ -1,0 +1,102 @@
+<p>An AI assistant that sees your screen can explain the error, chart or page in front of you, without you copying anything. On a Mac, Siri AI, ChatGPT, Claude and Gemini can all do it, and so can Dormer, our notch app. They differ in what they look at: one window, an area you draw, or the whole display. This guide shows how to use each one, and how to keep private things out of the picture.</p>
+
+<h2 id="tldr">TL;DR</h2>
+<ul>
+<li>Siri AI is built into macOS 27, in beta. Press Command-Shift-Space to select a window and ask about it.</li>
+<li>In the ChatGPT app, press both Command keys to send the front window.</li>
+<li>In the Claude app, double-tap Option, then click a window or drag over an area.</li>
+<li>In the Gemini app, open the add menu and choose Share window.</li>
+<li>With Dormer Pro, turn on the eye in the notch, and a screenshot goes to Claude or ChatGPT with each question.</li>
+<li>All of them get a picture of what is on screen. Close or hide private windows first.</li>
+</ul>
+
+<h2 id="how">How does an AI assistant see your screen?</h2>
+<p>Most of these tools take a screenshot at the moment you ask, then send it with your question. The AI reads the picture, including the text in it. Some apps also collect the text of the window, even the part you have to scroll to.</p>
+<p>On macOS, an app from outside Apple needs your permission first. You give it in System Settings, under Privacy &amp; Security, then Screen &amp; System Audio Recording. Apple explains the steps on <a href="https://support.apple.com/guide/mac-help/control-access-screen-system-audio-recording-mchld6aa7d23/mac">Control access to screen and system audio recording on Mac</a>. You may have to quit and reopen the app afterwards.</p>
+<p>A few apps work differently and record your screen all day to build a searchable history. This guide covers only the ones that look when you ask.</p>
+
+<h2 id="siri">Can Siri see your Mac screen?</h2>
+<p>Yes, with Siri AI, the new version of Siri. It is in beta on macOS 27, for Macs with Apple silicon.</p>
+<ol>
+<li>Open System Settings, click Siri, then choose Try Siri AI (Beta) or Upgrade to Siri AI (Beta).</li>
+<li>Press Command-Shift-Space to select a window, or Command-Shift-6 to select part of the screen.</li>
+<li>Type your question in the Ask Siri field, or click one of the suggested actions.</li>
+</ol>
+<p>Your Mac and Siri must use the same supported language. Apple also sets daily limits on some requests, and there can be a waitlist. The details are on <a href="https://support.apple.com/guide/mac-help/siri-ai-mac-screen-iphmk4p88mkuky/mac">Learn about what's on your Mac screen</a>.</p>
+
+<h2 id="chatgpt">How do you show your screen to ChatGPT on Mac?</h2>
+<p>The current ChatGPT app calls this an Appshot. Bring the window to the front and press both Command keys together. ChatGPT receives an image of that window, plus the text the app makes available. You can change the shortcut in the app's settings. OpenAI describes it on its <a href="https://learn.chatgpt.com/docs/appshots">Appshots</a> page.</p>
+<p>If your app is named ChatGPT Classic, click the plus button in the message bar, point to Take Screenshot, then pick a window or a screen.</p>
+
+<h2 id="claude-gemini">What about Claude and Gemini?</h2>
+<p>In the Claude app, this is part of quick entry. Double-tap the Option key, then click a window to attach it, or drag to capture an area. It works on every Claude plan, including the free one, as long as the app is running. Anthropic's guide is <a href="https://support.claude.com/en/articles/12626668-use-quick-entry-with-claude-desktop-on-mac">Use quick entry with Claude Desktop on Mac</a>.</p>
+<p>In the Gemini app, press Option-Space, open the menu to add files and tools, then choose Share window. Google lists the steps on <a href="https://support.google.com/gemini/answer/17011627?hl=en">Use the Gemini app on Mac</a>.</p>
+
+<figure><img src="/blog/ai-assistant-sees-screen-mac/window-area-screen.jpg" alt="Three Mac screens showing what an AI can receive: one window, an area drawn with the mouse, or the whole screen" width="1600" height="900" loading="lazy" decoding="async"></figure>
+
+<h2 id="notch">How do you ask about your screen from the notch?</h2>
+<p><a href="https://dormernotch.com/">Dormer</a> is our app. It turns the MacBook notch into a small panel, and its AI tab has a question field for Claude or ChatGPT. This part belongs to Dormer Pro (€@PRO@, one-time, with a 14-day trial).</p>
+<ol>
+<li>Open the notch, go to the AI tab and choose Claude or ChatGPT.</li>
+<li>Click the eye next to the field. It is off by default. The first time, macOS asks for the Screen Recording permission.</li>
+<li>Type your question and press Return. If you leave the field empty, Dormer asks the AI to explain what you're looking at.</li>
+</ol>
+<p>Dormer takes one screenshot of the display where your pointer is. It leaves its own panel out, so the open notch hides nothing. The answer appears in the notch, above the app you were using. While the eye stays on, each new question sends a new screenshot. Click it again to stop.</p>
+
+<figure><img src="/blog/ai-assistant-sees-screen-mac/ask-from-notch.jpg" alt="The MacBook notch open over a chart, with a question about the screen, a short answer and an eye icon that is turned on" width="1600" height="900" loading="lazy" decoding="async"></figure>
+
+<p>To send less, open Settings, then AI, and turn on Crop the screenshot before sending. The screenshot then opens in the notch. You drag over the part that matters, and only that part leaves your Mac.</p>
+<p>There is no API key to paste. Dormer uses the official tools, Claude Code for Claude and Codex for ChatGPT, signed in with your own account. Your account needs access to them, and their usage limits apply. If you use coding agents too, our <a href="/compare/">comparison of Mac notch apps</a> shows which ones follow them.</p>
+
+<h2 id="compare">Which AI assistant should you use for your screen?</h2>
+<p>We checked this table against each company's own pages on December 21, 2026.</p>
+<div class="tbl"><table>
+<thead><tr><th>Assistant</th><th>What it sees</th><th>How you ask</th><th>Cost</th></tr></thead>
+<tbody>
+<tr><td>Siri AI (beta)</td><td>A window or an area</td><td>Command-Shift-Space or Command-Shift-6</td><td>Included with macOS 27</td></tr>
+<tr><td>ChatGPT</td><td>The front window and its text</td><td>Both Command keys</td><td>Depends on your ChatGPT plan</td></tr>
+<tr><td>Claude</td><td>A window or an area</td><td>Double-tap Option</td><td>Works with the free plan</td></tr>
+<tr><td>Gemini</td><td>A shared window</td><td>Option-Space, then Share window</td><td>Free app</td></tr>
+<tr><td><a href="https://dormernotch.com/">Dormer</a></td><td>The whole display, or a cropped area</td><td>The eye in the notch</td><td>Dormer Pro, €@PRO@ once, plus your Claude or ChatGPT account</td></tr>
+</tbody></table></div>
+<p>If you are on macOS 27, try Siri AI first, since there is nothing to install. If you already pay for ChatGPT or Claude, use its own app. Dormer makes sense when you want both in one place and prefer to keep your current window in front.</p>
+
+<h2 id="privacy">Is it safe to let an AI see your screen?</h2>
+<p>A screenshot shows everything in the frame, such as an open email, a bank balance or a client's name. With ChatGPT, Claude and Gemini, the picture goes to the company's servers. Dormer sends it from your Mac to Anthropic or OpenAI, with no Dormer server in between.</p>
+<ul>
+<li>Share one window or a cropped area when you can, not the whole screen.</li>
+<li>Close password managers, private messages and work files that are under a confidentiality rule.</li>
+<li>Check how long the service keeps chats. OpenAI, for example, says a deleted chat is scheduled for permanent deletion within 30 days, with some exceptions, on <a href="https://help.openai.com/en/articles/9268871">Data retention in the ChatGPT macOS app</a>.</li>
+<li>To stop an app from seeing your screen, turn it off in Screen &amp; System Audio Recording.</li>
+</ul>
+
+<h2 id="questions">What can you ask about your screen?</h2>
+<p>Short questions work, because the AI already has the context. For example:</p>
+<ul>
+<li>"What does this error mean, and what should I try first?"</li>
+<li>"Sum up this chart in two sentences."</li>
+<li>"Which setting on this page turns off the sound?"</li>
+<li>"Translate the text in this window."</li>
+</ul>
+<p>Zoom in if the text is small, since a large screen shrunk into one image gets hard to read. The AI can also misread a number, so check figures before you reuse them.</p>
+
+<h2 id="faq">FAQ</h2>
+<h3>Is there an AI that can see my screen on Mac?</h3>
+<p>Yes. Siri AI on macOS 27, ChatGPT, Claude and Gemini can all look at a window when you ask. Dormer Pro sends a screenshot to Claude or ChatGPT from the notch.</p>
+<h3>Does the AI watch my screen all the time?</h3>
+<p>Not with the methods in this guide. Each one takes a picture when you ask. Other apps record in the background, so read an app's privacy page before you allow it.</p>
+<h3>Can I ask about my screen for free?</h3>
+<p>Yes. Siri AI comes with macOS 27, and the Claude and Gemini apps have free versions that accept a window.</p>
+<h3>Why can't the AI see my screen?</h3>
+<p>The permission is usually missing. Open System Settings, then Privacy &amp; Security, then Screen &amp; System Audio Recording, and turn on the app. Then quit it and open it again.</p>
+<h3>Does Dormer need an API key to see my screen?</h3>
+<p>No. It uses your own Claude or ChatGPT account through Claude Code or Codex. Asking questions from the notch is part of Dormer Pro.</p>
+
+<h2 id="sources">Sources</h2>
+<ul>
+<li><a href="https://support.apple.com/guide/mac-help/siri-ai-mac-screen-iphmk4p88mkuky/mac">Learn about what's on your Mac screen, Apple Support</a></li>
+<li><a href="https://support.apple.com/en-us/127893">How to get Siri AI, Apple Support</a></li>
+<li><a href="https://learn.chatgpt.com/docs/appshots">Appshots, OpenAI</a></li>
+<li><a href="https://support.claude.com/en/articles/12626668-use-quick-entry-with-claude-desktop-on-mac">Use quick entry with Claude Desktop on Mac, Anthropic</a></li>
+<li><a href="https://support.google.com/gemini/answer/17011627?hl=en">Use the Gemini app on Mac, Google</a></li>
+</ul>
