@@ -12,7 +12,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent / "docs"
 SITE = "https://dormernotch.com"
 UPDATED = {"en": "Updated November 26, 2026", "fr": "Mis à jour le 26 novembre 2026"}
-UPDATED_PRIVACY = {"en": "Updated December 19, 2026", "fr": "Mis à jour le 19 décembre 2026"}
+UPDATED_PRIVACY = {"en": "Updated December 21, 2026", "fr": "Mis à jour le 21 décembre 2026"}
 UPDATED_TERMS = {"en": "Updated December 13, 2026", "fr": "Mis à jour le 13 décembre 2026"}
 CHANGELOG_CSS = ".rel .sum code{color:var(--ink);display:block;width:fit-content;max-width:100%;box-sizing:border-box;margin-top:4px;user-select:all}"
 PRESS_CSS = """.shots{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px;margin-top:16px}
@@ -229,6 +229,20 @@ PRIVACY = {
 <p><strong>Rien d'autre :</strong> pas d'identifiant, pas de numéro de série, pas de nom, pas de réglages. Le service ne fait qu'ajouter 1 à un compteur du jour (par exemple « 26 novembre : 12 Mac actifs »). Ton adresse IP sert seulement à limiter les envois contre le spam et n'est pas enregistrée. Il est donc impossible de savoir qui a envoyé quoi, ni de relier deux jours entre eux. <a href="https://github.com/Zerdoxy741/dormer/tree/main/source">Le code est public.</a></p>
 <p><strong>Pour couper :</strong> <strong>Réglages › À propos › Aide › Envoyer des statistiques anonymes</strong>.</p>
 
+<h2 id="village">Le village (facultatif)</h2>
+<p>Rien ne part tant que tu ne rejoins pas le village. Ta progression se calcule sur ton Mac, et tu peux en profiter sans t'inscrire.</p>
+<ul>
+<li><strong>Ce que tes voisins voient :</strong> ta maison, ses décorations et ton compagnon. Ton niveau aussi, sauf si tu le masques. Ton pseudo, ta collection et tes succès mis en avant n'apparaissent que si tu le choisis.</li>
+<li><strong>Ce qui n'est jamais envoyé en clair :</strong> tes heures, tes séances, tes fichiers, tes apps, tes titres de musique et ton presse-papiers. Pour le projet du village, ton Mac envoie seulement 0, 1 ou 2 étoiles par jour.</li>
+<li><strong>Les gestes :</strong> le serveur garde qui a aimé, arrosé ou écrit à qui. Le détail par jour s'efface après une dizaine de jours, les cartes postales après 60 jours. Un voisin que tu bloques n'en est pas averti.</li>
+<li><strong>Tes visites :</strong> le serveur garde la date de ta dernière visite, pour libérer ta place après 7 jours. Personne d'autre ne la voit.</li>
+<li><strong>Les favoris :</strong> ils restent sur ton Mac. Quand Dormer demande de leurs nouvelles, il ne dit pas qui les demande.</li>
+<li><strong>La sauvegarde :</strong> ta progression est chiffrée sur ton Mac avant d'être envoyée. Le serveur ne garde pas la clé. Tu peux la supprimer dans Mon profil.</li>
+<li><strong>iCloud (facultatif) :</strong> seule la clé de ton profil passe par ton iCloud, pour retrouver ta maison sur tes autres Mac. Garde ton code de récupération pour toi : il ouvre ton profil.</li>
+<li><strong>Quitter le village :</strong> ta maison, ta fiche et ton courrier sont effacés aussitôt. La sauvegarde reste jusqu'à ce que tu la supprimes.</li>
+<li><strong>Où :</strong> un service hébergé par Cloudflare. Ton adresse IP sert seulement à limiter le nombre de demandes par minute. Elle n'est pas enregistrée.</li>
+</ul>
+
 <h2>Le site dormernotch.com</h2>
 <p>Le site utilise Cloudflare Web Analytics pour compter ses visites : nombre de pages vues, pays, navigateur, site d'où vient le visiteur. Il n'y a ni cookie ni suivi d'une page à l'autre ou d'un site à l'autre, et aucune donnée n'est utilisée pour te reconnaître ni pour de la publicité. On ne voit que des totaux.</p>
 <p>En bas de l'accueil, les badges des sites qui présentent Dormer (comme MacTools Pro) sont chargés depuis ces sites : ils voient l'adresse IP utilisée pour se connecter, comme pour toute image d'un autre site.</p>
@@ -342,6 +356,20 @@ PRIVACY = {
 </ul>
 <p><strong>Nothing else:</strong> no identifier, no serial number, no name, no settings. The service only adds 1 to a counter for the day (for example "November 26: 12 active Macs"). Your IP address is only used to limit sends against spam and isn't stored. So there is no way to know who sent what, or to link two days together. <a href="https://github.com/Zerdoxy741/dormer/tree/main/source">The code is public.</a></p>
 <p><strong>To turn it off:</strong> <strong>Settings › About › Help › Send anonymous statistics</strong>.</p>
+
+<h2 id="village">The village (optional)</h2>
+<p>Nothing is sent until you join the village. Your progress is worked out on your Mac, and you can enjoy it without joining.</p>
+<ul>
+<li><strong>What your neighbors see:</strong> your house, its decorations and your companion. Your level too, unless you hide it. Your nickname, your collection and your highlighted achievements only show if you choose to.</li>
+<li><strong>What is never sent in the clear:</strong> your hours, your sessions, your files, your apps, your song titles and your clipboard. For the village project, your Mac only sends 0, 1 or 2 stars per day.</li>
+<li><strong>Gestures:</strong> the server keeps who liked, watered or wrote to whom. The daily detail is erased after about ten days, postcards after 60 days. A neighbor you block isn't told.</li>
+<li><strong>Your visits:</strong> the server keeps the date of your last visit, to free your spot after 7 days. No one else sees it.</li>
+<li><strong>Favorites:</strong> they stay on your Mac. When Dormer asks for news about them, it doesn't say who is asking.</li>
+<li><strong>Backup:</strong> your progress is encrypted on your Mac before it's sent. The server doesn't keep the key. You can delete the backup in My profile.</li>
+<li><strong>iCloud (optional):</strong> only your profile key goes through your iCloud, so your other Macs can find your house. Keep your recovery code to yourself: it opens your profile.</li>
+<li><strong>Leaving the village:</strong> your house, your card and your mail are erased right away. The backup stays until you delete it.</li>
+<li><strong>Where:</strong> a service hosted by Cloudflare. Your IP address is only used to limit the number of requests per minute. It isn't stored.</li>
+</ul>
 
 <h2>The dormernotch.com website</h2>
 <p>The website uses Cloudflare Web Analytics to count visits: page views, country, browser, referring site. There are no cookies and no tracking across pages or sites, and no data is used to recognize you or for ads. Only totals are visible.</p>

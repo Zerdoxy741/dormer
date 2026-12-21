@@ -3431,5 +3431,19 @@
  "site.blog-ai-assistant-sees-screen-mac.40a74e1a2f": "<span>© 2026 Dormer</span> <a href=\"/\">Dormerに戻る</a> <a href=\"/blog/\">ブログ</a> <a href=\"/compare/\">ノッチアプリを比較</a> <a href=\"/changelog/\">バージョン</a> <a href=\"/privacy/\">プライバシー</a> <a href=\"https://github.com/Zerdoxy741/dormer\">GitHub</a>",
  "site.blog.b385a4539d": "<a href=\"/blog/ai-assistant-sees-screen-mac/\">Mac の画面を見て答える AI アシスタント：5つの選択肢</a>",
  "site.blog.3d084504aa": "画面を見られる AI アシスタントなら、いま見ているものを説明してくれます。Mac で Siri AI、ChatGPT、Claude、Gemini、またはノッチから使う方法を紹介します。",
- "site.blog.a9e459ec67": "2026年12月21日"
+ "site.blog.a9e459ec67": "2026年12月21日",
+ "site.privacy.ce684f847d": "2026年12月21日更新",
+ "site.privacy.07ee09a47d": "村（任意）",
+ "site.privacy.4e0ea0b0eb": "村に参加するまで、何も送信されません。進行状況は Mac 上で計算され、参加しなくても楽しめます。",
+ "site.privacy.fb36fa1edc": "<strong>隣人に見えるもの:</strong> あなたの家、その飾り、そして相棒。非表示にしない限り、レベルも見えます。ニックネーム、コレクション、注目の実績は、表示を選んだときだけ見えます。",
+ "site.privacy.e67adf798d": "<strong>暗号化せずに送信されることのないもの:</strong> 利用時間、セッション、ファイル、アプリ、曲名、クリップボード。村のプロジェクトのために Mac が送るのは、1 日に 0、1、2 個の星だけです。",
+ "site.privacy.7668c19beb": "<strong>やりとり:</strong> サーバーには、誰が誰に「いいね」、水やり、ポストカードを送ったかが残ります。日ごとの記録は約 10 日後に、ポストカードは 60 日後に削除されます。ブロックした隣人に通知は届きません。",
+ "site.privacy.73a4b0eaca": "<strong>訪問:</strong> サーバーは最後に訪れた日付を保存し、7 日後に場所を空けるために使います。ほかの人には見えません。",
+ "site.privacy.a10386b8a4": "<strong>お気に入り:</strong> Mac だけに保存されます。Dormer が近況を問い合わせるとき、誰からの問い合わせかは伝えません。",
+ "site.privacy.df3b2ba785": "<strong>バックアップ:</strong> 進行状況は、送信前に Mac 上で暗号化されます。サーバーは鍵を保存しません。バックアップは「マイプロフィール」で削除できます。",
+ "site.privacy.22c515ae2b": "<strong>iCloud（任意）:</strong> iCloud を通るのはプロフィールの鍵だけで、ほかの Mac から家を見つけるために使います。復旧コードは人に教えないでください。プロフィールを開けるコードです。",
+ "site.privacy.70e5e256ff": "<strong>村を離れるとき:</strong> 家、カード、郵便はすぐに削除されます。バックアップは、削除するまで残ります。",
+ "site.privacy.21e52eacb0": "<strong>場所:</strong> Cloudflare 上のサービスです。IP アドレスは 1 分あたりのリクエスト数を制限するためだけに使われ、保存されません。",
+ "site.privacy.3e39a487ca": "Dormer からのお知らせ",
+ "site.privacy.41b1292868": "Dormer Pro を購入すると、支払い時に拒否のチェックを入れない限り、Dormer から新着情報やお得な案内がメールで届くことがあります。<a href=\"/news/\">サイト</a>でも登録できます。重要なお知らせ（セキュリティ、大きな問題、ライセンス）は、新着情報を受け取らない購入者にも送信されます。配信は Brevo（フランスの会社）を通じて行われ、メールアドレスと、入力した場合は名前が保存されます。すべてのメールに登録解除のリンクがあり、info@dormernotch.com への連絡でも解除できます。問題の報告に添えられたアドレスが、このために使われることはありません。"
 }

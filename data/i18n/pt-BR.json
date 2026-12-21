@@ -3431,5 +3431,19 @@
  "site.blog-ai-assistant-sees-screen-mac.40a74e1a2f": "<span>© 2026 Dormer</span> <a href=\"/\">Voltar ao Dormer</a> <a href=\"/blog/\">Blog</a> <a href=\"/compare/\">Comparar apps para o notch</a> <a href=\"/changelog/\">Versões</a> <a href=\"/privacy/\">Privacidade</a> <a href=\"https://github.com/Zerdoxy741/dormer\">GitHub</a>",
  "site.blog.b385a4539d": "<a href=\"/blog/ai-assistant-sees-screen-mac/\">Assistente de IA que vê sua tela no Mac: 5 opções</a>",
  "site.blog.3d084504aa": "Um assistente de IA que vê sua tela pode explicar o que você está olhando. Como fazer no Mac com Siri AI, ChatGPT, Claude, Gemini ou pelo notch.",
- "site.blog.a9e459ec67": "21 de dezembro de 2026"
+ "site.blog.a9e459ec67": "21 de dezembro de 2026",
+ "site.privacy.ce684f847d": "Atualizado em 21 de dezembro de 2026",
+ "site.privacy.07ee09a47d": "A vila (opcional)",
+ "site.privacy.4e0ea0b0eb": "Nada é enviado enquanto você não entra na vila. Seu progresso é calculado no seu Mac, e você pode aproveitá-lo sem entrar.",
+ "site.privacy.fb36fa1edc": "<strong>O que seus vizinhos veem:</strong> sua casa, a decoração dela e seu companheiro. Seu nível também, a menos que você o oculte. Seu apelido, sua coleção e suas conquistas em destaque só aparecem se você quiser.",
+ "site.privacy.e67adf798d": "<strong>O que nunca é enviado sem criptografia:</strong> seus horários, suas sessões, seus arquivos, seus apps, os títulos das suas músicas e sua área de transferência. Para o projeto da vila, seu Mac envia só 0, 1 ou 2 estrelas por dia.",
+ "site.privacy.7668c19beb": "<strong>Os gestos:</strong> o servidor guarda quem curtiu, regou ou escreveu para quem. O detalhe por dia é apagado depois de uns dez dias, e os cartões-postais depois de 60 dias. Um vizinho que você bloqueia não é avisado.",
+ "site.privacy.73a4b0eaca": "<strong>Suas visitas:</strong> o servidor guarda a data da sua última visita, para liberar seu lugar depois de 7 dias. Ninguém mais a vê.",
+ "site.privacy.a10386b8a4": "<strong>Os favoritos:</strong> ficam no seu Mac. Quando o Dormer pede notícias deles, não diz quem está pedindo.",
+ "site.privacy.df3b2ba785": "<strong>O backup:</strong> seu progresso é criptografado no seu Mac antes de ser enviado. O servidor não guarda a chave. Você pode apagar o backup em Meu perfil.",
+ "site.privacy.22c515ae2b": "<strong>iCloud (opcional):</strong> só a chave do seu perfil passa pelo seu iCloud, para que seus outros Macs encontrem sua casa. Guarde seu código de recuperação só para você: ele abre seu perfil.",
+ "site.privacy.70e5e256ff": "<strong>Sair da vila:</strong> sua casa, sua ficha e sua correspondência são apagadas na hora. O backup fica até você apagá-lo.",
+ "site.privacy.21e52eacb0": "<strong>Onde:</strong> um serviço hospedado pela Cloudflare. Seu endereço IP serve só para limitar o número de pedidos por minuto. Ele não é guardado.",
+ "site.privacy.3e39a487ca": "Novidades do Dormer",
+ "site.privacy.41b1292868": "Se você compra o Dormer Pro, o Dormer pode enviar por e-mail suas novidades e ofertas, a menos que você marque a caixa de recusa no pagamento. Você também pode se inscrever no <a href=\"/news/\">site</a>. Avisos importantes (segurança, um problema grave, sua licença) são enviados aos clientes mesmo sem essas novidades. O envio passa pela Brevo (uma empresa francesa), que guarda seu endereço de e-mail e, se você informou, seu nome. Todo e-mail tem um link para cancelar a inscrição, e você também pode escrever para info@dormernotch.com. O endereço anexado a um relatório de problema nunca é usado para isso."
 }

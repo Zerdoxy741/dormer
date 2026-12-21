@@ -3431,5 +3431,19 @@
  "site.blog-ai-assistant-sees-screen-mac.40a74e1a2f": "<span>© 2026 Dormer</span> <a href=\"/\">Torna a Dormer</a> <a href=\"/blog/\">Blog</a> <a href=\"/compare/\">Confronta le app per il notch</a> <a href=\"/changelog/\">Versioni</a> <a href=\"/privacy/\">Privacy</a> <a href=\"https://github.com/Zerdoxy741/dormer\">GitHub</a>",
  "site.blog.b385a4539d": "<a href=\"/blog/ai-assistant-sees-screen-mac/\">Un assistente IA che vede il tuo schermo su Mac: 5 opzioni</a>",
  "site.blog.3d084504aa": "Un assistente IA che vede il tuo schermo può spiegarti ciò che stai guardando. Come fare su Mac con Siri AI, ChatGPT, Claude, Gemini o dal notch.",
- "site.blog.a9e459ec67": "21 dicembre 2026"
+ "site.blog.a9e459ec67": "21 dicembre 2026",
+ "site.privacy.ce684f847d": "Aggiornato il 21 dicembre 2026",
+ "site.privacy.07ee09a47d": "Il villaggio (facoltativo)",
+ "site.privacy.4e0ea0b0eb": "Non parte nulla finché non entri nel villaggio. I tuoi progressi si calcolano sul tuo Mac e puoi goderteli senza iscriverti.",
+ "site.privacy.fb36fa1edc": "<strong>Cosa vedono i tuoi vicini:</strong> la tua casa, le sue decorazioni e il tuo compagno. Anche il tuo livello, a meno che tu non lo nasconda. Il tuo nickname, la tua collezione e i tuoi obiettivi in evidenza compaiono solo se lo scegli tu.",
+ "site.privacy.e67adf798d": "<strong>Cosa non viene mai inviato in chiaro:</strong> i tuoi orari, le tue sessioni, i tuoi file, le tue app, i titoli della tua musica e i tuoi appunti. Per il progetto del villaggio, il tuo Mac invia solo 0, 1 o 2 stelle al giorno.",
+ "site.privacy.7668c19beb": "<strong>I gesti:</strong> il server conserva chi ha messo mi piace, annaffiato o scritto a chi. Il dettaglio giornaliero si cancella dopo una decina di giorni, le cartoline dopo 60 giorni. Un vicino che blocchi non viene avvisato.",
+ "site.privacy.73a4b0eaca": "<strong>Le tue visite:</strong> il server conserva la data della tua ultima visita, per liberare il tuo posto dopo 7 giorni. Nessun altro la vede.",
+ "site.privacy.a10386b8a4": "<strong>I preferiti:</strong> restano sul tuo Mac. Quando Dormer chiede loro notizie, non dice chi le chiede.",
+ "site.privacy.df3b2ba785": "<strong>Il backup:</strong> i tuoi progressi vengono cifrati sul tuo Mac prima di essere inviati. Il server non conserva la chiave. Puoi eliminare il backup in Il mio profilo.",
+ "site.privacy.22c515ae2b": "<strong>iCloud (facoltativo):</strong> solo la chiave del tuo profilo passa dal tuo iCloud, così gli altri tuoi Mac ritrovano la tua casa. Tieni per te il codice di recupero: apre il tuo profilo.",
+ "site.privacy.70e5e256ff": "<strong>Lasciare il villaggio:</strong> la tua casa, la tua scheda e la tua posta vengono cancellate subito. Il backup resta finché non lo elimini.",
+ "site.privacy.21e52eacb0": "<strong>Dove:</strong> un servizio ospitato da Cloudflare. Il tuo indirizzo IP serve solo a limitare il numero di richieste al minuto. Non viene conservato.",
+ "site.privacy.3e39a487ca": "Le novità di Dormer",
+ "site.privacy.41b1292868": "Se acquisti Dormer Pro, Dormer può inviarti per e-mail novità e offerte, a meno che tu non spunti la casella di rifiuto al pagamento. Puoi anche iscriverti sul <a href=\"/news/\">sito</a>. I messaggi importanti (sicurezza, un problema grave, la tua licenza) vengono inviati ai clienti anche senza queste novità. L’invio passa da Brevo (un’azienda francese), che conserva il tuo indirizzo e-mail e, se l’hai dato, il tuo nome. Ogni e-mail contiene un link per disiscriversi, e puoi anche scrivere a info@dormernotch.com. L’indirizzo allegato a una segnalazione non viene mai usato per questo."
 }

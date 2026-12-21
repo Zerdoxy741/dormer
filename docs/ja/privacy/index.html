@@ -104,7 +104,7 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
 <header><div class="wrap narrow">
   <h1>プライバシー</h1>
   <p class="lead">Dormer はほとんどすべてを Mac の中に留めます。何がいつ外に出るのかを、ここに正確に書きます。</p>
-  <p class="updated">Updated December 19, 2026</p>
+  <p class="updated">2026年12月21日更新</p>
 </div></header>
 <main class="wrap narrow doc">
 <section>
@@ -183,6 +183,20 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
 <p><strong>それ以外は何も送りません:</strong> 識別子も、シリアル番号も、名前も、設定もありません。サービスは、その日のカウンタに 1 を足すだけです（たとえば「11月26日: アクティブな Mac 12 台」）。IP アドレスはスパム対策の送信制限にのみ使われ、保存されません。したがって、誰が何を送ったかも、2 日分を結びつけることもできません。<a href="https://github.com/Zerdoxy741/dormer/tree/main/source">コードは公開されています。</a></p>
 <p><strong>オフにするには:</strong> <strong>設定 › 情報 › ヘルプ › 匿名の統計を送信</strong></p>
 
+<h2 id="village">村（任意）</h2>
+<p>村に参加するまで、何も送信されません。進行状況は Mac 上で計算され、参加しなくても楽しめます。</p>
+<ul>
+<li><strong>隣人に見えるもの:</strong> あなたの家、その飾り、そして相棒。非表示にしない限り、レベルも見えます。ニックネーム、コレクション、注目の実績は、表示を選んだときだけ見えます。</li>
+<li><strong>暗号化せずに送信されることのないもの:</strong> 利用時間、セッション、ファイル、アプリ、曲名、クリップボード。村のプロジェクトのために Mac が送るのは、1 日に 0、1、2 個の星だけです。</li>
+<li><strong>やりとり:</strong> サーバーには、誰が誰に「いいね」、水やり、ポストカードを送ったかが残ります。日ごとの記録は約 10 日後に、ポストカードは 60 日後に削除されます。ブロックした隣人に通知は届きません。</li>
+<li><strong>訪問:</strong> サーバーは最後に訪れた日付を保存し、7 日後に場所を空けるために使います。ほかの人には見えません。</li>
+<li><strong>お気に入り:</strong> Mac だけに保存されます。Dormer が近況を問い合わせるとき、誰からの問い合わせかは伝えません。</li>
+<li><strong>バックアップ:</strong> 進行状況は、送信前に Mac 上で暗号化されます。サーバーは鍵を保存しません。バックアップは「マイプロフィール」で削除できます。</li>
+<li><strong>iCloud（任意）:</strong> iCloud を通るのはプロフィールの鍵だけで、ほかの Mac から家を見つけるために使います。復旧コードは人に教えないでください。プロフィールを開けるコードです。</li>
+<li><strong>村を離れるとき:</strong> 家、カード、郵便はすぐに削除されます。バックアップは、削除するまで残ります。</li>
+<li><strong>場所:</strong> Cloudflare 上のサービスです。IP アドレスは 1 分あたりのリクエスト数を制限するためだけに使われ、保存されません。</li>
+</ul>
+
 <h2>dormernotch.com のウェブサイト</h2>
 <p>このサイトは訪問数を数えるために Cloudflare Web Analytics を使っています。ページビュー、国、ブラウザ、参照元サイトが対象です。Cookie も、ページやサイトをまたぐ追跡もなく、あなたを識別したり広告に使ったりするデータはありません。見えるのは合計だけです。</p>
 <p>ホームページの下部にある、Dormer を紹介しているサイト（MacTools Pro など）のバッジは、それぞれのサイトから読み込まれます。他のサイトの画像と同じく、接続に使われた IP アドレスがそのサイトに見えます。</p>
@@ -210,8 +224,8 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
 <li><strong>いっしょに聴く・近くに共有:</strong> Mac どうしがローカルネットワークまたは Bluetooth で、暗号化して直接通信します。サーバは使いません。近くの Mac には、だれが共有しているかわかるよう、あなたの Mac の名前が表示されます。</li>
 </ul>
 
-<h2 id="news">News from Dormer</h2>
-<p>If you buy Dormer Pro, Dormer may email you its news and offers, unless you tick the opt-out box at checkout. You can also sign up on <a href="/news/">the site</a>. Important notices (security, a major problem, your licence) are sent to customers even without that news. Emails are sent through Brevo (a French company), which keeps your email address and, if you gave it, your name. Every news email has an unsubscribe link, and you can also write to info@dormernotch.com. The address attached to a problem report is never used for this.</p>
+<h2 id="news">Dormer からのお知らせ</h2>
+<p>Dormer Pro を購入すると、支払い時に拒否のチェックを入れない限り、Dormer から新着情報やお得な案内がメールで届くことがあります。<a href="/news/">サイト</a>でも登録できます。重要なお知らせ（セキュリティ、大きな問題、ライセンス）は、新着情報を受け取らない購入者にも送信されます。配信は Brevo（フランスの会社）を通じて行われ、メールアドレスと、入力した場合は名前が保存されます。すべてのメールに登録解除のリンクがあり、info@dormernotch.com への連絡でも解除できます。問題の報告に添えられたアドレスが、このために使われることはありません。</p>
 <h2>あなたの権利</h2>
 <p>診断の閲覧・訂正・削除はいつでも依頼できます。<a href="mailto:info@dormernotch.com">info@dormernotch.com</a> に、署名（診断ウィンドウに表示）または使用したメールアドレスを添えて連絡してください。新しい署名が必要なら、Dormer の設定をリセットしてください。データ保護当局に苦情を申し立てることもできます。</p>
 <p>同じアドレスに連絡すれば、処理への異議、処理の制限、持ち運びできる形式でのデータの受け取りも求められます。</p>

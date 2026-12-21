@@ -3431,5 +3431,19 @@
  "site.blog-ai-assistant-sees-screen-mac.40a74e1a2f": "<span>© 2026 Dormer</span> <a href=\"/\">返回 Dormer</a> <a href=\"/blog/\">博客</a> <a href=\"/compare/\">刘海应用对比</a> <a href=\"/changelog/\">版本</a> <a href=\"/privacy/\">隐私</a> <a href=\"https://github.com/Zerdoxy741/dormer\">GitHub</a>",
  "site.blog.b385a4539d": "<a href=\"/blog/ai-assistant-sees-screen-mac/\">能看到 Mac 屏幕的 AI 助手：5 种选择</a>",
  "site.blog.3d084504aa": "能看到屏幕的 AI 助手可以为你解释眼前的内容。本文介绍如何在 Mac 上使用 Siri AI、ChatGPT、Claude、Gemini，或直接从刘海提问。",
- "site.blog.a9e459ec67": "2026年12月21日"
+ "site.blog.a9e459ec67": "2026年12月21日",
+ "site.privacy.ce684f847d": "更新于 2026 年 12 月 21 日",
+ "site.privacy.07ee09a47d": "村庄（可选）",
+ "site.privacy.4e0ea0b0eb": "在你加入村庄之前，不会发送任何内容。你的进度在你的 Mac 上计算，不加入也能享受。",
+ "site.privacy.fb36fa1edc": "<strong>邻居能看到什么：</strong>你的房子、装饰和伙伴。还有你的等级，除非你把它隐藏。你的昵称、收藏和精选成就只有在你选择显示时才会出现。",
+ "site.privacy.e67adf798d": "<strong>绝不会以明文发送的内容：</strong>你的时间、专注次数、文件、应用、歌曲标题和剪贴板。对于村庄项目，你的 Mac 每天只发送 0、1 或 2 颗星。",
+ "site.privacy.7668c19beb": "<strong>互动：</strong>服务器会保存谁给谁点赞、浇水或写信。每日明细约十天后删除，明信片 60 天后删除。被你屏蔽的邻居不会收到通知。",
+ "site.privacy.73a4b0eaca": "<strong>你的来访：</strong>服务器会保存你上次来访的日期，以便在 7 天后腾出你的位置。其他人都看不到。",
+ "site.privacy.a10386b8a4": "<strong>收藏的邻居：</strong>只保存在你的 Mac 上。Dormer 查询他们的近况时，不会说明是谁在查询。",
+ "site.privacy.df3b2ba785": "<strong>备份：</strong>你的进度在发送前就在你的 Mac 上加密。服务器不保存密钥。你可以在“我的资料”中删除备份。",
+ "site.privacy.22c515ae2b": "<strong>iCloud（可选）：</strong>只有你的资料密钥会经过你的 iCloud，让你的其他 Mac 找到你的房子。请勿把恢复代码告诉他人：它能打开你的资料。",
+ "site.privacy.70e5e256ff": "<strong>离开村庄：</strong>你的房子、名片和信件会立即删除。备份会保留，直到你将其删除。",
+ "site.privacy.21e52eacb0": "<strong>在哪里：</strong>由 Cloudflare 托管的服务。你的 IP 地址只用于限制每分钟的请求次数，不会被保存。",
+ "site.privacy.3e39a487ca": "Dormer 的最新消息",
+ "site.privacy.41b1292868": "如果你购买 Dormer Pro，Dormer 可能会通过电子邮件向你发送新消息和优惠，除非你在付款时勾选拒绝选项。你也可以在<a href=\"/news/\">网站</a>上订阅。重要通知（安全、重大问题、你的许可证）即使不订阅也会发送给客户。邮件通过 Brevo（一家法国公司）发送，它会保存你的电子邮件地址，以及你提供的姓名。每封邮件都有退订链接，你也可以写信至 info@dormernotch.com。问题报告中附带的地址绝不会用于此目的。"
 }
