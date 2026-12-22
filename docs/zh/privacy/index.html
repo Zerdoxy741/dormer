@@ -104,7 +104,7 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
 <header><div class="wrap narrow">
   <h1>隐私</h1>
   <p class="lead">Dormer 把几乎所有内容都留在你的 Mac 上。下面准确说明哪些内容会离开，以及何时离开。</p>
-  <p class="updated">更新于 2026 年 12 月 21 日</p>
+  <p class="updated">更新于 2026年12月23日</p>
 </div></header>
 <main class="wrap narrow doc">
 <section>
@@ -124,10 +124,10 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
 <li><strong>自动化（可选）：</strong>用于在“信息”中发送回复，以及读取和控制浏览器中播放的音乐。</li>
 <li><strong>位置（可选）：</strong>用于天气和礼拜时间，精确到约 1 公里。时间由你的 Mac 计算。</li>
 <li><strong>摄像头（可选）：</strong>用于镜子功能，仅在打开时启用。</li>
-<li><strong>通讯录（可选）：</strong>用于显示来电者照片，仅在通话期间。</li>
+<li><strong>通讯录（可选）：</strong>用于显示来电者的照片（仅在通话期间），以及 iMessage 对话中的姓名。</li>
 <li><strong>照片（可选）：</strong>用于显示你在照片小组件中选择的相簿。任何内容都不会离开你的 Mac。</li>
 <li><strong>桌面和文稿文件夹（可选）：</strong>用于发现新的截屏，仅当你开启该选项时。</li>
-<li><strong>完全磁盘访问权限（可选）：</strong>让清理功能（Dormer Pro）查看更多文件夹。它只读取名称和大小。</li>
+<li><strong>完全磁盘访问权限（可选）：</strong>让清理功能（Dormer Pro）查看更多文件夹：在那里它只读取名称和大小。如果你开启相应选项，也用于显示你的全部 iMessage 和 WhatsApp 消息。</li>
 <li><strong>蓝牙和本地网络：</strong>用于 AirPods 动画，以及查找附近运行 Dormer 的 Mac（一起听）。</li>
 <li><strong>屏幕录制（可选）：</strong>仅用于给提问附上截屏、窗口切换器和程序坞中的窗口预览（保存在内存中）、录制屏幕（视频保存在你的 Mac 上），或在“它会看你的屏幕”开启时供桌宠使用。最后这种情况下，由 Apple 的设备端 AI 在你的 Mac 上描述图像，然后忘掉它：不会发送任何内容。预览和桌宠看屏幕默认关闭。</li>
 </ul>
@@ -182,6 +182,20 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
 </ul>
 <p><strong>仅此而已：</strong>没有标识符、没有序列号、没有姓名、没有设置。该服务只是让当天的计数加 1（例如“11 月 26 日：12 台活跃的 Mac”）。你的 IP 地址只用于限制发送次数以防垃圾信息，不会被保存。因此无法得知是谁发送了什么，也无法把两天的数据关联起来。<a href="https://github.com/Zerdoxy741/dormer/tree/main/source">代码是公开的。</a></p>
 <p><strong>关闭方法：</strong><strong>设置 › 关于 › 帮助 › 发送匿名统计</strong>。</p>
+
+<h2 id="messages">信息：iMessage 和 WhatsApp</h2>
+<ul>
+<li><strong>起初：</strong>信息标签页显示以通知形式收到的消息。它们会加密保存在你的 Mac 上 7 天，密钥存放在钥匙串中。</li>
+<li><strong>全部消息（可选）：</strong>Dormer 读取“信息”和 WhatsApp 应用保存在你 Mac 上的内容，绝不写入。每个应用需单独开启。</li>
+<li><strong>Dormer 收到什么：</strong>什么都没有。你的消息、联系人和文件不会经过任何 Dormer 服务器。你的回复通过“信息”或 WhatsApp 发出。</li>
+<li><strong>WhatsApp Web（可选）：</strong>Dormer 像浏览器一样加载 web.whatsapp.com。因此 WhatsApp 会看到你的 IP 地址，你的 Mac 也会出现在已关联的设备中。会话保存在你的 Mac 上，可在“设置 › 信息”中删除。</li>
+<li><strong>通过 WhatsApp Web 发送（可选，默认关闭）：</strong>Dormer 在隐藏页面中打开对话，代你输入并发送。它只为此读取该页面。WhatsApp 不允许这样做：风险见使用条款。</li>
+</ul>
+
+<h2 id="icloud">iCloud 同步（可选）</h2>
+<p>默认关闭。开启后，你选择的内容会经过你的私人 iCloud，供你的其他 Mac 使用：笔记、计时器、文本模板、桌宠、窗口配置、自动化和设置。Dormer 的开发者无法访问。</p>
+<p>内容在离开你的 Mac 前会加密，之后在 Apple 端也会加密。只有开启了 iCloud 高级数据保护，才是端到端加密。Apple 可以看到每个项目的类型及其更改时间。</p>
+<p>密码、验证码、许可证、与 AI 的对话、消息和文件绝不会发送。剪贴板历史也不会，除非你要求同步已固定的文本。你可以在“设置 › 通用”中从 iCloud 删除全部内容。</p>
 
 <h2 id="village">村庄（可选）</h2>
 <p>在你加入村庄之前，不会发送任何内容。你的进度在你的 Mac 上计算，不加入也能享受。</p>

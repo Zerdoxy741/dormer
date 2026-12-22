@@ -1,0 +1,110 @@
+<p>Verification codes on Mac can fill themselves in. When a code arrives in Messages or Mail, click the field on the sign-in page and pick the code your Mac suggests. If nothing shows up, the cause is often text forwarding on your iPhone or the browser you use. This guide covers the setup, the fixes, authenticator codes in the Passwords app, and how to copy a code from the notch.</p>
+
+<h2 id="tldr">TL;DR</h2>
+<ul>
+<li>To get text codes on your Mac, turn on Messages in iCloud, or Text Message Forwarding on your iPhone.</li>
+<li>Safari suggests the code in the sign-in field. Click it and it's filled in.</li>
+<li>Since macOS Tahoe 26, codes from Messages can also fill in Chrome and other browsers.</li>
+<li>Your Mac can delete the message once the code is used, with the Delete After Use setting.</li>
+<li>Dormer, our free app, shows incoming codes in the notch with a button that copies them, whatever browser you use.</li>
+</ul>
+
+<h2 id="get-codes">How do you get verification codes on your Mac?</h2>
+<p>Codes sent by text go to your iPhone first. For your Mac to see them, both devices need the same Apple Account. Then you have two options:</p>
+<ul>
+<li>Turn on Messages in iCloud on both devices. Text forwarding is included.</li>
+<li>Or, on the iPhone, open Settings, tap Apps, then Messages, then Text Message Forwarding, and switch on your Mac.</li>
+</ul>
+<p>Apple lists the steps in <a href="https://support.apple.com/en-us/102545">Forward text messages from your iPhone to other devices</a>. Your iPhone has to be on and connected, because it receives the text before your Mac does.</p>
+<p>Codes sent by email need no iPhone. Add the account to the Mail app and they arrive like any other email.</p>
+
+<figure><img src="/blog/verification-codes-mac/code-autofill.jpg" alt="An iPhone receives a text with a verification code, and the same code is suggested under the sign-in field on a MacBook" width="1600" height="900" loading="lazy" decoding="async"></figure>
+
+<h2 id="autofill">How do you autofill verification codes in Safari?</h2>
+<ol>
+<li>Sign in to the website in Safari, up to the step that asks for a code.</li>
+<li>Wait for the message to arrive on your Mac.</li>
+<li>Click the code field. Safari suggests the code it found.</li>
+<li>Click the suggestion to fill it in.</li>
+</ol>
+<p>Apple describes this in <a href="https://support.apple.com/guide/safari/autofill-security-codes-from-your-iphone-ibrwa4a6c6c6/mac">Autofill security codes from your iPhone in Safari on Mac</a>. It also works with codes received in the Mail app, but not with email you only read in a browser tab or in another mail app.</p>
+
+<h2 id="chrome">Do verification codes autofill in Chrome on Mac?</h2>
+<p>They can, on a recent macOS. For years this was limited to Safari. <a href="https://www.macrumors.com/2025/06/12/ios-26-macos-tahoe-expand-one-time-code-autofill/">MacRumors reported</a> that macOS Tahoe 26 extended it to Google Chrome and other browsers, for codes that arrive in Messages.</p>
+<p>It is less predictable than in Safari. On Google's own forum, a Chrome user reports that <a href="https://support.google.com/chrome/thread/381294925/">it worked briefly, then stopped</a>. On macOS Sequoia or earlier, plan on copying the code by hand, or finish the sign-in in Safari.</p>
+
+<h2 id="notch">How do you copy a code from the notch?</h2>
+<p><a href="https://dormernotch.com/">Dormer</a> is our app. It turns the MacBook notch into a small panel where your notifications show up. When one contains a verification code, a button with the code appears next to it. This part is free.</p>
+<ol>
+<li>Install Dormer and give it Accessibility access, which it needs to read notifications.</li>
+<li>When the code arrives, click the blue button in the notch.</li>
+<li>Go to the sign-in field and press Command-V.</li>
+</ol>
+<p>Dormer copies the code and doesn't fill it in for you, so you still paste it yourself. In exchange, it doesn't depend on your browser. It works with any app that sends a notification containing the code, such as Messages, Mail or another mail app.</p>
+
+<figure><img src="/blog/verification-codes-mac/notch-code.jpg" alt="A message banner dropping from the MacBook notch with a blue button that copies the verification code" width="1600" height="900" loading="lazy" decoding="async"></figure>
+
+<p>A copied code doesn't stay around. Dormer clears it from the clipboard after 30 seconds, unless you copied something else in the meantime. Messages with a code are also left out of its notification history.</p>
+<p>The option is called Verification codes, in Settings, then Notifications. If you turn off Show content there, the text of the message is hidden but the code button stays, so turn off both before you share your screen. The notch also stays quiet when the app that received the code is already in front, or when your Mac is locked.</p>
+<p>Curious what else fits up there? See our <a href="/blog/reply-to-messages-mac/">guide to replying to messages on Mac</a>.</p>
+
+<h2 id="authenticator">Can your Mac generate verification codes?</h2>
+<p>Yes, and you don't need your phone for it. Many websites accept codes from an authenticator app instead of a text. The Passwords app on your Mac can create them:</p>
+<ol>
+<li>On the website, turn on two-factor authentication and choose an authenticator app. Pick the option to enter a setup key and copy it.</li>
+<li>Open Passwords on your Mac and select the account for that website.</li>
+<li>Click Edit, then Set Up Code. Paste the key and click Use Setup Key.</li>
+<li>Click the verification code to copy it, then paste it on the website to finish.</li>
+</ol>
+<p>Next time you sign in, your Mac suggests the code. If it doesn't, copy it from the Passwords app. Apple's page is <a href="https://support.apple.com/guide/passwords/verification-codes-mchl873a6e72/mac">Automatically fill verification codes on Mac</a>.</p>
+<p>Dormer Pro (€@PRO@, one-time, with a 14-day trial) has a Codes tab that does the same job from the notch. You add accounts with a QR code or import them from Google Authenticator, 2FAS or Aegis. The codes sit behind Touch ID or your password, and the secrets stay in this Mac's Keychain. They don't sync, so keep your backup codes. If you want your codes on your iPhone too, Passwords is the better pick.</p>
+
+<h2 id="compare">Which option should you use?</h2>
+<div class="tbl"><table>
+<thead><tr><th>Option</th><th>Codes it handles</th><th>Where it works</th><th>Cost</th></tr></thead>
+<tbody>
+<tr><td>Safari AutoFill</td><td>Messages and Mail</td><td>Safari</td><td>Free, built in</td></tr>
+<tr><td>AutoFill in other browsers</td><td>Messages</td><td>macOS Tahoe 26 or later, varies by browser</td><td>Free, built in</td></tr>
+<tr><td>Passwords app</td><td>Authenticator codes</td><td>Suggested when you sign in, or copied</td><td>Free, built in</td></tr>
+<tr><td><a href="https://dormernotch.com/">Dormer</a></td><td>Any notification with a code</td><td>Everywhere you can paste</td><td>Free, Dormer Pro €@PRO@ once for the Codes tab</td></tr>
+</tbody></table></div>
+
+<h2 id="delete">How do you delete verification codes automatically?</h2>
+<p>Old codes pile up fast in Messages. Your Mac can remove them for you:</p>
+<ol>
+<li>Open System Settings, then General.</li>
+<li>Click AutoFill &amp; Passwords.</li>
+<li>Under Verification Codes, turn on Delete After Use.</li>
+</ol>
+<p>This applies to messages and emails whose code was filled in with AutoFill. If you type or paste the code, the message stays. The <a href="https://support.apple.com/guide/iphone/automatically-fill-in-verification-codes-ipha6173c19f/ios">iPhone has the same setting</a>, also under General.</p>
+
+<h2 id="not-working">Why are verification codes not showing up on your Mac?</h2>
+<p>Check these in order:</p>
+<ul>
+<li>Open Messages on your Mac. If the text isn't there, the problem is forwarding. Check that both devices use the same Apple Account.</li>
+<li>If your Mac isn't listed under Text Message Forwarding, turn iMessage off and on again on the iPhone.</li>
+<li>If the text is there but nothing is suggested, try the same sign-in in Safari. If it works, your browser is the cause.</li>
+<li>For email codes, check that the message is in the Mail app. If you're waiting on it, choose Mailbox, then Get All New Mail.</li>
+<li>If you filter unknown senders in Messages, look for the code in that list.</li>
+</ul>
+<p>One more thing about safety: never give a code to someone who calls or writes to ask for it. If you receive a code you didn't request, someone may be trying to sign in with your password. Change it on the website itself, and don't use a link from the message.</p>
+
+<h2 id="faq">FAQ</h2>
+<h3>How do I get text verification codes on my Mac?</h3>
+<p>Use the same Apple Account on your iPhone and Mac, then turn on Messages in iCloud, or Text Message Forwarding in the Messages settings of your iPhone.</p>
+<h3>Why does my Mac not autofill verification codes?</h3>
+<p>Either the message didn't reach your Mac, or your browser doesn't show the suggestion. Look in Messages first, then try the same page in Safari.</p>
+<h3>Can I autofill codes from Gmail on Mac?</h3>
+<p>Yes, if you add your Gmail account to Apple's Mail app. A code you only see in the Gmail website isn't picked up by AutoFill.</p>
+<h3>Where are verification codes in the Passwords app?</h3>
+<p>Open Passwords and select Codes in the sidebar, or open the account they belong to. Click a code to copy it.</p>
+<h3>Is copying codes with Dormer free?</h3>
+<p>Yes. The button that copies a code from a notification is part of the free version. The Codes tab for authenticator codes is part of Dormer Pro.</p>
+
+<h2 id="sources">Sources</h2>
+<ul>
+<li><a href="https://support.apple.com/guide/safari/autofill-security-codes-from-your-iphone-ibrwa4a6c6c6/mac">Autofill security codes from your iPhone in Safari on Mac, Apple Support</a></li>
+<li><a href="https://support.apple.com/guide/passwords/verification-codes-mchl873a6e72/mac">Automatically fill verification codes on Mac, Apple Support</a></li>
+<li><a href="https://support.apple.com/en-us/102545">Forward text messages from your iPhone to other devices, Apple Support</a></li>
+<li><a href="https://www.macrumors.com/2025/06/12/ios-26-macos-tahoe-expand-one-time-code-autofill/">iOS 26 and macOS Tahoe Expand AutoFill Feature for One-Time Codes, MacRumors</a></li>
+</ul>

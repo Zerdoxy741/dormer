@@ -105,7 +105,7 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
 <header><div class="wrap narrow">
   <h1>Privacy</h1>
   <p class="lead">Dormer keeps almost everything on your Mac. Here is exactly what leaves it, and when.</p>
-  <p class="updated">Updated December 21, 2026</p>
+  <p class="updated">Updated December 23, 2026</p>
 </div></header>
 <main class="wrap narrow doc">
 <section>
@@ -125,10 +125,10 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
 <li><strong>Automation (optional):</strong> to send a reply in Messages and to read and control music playing in a browser.</li>
 <li><strong>Location (optional):</strong> for the weather and prayer times, rounded to about 1 km. Your Mac calculates the times.</li>
 <li><strong>Camera (optional):</strong> for the mirror, on only while it is open.</li>
-<li><strong>Contacts (optional):</strong> for the photo of the person calling you, only during the call.</li>
+<li><strong>Contacts (optional):</strong> for the photo of the person calling you, only during the call, and for the names in your iMessage chats.</li>
 <li><strong>Photos (optional):</strong> to show the album you pick in the Photo widget. Nothing leaves your Mac.</li>
 <li><strong>Desktop and Documents folders (optional):</strong> to spot your new screenshots, only if you turn the option on.</li>
-<li><strong>Full Disk Access (optional):</strong> so Cleanup (Dormer Pro) can see more folders. It reads only names and sizes.</li>
+<li><strong>Full Disk Access (optional):</strong> so Cleanup (Dormer Pro) can see more folders: there, it reads only names and sizes. Also to show all your iMessage and WhatsApp messages, if you turn that option on.</li>
 <li><strong>Bluetooth and local network:</strong> for the AirPods animation and to find nearby Macs running Dormer (Listen together).</li>
 <li><strong>Screen recording (optional):</strong> only to attach a screenshot to a question, for window previews in the switcher and the Dock (kept in memory), to record your screen (the video is saved on your Mac), or with "It looks at your screen" for the companion. In that last case, Apple's on-device AI describes the image on your Mac, then forgets it: nothing is sent. Previews and the companion's screen view are off by default.</li>
 </ul>
@@ -183,6 +183,20 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
 </ul>
 <p><strong>Nothing else:</strong> no identifier, no serial number, no name, no settings. The service only adds 1 to a counter for the day (for example "November 26: 12 active Macs"). Your IP address is only used to limit sends against spam and isn't stored. So there is no way to know who sent what, or to link two days together. <a href="https://github.com/Zerdoxy741/dormer/tree/main/source">The code is public.</a></p>
 <p><strong>To turn it off:</strong> <strong>Settings › About › Help › Send anonymous statistics</strong>.</p>
+
+<h2 id="messages">Messages: iMessage and WhatsApp</h2>
+<ul>
+<li><strong>At first:</strong> the Messages tab shows the messages that arrive as notifications. They are kept for 7 days on your Mac, encrypted, with the key in the Keychain.</li>
+<li><strong>All your messages (optional):</strong> Dormer reads what the Messages and WhatsApp apps keep on your Mac, and never writes to it. You turn it on separately for each app.</li>
+<li><strong>What Dormer receives:</strong> nothing. Your messages, contacts and files don't go through any Dormer server. Your replies go out through Messages or WhatsApp.</li>
+<li><strong>WhatsApp Web (optional):</strong> Dormer loads web.whatsapp.com, like a browser. So WhatsApp sees your IP address, and your Mac appears in your linked devices. The session stays on your Mac; you can delete it in Settings › Messages.</li>
+<li><strong>Send with WhatsApp Web (optional, off at first):</strong> Dormer opens the chat in a hidden page, types and sends for you. It reads that page only to do this. WhatsApp doesn't authorize it: the risks are in the terms of use.</li>
+</ul>
+
+<h2 id="icloud">iCloud Sync (optional)</h2>
+<p>It is off at first. If you turn it on, what you choose goes through your private iCloud so your other Macs can find it: notes, timer, text templates, companion, window profiles, automations and settings. The maker of Dormer can't access it.</p>
+<p>The content is encrypted on your Mac before it leaves, then at Apple. It is end-to-end encrypted only if you turned on Advanced Data Protection for iCloud. Apple can see the type of each item and when it changed.</p>
+<p>Passwords, codes, licenses, AI conversations, messages and files are never sent. Neither is the clipboard history, except the text you pinned, if you ask for it. You can erase everything from iCloud in Settings › General.</p>
 
 <h2 id="village">The village (optional)</h2>
 <p>Nothing is sent until you join the village. Your progress is worked out on your Mac, and you can enjoy it without joining.</p>

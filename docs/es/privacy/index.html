@@ -104,7 +104,7 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
 <header><div class="wrap narrow">
   <h1>Privacidad</h1>
   <p class="lead">Dormer guarda casi todo en tu Mac. Aquí tienes exactamente qué sale de él y cuándo.</p>
-  <p class="updated">Actualizado el 21 de diciembre de 2026</p>
+  <p class="updated">Actualizado el 23 de diciembre de 2026</p>
 </div></header>
 <main class="wrap narrow doc">
 <section>
@@ -124,10 +124,10 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
 <li><strong>Automatización (opcional):</strong> para enviar una respuesta en Mensajes y para leer y controlar la música de un navegador.</li>
 <li><strong>Ubicación (opcional):</strong> para el tiempo y los horarios de oración, redondeada a 1 km aproximadamente. Tu Mac calcula los horarios.</li>
 <li><strong>Cámara (opcional):</strong> para el espejo, encendida solo mientras está abierto.</li>
-<li><strong>Contactos (opcional):</strong> para la foto de quien te llama, solo durante la llamada.</li>
+<li><strong>Contactos (opcional):</strong> para la foto de la persona que te llama, solo durante la llamada, y para los nombres en tus chats de iMessage.</li>
 <li><strong>Fotos (opcional):</strong> para mostrar el álbum que elijas en el widget Foto. Nada sale de tu Mac.</li>
 <li><strong>Carpetas Escritorio y Documentos (opcional):</strong> para detectar tus nuevas capturas de pantalla, solo si activas la opción.</li>
-<li><strong>Acceso total al disco (opcional):</strong> para que Limpieza (Dormer Pro) vea más carpetas. Solo lee nombres y tamaños.</li>
+<li><strong>Acceso total al disco (opcional):</strong> para que Limpieza (Dormer Pro) vea más carpetas: ahí solo lee nombres y tamaños. También para mostrar todos tus mensajes de iMessage y WhatsApp, si activas esa opción.</li>
 <li><strong>Bluetooth y red local:</strong> para la animación de los AirPods y para encontrar Mac cercanos que ejecuten Dormer (Escuchar juntos).</li>
 <li><strong>Grabación de pantalla (opcional):</strong> solo para adjuntar una captura a una pregunta, para las vistas previas de ventanas en el selector y en el Dock (en memoria), para grabar tu pantalla (el video se guarda en tu Mac) o, con «Mira tu pantalla», para la mascota. En este último caso, la IA de Apple en el dispositivo describe la imagen en tu Mac y luego la olvida: no se envía nada. Las vistas previas y la mirada de la mascota a la pantalla están desactivadas por defecto.</li>
 </ul>
@@ -182,6 +182,20 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
 </ul>
 <p><strong>Nada más:</strong> ningún identificador, ningún número de serie, ningún nombre, ningún ajuste. El servicio solo suma 1 a un contador del día (por ejemplo «26 de noviembre: 12 Mac activos»). Tu dirección IP solo se usa para limitar los envíos contra el spam y no se guarda. Por tanto, no hay forma de saber quién envió qué ni de vincular dos días. <a href="https://github.com/Zerdoxy741/dormer/tree/main/source">El código es público.</a></p>
 <p><strong>Para desactivarlas:</strong> <strong>Ajustes › Acerca de › Ayuda › Enviar estadísticas anónimas</strong>.</p>
+
+<h2 id="messages">Mensajes: iMessage y WhatsApp</h2>
+<ul>
+<li><strong>Al principio:</strong> la pestaña Mensajes muestra los mensajes que llegan como notificación. Se guardan 7 días en tu Mac, cifrados, con la clave en el Llavero.</li>
+<li><strong>Todos tus mensajes (opcional):</strong> Dormer lee lo que las apps Mensajes y WhatsApp guardan en tu Mac, sin escribir nunca en ello. Lo activas por separado para cada app.</li>
+<li><strong>Lo que recibe Dormer:</strong> nada. Tus mensajes, contactos y archivos no pasan por ningún servidor de Dormer. Tus respuestas salen por Mensajes o por WhatsApp.</li>
+<li><strong>WhatsApp Web (opcional):</strong> Dormer carga web.whatsapp.com, como un navegador. WhatsApp ve entonces tu dirección IP, y tu Mac aparece en tus dispositivos vinculados. La sesión se queda en tu Mac; puedes borrarla en Ajustes › Mensajes.</li>
+<li><strong>Enviar con WhatsApp Web (opcional, desactivado al principio):</strong> Dormer abre el chat en una página oculta, escribe y envía por ti. Solo lee esa página para eso. WhatsApp no lo autoriza: los riesgos están en las condiciones de uso.</li>
+</ul>
+
+<h2 id="icloud">Sincronización con iCloud (opcional)</h2>
+<p>Al principio está desactivada. Si la activas, lo que elijas pasa por tu iCloud privado para que tus otros Mac lo encuentren: notas, temporizador, plantillas de texto, mascota, perfiles de ventanas, automatizaciones y ajustes. El creador de Dormer no tiene acceso.</p>
+<p>El contenido se cifra en tu Mac antes de salir y luego en Apple. Solo está cifrado de extremo a extremo si activaste la protección de datos avanzada de iCloud. Apple puede ver el tipo de cada elemento y cuándo cambió.</p>
+<p>Las contraseñas, los códigos, las licencias, las conversaciones con la IA, los mensajes y los archivos no se envían nunca. Tampoco el historial del portapapeles, salvo los textos que hayas fijado, si lo pides. Puedes borrar todo de iCloud en Ajustes › General.</p>
 
 <h2 id="village">El pueblo (opcional)</h2>
 <p>No se envía nada mientras no te unas al pueblo. Tu progreso se calcula en tu Mac y puedes disfrutarlo sin unirte.</p>

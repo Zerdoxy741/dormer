@@ -12,8 +12,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent / "docs"
 SITE = "https://dormernotch.com"
 UPDATED = {"en": "Updated November 26, 2026", "fr": "Mis à jour le 26 novembre 2026"}
-UPDATED_PRIVACY = {"en": "Updated December 21, 2026", "fr": "Mis à jour le 21 décembre 2026"}
-UPDATED_TERMS = {"en": "Updated December 13, 2026", "fr": "Mis à jour le 13 décembre 2026"}
+UPDATED_PRIVACY = {"en": "Updated December 23, 2026", "fr": "Mis à jour le 23 décembre 2026"}
+UPDATED_TERMS = {"en": "Updated December 23, 2026", "fr": "Mis à jour le 23 décembre 2026"}
 CHANGELOG_CSS = ".rel .sum code{color:var(--ink);display:block;width:fit-content;max-width:100%;box-sizing:border-box;margin-top:4px;user-select:all}"
 PRESS_CSS = """.shots{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px;margin-top:16px}
 .shots figure{margin:0}.shots img{width:100%;height:auto;border-radius:10px;border:1px solid var(--line);display:block}
@@ -170,10 +170,10 @@ PRIVACY = {
 <li><strong>Automatisation (facultatif) :</strong> pour envoyer une réponse dans Messages et pour lire et contrôler la musique d'un navigateur.</li>
 <li><strong>Position (facultatif) :</strong> pour la météo et les horaires de prière, arrondie à environ 1 km. Les horaires sont calculés sur ton Mac.</li>
 <li><strong>Caméra (facultatif) :</strong> pour le miroir, allumée seulement tant qu'il est ouvert.</li>
-<li><strong>Contacts (facultatif) :</strong> pour la photo de la personne qui t'appelle, seulement pendant l'appel.</li>
+<li><strong>Contacts (facultatif) :</strong> pour la photo de la personne qui t'appelle, seulement pendant l'appel, et pour les noms dans tes discussions iMessage.</li>
 <li><strong>Photos (facultatif) :</strong> pour montrer l'album que tu choisis dans le widget Photo. Rien ne quitte ton Mac.</li>
 <li><strong>Dossiers Bureau et Documents (facultatif) :</strong> pour repérer tes nouvelles captures d'écran, seulement si tu actives l'option.</li>
-<li><strong>Accès complet au disque (facultatif) :</strong> pour que le Ménage (Dormer Pro) voie plus de dossiers. Il lit seulement les noms et les tailles.</li>
+<li><strong>Accès complet au disque (facultatif) :</strong> pour que le Ménage (Dormer Pro) voie plus de dossiers : il y lit seulement les noms et les tailles. Et pour montrer tous tes messages iMessage et WhatsApp, si tu allumes cette option.</li>
 <li><strong>Bluetooth et réseau local :</strong> pour l'animation de tes AirPods et pour trouver les Mac proches qui ont Dormer (Écouter ensemble).</li>
 <li><strong>Enregistrement de l'écran (facultatif) :</strong> seulement pour joindre une capture à une question, pour les aperçus des fenêtres dans le sélecteur et le Dock (gardés en mémoire), pour enregistrer ton écran (la vidéo est enregistrée sur ton Mac), ou avec « Il regarde ton écran » pour le compagnon. Dans ce dernier cas, l'image est décrite par l'IA d'Apple directement sur ton Mac, puis oubliée : rien n'est envoyé. Les aperçus et le regard du compagnon sont désactivés par défaut.</li>
 </ul>
@@ -228,6 +228,20 @@ PRIVACY = {
 </ul>
 <p><strong>Rien d'autre :</strong> pas d'identifiant, pas de numéro de série, pas de nom, pas de réglages. Le service ne fait qu'ajouter 1 à un compteur du jour (par exemple « 26 novembre : 12 Mac actifs »). Ton adresse IP sert seulement à limiter les envois contre le spam et n'est pas enregistrée. Il est donc impossible de savoir qui a envoyé quoi, ni de relier deux jours entre eux. <a href="https://github.com/Zerdoxy741/dormer/tree/main/source">Le code est public.</a></p>
 <p><strong>Pour couper :</strong> <strong>Réglages › À propos › Aide › Envoyer des statistiques anonymes</strong>.</p>
+
+<h2 id="messages">Messages : iMessage et WhatsApp</h2>
+<ul>
+<li><strong>Au départ :</strong> l'onglet Messages montre les messages reçus en notification. Ils sont gardés 7 jours sur ton Mac, chiffrés, avec la clé dans le Trousseau.</li>
+<li><strong>Tous tes messages (option) :</strong> Dormer lit ce que les apps Messages et WhatsApp gardent sur ton Mac, sans jamais y écrire. Tu l'allumes séparément pour chacune.</li>
+<li><strong>Ce que Dormer reçoit :</strong> rien. Tes messages, tes contacts et tes fichiers ne passent par aucun serveur de Dormer. Tes réponses partent par Messages ou par WhatsApp.</li>
+<li><strong>WhatsApp Web (option) :</strong> Dormer charge web.whatsapp.com, comme un navigateur. WhatsApp voit donc ton adresse IP, et ton Mac apparaît dans tes appareils connectés. La session reste sur ton Mac ; tu peux l'effacer dans Réglages › Messages.</li>
+<li><strong>Envoyer par WhatsApp Web (option, éteinte au départ) :</strong> Dormer ouvre la discussion dans une page cachée, écrit et envoie à ta place. Il ne lit cette page que pour ça. WhatsApp ne l'autorise pas : les risques sont dans les conditions d'utilisation.</li>
+</ul>
+
+<h2 id="icloud">La synchronisation iCloud (option)</h2>
+<p>Elle est éteinte au départ. Si tu l'allumes, ce que tu choisis passe par ton iCloud privé pour que tes autres Mac le retrouvent : notes, minuteur, modèles de texte, compagnon, profils de fenêtres, automatisations et réglages. Dormer n'y a pas accès.</p>
+<p>Le contenu est chiffré sur ton Mac avant de partir, puis chez Apple. Il ne l'est de bout en bout que si tu as activé la protection avancée des données d'iCloud. Apple peut voir la sorte de chaque élément et la date de ses changements.</p>
+<p>Mots de passe, codes, licences, conversations avec l'IA, messages et fichiers ne partent jamais. L'historique du presse-papiers non plus, sauf les textes que tu as épinglés, si tu le demandes. Tu peux tout effacer d'iCloud dans Réglages › Général.</p>
 
 <h2 id="village">Le village (facultatif)</h2>
 <p>Rien ne part tant que tu ne rejoins pas le village. Ta progression se calcule sur ton Mac, et tu peux en profiter sans t'inscrire.</p>
@@ -298,10 +312,10 @@ PRIVACY = {
 <li><strong>Automation (optional):</strong> to send a reply in Messages and to read and control music playing in a browser.</li>
 <li><strong>Location (optional):</strong> for the weather and prayer times, rounded to about 1 km. Your Mac calculates the times.</li>
 <li><strong>Camera (optional):</strong> for the mirror, on only while it is open.</li>
-<li><strong>Contacts (optional):</strong> for the photo of the person calling you, only during the call.</li>
+<li><strong>Contacts (optional):</strong> for the photo of the person calling you, only during the call, and for the names in your iMessage chats.</li>
 <li><strong>Photos (optional):</strong> to show the album you pick in the Photo widget. Nothing leaves your Mac.</li>
 <li><strong>Desktop and Documents folders (optional):</strong> to spot your new screenshots, only if you turn the option on.</li>
-<li><strong>Full Disk Access (optional):</strong> so Cleanup (Dormer Pro) can see more folders. It reads only names and sizes.</li>
+<li><strong>Full Disk Access (optional):</strong> so Cleanup (Dormer Pro) can see more folders: there, it reads only names and sizes. Also to show all your iMessage and WhatsApp messages, if you turn that option on.</li>
 <li><strong>Bluetooth and local network:</strong> for the AirPods animation and to find nearby Macs running Dormer (Listen together).</li>
 <li><strong>Screen recording (optional):</strong> only to attach a screenshot to a question, for window previews in the switcher and the Dock (kept in memory), to record your screen (the video is saved on your Mac), or with "It looks at your screen" for the companion. In that last case, Apple's on-device AI describes the image on your Mac, then forgets it: nothing is sent. Previews and the companion's screen view are off by default.</li>
 </ul>
@@ -356,6 +370,20 @@ PRIVACY = {
 </ul>
 <p><strong>Nothing else:</strong> no identifier, no serial number, no name, no settings. The service only adds 1 to a counter for the day (for example "November 26: 12 active Macs"). Your IP address is only used to limit sends against spam and isn't stored. So there is no way to know who sent what, or to link two days together. <a href="https://github.com/Zerdoxy741/dormer/tree/main/source">The code is public.</a></p>
 <p><strong>To turn it off:</strong> <strong>Settings › About › Help › Send anonymous statistics</strong>.</p>
+
+<h2 id="messages">Messages: iMessage and WhatsApp</h2>
+<ul>
+<li><strong>At first:</strong> the Messages tab shows the messages that arrive as notifications. They are kept for 7 days on your Mac, encrypted, with the key in the Keychain.</li>
+<li><strong>All your messages (optional):</strong> Dormer reads what the Messages and WhatsApp apps keep on your Mac, and never writes to it. You turn it on separately for each app.</li>
+<li><strong>What Dormer receives:</strong> nothing. Your messages, contacts and files don't go through any Dormer server. Your replies go out through Messages or WhatsApp.</li>
+<li><strong>WhatsApp Web (optional):</strong> Dormer loads web.whatsapp.com, like a browser. So WhatsApp sees your IP address, and your Mac appears in your linked devices. The session stays on your Mac; you can delete it in Settings › Messages.</li>
+<li><strong>Send with WhatsApp Web (optional, off at first):</strong> Dormer opens the chat in a hidden page, types and sends for you. It reads that page only to do this. WhatsApp doesn't authorize it: the risks are in the terms of use.</li>
+</ul>
+
+<h2 id="icloud">iCloud Sync (optional)</h2>
+<p>It is off at first. If you turn it on, what you choose goes through your private iCloud so your other Macs can find it: notes, timer, text templates, companion, window profiles, automations and settings. The maker of Dormer can't access it.</p>
+<p>The content is encrypted on your Mac before it leaves, then at Apple. It is end-to-end encrypted only if you turned on Advanced Data Protection for iCloud. Apple can see the type of each item and when it changed.</p>
+<p>Passwords, codes, licenses, AI conversations, messages and files are never sent. Neither is the clipboard history, except the text you pinned, if you ask for it. You can erase everything from iCloud in Settings › General.</p>
 
 <h2 id="village">The village (optional)</h2>
 <p>Nothing is sent until you join the village. Your progress is worked out on your Mac, and you can enjoy it without joining.</p>
@@ -487,6 +515,10 @@ TERMS = {
 <h2>Les services d'autres sociétés</h2>
 <p>Certaines fonctions s'appuient sur des services tiers que tu choisis d'utiliser : Spotify et Musique d'Apple, Shazam, les paroles et les pochettes (lrclib, iTunes, Deezer), la météo (Open-Meteo), les scores (ESPN), la bourse (CoinGecko, Twelve Data, Finnhub, Frankfurter), GitHub, GitLab, Vercel et Todoist, ChatGPT, Claude et les autres agents de code que tu utilises (avec ton propre compte), Polar pour les achats. Ces services ont leurs propres conditions, et Dormer n'est affilié à aucun d'eux. Les fonctions d'IA du compagnon utilisent l'IA d'Apple directement sur ton Mac : rien n'est envoyé. Le détail des données est sur la page <a href="{PATHS['privacy']['fr']}">Confidentialité</a>.</p>
 
+<h2 id="whatsapp-web">Envoyer par WhatsApp Web (option)</h2>
+<p>Dormer peut ouvrir tes discussions, écrire et envoyer à ta place dans une page WhatsApp Web cachée. Cette option est éteinte au départ : tu l'allumes toi-même, après un avertissement. WhatsApp ne l'autorise pas. WhatsApp peut limiter, suspendre ou fermer ton compte pour toujours, même avec peu d'envois. L'option peut cesser de marcher à tout moment.</p>
+<p>Dormer n'est lié ni à WhatsApp ni à Meta. Dans les limites permises par la loi, Dormer décline toute responsabilité si ton compte est limité ou bloqué. Tes droits de consommateur restent entiers.</p>
+
 <h2>Fonctions qui touchent à tes fichiers et à tes enregistrements</h2>
 <p>Le Ménage peut supprimer des fichiers et désinstaller des apps, après ta confirmation : vérifie ce que tu choisis. Si tu enregistres une réunion, un appel ou ton écran, c'est à toi de prévenir les personnes concernées et de respecter la loi de ton pays.</p>
 
@@ -533,6 +565,10 @@ TERMS = {
 
 <h2>Other companies' services</h2>
 <p>Some features rely on third-party services you choose to use: Spotify and Apple Music, Shazam, lyrics and artwork (lrclib, iTunes, Deezer), weather (Open-Meteo), sports scores (ESPN), markets (CoinGecko, Twelve Data, Finnhub, Frankfurter), GitHub, GitLab, Vercel and Todoist, ChatGPT, Claude and the other coding agents you use (with your own account), and Polar for purchases. These services have their own terms, and Dormer isn't affiliated with any of them. The companion's AI features use Apple's on-device AI on your Mac: nothing is sent. Data details are on the <a href="{PATHS['privacy']['en']}">Privacy</a> page.</p>
+
+<h2 id="whatsapp-web">Sending with WhatsApp Web (optional)</h2>
+<p>Dormer can open your chats, type and send for you in a hidden WhatsApp Web page. This option is off at first: you turn it on yourself, after a warning. WhatsApp doesn't authorize it. WhatsApp may restrict, suspend or permanently close your account, even with few messages. The option may stop working at any time.</p>
+<p>Dormer isn't affiliated with WhatsApp or Meta. To the extent permitted by law, Dormer accepts no liability if your account is restricted or banned. Your consumer rights are unaffected.</p>
 
 <h2>Features that touch your files and recordings</h2>
 <p>Cleanup can delete files and uninstall apps after you confirm, so check what you select. If you record a meeting, a call or your screen, it's up to you to tell the people involved and to follow your country's law.</p>

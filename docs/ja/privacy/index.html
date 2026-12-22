@@ -104,7 +104,7 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
 <header><div class="wrap narrow">
   <h1>プライバシー</h1>
   <p class="lead">Dormer はほとんどすべてを Mac の中に留めます。何がいつ外に出るのかを、ここに正確に書きます。</p>
-  <p class="updated">2026年12月21日更新</p>
+  <p class="updated">2026年12月23日更新</p>
 </div></header>
 <main class="wrap narrow doc">
 <section>
@@ -124,10 +124,10 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
 <li><strong>オートメーション（任意）:</strong> メッセージで返信を送るため、そしてブラウザで再生中の音楽を読み取り操作するために使います。</li>
 <li><strong>位置情報（任意）:</strong> 天気と礼拝の時刻のためで、約1kmに丸めます。時刻はMacが計算します。</li>
 <li><strong>カメラ（任意）:</strong> ミラーのためで、開いている間だけオンになります。</li>
-<li><strong>連絡先（任意）:</strong> 電話をかけてきた相手の写真を、通話中だけ表示します。</li>
+<li><strong>連絡先（任意）:</strong> 電話をかけてきた相手の写真を通話中だけ表示するため、また iMessage のチャットに名前を表示するために使います。</li>
 <li><strong>写真（任意）:</strong> 写真ウィジェットで選んだアルバムを表示します。Macの外には出ません。</li>
 <li><strong>デスクトップと書類フォルダ（任意）:</strong> 新しいスクリーンショットを検出するためで、オプションをオンにした場合のみです。</li>
-<li><strong>フルディスクアクセス（任意）:</strong> クリーンアップ（Dormer Pro）がより多くのフォルダを確認できるようにします。読み取るのは名前とサイズだけです。</li>
+<li><strong>フルディスクアクセス（任意）:</strong> クリーンアップ（Dormer Pro）がより多くのフォルダを確認できるようにします。そこで読み取るのは名前とサイズだけです。また、オプションをオンにした場合に、iMessage と WhatsApp のすべてのメッセージを表示するために使います。</li>
 <li><strong>Bluetooth とローカルネットワーク:</strong> AirPods のアニメーションと、Dormer が動いている近くの Mac の検出（いっしょに聴く）に使います。</li>
 <li><strong>画面収録（任意）:</strong> 質問にスクリーンショットを添付するとき、ウィンドウスイッチャーとDockのウィンドウプレビュー（メモリ上）、画面の収録（動画はMacに保存されます）、または「画面を見る」を有効にしたときのペットのために限って使います。最後の場合、Apple のオンデバイス AI が Mac 上で画像を説明し、そのあと忘れます。何も送信されません。プレビューとペットが画面を見る機能は、初期設定ではオフです。</li>
 </ul>
@@ -182,6 +182,20 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
 </ul>
 <p><strong>それ以外は何も送りません:</strong> 識別子も、シリアル番号も、名前も、設定もありません。サービスは、その日のカウンタに 1 を足すだけです（たとえば「11月26日: アクティブな Mac 12 台」）。IP アドレスはスパム対策の送信制限にのみ使われ、保存されません。したがって、誰が何を送ったかも、2 日分を結びつけることもできません。<a href="https://github.com/Zerdoxy741/dormer/tree/main/source">コードは公開されています。</a></p>
 <p><strong>オフにするには:</strong> <strong>設定 › 情報 › ヘルプ › 匿名の統計を送信</strong></p>
+
+<h2 id="messages">メッセージ：iMessage と WhatsApp</h2>
+<ul>
+<li><strong>最初の状態：</strong>メッセージタブには、通知で届いたメッセージが表示されます。Mac に 7 日間、暗号化して保存され、鍵はキーチェーンに置かれます。</li>
+<li><strong>すべてのメッセージ（オプション）：</strong>メッセージ App と WhatsApp が Mac に保存している内容を Dormer が読み取ります。書き込むことはありません。App ごとに別々にオンにします。</li>
+<li><strong>Dormer が受け取るもの：</strong>何もありません。メッセージ、連絡先、ファイルが Dormer のサーバーを通ることはありません。返信はメッセージ App または WhatsApp から送られます。</li>
+<li><strong>WhatsApp Web（オプション）：</strong>Dormer がブラウザのように web.whatsapp.com を読み込みます。そのため WhatsApp には IP アドレスが見え、Mac はリンク済みデバイスに表示されます。セッションは Mac に残り、設定 › メッセージで削除できます。</li>
+<li><strong>WhatsApp Web で送信（オプション、最初はオフ）：</strong>Dormer が非表示のページでチャットを開き、代わりに入力して送信します。そのページを読むのはこのためだけです。WhatsApp は許可していません。リスクは利用規約に記載しています。</li>
+</ul>
+
+<h2 id="icloud">iCloud 同期（オプション）</h2>
+<p>最初はオフです。オンにすると、選んだ内容があなたのプライベート iCloud を通り、ほかの Mac でも使えるようになります。対象はメモ、タイマー、テキストのひな形、ペット、ウィンドウのプロファイル、自動化、設定です。Dormer の開発者はアクセスできません。</p>
+<p>内容は Mac を出る前に暗号化され、Apple 側でも暗号化されます。エンドツーエンドで暗号化されるのは、iCloud の高度なデータ保護をオンにしている場合だけです。Apple は各項目の種類と変更日時を見ることができます。</p>
+<p>パスワード、コード、ライセンス、AI との会話、メッセージ、ファイルが送信されることはありません。クリップボードの履歴も同じですが、ピン留めしたテキストは希望した場合だけ対象になります。設定 › 一般で、iCloud からすべて消去できます。</p>
 
 <h2 id="village">村（任意）</h2>
 <p>村に参加するまで、何も送信されません。進行状況は Mac 上で計算され、参加しなくても楽しめます。</p>
