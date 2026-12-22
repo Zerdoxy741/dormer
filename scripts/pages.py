@@ -233,13 +233,13 @@ PRIVACY = {
 <ul>
 <li><strong>Au départ :</strong> l'onglet Messages montre les messages reçus en notification. Ils sont gardés 7 jours sur ton Mac, chiffrés, avec la clé dans le Trousseau.</li>
 <li><strong>Tous tes messages (option) :</strong> Dormer lit ce que les apps Messages et WhatsApp gardent sur ton Mac, sans jamais y écrire. Tu l'allumes séparément pour chacune.</li>
-<li><strong>Ce que Dormer reçoit :</strong> rien. Tes messages, tes contacts et tes fichiers ne passent par aucun serveur de Dormer. Tes réponses partent par Messages ou par WhatsApp.</li>
+<li><strong>Personne derrière Dormer ne voit tes messages, en aucun cas.</strong> Ni son créateur, ni personne d'autre. Tes messages, tes contacts et tes fichiers ne passent par aucun serveur de Dormer, et les journaux de Dormer n'en gardent aucun texte. Tes réponses partent par Messages ou par WhatsApp. Le créateur de Dormer ne voit que ce que tu lui envoies toi-même, comme une capture jointe à un signalement.</li>
 <li><strong>WhatsApp Web (option) :</strong> Dormer charge web.whatsapp.com, comme un navigateur. WhatsApp voit donc ton adresse IP, et ton Mac apparaît dans tes appareils connectés. La session reste sur ton Mac ; tu peux l'effacer dans Réglages › Messages.</li>
-<li><strong>Envoyer par WhatsApp Web (option, éteinte au départ) :</strong> Dormer ouvre la discussion dans une page cachée, écrit et envoie à ta place. Il ne lit cette page que pour ça. WhatsApp ne l'autorise pas : les risques sont dans les conditions d'utilisation.</li>
+<li><strong>Envoyer par WhatsApp Web (option, éteinte au départ) :</strong> Dormer ouvre la discussion dans une page cachée, écrit, réagit, modifie et envoie à ta place. Il ne lit cette page que pour ça. WhatsApp ne l'autorise pas : les risques sont dans les conditions d'utilisation.</li>
 </ul>
 
 <h2 id="icloud">La synchronisation iCloud (option)</h2>
-<p>Elle est éteinte au départ. Si tu l'allumes, ce que tu choisis passe par ton iCloud privé pour que tes autres Mac le retrouvent : notes, minuteur, modèles de texte, compagnon, profils de fenêtres, automatisations et réglages. Le créateur de Dormer n'y a pas accès.</p>
+<p>Elle est éteinte au départ. Si tu l'allumes, ce que tu choisis passe par ton iCloud privé pour que tes autres Mac le retrouvent : notes, minuteur, tâches et statistiques, modèles de texte, compagnon, profils de fenêtres, automatisations et réglages. Le créateur de Dormer n'y a pas accès.</p>
 <p>Le contenu est chiffré sur ton Mac avant de partir, puis chez Apple. Il ne l'est de bout en bout que si tu as activé la protection avancée des données d'iCloud. Apple peut voir la sorte de chaque élément et la date de ses changements.</p>
 <p>Mots de passe, codes, licences, conversations avec l'IA, messages et fichiers ne partent jamais. L'historique du presse-papiers non plus, sauf les textes que tu as épinglés, si tu le demandes. Tu peux tout effacer d'iCloud dans Réglages › Général.</p>
 
@@ -375,13 +375,13 @@ PRIVACY = {
 <ul>
 <li><strong>At first:</strong> the Messages tab shows the messages that arrive as notifications. They are kept for 7 days on your Mac, encrypted, with the key in the Keychain.</li>
 <li><strong>All your messages (optional):</strong> Dormer reads what the Messages and WhatsApp apps keep on your Mac, and never writes to it. You turn it on separately for each app.</li>
-<li><strong>What Dormer receives:</strong> nothing. Your messages, contacts and files don't go through any Dormer server. Your replies go out through Messages or WhatsApp.</li>
+<li><strong>Nobody behind Dormer ever sees your messages.</strong> Not its creator, not anyone else. Your messages, contacts and files don't go through any Dormer server, and Dormer's logs keep none of their text. Your replies go out through Messages or WhatsApp. Dormer's creator only sees what you send them yourself, such as a screenshot added to a report.</li>
 <li><strong>WhatsApp Web (optional):</strong> Dormer loads web.whatsapp.com, like a browser. So WhatsApp sees your IP address, and your Mac appears in your linked devices. The session stays on your Mac; you can delete it in Settings › Messages.</li>
-<li><strong>Send with WhatsApp Web (optional, off at first):</strong> Dormer opens the chat in a hidden page, types and sends for you. It reads that page only to do this. WhatsApp doesn't authorize it: the risks are in the terms of use.</li>
+<li><strong>Send with WhatsApp Web (optional, off at first):</strong> Dormer opens the chat in a hidden page, types, reacts, edits and sends for you. It reads that page only to do this. WhatsApp doesn't authorize it: the risks are in the terms of use.</li>
 </ul>
 
 <h2 id="icloud">iCloud Sync (optional)</h2>
-<p>It is off at first. If you turn it on, what you choose goes through your private iCloud so your other Macs can find it: notes, timer, text templates, companion, window profiles, automations and settings. The maker of Dormer can't access it.</p>
+<p>It is off at first. If you turn it on, what you choose goes through your private iCloud so your other Macs can find it: notes, timer, tasks and stats, text templates, companion, window profiles, automations and settings. The maker of Dormer can't access it.</p>
 <p>The content is encrypted on your Mac before it leaves, then at Apple. It is end-to-end encrypted only if you turned on Advanced Data Protection for iCloud. Apple can see the type of each item and when it changed.</p>
 <p>Passwords, codes, licenses, AI conversations, messages and files are never sent. Neither is the clipboard history, except the text you pinned, if you ask for it. You can erase everything from iCloud in Settings › General.</p>
 
@@ -516,7 +516,7 @@ TERMS = {
 <p>Certaines fonctions s'appuient sur des services tiers que tu choisis d'utiliser : Spotify et Musique d'Apple, Shazam, les paroles et les pochettes (lrclib, iTunes, Deezer), la météo (Open-Meteo), les scores (ESPN), la bourse (CoinGecko, Twelve Data, Finnhub, Frankfurter), GitHub, GitLab, Vercel et Todoist, ChatGPT, Claude et les autres agents de code que tu utilises (avec ton propre compte), Polar pour les achats. Ces services ont leurs propres conditions, et Dormer n'est affilié à aucun d'eux. Les fonctions d'IA du compagnon utilisent l'IA d'Apple directement sur ton Mac : rien n'est envoyé. Le détail des données est sur la page <a href="{PATHS['privacy']['fr']}">Confidentialité</a>.</p>
 
 <h2 id="whatsapp-web">Envoyer par WhatsApp Web (option)</h2>
-<p>Dormer peut ouvrir tes discussions, écrire et envoyer à ta place dans une page WhatsApp Web cachée. Cette option est éteinte au départ : tu l'allumes toi-même, après un avertissement. WhatsApp ne l'autorise pas. WhatsApp peut limiter, suspendre ou fermer ton compte pour toujours, même avec peu d'envois. L'option peut cesser de marcher à tout moment.</p>
+<p>Dormer peut ouvrir tes discussions, écrire, réagir, modifier et envoyer à ta place dans une page WhatsApp Web cachée. Cette option est éteinte au départ : tu l'allumes toi-même, après un avertissement. WhatsApp ne l'autorise pas. WhatsApp peut limiter, suspendre ou fermer ton compte pour toujours, même avec peu d'envois. L'option peut cesser de marcher à tout moment.</p>
 <p>Dormer n'est lié ni à WhatsApp ni à Meta. Dans les limites permises par la loi, Dormer décline toute responsabilité si ton compte est limité ou bloqué. Tes droits de consommateur restent entiers.</p>
 
 <h2>Fonctions qui touchent à tes fichiers et à tes enregistrements</h2>
@@ -567,7 +567,7 @@ TERMS = {
 <p>Some features rely on third-party services you choose to use: Spotify and Apple Music, Shazam, lyrics and artwork (lrclib, iTunes, Deezer), weather (Open-Meteo), sports scores (ESPN), markets (CoinGecko, Twelve Data, Finnhub, Frankfurter), GitHub, GitLab, Vercel and Todoist, ChatGPT, Claude and the other coding agents you use (with your own account), and Polar for purchases. These services have their own terms, and Dormer isn't affiliated with any of them. The companion's AI features use Apple's on-device AI on your Mac: nothing is sent. Data details are on the <a href="{PATHS['privacy']['en']}">Privacy</a> page.</p>
 
 <h2 id="whatsapp-web">Sending with WhatsApp Web (optional)</h2>
-<p>Dormer can open your chats, type and send for you in a hidden WhatsApp Web page. This option is off at first: you turn it on yourself, after a warning. WhatsApp doesn't authorize it. WhatsApp may restrict, suspend or permanently close your account, even with few messages. The option may stop working at any time.</p>
+<p>Dormer can open your chats, type, react, edit and send for you in a hidden WhatsApp Web page. This option is off at first: you turn it on yourself, after a warning. WhatsApp doesn't authorize it. WhatsApp may restrict, suspend or permanently close your account, even with few messages. The option may stop working at any time.</p>
 <p>Dormer isn't affiliated with WhatsApp or Meta. To the extent permitted by law, Dormer accepts no liability if your account is restricted or banned. Your consumer rights are unaffected.</p>
 
 <h2>Features that touch your files and recordings</h2>
