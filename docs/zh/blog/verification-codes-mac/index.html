@@ -1,0 +1,276 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mac 验证码：自动填充与问题解决 · Dormer</title>
+<meta name="description" content="如何在 Mac 上接收“信息”和“邮件”中的验证码，在 Safari 或 Chrome 中自动填充，使用后自动删除，以及验证码不显示时该怎么办。">
+<meta name="theme-color" content="#1b2147">
+<link rel="icon" href="/favicon.ico?v=3" sizes="48x48">
+<link rel="icon" href="/favicon-96.png?v=3" type="image/png" sizes="96x96">
+<link rel="icon" href="/logo.svg?v=3" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3">
+<link rel="canonical" href="https://dormernotch.com/zh/blog/verification-codes-mac/">
+<link rel="alternate" hreflang="en" href="https://dormernotch.com/blog/verification-codes-mac/">
+<link rel="alternate" hreflang="fr" href="https://dormernotch.com/fr/blog/verification-codes-mac/">
+<link rel="alternate" hreflang="de" href="https://dormernotch.com/de/blog/verification-codes-mac/">
+<link rel="alternate" hreflang="es" href="https://dormernotch.com/es/blog/verification-codes-mac/">
+<link rel="alternate" hreflang="it" href="https://dormernotch.com/it/blog/verification-codes-mac/">
+<link rel="alternate" hreflang="pt-BR" href="https://dormernotch.com/pt-br/blog/verification-codes-mac/">
+<link rel="alternate" hreflang="ru" href="https://dormernotch.com/ru/blog/verification-codes-mac/">
+<link rel="alternate" hreflang="ja" href="https://dormernotch.com/ja/blog/verification-codes-mac/">
+<link rel="alternate" hreflang="zh-Hans" href="https://dormernotch.com/zh/blog/verification-codes-mac/">
+<link rel="alternate" hreflang="hi" href="https://dormernotch.com/hi/blog/verification-codes-mac/">
+<link rel="alternate" hreflang="ar" href="https://dormernotch.com/ar/blog/verification-codes-mac/">
+<link rel="alternate" hreflang="x-default" href="https://dormernotch.com/blog/verification-codes-mac/">
+<link rel="alternate" type="application/rss+xml" title="Dormer 博客" href="https://dormernotch.com/blog/feed.xml">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Mac 验证码：自动填充、拷贝与问题解决">
+<meta property="og:description" content="如何在 Mac 上接收“信息”和“邮件”中的验证码，在 Safari 或 Chrome 中自动填充，使用后自动删除，以及验证码不显示时该怎么办。">
+<meta property="og:image" content="https://dormernotch.com/blog/verification-codes-mac/cover.jpg">
+<meta property="og:url" content="https://dormernotch.com/zh/blog/verification-codes-mac/">
+<meta property="og:site_name" content="Dormer">
+<meta property="article:published_time" content="2026-12-22">
+<meta property="article:modified_time" content="2026-12-22">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Mac 验证码：自动填充、拷贝与问题解决", "description": "如何在 Mac 上接收“信息”和“邮件”中的验证码，在 Safari 或 Chrome 中自动填充，使用后自动删除，以及验证码不显示时该怎么办。", "image": "https://dormernotch.com/blog/verification-codes-mac/cover.jpg", "datePublished": "2026-12-22", "dateModified": "2026-12-22", "inLanguage": "zh-Hans", "mainEntityOfPage": "https://dormernotch.com/zh/blog/verification-codes-mac/", "author": {"@type": "Organization", "name": "Dormer", "url": "https://dormernotch.com/zh/"}, "publisher": {"@type": "Organization", "name": "Dormer", "logo": {"@type": "ImageObject", "url": "https://dormernotch.com/icon.png"}}}]</script>
+<link rel="preload" href="/fonts/young-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/figtree-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/figtree-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<style>@font-face {font-family: 'Young Serif';font-style: normal;font-weight: 400;font-display: swap;src: url(/fonts/young-serif-latin-400-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}@font-face {font-family: 'Young Serif';font-style: normal;font-weight: 400;font-display: swap;src: url(/fonts/young-serif-latin-ext-400-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 400;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-400-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 400;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-ext-400-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 500;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-500-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 500;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-ext-500-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 600;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-600-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 600;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-ext-600-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 700;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-700-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 700;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-ext-700-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}</style>
+<style>
+:root{--sky:#1b2147;--sky2:#141936;--deep:#0f1330;--lamp:#ffcf70;--lamp-ink:#241c33;--ink:#f3ead8;--mist:#b3b8da;--faint:#8a91bb;--line:rgba(243,234,216,.13);--line2:rgba(243,234,216,.24);--serif:"Young Serif",Georgia,serif;--sans:"Figtree",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{overflow-x:clip;background:var(--deep);scrollbar-color:#6b4a5a var(--deep)}
+body{background:linear-gradient(180deg,var(--sky) 0,var(--sky) 900px,var(--sky2) 2200px,var(--deep) 100%);color:var(--ink);font:17px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
+::selection{background:var(--lamp);color:var(--lamp-ink)}
+:focus-visible{outline:2px solid var(--lamp);outline-offset:3px;border-radius:6px}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+.narrow{max-width:820px}
+nav{position:sticky;top:0;z-index:5;background:rgba(27,33,71,.94);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:16px;height:64px}
+.brand{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-size:21px}
+.brand img{width:30px;height:30px;border-radius:8px}
+.sp{margin-left:auto}
+.lang{display:inline-block;border:1px solid var(--line2);border-radius:8px;padding:4px 9px;font-size:13px;font-weight:600;color:var(--mist)}
+.lang:hover{color:var(--ink);border-color:var(--ink)}
+.navlink{font-size:15px;font-weight:600;color:var(--mist)}
+.navlink:hover,.navlink[aria-current]{color:var(--lamp)}
+.btn{display:inline-flex;align-items:center;gap:9px;border-radius:12px;padding:14px 22px;font-weight:600;font-size:16px;background:var(--lamp);color:var(--lamp-ink);transition:background .2s,box-shadow .2s}
+.btn:hover{background:#ffdb8f;box-shadow:0 10px 28px -8px rgba(255,207,112,.55)}
+.btn.sm{padding:9px 15px;font-size:14.5px;border-radius:10px}
+header{padding:84px 0 20px}
+h1,h2{font-family:var(--serif);font-weight:400;letter-spacing:-.012em;text-wrap:balance}
+h1{font-size:clamp(38px,5.8vw,68px);line-height:1.02;max-width:16ch}
+.lead{color:var(--mist);font-size:19px;margin-top:20px;max-width:62ch}
+section{padding:56px 0}
+h2{font-size:clamp(28px,3.4vw,38px);line-height:1.12;margin-bottom:22px}
+footer{border-top:1px solid var(--line);padding:30px 0 44px;font-size:14.5px;color:var(--faint)}
+footer .wrap{display:flex;gap:20px;flex-wrap:wrap}
+footer a:hover{color:var(--ink)}
+.doc h2{margin-top:44px}.doc h2:first-child{margin-top:0}.doc h3{font-size:18px;font-weight:600;margin-top:22px}
+.doc p,.doc li{color:var(--mist);max-width:68ch}.doc p+p{margin-top:12px}.doc ul{margin:10px 0 0 22px}.doc li{margin-top:6px}
+.doc strong{color:var(--ink);font-weight:600}.doc a{text-decoration:underline;text-underline-offset:3px}.doc a:hover{color:var(--ink)}
+.doc code{font-size:14px;background:rgba(243,234,216,.08);border-radius:6px;padding:2px 6px;word-break:break-all}
+.doc pre{background:rgba(243,234,216,.06);border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-top:10px;overflow-x:auto;font-size:14px;color:var(--ink)}
+.updated{color:var(--faint);font-size:14px;margin-top:14px}
+.rel{border-top:1px solid var(--line);padding-top:22px;margin-top:26px}.rel:first-of-type{border-top:0;margin-top:0;padding-top:0}
+.rel h3{margin-top:0;font-family:var(--serif);font-weight:400;font-size:24px}.rel .when{color:var(--faint);font-size:14px;margin-top:2px}
+.rel h4{margin:18px 0 6px;font-size:16px;font-weight:600;color:var(--lamp)}
+.rel .sum{color:var(--faint);font-size:13.5px;margin-top:10px}
+@media (max-width:640px){header{padding-top:56px}.wrap{padding:0 18px}.brand span{display:none}nav .wrap{gap:12px}}
+.doc h2{scroll-margin-top:80px}.doc ol{margin:10px 0 0 22px}.doc ol li{padding-left:4px}
+.doc figure{margin:28px 0 0}.doc figure img,.cover img{display:block;width:100%;height:auto;border-radius:14px;border:1px solid var(--line)}
+.cover{margin:26px 0 8px}.byline{color:var(--faint);font-size:14px;margin-top:14px}
+.cta{margin-top:44px;padding:22px 24px;border:1px solid var(--line);border-radius:14px;background:rgba(243,234,216,.04)}
+.cta p{margin:0}.cta a.btn{display:inline-block;margin-top:14px;background:var(--lamp,#ffcf70);color:#1b2147;font-weight:600;
+text-decoration:none;padding:10px 18px;border-radius:10px}.cta a.btn:hover{color:#1b2147;filter:brightness(1.05)}
+.posts{list-style:none;margin:0!important;padding:0}.posts li{border-top:1px solid var(--line);padding:22px 0;margin:0!important;max-width:none}
+.posts li:first-child{border-top:0;padding-top:0}.posts a{text-decoration:none!important;color:var(--ink);font-family:var(--serif);font-size:24px;line-height:1.25}
+.doc table{width:100%;border-collapse:collapse;margin-top:18px;font-size:15px}.doc th,.doc td{text-align:left;vertical-align:top;padding:10px 12px;border-bottom:1px solid var(--line)}
+.doc th{color:var(--ink);font-weight:600;border-bottom-color:var(--line2)}.doc .tbl{overflow-x:auto}
+.posts a:hover{text-decoration:underline!important}.posts p{margin-top:6px}.posts .when{color:var(--faint);font-size:14px;margin-top:6px}
+</style>
+<style id="lm-css">
+.lm{position:relative;font-size:13px;font-family:inherit}
+.lm summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:7px;border:1px solid var(--line2,rgba(243,234,216,.24));border-radius:8px;padding:4px 9px;font-weight:600;color:var(--mist,#b3b8da);user-select:none}
+.lm summary::-webkit-details-marker{display:none}
+.lm summary::after{content:"";width:5px;height:5px;border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(45deg) translateY(-2px)}
+.lm summary:hover,.lm[open] summary{color:var(--ink,#f3ead8);border-color:var(--ink,#f3ead8)}
+.lm ul{position:absolute;inset-inline-end:0;top:calc(100% + 8px);z-index:80;list-style:none;margin:0;padding:6px;min-width:200px;max-height:75vh;overflow:auto;background:#141936;border:1px solid var(--line2,rgba(243,234,216,.24));border-radius:12px;box-shadow:0 14px 34px rgba(0,0,0,.45)}
+.lm li{margin:0;padding:0}
+.lm li a{display:block;padding:9px 12px;border-radius:8px;color:var(--ink,#f3ead8);white-space:nowrap;text-decoration:none;font-size:15px}
+.lm li a:hover,.lm li a:focus-visible{background:rgba(243,234,216,.12)}
+.lm li a[aria-current]{color:var(--lamp,#ffcf70);font-weight:600}
+.mt{max-width:1120px;margin:0 auto;padding:12px 24px}
+.mt p{margin:0;padding:10px 14px;border:1px solid var(--line2,rgba(243,234,216,.24));border-inline-start:4px solid var(--lamp,#ffcf70);border-radius:10px;background:rgba(255,207,112,.1);color:var(--ink,#f3ead8);font-size:15px;line-height:1.5}
+.mt a{text-decoration:underline;text-underline-offset:3px}
+</style>
+<script>document.addEventListener('keydown',function(e){if(e.key==='Escape'){var m=document.querySelector('.lm[open]');if(m){m.open=false;m.querySelector('summary').focus()}}});
+document.addEventListener('click',function(e){var m=document.querySelector('.lm[open]');if(m&&!m.contains(e.target))m.open=false});</script>
+<style id="lx">html:lang(zh-Hans){--serif:"Songti SC","Noto Serif SC","SimSun",serif;--sans:-apple-system,"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",sans-serif}html:lang(de) body,html:lang(ru) body,html:lang(hi) body{overflow-wrap:break-word;hyphens:auto}html:lang(de) :is(h1,h2,h3,h4,.btn,.card,li,td,th),html:lang(ru) :is(h1,h2,h3,h4,.btn,.card,li,td,th),html:lang(hi) :is(h1,h2,h3,h4,.btn,.card,li,td,th){overflow-wrap:break-word;hyphens:auto;min-width:0}html:lang(de) h1,html:lang(ru) h1,html:lang(de) h2,html:lang(ru) h2{font-size-adjust:none}</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "zh-Hans", "mainEntity": [{"@type": "Question", "name": "如何在 Mac 上接收短信验证码？", "acceptedAnswer": {"@type": "Answer", "text": "在 iPhone 和 Mac 上使用同一个 Apple 账户，然后打开“iCloud 云信息”，或在 iPhone 的“信息”设置中打开“短信转发”。"}}, {"@type": "Question", "name": "为什么 Mac 不自动填充验证码？", "acceptedAnswer": {"@type": "Answer", "text": "要么信息没有到达 Mac，要么浏览器没有显示建议。先查看“信息”，再在 Safari 中尝试同一页面。"}}, {"@type": "Question", "name": "能在 Mac 上自动填充 Gmail 中的验证码吗？", "acceptedAnswer": {"@type": "Answer", "text": "能，前提是把 Gmail 账户添加到 Apple 的“邮件”App。只在 Gmail 网站上看到的验证码不会被自动填充识别。"}}, {"@type": "Question", "name": "“密码”App 中的验证码在哪里？", "acceptedAnswer": {"@type": "Answer", "text": "打开“密码”，在边栏中选择“验证码”，或打开对应的账户。点按验证码即可拷贝。"}}, {"@type": "Question", "name": "用 Dormer 拷贝验证码免费吗？", "acceptedAnswer": {"@type": "Answer", "text": "免费。从通知中拷贝验证码的按钮包含在免费版中。用于身份验证器验证码的“Codes”标签页属于 Dormer Pro。"}}]}</script>
+</head>
+<body>
+<style>#launchbar a{display:block;background:#ffcf70;color:#241c33;text-align:center;padding:11px 16px;font:15px/1.4 "Figtree",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;text-decoration:none}#launchbar b{font-weight:700}#launchbar strong{margin-inline-start:10px;white-space:nowrap}</style><div id="launchbar"><a href="/zh/#pricing">发布优惠：2026 年 12 月 25 日前使用代码 <b>LAUNCH</b> 仅需 <b>€10.99</b>，之后 €19.99。 <strong>了解 Pro →</strong></a><script>(function(s){var n=Date.now();if(n<Date.parse('2026-12-14T00:00:00')||n>Date.parse('2026-12-25T23:59:59'))s.parentNode.remove()})(document.currentScript)</script></div>
+<nav><div class="wrap">
+  <a class="brand" href="/zh/" aria-label="Dormer"><img src="/icon-64.png?v=2" alt="Dormer logo" width="32" height="32"><span>Dormer</span></a> <span class="sp"></span> <!--langmenu--><details class="lm"><summary aria-label="语言: 简体中文">ZH</summary><ul><li><a href="/zh/blog/verification-codes-mac/" lang="en" hreflang="en" onclick="try{localStorage.setItem('lang','en')}catch(e){}">English</a></li><li><a href="/fr/blog/verification-codes-mac/" lang="fr" hreflang="fr" onclick="try{localStorage.setItem('lang','fr')}catch(e){}">Français</a></li><li><a href="/de/blog/verification-codes-mac/" lang="de" hreflang="de" onclick="try{localStorage.setItem('lang','de')}catch(e){}">Deutsch</a></li><li><a href="/es/blog/verification-codes-mac/" lang="es" hreflang="es" onclick="try{localStorage.setItem('lang','es')}catch(e){}">Español</a></li><li><a href="/it/blog/verification-codes-mac/" lang="it" hreflang="it" onclick="try{localStorage.setItem('lang','it')}catch(e){}">Italiano</a></li><li><a href="/pt-br/blog/verification-codes-mac/" lang="pt-BR" hreflang="pt-BR" onclick="try{localStorage.setItem('lang','pt-BR')}catch(e){}">Português (Brasil)</a></li><li><a href="/ru/blog/verification-codes-mac/" lang="ru" hreflang="ru" onclick="try{localStorage.setItem('lang','ru')}catch(e){}">Русский</a></li><li><a href="/ja/blog/verification-codes-mac/" lang="ja" hreflang="ja" onclick="try{localStorage.setItem('lang','ja')}catch(e){}">日本語</a></li><li><a href="/zh/blog/verification-codes-mac/" lang="zh-Hans" hreflang="zh-Hans" aria-current="true" onclick="try{localStorage.setItem('lang','zh-Hans')}catch(e){}">简体中文</a></li><li><a href="/hi/blog/verification-codes-mac/" lang="hi" hreflang="hi" onclick="try{localStorage.setItem('lang','hi')}catch(e){}">हिन्दी</a></li><li><a href="/ar/blog/verification-codes-mac/" lang="ar" hreflang="ar" onclick="try{localStorage.setItem('lang','ar')}catch(e){}">العربية</a></li></ul></details><!--/langmenu--> <a class="navlink" href="/zh/blog/">博客</a> <a class="navlink" href="/zh/">首页</a>
+</div></nav>
+<header><div class="wrap narrow">
+  <h1>Mac 验证码：自动填充、拷贝与问题解决</h1>
+  <p class="byline">Dormer 团队 · <time datetime="2026-12-22">2026年12月22日</time></p>
+  <figure class="cover"><img src="/blog/verification-codes-mac/cover.jpg" alt="一台 MacBook，刘海中弹出验证码和蓝色拷贝按钮，旁边是一把大挂锁" width="1260" height="720" fetchpriority="high"></figure>
+</div></header>
+<main class="wrap narrow doc">
+<section>
+<p>在 Mac 上，验证码可以自动填充。当验证码到达“信息”或“邮件”时，点按登录页面上的输入框，选择 Mac 建议的验证码即可。如果什么都没出现，原因往往是 iPhone 上的短信转发或你使用的浏览器。本指南介绍设置方法、解决办法、“密码”App 中的身份验证器验证码，以及如何从刘海拷贝验证码。</p>
+
+<h2 id="tldr">简要</h2>
+<ul>
+<li>要在 Mac 上接收短信验证码，请打开“iCloud 云信息”，或在 iPhone 上打开“短信转发”。</li>
+<li>Safari 会在登录输入框中建议验证码，点按即可填入。</li>
+<li>从 macOS Tahoe 26 开始，“信息”中的验证码也可以在 Chrome 和其他浏览器中填充。</li>
+<li>打开“使用后删除”设置，Mac 就能在验证码用过之后删除那条信息。</li>
+<li>我们的免费应用 Dormer 会在刘海上显示收到的验证码，并附带拷贝按钮，用哪款浏览器都可以。</li>
+</ul>
+<h2 id="table-of-contents">目录</h2>
+<ul>
+<li><a href="#get-codes">如何在 Mac 上接收验证码？</a></li>
+<li><a href="#autofill">如何在 Safari 中自动填充验证码？</a></li>
+<li><a href="#chrome">Mac 上的 Chrome 能自动填充验证码吗？</a></li>
+<li><a href="#notch">如何从刘海拷贝验证码？</a></li>
+<li><a href="#authenticator">Mac 能生成验证码吗？</a></li>
+<li><a href="#compare">应该选择哪种方式？</a></li>
+<li><a href="#delete">如何自动删除验证码？</a></li>
+<li><a href="#not-working">为什么 Mac 上不显示验证码？</a></li>
+<li><a href="#faq">常见问题</a></li>
+<li><a href="#sources">来源</a></li>
+</ul>
+
+<h2 id="get-codes">如何在 Mac 上接收验证码？</h2>
+<p>短信验证码会先发到 iPhone。要让 Mac 也能看到，两台设备需要使用同一个 Apple 账户。然后有两种选择：</p>
+<ul>
+<li>在两台设备上打开“iCloud 云信息”，其中已包含短信转发。</li>
+<li>或者在 iPhone 上打开“设置”，依次轻点“App”、“信息”和“短信转发”，然后打开你的 Mac。</li>
+</ul>
+<p>Apple 的步骤见<a href="https://support.apple.com/en-us/102545">《将 iPhone 上的短信转发到其他设备》</a>。iPhone 必须开机并联网，因为短信会先到 iPhone，再到 Mac。</p>
+<p>通过电子邮件发送的验证码不需要 iPhone。把账户添加到“邮件”App，它们就会像其他邮件一样到达。</p>
+
+<figure><img src="/blog/verification-codes-mac/code-autofill.jpg" alt="iPhone 收到一条带验证码的短信，同一个验证码出现在 MacBook 登录输入框下方的建议中" width="1600" height="900" loading="lazy" decoding="async"></figure>
+
+<h2 id="autofill">如何在 Safari 中自动填充验证码？</h2>
+<ol>
+<li>在 Safari 中登录网站，直到要求输入验证码的那一步。</li>
+<li>等待信息到达 Mac。</li>
+<li>点按验证码输入框，Safari 会建议它找到的验证码。</li>
+<li>点按该建议即可填入。</li>
+</ol>
+<p>Apple 在<a href="https://support.apple.com/guide/safari/autofill-security-codes-from-your-iphone-ibrwa4a6c6c6/mac">《在 Mac 上的 Safari 中自动填充来自 iPhone 的安全码》</a>中有说明。“邮件”App 收到的验证码同样适用，但如果你只在浏览器标签页或其他邮件应用中查看邮件，则不适用。</p>
+
+<h2 id="chrome">Mac 上的 Chrome 能自动填充验证码吗？</h2>
+<p>在较新的 macOS 上可以。多年来，这项功能仅限 Safari。<a href="https://www.macrumors.com/2025/06/12/ios-26-macos-tahoe-expand-one-time-code-autofill/">据 MacRumors 报道</a>，macOS Tahoe 26 将其扩展到 Google Chrome 和其他浏览器，适用于“信息”收到的验证码。</p>
+<p>它不如在 Safari 中稳定。在 Google 自己的论坛上，一位 Chrome 用户反映<a href="https://support.google.com/chrome/thread/381294925/">它短暂可用，随后就失效了</a>。如果使用 macOS Sequoia 或更早版本，请准备手动拷贝验证码，或改在 Safari 中完成登录。</p>
+
+<h2 id="notch">如何从刘海拷贝验证码？</h2>
+<p><a href="https://dormernotch.com/">Dormer</a> 是我们开发的应用。它把 MacBook 的刘海变成一个小面板，在那里显示你的通知。当通知中包含验证码时，旁边会出现一个带有验证码的按钮。这部分功能是免费的。</p>
+<ol>
+<li>安装 Dormer，并授予它读取通知所需的辅助功能权限。</li>
+<li>验证码到达时，点按刘海中的蓝色按钮。</li>
+<li>转到登录输入框，按下 Command-V。</li>
+</ol>
+<p>Dormer 只拷贝验证码，不会替你填入，所以需要你自己粘贴。好处是它不依赖浏览器。只要应用发送的通知中包含验证码就可以使用，例如“信息”、“邮件”或其他邮件应用。</p>
+
+<figure><img src="/blog/verification-codes-mac/notch-code.jpg" alt="MacBook 刘海中弹出一条信息横幅，带有用于拷贝验证码的蓝色按钮" width="1600" height="900" loading="lazy" decoding="async"></figure>
+
+<p>拷贝的验证码不会一直留着。30 秒后，Dormer 会将其从剪贴板中清除，除非你在此期间拷贝了别的内容。包含验证码的信息也不会存入它的通知历史记录。</p>
+<p>这个选项叫“验证码”，位于“设置”的“通知”中。如果在那里关闭“显示内容”，信息正文会隐藏，但验证码按钮仍会显示，所以共享屏幕前请把两项都关闭。如果收到验证码的应用已经在最前面，或 Mac 已锁定，刘海上也不会显示。</p>
+<p>想知道刘海上还能放些什么？请看我们的<a href="/zh/blog/reply-to-messages-mac/">在 Mac 上回复信息的指南</a>。</p>
+
+<h2 id="authenticator">Mac 能生成验证码吗？</h2>
+<p>能，而且不需要手机。许多网站接受身份验证器应用生成的验证码来代替短信。Mac 上的“密码”App 就可以生成：</p>
+<ol>
+<li>在网站上打开双重认证，并选择身份验证器应用。选择输入设置密钥的方式，然后拷贝密钥。</li>
+<li>在 Mac 上打开“密码”，选择该网站的账户。</li>
+<li>点按“编辑”，再点按设置验证码的选项。粘贴密钥并确认。</li>
+<li>点按验证码进行拷贝，然后粘贴到网站上完成设置。</li>
+</ol>
+<p>下次登录时，Mac 会建议验证码。如果没有，就从“密码”App 中拷贝。Apple 的页面是<a href="https://support.apple.com/guide/passwords/verification-codes-mchl873a6e72/mac">《在 Mac 上自动填充验证码》</a>。</p>
+<p>Dormer Pro（€19.99，一次性购买，可免费试用 14 天）有一个“Codes”标签页，可以在刘海上完成同样的事。你可以用二维码添加账户，或从 Google Authenticator、2FAS 或 Aegis 导入。验证码由触控 ID 或你的密码保护，密钥保存在这台 Mac 的钥匙串中。它们不会同步，所以请保管好备用验证码。如果你也想在 iPhone 上使用验证码，“密码”App 更合适。</p>
+
+<h2 id="compare">应该选择哪种方式？</h2>
+<div class="tbl"><table>
+<thead><tr><th>方式</th><th>支持的验证码</th><th>适用范围</th><th>费用</th></tr></thead>
+<tbody>
+<tr><td>Safari 自动填充</td><td>“信息”和“邮件”</td><td>Safari</td><td>免费，系统自带</td></tr>
+<tr><td>其他浏览器中的自动填充</td><td>“信息”</td><td>macOS Tahoe 26 或更高版本，因浏览器而异</td><td>免费，系统自带</td></tr>
+<tr><td>“密码”App</td><td>身份验证器验证码</td><td>登录时建议，或手动拷贝</td><td>免费，系统自带</td></tr>
+<tr><td><a href="https://dormernotch.com/">Dormer</a></td><td>任何包含验证码的通知</td><td>任何可以粘贴的地方</td><td>免费；带“Codes”标签页的 Dormer Pro 为 €19.99，一次性购买</td></tr>
+</tbody></table></div>
+
+<h2 id="delete">如何自动删除验证码？</h2>
+<p>旧验证码很快就会在“信息”中堆积。Mac 可以替你清理：</p>
+<ol>
+<li>打开“系统设置”，然后点按“通用”。</li>
+<li>点按“自动填充与密码”。</li>
+<li>在“验证码”下方打开“使用后删除”。</li>
+</ol>
+<p>这适用于验证码已被自动填充的信息和邮件。如果你手动输入或粘贴验证码，信息会保留。<a href="https://support.apple.com/guide/iphone/automatically-fill-in-verification-codes-ipha6173c19f/ios">iPhone 上也有同样的设置</a>，同样位于“通用”中。</p>
+
+<h2 id="not-working">为什么 Mac 上不显示验证码？</h2>
+<p>请按顺序检查：</p>
+<ul>
+<li>在 Mac 上打开“信息”。如果短信不在那里，问题出在转发。请确认两台设备使用同一个 Apple 账户。</li>
+<li>如果“短信转发”中没有列出你的 Mac，请在 iPhone 上关闭 iMessage 信息，然后重新打开。</li>
+<li>如果短信已到，但没有任何建议，请在 Safari 中尝试同样的登录。如果可以，原因就在浏览器。</li>
+<li>对于邮件验证码，请确认邮件已在“邮件”App 中。如果迟迟未到，请选择“邮箱”，再选择“收取所有新邮件”。</li>
+<li>如果你在“信息”中过滤未知发件人，请到那个列表中查找验证码。</li>
+</ul>
+<p>关于安全还有一点：绝不要把验证码告诉打电话或发信息来索要的人。如果收到你没有请求过的验证码，可能有人正试图用你的密码登录。请直接在网站上更改密码，不要使用信息中的链接。</p>
+
+<h2 id="faq">常见问题</h2>
+<h3>如何在 Mac 上接收短信验证码？</h3>
+<p>在 iPhone 和 Mac 上使用同一个 Apple 账户，然后打开“iCloud 云信息”，或在 iPhone 的“信息”设置中打开“短信转发”。</p>
+<h3>为什么 Mac 不自动填充验证码？</h3>
+<p>要么信息没有到达 Mac，要么浏览器没有显示建议。先查看“信息”，再在 Safari 中尝试同一页面。</p>
+<h3>能在 Mac 上自动填充 Gmail 中的验证码吗？</h3>
+<p>能，前提是把 Gmail 账户添加到 Apple 的“邮件”App。只在 Gmail 网站上看到的验证码不会被自动填充识别。</p>
+<h3>“密码”App 中的验证码在哪里？</h3>
+<p>打开“密码”，在边栏中选择“验证码”，或打开对应的账户。点按验证码即可拷贝。</p>
+<h3>用 Dormer 拷贝验证码免费吗？</h3>
+<p>免费。从通知中拷贝验证码的按钮包含在免费版中。用于身份验证器验证码的“Codes”标签页属于 Dormer Pro。</p>
+
+<h2 id="sources">来源</h2>
+<ul>
+<li><a href="https://support.apple.com/guide/safari/autofill-security-codes-from-your-iphone-ibrwa4a6c6c6/mac">在 Mac 上的 Safari 中自动填充来自 iPhone 的安全码（Apple 支持）</a></li>
+<li><a href="https://support.apple.com/guide/passwords/verification-codes-mchl873a6e72/mac">在 Mac 上自动填充验证码（Apple 支持）</a></li>
+<li><a href="https://support.apple.com/en-us/102545">将 iPhone 上的短信转发到其他设备（Apple 支持）</a></li>
+<li><a href="https://www.macrumors.com/2025/06/12/ios-26-macos-tahoe-expand-one-time-code-autofill/">iOS 26 和 macOS Tahoe 扩展一次性验证码自动填充功能（MacRumors，英文）</a></li>
+</ul>
+<h2 id="related">相关指南</h2>
+<ul>
+<li><a href="/zh/blog/ai-assistant-sees-screen-mac/">能看到 Mac 屏幕的 AI 助手：5 种选择</a></li>
+<li><a href="/zh/blog/reply-to-messages-mac/">如何在 Mac 上回复信息：4 种方法</a></li>
+<li><a href="/zh/blog/hide-the-notch-mac/">如何隐藏 Mac 的刘海：5 种有效方法</a></li>
+<li><a href="/zh/blog/listen-together-mac/">在 Mac 上一起听歌：SharePlay、Spotify Jam 等方式</a></li>
+<li><a href="/zh/blog/mac-weather-widget/">Mac 天气小组件：桌面、菜单栏和刘海</a></li>
+<li><a href="/zh/blog/mac-menu-bar-calendar/">Mac 菜单栏日历：一眼看清一天的安排</a></li>
+<li><a href="/zh/blog/mac-desktop-pets/">Mac 桌面宠物：免费应用与刘海里的宠物</a></li>
+<li><a href="/zh/blog/mac-desktop-widgets/">Mac 桌面小组件：添加并始终看得到</a></li>
+<li><a href="/zh/blog/macbook-notch-customization/">自定 MacBook 刘海：布局、小组件与颜色</a></li>
+<li><a href="/zh/blog/mac-timer-widget/">Mac 计时器小组件：倒计时一直看得见</a></li>
+<li><a href="/zh/blog/mac-file-shelf-airdrop/">Mac 文件暂存架：从刘海用 AirDrop 发送</a></li>
+<li><a href="/zh/blog/mac-alt-tab/">Mac 上的 Alt Tab：像 Windows 一样切换窗口</a></li>
+<li><a href="/zh/blog/mac-volume-mixer/">Mac 音量合成器：单独设置每个应用的音量</a></li>
+<li><a href="/zh/blog/copy-paste-history-mac/">Mac 上的剪贴板历史：如何查看你复制过的内容</a></li>
+</ul>
+
+<div class="cta"><p><strong>免费试用 Dormer。</strong>适用于搭载 Apple 芯片并带刘海的 MacBook，需要 macOS 14.2 或更高版本。14 天的 Dormer Pro 试用从你第一次打开 Dormer 时开始。无需账户，无需银行卡。</p><a class="btn" href="/zh/">获取 Dormer</a></div>
+</section>
+</main>
+<footer><div class="wrap">
+  <span>© 2026 Dormer</span> <a href="/zh/">返回 Dormer</a> <a href="/zh/blog/">博客</a> <a href="/zh/compare/">刘海应用对比</a> <a href="/zh/changelog/">版本</a> <a href="/zh/privacy/">隐私</a> <a href="https://github.com/Zerdoxy741/dormer">GitHub</a>
+</div></footer>
+<script src="/price.js" defer></script>
+</body>
+</html>

@@ -1,5 +1,18 @@
 [
   {
+    "slug": "verification-codes-mac",
+    "title": "Verification Codes on Mac: Autofill, Copy and Fix Them",
+    "desc": "How to get verification codes on Mac from Messages and Mail, autofill them in Safari or Chrome, delete them after use, and what to do when none shows up.",
+    "date": "2026-12-22",
+    "cover": "cover.jpg",
+    "cover_alt": "A MacBook with a verification code dropping from the notch and a blue copy button, next to a large padlock",
+    "cover_size": [
+      1260,
+      720
+    ],
+    "seo_title": "Verification Codes on Mac: Autofill and Fixes"
+  },
+  {
     "slug": "ai-assistant-sees-screen-mac",
     "title": "AI Assistant That Sees Your Screen on Mac: 5 Options",
     "desc": "An AI assistant that sees your screen can explain what you're looking at. How to do it on Mac with Siri AI, ChatGPT, Claude, Gemini or from the notch.",
