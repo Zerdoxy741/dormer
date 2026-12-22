@@ -3560,6 +3560,7 @@
  "site.privacy.94ca5fcce4": "<strong>No início:</strong> a aba Mensagens mostra as mensagens que chegam como notificação. Elas ficam 7 dias no seu Mac, criptografadas, com a chave nas Chaves do macOS.",
  "site.privacy.b7660f4646": "<strong>Todas as suas mensagens (opcional):</strong> o Dormer lê o que os apps Mensagens e WhatsApp guardam no seu Mac, sem nunca escrever ali. Você ativa separadamente para cada app.",
  "site.privacy.61f4a5b9ff": "<strong>Ninguém por trás do Dormer vê suas mensagens, em nenhum caso.</strong> Nem o criador, nem mais ninguém. Suas mensagens, contatos e arquivos não passam por nenhum servidor do Dormer, e os registros do Dormer não guardam nada do texto delas. Suas respostas saem pelo Mensagens ou pelo WhatsApp. O criador do Dormer só vê o que você mesmo envia a ele, como uma captura de tela anexada a um relato.",
+ "site.privacy.20f7e3f9ba": "<strong>Responder a uma mensagem, reagir, editar ou desfazer o envio no iMessage:</strong> o Dormer faz isso por você no app Mensagens do seu Mac, que fica em segundo plano, com o acesso de Acessibilidade. Ele só olha a conversa aberta para encontrar a mensagem certa.",
  "site.privacy.2e6d27223a": "<strong>WhatsApp Web (opcional):</strong> o Dormer carrega web.whatsapp.com, como um navegador. Assim, o WhatsApp vê seu endereço IP, e seu Mac aparece nos aparelhos conectados. A sessão fica no seu Mac; você pode apagá-la em Ajustes › Mensagens.",
  "site.privacy.f65e3468b8": "<strong>Enviar pelo WhatsApp Web (opcional, desativado no início):</strong> o Dormer abre a conversa em uma página oculta, escreve, reage, edita e envia por você. Ele lê essa página só para isso. O WhatsApp não autoriza: os riscos estão nos termos de uso.",
  "site.privacy.1309dc5d98": "Sincronização com o iCloud (opcional)",
@@ -3618,5 +3619,6 @@
  "site.releases.6f16775fcd": "Notificações: os botões do macOS são reconhecidos nos 11 idiomas.",
  "site.releases.4c2d8ac8cf": "Paleta: repetir uma busca antiga não faz mais o Dormer travar e fechar.",
  "site.releases.d2005f4f81": "Todos os detalhes: dormernotch.com/changelog",
- "site.press.bc43ec96ea": "<strong>Versão atual:</strong> 1.2 (<a href=\"/changelog/\">notas de versão</a>)."
+ "site.press.bc43ec96ea": "<strong>Versão atual:</strong> 1.2 (<a href=\"/changelog/\">notas de versão</a>).",
+ "site.releases.7879c26eed": "iMessage: responda a uma mensagem específica, reaja, edite sua mensagem ou desfaça o envio pelo notch, se você escolheu ler todas as mensagens."
 }
