@@ -1,0 +1,282 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>مشغّل موسيقى في نوتش Mac: مقارنة بين 5 تطبيقات · Dormer</title>
+<meta name="description" content="يعرض مشغّل الموسيقى في نوتش Mac الأغنية والغلاف وأزرار التحكم حول الكاميرا. مقارنة بين خمسة تطبيقات، مع إعداد Spotify وApple Music وكلمات الأغاني.">
+<meta name="theme-color" content="#1b2147">
+<link rel="icon" href="/favicon.ico?v=3" sizes="48x48">
+<link rel="icon" href="/favicon-96.png?v=3" type="image/png" sizes="96x96">
+<link rel="icon" href="/logo.svg?v=3" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3">
+<link rel="canonical" href="https://dormernotch.com/ar/blog/mac-notch-music-player/">
+<link rel="alternate" hreflang="en" href="https://dormernotch.com/blog/mac-notch-music-player/">
+<link rel="alternate" hreflang="fr" href="https://dormernotch.com/fr/blog/mac-notch-music-player/">
+<link rel="alternate" hreflang="de" href="https://dormernotch.com/de/blog/mac-notch-music-player/">
+<link rel="alternate" hreflang="es" href="https://dormernotch.com/es/blog/mac-notch-music-player/">
+<link rel="alternate" hreflang="it" href="https://dormernotch.com/it/blog/mac-notch-music-player/">
+<link rel="alternate" hreflang="pt-BR" href="https://dormernotch.com/pt-br/blog/mac-notch-music-player/">
+<link rel="alternate" hreflang="ru" href="https://dormernotch.com/ru/blog/mac-notch-music-player/">
+<link rel="alternate" hreflang="ja" href="https://dormernotch.com/ja/blog/mac-notch-music-player/">
+<link rel="alternate" hreflang="zh-Hans" href="https://dormernotch.com/zh/blog/mac-notch-music-player/">
+<link rel="alternate" hreflang="hi" href="https://dormernotch.com/hi/blog/mac-notch-music-player/">
+<link rel="alternate" hreflang="ar" href="https://dormernotch.com/ar/blog/mac-notch-music-player/">
+<link rel="alternate" hreflang="x-default" href="https://dormernotch.com/blog/mac-notch-music-player/">
+<link rel="alternate" type="application/rss+xml" title="مدونة Dormer" href="https://dormernotch.com/blog/feed.xml">
+<meta property="og:type" content="article">
+<meta property="og:title" content="مشغّل موسيقى في نوتش Mac: مقارنة بين 5 تطبيقات وطريقة الإعداد">
+<meta property="og:description" content="يعرض مشغّل الموسيقى في نوتش Mac الأغنية والغلاف وأزرار التحكم حول الكاميرا. مقارنة بين خمسة تطبيقات، مع إعداد Spotify وApple Music وكلمات الأغاني.">
+<meta property="og:image" content="https://dormernotch.com/blog/mac-notch-music-player/cover.jpg">
+<meta property="og:url" content="https://dormernotch.com/ar/blog/mac-notch-music-player/">
+<meta property="og:site_name" content="Dormer">
+<meta property="article:published_time" content="2026-12-23">
+<meta property="article:modified_time" content="2026-12-23">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "مشغّل موسيقى في نوتش Mac: مقارنة بين 5 تطبيقات وطريقة الإعداد", "description": "يعرض مشغّل الموسيقى في نوتش Mac الأغنية والغلاف وأزرار التحكم حول الكاميرا. مقارنة بين خمسة تطبيقات، مع إعداد Spotify وApple Music وكلمات الأغاني.", "image": "https://dormernotch.com/blog/mac-notch-music-player/cover.jpg", "datePublished": "2026-12-23", "dateModified": "2026-12-23", "inLanguage": "ar", "mainEntityOfPage": "https://dormernotch.com/ar/blog/mac-notch-music-player/", "author": {"@type": "Organization", "name": "Dormer", "url": "https://dormernotch.com/ar/"}, "publisher": {"@type": "Organization", "name": "Dormer", "logo": {"@type": "ImageObject", "url": "https://dormernotch.com/icon.png"}}}]</script>
+<link rel="preload" href="/fonts/young-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/figtree-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/figtree-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<style>@font-face {font-family: 'Young Serif';font-style: normal;font-weight: 400;font-display: swap;src: url(/fonts/young-serif-latin-400-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}@font-face {font-family: 'Young Serif';font-style: normal;font-weight: 400;font-display: swap;src: url(/fonts/young-serif-latin-ext-400-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 400;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-400-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 400;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-ext-400-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 500;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-500-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 500;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-ext-500-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 600;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-600-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 600;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-ext-600-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 700;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-700-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 700;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-ext-700-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}</style>
+<style>
+:root{--sky:#1b2147;--sky2:#141936;--deep:#0f1330;--lamp:#ffcf70;--lamp-ink:#241c33;--ink:#f3ead8;--mist:#b3b8da;--faint:#8a91bb;--line:rgba(243,234,216,.13);--line2:rgba(243,234,216,.24);--serif:"Young Serif",Georgia,serif;--sans:"Figtree",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{overflow-x:clip;background:var(--deep);scrollbar-color:#6b4a5a var(--deep)}
+body{background:linear-gradient(180deg,var(--sky) 0,var(--sky) 900px,var(--sky2) 2200px,var(--deep) 100%);color:var(--ink);font:17px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
+::selection{background:var(--lamp);color:var(--lamp-ink)}
+:focus-visible{outline:2px solid var(--lamp);outline-offset:3px;border-radius:6px}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+.narrow{max-width:820px}
+nav{position:sticky;top:0;z-index:5;background:rgba(27,33,71,.94);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:16px;height:64px}
+.brand{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-size:21px}
+.brand img{width:30px;height:30px;border-radius:8px}
+.sp{margin-left:auto}
+.lang{display:inline-block;border:1px solid var(--line2);border-radius:8px;padding:4px 9px;font-size:13px;font-weight:600;color:var(--mist)}
+.lang:hover{color:var(--ink);border-color:var(--ink)}
+.navlink{font-size:15px;font-weight:600;color:var(--mist)}
+.navlink:hover,.navlink[aria-current]{color:var(--lamp)}
+.btn{display:inline-flex;align-items:center;gap:9px;border-radius:12px;padding:14px 22px;font-weight:600;font-size:16px;background:var(--lamp);color:var(--lamp-ink);transition:background .2s,box-shadow .2s}
+.btn:hover{background:#ffdb8f;box-shadow:0 10px 28px -8px rgba(255,207,112,.55)}
+.btn.sm{padding:9px 15px;font-size:14.5px;border-radius:10px}
+header{padding:84px 0 20px}
+h1,h2{font-family:var(--serif);font-weight:400;letter-spacing:-.012em;text-wrap:balance}
+h1{font-size:clamp(38px,5.8vw,68px);line-height:1.02;max-width:16ch}
+.lead{color:var(--mist);font-size:19px;margin-top:20px;max-width:62ch}
+section{padding:56px 0}
+h2{font-size:clamp(28px,3.4vw,38px);line-height:1.12;margin-bottom:22px}
+footer{border-top:1px solid var(--line);padding:30px 0 44px;font-size:14.5px;color:var(--faint)}
+footer .wrap{display:flex;gap:20px;flex-wrap:wrap}
+footer a:hover{color:var(--ink)}
+.doc h2{margin-top:44px}.doc h2:first-child{margin-top:0}.doc h3{font-size:18px;font-weight:600;margin-top:22px}
+.doc p,.doc li{color:var(--mist);max-width:68ch}.doc p+p{margin-top:12px}.doc ul{margin:10px 0 0 22px}.doc li{margin-top:6px}
+.doc strong{color:var(--ink);font-weight:600}.doc a{text-decoration:underline;text-underline-offset:3px}.doc a:hover{color:var(--ink)}
+.doc code{font-size:14px;background:rgba(243,234,216,.08);border-radius:6px;padding:2px 6px;word-break:break-all}
+.doc pre{background:rgba(243,234,216,.06);border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-top:10px;overflow-x:auto;font-size:14px;color:var(--ink)}
+.updated{color:var(--faint);font-size:14px;margin-top:14px}
+.rel{border-top:1px solid var(--line);padding-top:22px;margin-top:26px}.rel:first-of-type{border-top:0;margin-top:0;padding-top:0}
+.rel h3{margin-top:0;font-family:var(--serif);font-weight:400;font-size:24px}.rel .when{color:var(--faint);font-size:14px;margin-top:2px}
+.rel h4{margin:18px 0 6px;font-size:16px;font-weight:600;color:var(--lamp)}
+.rel .sum{color:var(--faint);font-size:13.5px;margin-top:10px}
+@media (max-width:640px){header{padding-top:56px}.wrap{padding:0 18px}.brand span{display:none}nav .wrap{gap:12px}}
+.doc h2{scroll-margin-top:80px}.doc ol{margin:10px 0 0 22px}.doc ol li{padding-left:4px}
+.doc figure{margin:28px 0 0}.doc figure img,.cover img{display:block;width:100%;height:auto;border-radius:14px;border:1px solid var(--line)}
+.cover{margin:26px 0 8px}.byline{color:var(--faint);font-size:14px;margin-top:14px}
+.cta{margin-top:44px;padding:22px 24px;border:1px solid var(--line);border-radius:14px;background:rgba(243,234,216,.04)}
+.cta p{margin:0}.cta a.btn{display:inline-block;margin-top:14px;background:var(--lamp,#ffcf70);color:#1b2147;font-weight:600;
+text-decoration:none;padding:10px 18px;border-radius:10px}.cta a.btn:hover{color:#1b2147;filter:brightness(1.05)}
+.posts{list-style:none;margin:0!important;padding:0}.posts li{border-top:1px solid var(--line);padding:22px 0;margin:0!important;max-width:none}
+.posts li:first-child{border-top:0;padding-top:0}.posts a{text-decoration:none!important;color:var(--ink);font-family:var(--serif);font-size:24px;line-height:1.25}
+.doc table{width:100%;border-collapse:collapse;margin-top:18px;font-size:15px}.doc th,.doc td{text-align:left;vertical-align:top;padding:10px 12px;border-bottom:1px solid var(--line)}
+.doc th{color:var(--ink);font-weight:600;border-bottom-color:var(--line2)}.doc .tbl{overflow-x:auto}
+.posts a:hover{text-decoration:underline!important}.posts p{margin-top:6px}.posts .when{color:var(--faint);font-size:14px;margin-top:6px}
+</style>
+<style id="lm-css">
+.lm{position:relative;font-size:13px;font-family:inherit}
+.lm summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:7px;border:1px solid var(--line2,rgba(243,234,216,.24));border-radius:8px;padding:4px 9px;font-weight:600;color:var(--mist,#b3b8da);user-select:none}
+.lm summary::-webkit-details-marker{display:none}
+.lm summary::after{content:"";width:5px;height:5px;border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(45deg) translateY(-2px)}
+.lm summary:hover,.lm[open] summary{color:var(--ink,#f3ead8);border-color:var(--ink,#f3ead8)}
+.lm ul{position:absolute;inset-inline-end:0;top:calc(100% + 8px);z-index:80;list-style:none;margin:0;padding:6px;min-width:200px;max-height:75vh;overflow:auto;background:#141936;border:1px solid var(--line2,rgba(243,234,216,.24));border-radius:12px;box-shadow:0 14px 34px rgba(0,0,0,.45)}
+.lm li{margin:0;padding:0}
+.lm li a{display:block;padding:9px 12px;border-radius:8px;color:var(--ink,#f3ead8);white-space:nowrap;text-decoration:none;font-size:15px}
+.lm li a:hover,.lm li a:focus-visible{background:rgba(243,234,216,.12)}
+.lm li a[aria-current]{color:var(--lamp,#ffcf70);font-weight:600}
+.mt{max-width:1120px;margin:0 auto;padding:12px 24px}
+.mt p{margin:0;padding:10px 14px;border:1px solid var(--line2,rgba(243,234,216,.24));border-inline-start:4px solid var(--lamp,#ffcf70);border-radius:10px;background:rgba(255,207,112,.1);color:var(--ink,#f3ead8);font-size:15px;line-height:1.5}
+.mt a{text-decoration:underline;text-underline-offset:3px}
+</style>
+<script>document.addEventListener('keydown',function(e){if(e.key==='Escape'){var m=document.querySelector('.lm[open]');if(m){m.open=false;m.querySelector('summary').focus()}}});
+document.addEventListener('click',function(e){var m=document.querySelector('.lm[open]');if(m&&!m.contains(e.target))m.open=false});</script>
+<style id="lx">html:lang(ar){--serif:"Geeza Pro","Noto Naskh Arabic","Segoe UI",Tahoma,serif;--sans:-apple-system,"Geeza Pro","Noto Sans Arabic","Segoe UI",Tahoma,sans-serif}html:lang(ar) body{line-height:1.75}html:lang(de) body,html:lang(ru) body,html:lang(hi) body{overflow-wrap:break-word;hyphens:auto}html:lang(de) :is(h1,h2,h3,h4,.btn,.card,li,td,th),html:lang(ru) :is(h1,h2,h3,h4,.btn,.card,li,td,th),html:lang(hi) :is(h1,h2,h3,h4,.btn,.card,li,td,th){overflow-wrap:break-word;hyphens:auto;min-width:0}html:lang(de) h1,html:lang(ru) h1,html:lang(de) h2,html:lang(ru) h2{font-size-adjust:none}html:lang(ar) *,html:lang(hi) *{letter-spacing:0!important}html:lang(ar) :is(code,pre,kbd,samp,.ltr){direction:ltr;unicode-bidi:isolate;text-align:left}[dir=rtl] :is(.arrow,.chev){transform:scaleX(-1)}[dir=rtl] :is(nav .links,footer .r){margin-left:0;margin-inline-start:auto}
+[dir=rtl] :is(.bdg,.rest .pro){margin-left:0;margin-inline-start:6px}
+[dir=rtl] :is(.stagewrap,.stage,.macscreen){direction:ltr}
+[dir=rtl] :is(.stagewrap,.stage,.macscreen) :is(p,b,span,small,em,strong,button,label,li,h4,div){unicode-bidi:plaintext}
+[dir=rtl] .plan li:before{transform:translateY(-3px) rotate(-45deg)}
+[dir=rtl] .mw b{direction:ltr;text-align:right}
+[dir=rtl] :is(.mcode,.mel){direction:ltr;unicode-bidi:isolate}
+[dir=rtl] #nt :is(.prog,.ctl){direction:ltr}
+[dir=rtl] #nt :is(.cal small,.secs,.cmd){unicode-bidi:isolate;direction:ltr}</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "ar", "mainEntity": [{"@type": "Question", "name": "هل يوجد مشغّل موسيقى مجاني لنوتش Mac؟", "acceptedAnswer": {"@type": "Answer", "text": "نعم. Boring Notch مجاني ومفتوح المصدر، ولدى Notchestra نسخة مجانية، ومشغّل الموسيقى في Dormer مجاني مع الكلمات."}}, {"@type": "Question", "name": "هل يمكنني التحكم في Spotify من النوتش من دون Premium؟", "acceptedAnswer": {"@type": "Answer", "text": "نعم مع Dormer. فهو يتحكم في تطبيق Spotify على Mac ولا يطلب ربط حسابك. وتبقى حدود اشتراكك في Spotify كما هي، مثل الإعلانات."}}, {"@type": "Question", "name": "هل يحل مشغّل النوتش محل Spotify أو Apple Music؟", "acceptedAnswer": {"@type": "Answer", "text": "لا. إنه يتحكم في التطبيق الذي تستخدمه أصلًا. أبقِ ذلك التطبيق مفتوحًا، حتى لو كانت نافذته مغلقة."}}, {"@type": "Question", "name": "هل يمكن استخدام مشغّل النوتش على شاشة خارجية؟", "acceptedAnswer": {"@type": "Answer", "text": "نعم مع بعض التطبيقات. يستطيع Dormer وNotchBeat وTuneful رسم نوتش أو كبسولة على شاشة لا نوتش فيها."}}, {"@type": "Question", "name": "كيف أخفي الموسيقى في النوتش؟", "acceptedAnswer": {"@type": "Answer", "text": "في Dormer، افتح الإعدادات ثم «الموسيقى وShazam»، وأوقف «إظهار ما يُشغَّل». ويبقى المشغّل متاحًا عند فتح النوتش."}}]}</script>
+</head>
+<body>
+<style>#launchbar a{display:block;background:#ffcf70;color:#241c33;text-align:center;padding:11px 16px;font:15px/1.4 "Figtree",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;text-decoration:none}#launchbar b{font-weight:700}#launchbar strong{margin-inline-start:10px;white-space:nowrap}</style><div id="launchbar"><a href="/ar/#pricing">عرض الإطلاق: <b>€10.99</b> بالرمز <b>LAUNCH</b> حتى 25 ديسمبر 2026، ثم €19.99. <strong>اطّلع على Pro ←</strong></a><script>(function(s){var n=Date.now();if(n<Date.parse('2026-12-14T00:00:00')||n>Date.parse('2026-12-25T23:59:59'))s.parentNode.remove()})(document.currentScript)</script></div>
+<nav><div class="wrap">
+  <a class="brand" href="/ar/" aria-label="Dormer"><img src="/icon-64.png?v=2" alt="Dormer logo" width="32" height="32"><span>Dormer</span></a> <span class="sp"></span> <!--langmenu--><details class="lm"><summary aria-label="اللغة: العربية">AR</summary><ul><li><a href="/ar/blog/mac-notch-music-player/" lang="en" hreflang="en" onclick="try{localStorage.setItem('lang','en')}catch(e){}">English</a></li><li><a href="/fr/blog/mac-notch-music-player/" lang="fr" hreflang="fr" onclick="try{localStorage.setItem('lang','fr')}catch(e){}">Français</a></li><li><a href="/de/blog/mac-notch-music-player/" lang="de" hreflang="de" onclick="try{localStorage.setItem('lang','de')}catch(e){}">Deutsch</a></li><li><a href="/es/blog/mac-notch-music-player/" lang="es" hreflang="es" onclick="try{localStorage.setItem('lang','es')}catch(e){}">Español</a></li><li><a href="/it/blog/mac-notch-music-player/" lang="it" hreflang="it" onclick="try{localStorage.setItem('lang','it')}catch(e){}">Italiano</a></li><li><a href="/pt-br/blog/mac-notch-music-player/" lang="pt-BR" hreflang="pt-BR" onclick="try{localStorage.setItem('lang','pt-BR')}catch(e){}">Português (Brasil)</a></li><li><a href="/ru/blog/mac-notch-music-player/" lang="ru" hreflang="ru" onclick="try{localStorage.setItem('lang','ru')}catch(e){}">Русский</a></li><li><a href="/ja/blog/mac-notch-music-player/" lang="ja" hreflang="ja" onclick="try{localStorage.setItem('lang','ja')}catch(e){}">日本語</a></li><li><a href="/zh/blog/mac-notch-music-player/" lang="zh-Hans" hreflang="zh-Hans" onclick="try{localStorage.setItem('lang','zh-Hans')}catch(e){}">简体中文</a></li><li><a href="/hi/blog/mac-notch-music-player/" lang="hi" hreflang="hi" onclick="try{localStorage.setItem('lang','hi')}catch(e){}">हिन्दी</a></li><li><a href="/ar/blog/mac-notch-music-player/" lang="ar" hreflang="ar" aria-current="true" onclick="try{localStorage.setItem('lang','ar')}catch(e){}">العربية</a></li></ul></details><!--/langmenu--> <a class="navlink" href="/ar/blog/">المدونة</a> <a class="navlink" href="/ar/">الرئيسية</a>
+</div></nav>
+<header><div class="wrap narrow">
+  <h1>مشغّل موسيقى في نوتش Mac: مقارنة بين 5 تطبيقات وطريقة الإعداد</h1>
+  <p class="byline">فريق Dormer · <time datetime="2026-12-23">23 ديسمبر 2026</time></p>
+  <figure class="cover"><img src="/blog/mac-notch-music-player/cover.jpg" alt="جهاز MacBook نوتشه مفتوح على مشغّل موسيقى فيه غلاف وأزرار تشغيل وكلمات أغنية، وبجانبه نوتات موسيقية كبيرة" width="1260" height="720" fetchpriority="high"></figure>
+</div></header>
+<main class="wrap narrow doc">
+<section>
+<p>يعرض مشغّل الموسيقى في نوتش Mac الأغنية الحالية حول كاميرا MacBook، ويبقى الإيقاف المؤقت والتخطي في متناول يدك. لا يوفّر macOS ذلك، لذا تحتاج إلى تطبيق صغير. وبعض هذه التطبيقات مجاني، ومنها Boring Notch وتطبيقنا Dormer. يقارن هذا الدليل بين خمسة منها، ثم يشرح الإعداد وكلمات الأغاني والموسيقى في المتصفح وما عليك فحصه إذا لم يظهر شيء.</p>
+
+<h2 id="tldr">باختصار</h2>
+<ul>
+<li>يضع macOS أزرار الموسيقى في مركز التحكم، تحت «قيد التشغيل». ولا يوجد فيه مشغّل داخل النوتش.</li>
+<li>خيارات مجانية: Boring Notch (مفتوح المصدر)، وNotchestra (خط تقدّم حول النوتش)، والنسخة المجانية من Dormer.</li>
+<li>خيارات مدفوعة: NotchBeat ‏(1.99 دولار) وTuneful ‏(4.99 دولار)، وكلاهما بدفعة واحدة.</li>
+<li>يضيف Dormer كلمات متزامنة ومؤقت نوم والموسيقى من Safari وChrome وBrave وEdge.</li>
+<li>إذا بقي المشغّل فارغًا، فافحص إذن «الأتمتة» أولًا.</li>
+</ul>
+<h2 id="table-of-contents">المحتويات</h2>
+<ul>
+<li><a href="#built-in">هل يوجد مشغّل موسيقى في نوتش MacBook؟</a></li>
+<li><a href="#compare">أي مشغّل موسيقى للنوتش تختار؟</a></li>
+<li><a href="#dormer">كيف يبدو مشغّل الموسيقى في Dormer؟</a></li>
+<li><a href="#setup">كيف تضع Spotify أو Apple Music في النوتش؟</a></li>
+<li><a href="#lyrics">هل يمكن رؤية كلمات الأغاني في النوتش؟</a></li>
+<li><a href="#browser">هل يعمل مع YouTube أو SoundCloud أو Deezer؟</a></li>
+<li><a href="#not-working">لماذا لا تظهر الموسيقى في النوتش؟</a></li>
+<li><a href="#faq">الأسئلة الشائعة</a></li>
+<li><a href="#sources">المصادر</a></li>
+</ul>
+
+<h2 id="built-in">هل يوجد مشغّل موسيقى في نوتش MacBook؟</h2>
+<p>لا. على MacBook المزوّد بنوتش، يترك macOS المساحة حول الكاميرا فارغة. أما أزراره فموجودة في أماكن أخرى:</p>
+<ul>
+<li><strong>قيد التشغيل.</strong> انقر على مركز التحكم في شريط القوائم. يمكنك الإيقاف المؤقت أو التخطي أو التنقل داخل الأغنية، أيًّا كان التطبيق الذي يشغّلها. ولإبقائه ظاهرًا، انقر عليه مع الضغط على Control ثم أضفه إلى شريط القوائم. تشرح Apple ذلك في <a href="https://support.apple.com/guide/mac-help/quickly-change-settings-with-control-center-mchlc9d0e1f2/mac">دليل مركز التحكم</a>.</li>
+<li><strong>المشغّل المصغّر.</strong> في تطبيق الموسيقى، افتح قائمة «نافذة» وانتقل إلى المشغّل المصغّر. إنه نافذة صغيرة يمكنها أن <a href="https://support.apple.com/guide/music/use-music-miniplayer-mus71d7dcfce/mac">تبقى فوق النوافذ الأخرى</a>. وهو يعمل مع تطبيق الموسيقى فقط.</li>
+</ul>
+<p>هناك استثناء واحد: MacBook Pro بشاشة PROLED XDR، الذي قُدّم في أكتوبر 2026. لديه جزيرة صغيرة بدل النوتش، ويمكن أن يعرض macOS فيها الأنشطة المباشرة، ومنها الموسيقى.</p>
+<p>إذا كنت توقف أغنية بين حين وآخر فقط، فيكفيك «قيد التشغيل» ولا حاجة إلى تثبيت شيء. أما المشغّل في النوتش فيفيدك إذا أردت رؤية الغلاف طوال الوقت، أو التخطي كثيرًا، أو قراءة الكلمات أثناء العمل.</p>
+
+<h2 id="compare">أي مشغّل موسيقى للنوتش تختار؟</h2>
+<div class="tbl"><table>
+<thead><tr><th>التطبيق</th><th>السعر</th><th>المتطلبات</th><th>مصدر الموسيقى</th><th>كلمات متزامنة</th></tr></thead>
+<tbody>
+<tr><td><a href="https://dormernotch.com/">Dormer</a></td><td>مجاني للموسيقى، Pro ‏19.99 € دفعة واحدة</td><td>macOS 14.2+، شريحة Apple</td><td>Spotify وApple Music والمتصفحات</td><td>نعم</td></tr>
+<tr><td><a href="https://github.com/TheBoredTeam/boring.notch">Boring Notch</a></td><td>مجاني ومفتوح المصدر</td><td>macOS 14+</td><td>ما يبلّغ macOS أنه قيد التشغيل</td><td>غير مذكور</td></tr>
+<tr><td><a href="https://www.notchestra.app/">Notchestra</a></td><td>مجاني، Pro ‏9.99 دولار دفعة واحدة</td><td>macOS 14.4+، شريحة Apple، نوتش</td><td>Spotify وApple Music</td><td>غير مذكور</td></tr>
+<tr><td><a href="https://notchbeat.app/">NotchBeat</a></td><td>1.99 دولار دفعة واحدة، سعر الإطلاق</td><td>غير مذكور</td><td>Spotify وApple Music وYouTube Music</td><td>غير مذكور</td></tr>
+<tr><td><a href="https://apps.apple.com/us/app/tuneful-for-spotify-music/id6739804295">Tuneful</a></td><td>4.99 دولار دفعة واحدة</td><td>macOS 15+</td><td>Spotify وApple Music</td><td>غير مذكور</td></tr>
+</tbody></table></div>
+<p style="margin-top:14px">Dormer هو تطبيقنا، فخذ رأينا على هذا الأساس. المعلومات من صفحة كل تطبيق، وتم التحقق منها في 23 ديسمبر 2026. وعبارة «غير مذكور» تعني أن الصفحة لا تذكر الأمر، لا أن التطبيق عاجز عنه.</p>
+<ul>
+<li><strong>تريد تطبيقًا مجانيًا ومفتوح المصدر.</strong> اختر Boring Notch. فيه مؤثر بصري وأزرار التحكم المعتادة. سيحذّرك macOS عند فتحه أول مرة، لأن الفريق لا يملك حساب مطوّر لدى Apple بعد.</li>
+<li><strong>تريد شيئًا صغيرًا جدًا.</strong> يرسم Notchestra تقدّم الأغنية حول النوتش، وتنقر على الخط للتنقل داخلها.</li>
+<li><strong>تريد الشراء من App Store.</strong> يُباع Tuneful هناك. وفيه أيضًا مشغّل في شريط القوائم ومشغّل مصغّر.</li>
+<li><strong>تريد قائمة بالأغاني السابقة.</strong> يحتفظ NotchBeat بالأغاني التي استمعت إليها أسفل المشغّل.</li>
+<li><strong>تريد الكلمات، أو أكثر من الموسيقى.</strong> في Dormer الاثنان. وإذا كانت الموسيقى كل ما تحتاج إليه، ففي التطبيقات الأصغر إعدادات أقل.</li>
+</ul>
+<p>للتطبيقات التي تتجاوز الموسيقى، اطّلع على <a href="/blog/best-mac-notch-apps/">مقارنة تطبيقات النوتش على Mac</a>.</p>
+
+<h2 id="dormer">كيف يبدو مشغّل الموسيقى في Dormer؟</h2>
+<p>أثناء تشغيل أغنية، يتّسع النوتش المغلق قليلًا. يظهر الغلاف على يسار الكاميرا وتتحرك أعمدة على يمينها. وعند الإيقاف المؤقت يبقى الغلاف دقيقة ثم يختفي.</p>
+
+<figure><img src="/blog/mac-notch-music-player/closed-and-open.jpg" alt="نوتش MacBook نفسه مرتين: مغلق مع غلاف صغير وأعمدة معادل الصوت، ثم مفتوح مع غلاف كبير وأزرار تشغيل وكلمات" width="1600" height="900" loading="lazy" decoding="async"></figure>
+
+<p>مرّر المؤشر فوقه فتنزل معاينة صغيرة فيها الإيقاف المؤقت والأغنية التالية. افتح النوتش لتحصل على المشغّل الكامل:</p>
+<ul>
+<li>غلاف كبير وشريط التقدّم وأزرار التشغيل. ويمكنك تحويل الغلاف إلى أسطوانة تدور.</li>
+<li>الإيماءات. اسحب بإصبعين يسارًا أو يمينًا على المشغّل لتغيير الأغنية.</li>
+<li>مؤقت نوم يوقف الموسيقى بعد 15 أو 30 أو 45 أو 60 دقيقة. وفي Spotify وتطبيق الموسيقى ينخفض الصوت قبل التوقف.</li>
+<li>مخرج الصوت، لتنتقل من مكبرات الصوت إلى سماعاتك.</li>
+<li>الأغاني التالية، مع تطبيق الموسيقى فقط. لا يشارك Spotify قائمة الانتظار مع التطبيقات الأخرى.</li>
+<li>زر Shazam الذي يعرّفك باسم الأغنية التي تُشغَّل على Mac أو في الغرفة.</li>
+</ul>
+<p>كل هذا في النسخة المجانية. ويضيف Dormer Pro (‏19.99 €، دفعة واحدة، مع تجربة 14 يومًا) أدوات أخرى، منها <a href="/ar/blog/mac-volume-mixer/">مستوى صوت لكل تطبيق</a> و<a href="/ar/blog/listen-together-mac/">الاستماع المتزامن مع جهاز Mac قريب</a>.</p>
+
+<h2 id="setup">كيف تضع Spotify أو Apple Music في النوتش؟</h2>
+<p>هذه هي الخطوات مع Dormer. وتعمل تطبيقات النوتش الأخرى بطريقة مشابهة.</p>
+<ol>
+<li>نزّل Dormer من <a href="https://dormernotch.com/">dormernotch.com</a>، واسحبه إلى مجلد التطبيقات ثم افتحه.</li>
+<li>شغّل أغنية في تطبيق Spotify أو في تطبيق الموسيقى.</li>
+<li>يسألك macOS إن كان مسموحًا لـ Dormer بالتحكم في ذلك التطبيق. انقر على «سماح». من دون ذلك لا يستطيع Dormer قراءة العنوان ولا الإيقاف المؤقت.</li>
+<li>انظر إلى النوتش. يظهر الغلاف بجانب الكاميرا.</li>
+<li>افتح الإعدادات ثم «الموسيقى وShazam» لتغيير المؤثر البصري أو الغلاف أو الإيماءات.</li>
+</ol>
+<p>يتبع Dormer التطبيق الذي يشغّل الموسيقى، فلا حاجة إلى الاختيار مسبقًا بين Spotify وتطبيق الموسيقى. وعلى Mac من دون نوتش، يرسم واحدًا أو كبسولة صغيرة أعلى الشاشة.</p>
+
+<h2 id="lyrics">هل يمكن رؤية كلمات الأغاني في النوتش؟</h2>
+<p>نعم. في Dormer، افتح علامة تبويب «الموسيقى» فتتحرك الكلمات مع الأغنية. وإذا توفّر توقيت لكل كلمة، تضيء الكلمات واحدة تلو الأخرى. انقر على سطر للانتقال إلى تلك اللحظة.</p>
+
+<figure><img src="/blog/mac-notch-music-player/lyrics-under-notch.jpg" alt="سطر من كلمات أغنية في كبسولة صغيرة أسفل نوتش MacBook المغلق، فوق مستند قيد الكتابة" width="1600" height="900" loading="lazy" decoding="async"></figure>
+
+<p>يمكنك أيضًا إبقاء النوتش مغلقًا ومتابعة الكلمات. فعّل «الكلمات أسفل الـ Notch المغلق» في الإعدادات ضمن «الموسيقى وShazam». يظهر السطر الذي يُغنّى في كبسولة صغيرة أسفل الكاميرا بينما تعمل في نافذة أخرى.</p>
+<p>تأتي الكلمات من <a href="https://lrclib.net/">LRCLIB</a>، وهي قاعدة بيانات مفتوحة، لذا قد لا تتوفر كلمات لأغنية نادرة أو جديدة جدًا. وإذا تقدّمت الكلمات أو تأخرت مع سماعات Bluetooth، يمكنك ضبط توقيتها. وعلى macOS 15 أو أحدث، يوجد زر لترجمتها.</p>
+
+<h2 id="browser">هل يعمل مع YouTube أو SoundCloud أو Deezer؟</h2>
+<p>في Dormer نعم، عند تشغيلها في Safari أو Chrome أو Brave أو Edge. يعمل العنوان والغلاف والإيقاف المؤقت والتالي والسابق من دون إعداد. ولاختيار علامة التبويب ورؤية فصول الفيديو أيضًا، اسمح بـ JavaScript من Apple Events في قائمة المطوّر في المتصفح. وتجد خطوات كل متصفح في إعدادات Dormer.</p>
+<p>ينقص أمران مقارنة بالتطبيق. التشغيل العشوائي والتكرار يعملان مع Spotify وتطبيق الموسيقى فقط، ولا توجد كلمات للفيديوهات.</p>
+
+<h2 id="not-working">لماذا لا تظهر الموسيقى في النوتش؟</h2>
+<p>تحقق من هذه الأمور بالترتيب:</p>
+<ul>
+<li>دع الأغنية تعمل بضع ثوانٍ. يبقى المشغّل مخفيًا إذا لم يكن هناك شيء قيد التشغيل.</li>
+<li>افتح إعدادات النظام، ثم «الخصوصية والأمن»، ثم «الأتمتة». وتحت تطبيق النوتش، فعّل Spotify وتطبيق الموسيقى. لدى Apple صفحة عن <a href="https://support.apple.com/guide/mac-help/mchl07817563/mac">التطبيقات التي تتحكم في تطبيقات أخرى</a>.</li>
+<li>في Dormer، افتح الإعدادات ثم «الموسيقى وShazam». تأكد من تفعيل «إظهار ما يُشغَّل»، وكذلك «موسيقى المتصفح» إن كنت تستمع في متصفح.</li>
+<li>ابحث عن شيء أكثر إلحاحًا. قد يأخذ مؤقت أو مكالمة مكان الموسيقى لبعض الوقت.</li>
+<li>أنهِ تطبيقات النوتش الأخرى. فتطبيقان يرسمان في المكان نفسه يغطي أحدهما الآخر.</li>
+</ul>
+
+<h2 id="faq">الأسئلة الشائعة</h2>
+<h3>هل يوجد مشغّل موسيقى مجاني لنوتش Mac؟</h3>
+<p>نعم. Boring Notch مجاني ومفتوح المصدر، ولدى Notchestra نسخة مجانية، ومشغّل الموسيقى في Dormer مجاني مع الكلمات.</p>
+<h3>هل يمكنني التحكم في Spotify من النوتش من دون Premium؟</h3>
+<p>نعم مع Dormer. فهو يتحكم في تطبيق Spotify على Mac ولا يطلب ربط حسابك. وتبقى حدود اشتراكك في Spotify كما هي، مثل الإعلانات.</p>
+<h3>هل يحل مشغّل النوتش محل Spotify أو Apple Music؟</h3>
+<p>لا. إنه يتحكم في التطبيق الذي تستخدمه أصلًا. أبقِ ذلك التطبيق مفتوحًا، حتى لو كانت نافذته مغلقة.</p>
+<h3>هل يمكن استخدام مشغّل النوتش على شاشة خارجية؟</h3>
+<p>نعم مع بعض التطبيقات. يستطيع Dormer وNotchBeat وTuneful رسم نوتش أو كبسولة على شاشة لا نوتش فيها.</p>
+<h3>كيف أخفي الموسيقى في النوتش؟</h3>
+<p>في Dormer، افتح الإعدادات ثم «الموسيقى وShazam»، وأوقف «إظهار ما يُشغَّل». ويبقى المشغّل متاحًا عند فتح النوتش.</p>
+
+<h2 id="sources">المصادر</h2>
+<ul>
+<li><a href="https://support.apple.com/guide/mac-help/quickly-change-settings-with-control-center-mchlc9d0e1f2/mac">تغيير الإعدادات بسرعة من مركز التحكم على Mac، دعم Apple</a></li>
+<li><a href="https://support.apple.com/guide/music/use-music-miniplayer-mus71d7dcfce/mac">استخدام المشغّل المصغّر لتطبيق الموسيقى على Mac، دعم Apple</a></li>
+<li><a href="https://support.apple.com/guide/mac-help/mchl07817563/mac">السماح للتطبيقات بالتحكم في تطبيقات أخرى على Mac، دعم Apple</a></li>
+<li><a href="https://github.com/TheBoredTeam/boring.notch">Boring Notch, GitHub</a></li>
+</ul>
+<h2 id="related">أدلة ذات صلة</h2>
+<ul>
+<li><a href="/ar/blog/verification-codes-mac/">رموز التحقق على Mac: تعبئتها ونسخها وحل مشاكلها</a></li>
+<li><a href="/ar/blog/ai-assistant-sees-screen-mac/">مساعد ذكاء اصطناعي يرى شاشتك على Mac: 5 خيارات</a></li>
+<li><a href="/ar/blog/reply-to-messages-mac/">كيفية الرد على الرسائل على Mac: 4 طرق</a></li>
+<li><a href="/ar/blog/hide-the-notch-mac/">كيف تخفي الشق في Mac: ‏5 طرق تعمل فعلًا</a></li>
+<li><a href="/ar/blog/listen-together-mac/">الاستماع معًا على Mac: SharePlay وSpotify Jam وغيرها</a></li>
+<li><a href="/ar/blog/mac-weather-widget/">ودجت الطقس لماك: على سطح المكتب وفي شريط القوائم وفي النوتش</a></li>
+<li><a href="/ar/blog/mac-menu-bar-calendar/">تقويم شريط القوائم على Mac: كيف ترى يومك بنظرة واحدة</a></li>
+<li><a href="/ar/blog/mac-desktop-pets/">الحيوانات الأليفة لسطح مكتب Mac: تطبيقات مجانية وحيوان في النوتش</a></li>
+<li><a href="/ar/blog/mac-desktop-widgets/">أدوات سطح المكتب على Mac: أضفها وأبقِها أمام عينيك</a></li>
+<li><a href="/ar/blog/macbook-notch-customization/">تخصيص نوتش MacBook: التخطيطات والودجات والألوان</a></li>
+<li><a href="/ar/blog/mac-timer-widget/">ودجت مؤقت Mac: العد التنازلي أمام عينيك</a></li>
+<li><a href="/ar/blog/mac-file-shelf-airdrop/">رف ملفات Mac: إرسال عبر AirDrop من النوتش</a></li>
+<li><a href="/ar/blog/mac-alt-tab/">‏Alt Tab على Mac: بدّل بين النوافذ كما في Windows</a></li>
+<li><a href="/ar/blog/mac-volume-mixer/">خالط الصوت على Mac: اضبط صوت كل تطبيق</a></li>
+<li><a href="/ar/blog/copy-paste-history-mac/">سجل الحافظة في Mac: كيف ترى ما نسخته</a></li>
+</ul>
+
+<div class="cta"><p><strong>جرّب Dormer مجانًا.</strong> لأجهزة MacBook بمعالج Apple silicon ونوتش، على macOS 14.2 أو أحدث. تبدأ الفترة التجريبية لـ Dormer Pro مدة 14 يومًا عند فتح Dormer أول مرة. بلا حساب وبلا بطاقة.</p><a class="btn" href="/ar/">احصل على Dormer</a></div>
+</section>
+</main>
+<footer><div class="wrap">
+  <span>© 2026 Dormer</span> <a href="/ar/">العودة إلى Dormer</a> <a href="/ar/blog/">المدونة</a> <a href="/ar/compare/">مقارنة تطبيقات النوتش</a> <a href="/ar/changelog/">الإصدارات</a> <a href="/ar/privacy/">الخصوصية</a> <a href="https://github.com/Zerdoxy741/dormer">GitHub</a>
+</div></footer>
+<script src="/price.js" defer></script>
+</body>
+</html>

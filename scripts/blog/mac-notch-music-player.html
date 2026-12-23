@@ -1,0 +1,108 @@
+<p>A Mac notch music player shows the song that's playing around the camera of your MacBook, with pause and skip one move away. macOS doesn't have one, so you need a small app. Several are free, including Boring Notch and our own app, Dormer. This guide compares five of them, then covers setup, lyrics, music in a browser and what to check when nothing shows up.</p>
+
+<h2 id="tldr">TL;DR</h2>
+<ul>
+<li>macOS puts its music controls in Control Center, under Now Playing. It has no player in the notch.</li>
+<li>Free options: Boring Notch (open source), Notchestra (a progress line around the notch) and the free version of Dormer.</li>
+<li>Paid options: NotchBeat ($1.99) and Tuneful ($4.99), both paid once.</li>
+<li>Dormer adds synced lyrics, a sleep timer, and music from Safari, Chrome, Brave and Edge.</li>
+<li>If the player stays empty, check the Automation permission first.</li>
+</ul>
+
+<h2 id="built-in">Does the MacBook notch have a music player?</h2>
+<p>No. On a MacBook with a notch, macOS leaves the area around the camera empty. Its own controls are elsewhere:</p>
+<ul>
+<li><strong>Now Playing.</strong> Click Control Center in the menu bar. You can pause, skip or move through the song, whatever app plays it. To keep it in sight, Control-click it and choose Add to Menu Bar. Apple explains this in its <a href="https://support.apple.com/guide/mac-help/quickly-change-settings-with-control-center-mchlc9d0e1f2/mac">Control Center guide</a>.</li>
+<li><strong>MiniPlayer.</strong> In the Music app, choose Window, then Switch to MiniPlayer. It's a small window that can <a href="https://support.apple.com/guide/music/use-music-miniplayer-mus71d7dcfce/mac">stay on top of the others</a>. It only works for the Music app.</li>
+</ul>
+<p>One exception is the MacBook Pro with PROLED XDR Display, introduced in October 2026. It has a small island instead of a notch, and macOS can show live activities there, music included.</p>
+<p>If you only pause a song now and then, Now Playing is enough and you have nothing to install. A notch player makes sense when you want to see the cover all the time, skip often, or read the lyrics while you work.</p>
+
+<h2 id="compare">Which notch music player should you choose?</h2>
+<div class="tbl"><table>
+<thead><tr><th>App</th><th>Price</th><th>Needs</th><th>Music from</th><th>Synced lyrics</th></tr></thead>
+<tbody>
+<tr><td><a href="https://dormernotch.com/">Dormer</a></td><td>Free for music, Pro €@PRO@ once</td><td>macOS 14.2+, Apple silicon</td><td>Spotify, Apple Music, browsers</td><td>Yes</td></tr>
+<tr><td><a href="https://github.com/TheBoredTeam/boring.notch">Boring Notch</a></td><td>Free, open source</td><td>macOS 14+</td><td>What macOS reports as playing</td><td>Not listed</td></tr>
+<tr><td><a href="https://www.notchestra.app/">Notchestra</a></td><td>Free, Pro $9.99 once</td><td>macOS 14.4+, Apple silicon, notch</td><td>Spotify, Apple Music</td><td>Not listed</td></tr>
+<tr><td><a href="https://notchbeat.app/">NotchBeat</a></td><td>$1.99 once, launch price</td><td>Not listed</td><td>Spotify, Apple Music, YouTube Music</td><td>Not listed</td></tr>
+<tr><td><a href="https://apps.apple.com/us/app/tuneful-for-spotify-music/id6739804295">Tuneful</a></td><td>$4.99 once</td><td>macOS 15+</td><td>Spotify, Apple Music</td><td>Not listed</td></tr>
+</tbody></table></div>
+<p style="margin-top:14px">Dormer is our app, so weigh our view accordingly. Details come from each app's own page, checked on December 23, 2026. "Not listed" means the page doesn't mention it, not that the app can't do it.</p>
+<ul>
+<li><strong>You want free and open source.</strong> Take Boring Notch. It has a visualizer and the usual controls. macOS warns you the first time you open it, because the team has no Apple Developer account yet.</li>
+<li><strong>You want something tiny.</strong> Notchestra draws the progress of the song around the notch, and you click the line to move through the track.</li>
+<li><strong>You want the App Store.</strong> Tuneful is sold there. It also has a menu bar player and a mini player.</li>
+<li><strong>You want a list of past songs.</strong> NotchBeat keeps the songs you listened to under the player.</li>
+<li><strong>You want lyrics, or more than music.</strong> Dormer has both. If music is all you need, one of the smaller apps has fewer settings to learn.</li>
+</ul>
+<p>For apps that go beyond music, see our <a href="/blog/best-mac-notch-apps/">comparison of Mac notch apps</a>.</p>
+
+<h2 id="dormer">What does the music player in Dormer look like?</h2>
+<p>While a song plays, the closed notch gets a little wider. The cover sits on the left of the camera and moving bars on the right. When you pause, the cover stays for a minute, then leaves.</p>
+
+<figure><img src="/blog/mac-notch-music-player/closed-and-open.jpg" alt="The same MacBook notch twice: closed, with a small cover and equalizer bars, then open, with a large cover, playback buttons and lyrics" width="1600" height="900" loading="lazy" decoding="async"></figure>
+
+<p>Move the pointer over it and a small preview comes down with pause and next. Open the notch and you get the full player:</p>
+<ul>
+<li>A large cover, the progress bar and the playback buttons. You can turn the cover into a spinning vinyl.</li>
+<li>Gestures. Swipe two fingers left or right on the player to change songs.</li>
+<li>A sleep timer that stops the music after 15, 30, 45 or 60 minutes. In Spotify and Music, the volume goes down before the pause.</li>
+<li>The audio output, so you can move from the speakers to your headphones.</li>
+<li>Up next, for the Music app only. Spotify doesn't share its queue with other apps.</li>
+<li>A Shazam button that names the song playing on your Mac or in the room.</li>
+</ul>
+<p>All of this is in the free version. Dormer Pro (€@PRO@, one-time, with a 14-day trial) adds other tools, including a <a href="/blog/mac-volume-mixer/">volume slider for each app</a> and <a href="/blog/listen-together-mac/">listening in sync with a Mac nearby</a>.</p>
+
+<h2 id="setup">How do you put Spotify or Apple Music in the notch?</h2>
+<p>These are the steps with Dormer. Other notch apps work in a similar way.</p>
+<ol>
+<li>Download Dormer from <a href="https://dormernotch.com/">dormernotch.com</a>, drag it to Applications and open it.</li>
+<li>Start a song in the Spotify app or in Music.</li>
+<li>macOS asks if Dormer may control that app. Click Allow. Without this, Dormer can't read the title or press pause.</li>
+<li>Look at the notch. The cover appears next to the camera.</li>
+<li>Open Settings, then Music &amp; Shazam, to change the visualizer, the cover or the gestures.</li>
+</ol>
+<p>Dormer follows the app that's playing, so you don't have to pick Spotify or Music in advance. On a Mac without a notch, it draws one or a small pill at the top of the screen.</p>
+
+<h2 id="lyrics">Can you see lyrics in the notch?</h2>
+<p>Yes. In Dormer, open the Music tab and the lyrics scroll with the song. When the song has timings for each word, they light up word by word. Click a line to jump to that moment.</p>
+
+<figure><img src="/blog/mac-notch-music-player/lyrics-under-notch.jpg" alt="A line of lyrics in a small pill under the closed MacBook notch, above a document being written" width="1600" height="900" loading="lazy" decoding="async"></figure>
+
+<p>You can also keep the notch closed and read along. Turn on Lyrics under the closed notch in Settings, then Music &amp; Shazam. The line being sung shows in a small pill under the camera while you work in another window.</p>
+<p>The lyrics come from <a href="https://lrclib.net/">LRCLIB</a>, an open lyrics database, so a rare or brand-new song may have none. If they run early or late with Bluetooth headphones, you can shift them. On macOS 15 or later, a button translates them.</p>
+
+<h2 id="browser">Does it work with YouTube, SoundCloud or Deezer?</h2>
+<p>In Dormer, yes, when they play in Safari, Chrome, Brave or Edge. The title, the cover, pause, next and previous work with no setup. To also choose the tab and see the chapters of a video, allow JavaScript from Apple Events in the browser's developer menu. Dormer's settings list the steps for each browser.</p>
+<p>Two things are missing compared with an app. Shuffle and repeat only work with Spotify and Music, and videos have no lyrics.</p>
+
+<h2 id="not-working">Why is the music not showing in the notch?</h2>
+<p>Check these in order:</p>
+<ul>
+<li>Play the song for a few seconds. A player with nothing playing stays hidden.</li>
+<li>Open System Settings, Privacy &amp; Security, then Automation. Under the notch app, turn on Spotify and Music. Apple has a page about <a href="https://support.apple.com/guide/mac-help/mchl07817563/mac">apps that control other apps</a>.</li>
+<li>In Dormer, open Settings, then Music &amp; Shazam. Check that Show what's playing is on, and Browser music if you listen in a browser.</li>
+<li>Look for something more urgent. A timer or a call can take the place of the music for a while.</li>
+<li>Quit your other notch apps. Two of them draw in the same spot and cover each other.</li>
+</ul>
+
+<h2 id="faq">FAQ</h2>
+<h3>Is there a free music player for the Mac notch?</h3>
+<p>Yes. Boring Notch is free and open source, Notchestra has a free version, and the music player in Dormer is free, lyrics included.</p>
+<h3>Can I control Spotify from the notch without Premium?</h3>
+<p>Yes with Dormer. It controls the Spotify app on your Mac and doesn't ask you to connect your account. The limits of your Spotify plan still apply, such as ads.</p>
+<h3>Does a notch player replace Spotify or Apple Music?</h3>
+<p>No. It controls the app you already use. Keep that app open, even with its window closed.</p>
+<h3>Can I have a notch music player on an external display?</h3>
+<p>Yes with some apps. Dormer, NotchBeat and Tuneful can draw a notch or a pill on a screen that has none.</p>
+<h3>How do I hide the music in the notch?</h3>
+<p>In Dormer, open Settings, then Music &amp; Shazam, and turn off Show what's playing. The player stays available when you open the notch.</p>
+
+<h2 id="sources">Sources</h2>
+<ul>
+<li><a href="https://support.apple.com/guide/mac-help/quickly-change-settings-with-control-center-mchlc9d0e1f2/mac">Quickly change settings with Control Center on Mac, Apple Support</a></li>
+<li><a href="https://support.apple.com/guide/music/use-music-miniplayer-mus71d7dcfce/mac">Use Music MiniPlayer on Mac, Apple Support</a></li>
+<li><a href="https://support.apple.com/guide/mac-help/mchl07817563/mac">Allow apps to control other apps on Mac, Apple Support</a></li>
+<li><a href="https://github.com/TheBoredTeam/boring.notch">Boring Notch, GitHub</a></li>
+</ul>

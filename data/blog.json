@@ -1,5 +1,18 @@
 [
   {
+    "slug": "mac-notch-music-player",
+    "title": "Mac Notch Music Player: 5 Apps Compared, and How to Set One Up",
+    "desc": "A Mac notch music player shows the song, the cover and the controls around the camera. Five apps compared, with setup for Spotify, Apple Music and lyrics.",
+    "date": "2026-12-23",
+    "cover": "cover.jpg",
+    "cover_alt": "A MacBook with the notch open on a music player with a cover, playback buttons and lyrics, next to large music notes",
+    "cover_size": [
+      1260,
+      720
+    ],
+    "seo_title": "Mac Notch Music Player: 5 Apps Compared"
+  },
+  {
     "slug": "verification-codes-mac",
     "title": "Verification Codes on Mac: Autofill, Copy and Fix Them",
     "desc": "How to get verification codes on Mac from Messages and Mail, autofill them in Safari or Chrome, delete them after use, and what to do when none shows up.",
