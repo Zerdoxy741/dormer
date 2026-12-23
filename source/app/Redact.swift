@@ -50,20 +50,51 @@ enum Redact {
         return l
     }
 
-    /// Valeur d'un réglage : seuls les nombres, booléens et petits mots-clés passent ; le reste est masqué.
+    /// Jamais de clés dynamiques (noms d’apps, comptes…), ni de texte libre même très court.
+    static func settings(_ saved: [String: Any]) -> String {
+        SettingsBackup.keys.keys.sorted().compactMap { key -> String? in
+            guard let raw = saved[key], let kind = SettingsBackup.keys[key],
+                  let valid = SettingsBackup.valid(raw, as: kind),
+                  let value = settingValue(key: key, valid), value != "[masqué]" else { return nil }
+            return "\(key) = \(value)"
+        }.joined(separator: "\n")
+    }
+
     static func settingValue(key: String, _ value: Any) -> String? {
-        let personal = ["path", "directory", "track", "city", "name", "history", "ask", "pet", "topics", "anki", "shelf", "notifknown", "appoutputs", "volumes", "sender", "place", "team", "album", "camera"]
-        let low = key.lowercased()
         switch value {
         case is Data: return nil
         case let a as [Any]: return "[\(a.count) éléments]"
         case let d as [String: Any]: return "{\(d.count) clés}"
         case let s as String:
-            if personal.contains(where: { low.contains($0) }) { return "[masqué]" }
-            let simple = s.range(of: #"^[A-Za-z0-9 ._:+-]{0,40}$"#, options: .regularExpression) != nil
-            return simple ? s : "[masqué]"
-        default: return "\(value)"
+            return key == "clockFormat" && ["system", "12", "24", "HH:mm"].contains(s) ? s : "[masqué]"
+        case let n as NSNumber: return n.stringValue
+        default: return nil
         }
+    }
+
+    /// Les raisons, messages, chemins, noms de files et données brutes peuvent contenir du texte privé.
+    /// En cas de format inconnu, ne jamais joindre des lignes du rapport original.
+    static func crashSummary(_ text: String) -> String? {
+        guard let nl = text.firstIndex(of: "\n"),
+              let body = try? JSONSerialization.jsonObject(with: Data(text[text.index(after: nl)...].utf8)) as? [String: Any],
+              let exception = body["exception"] as? [String: Any],
+              let type = exception["type"] as? String,
+              type.range(of: #"^EXC_[A-Z0-9_]{1,48}$"#, options: .regularExpression) != nil else { return nil }
+        var lines = ["Erreur : " + type]
+        if let signal = exception["signal"] as? String,
+           signal.range(of: #"^SIG[A-Z0-9]{1,16}$"#, options: .regularExpression) != nil {
+            lines.append("Signal : " + signal)
+        }
+        if let index = body["faultingThread"] as? Int, let threads = body["threads"] as? [[String: Any]],
+           threads.indices.contains(index), let frames = threads[index]["frames"] as? [[String: Any]],
+           let images = body["usedImages"] as? [[String: Any]] {
+            for frame in frames.prefix(30) {
+                guard let i = frame["imageIndex"] as? Int, images.indices.contains(i),
+                      images[i]["name"] as? String == "Dormer", let offset = frame["imageOffset"] as? Int else { continue }
+                lines.append("  Dormer + \(offset)")
+            }
+        }
+        return lines.joined(separator: "\n")
     }
 
     private static func regex(_ s: String, _ pattern: String, _ template: String) -> String {

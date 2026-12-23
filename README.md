@@ -29,7 +29,7 @@ Use the gear to choose your tabs. To quit, right-click the notch and select **Qu
 brew install --cask zerdoxy741/dormer/dormer
 ```
 
-You can also [download Dormer.zip](https://github.com/Zerdoxy741/dormer/releases/latest/download/Dormer.zip), extract it and move **Dormer** to **Applications**.
+You can also [download Dormer.zip](https://github.com/Zerdoxy741/dormer/releases/download/v48/Dormer.zip), extract it and move **Dormer** to **Applications**.
 
 </details>
 
@@ -51,29 +51,29 @@ Your **14-day Pro trial** starts when you first open Dormer. After the trial, th
 
 [Compare all features and see current pricing](https://dormernotch.com/#pricing)
 
-## What's new in 1.1.1
+## What's new in 1.2
 
-YouTube thumbnail previews no longer take over the player. Safari now shows video chapters, and you can follow up on a problem report directly in Dormer.
+Tes messages dans la notch, un village à visiter, des compagnons redessinés et le même Dormer sur tous tes Mac.
 
 [Full release notes](https://dormernotch.com/changelog/)
 
-[Files on GitHub](https://github.com/Zerdoxy741/dormer/releases/tag/v47)
+[Files on GitHub](https://github.com/Zerdoxy741/dormer/releases/tag/v48)
 
 <details>
-<summary>Verify the download for 1.1.1 (build 47)</summary>
+<summary>Verify the download for 1.2 (build 48)</summary>
 
 In Terminal, open the folder containing your download. Run the command for your file and compare the first 64 characters with the value below it.
 
 **Dormer.dmg** · `shasum -a 256 Dormer.dmg`
 
 ```text
-2773c797e98e7cb1957e589938dbadebc73d52cd3cc059af156eb0fc92155e50
+d085ee060827fbcd7e476b638a57504b5d75b4cf41ea743a6454d916a2b78913
 ```
 
 **Dormer.zip** · `shasum -a 256 Dormer.zip`
 
 ```text
-b5f90f95587c0b73a8b2d1e2667f21123c752f5ee8403802f06f9a6c6b2dd217
+ff197dfc8e29890b95fc87510fc39b3877e6f227821107ee3e9a5daf32a971d6
 ```
 
 For another version, use the SHA-256 values in its [release notes](https://dormernotch.com/changelog/).

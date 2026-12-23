@@ -20,7 +20,8 @@ Contrat entre l'app et le Worker `diag.dormernotch.com`. Toutes les routes garde
   Taille totale de la requête : 20 Mo au plus.
 - `replies: true` : le Worker crée un code secret (32 octets aléatoires, hexadécimal), garde seulement son empreinte
   SHA-256 dans D1 (`threads(token_hash TEXT PRIMARY KEY, issue INTEGER NOT NULL, created TEXT NOT NULL)`) et le renvoie.
-- Réponse : `201 {"number": 12, "token": "<64 hex>"}` (`token` seulement si `replies: true`).
+- Réponse : `201 {"number": 12, "token": "<64 hex>"}` (`token` seulement si `replies: true`). Si le code n'a pas pu être
+  gardé, le ticket existe quand même : `201` sans `token`, et l'app annonce une réponse par e-mail.
 
 ## 2. Lire le fil : `GET /replies` avec `Authorization: Bearer <token>`
 
@@ -39,7 +40,9 @@ Contrat entre l'app et le Worker `diag.dormernotch.com`. Toutes les routes garde
   `<!-- dormer-user -->` au début). Rien d'autre (ni le corps du ticket, ni les commentaires de quelqu'un d'autre).
 - `body` : le texte du commentaire sans le marqueur ni les lignes d'images (Markdown laissé tel quel).
 - `images` : nombre d'images du commentaire, lisibles avec la route 3.
-- Code inconnu : `401`. Ticket fermé ou effacé : `410` (l'app arrête de vérifier).
+- Code inconnu : `401`. Ticket effacé : `410` (l'app arrête de vérifier). Un ticket fermé se lit encore, images comprises :
+  la dernière réponse part souvent avec la fermeture. L'app s'arrête d'elle-même 14 jours après le dernier message.
+  (Avant le 22/12/2026, un ticket fermé rendait aussi `410` ; l'app accepte les deux.)
 
 ## 3. Une image d'un message : `GET /replies/image?comment=<id>&n=<index>` avec `Authorization: Bearer <token>`
 
@@ -56,7 +59,7 @@ Contrat entre l'app et le Worker `diag.dormernotch.com`. Toutes les routes garde
 
 - Texte de 1 à 5 000 caractères, mêmes règles d'images que la route 1.
 - Le Worker ajoute un commentaire au ticket : `<!-- dormer-user -->` + texte + section `### Captures`.
-- Réponse : `201 {"id": 2123459999}`.
+- Réponse : `201 {"id": 2123459999}`. Ticket fermé ou effacé : `410`.
 
 ## Purge (tâche quotidienne existante)
 

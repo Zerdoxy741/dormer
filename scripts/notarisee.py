@@ -13,6 +13,7 @@ def both(en, fr):
 
 
 CHANGES = [
+    # L'empreinte (scripts/pages.py) montre déjà le DMG et le ZIP : plus rien à remplacer.
     # L'accueil (docs/index.html) est généré depuis data/home.src.html, qui parle déjà du DMG notarisé :
     # ses trois anciens remplacements n'ont plus de texte à trouver (ils faisaient échouer release.sh).
     ("docs/llms.txt",
@@ -21,9 +22,6 @@ CHANGES = [
     ("scripts/pages.py",
      "<p>Dormer n'est pas notarisé par Apple : c'est pour ça que macOS affiche un avertissement à la première ouverture. Voici comment vérifier que ton fichier vient bien de son créateur et n'a pas été modifié.</p>",
      "<p>Dormer est signé et notarisé par Apple. Voici comment vérifier que ton fichier vient bien de son créateur et n'a pas été modifié.</p>"),
-    ("scripts/pages.py",
-     "<p>Dans le Terminal, dans le dossier où se trouve le fichier :</p>\n<pre>shasum -a 256 Dormer.zip</pre>",
-     "<p>Dans le Terminal, dans le dossier où se trouve le fichier :</p>\n<pre>shasum -a 256 Dormer.dmg</pre>"),
     ("scripts/pages.py",
      """<h3>2. Le certificat de signature</h3>
 <p>Toutes les versions sont signées avec le même certificat, <strong>{CERT_NAME}</strong>. Son empreinte SHA-256 :</p>
@@ -43,9 +41,6 @@ codesign -dv --verbose=2 /Applications/Dormer.app</pre>
     ("scripts/pages.py",
      "<p>Dormer isn't notarized by Apple: that's why macOS shows a warning the first time you open it. Here's how to check that your file comes from its creator and hasn't been changed.</p>",
      "<p>Dormer is signed and notarized by Apple. Here's how to check that your file comes from its creator and hasn't been changed.</p>"),
-    ("scripts/pages.py",
-     "<p>In Terminal, in the folder that holds the file:</p>\n<pre>shasum -a 256 Dormer.zip</pre>",
-     "<p>In Terminal, in the folder that holds the file:</p>\n<pre>shasum -a 256 Dormer.dmg</pre>"),
     ("scripts/pages.py",
      """<h3>2. The signing certificate</h3>
 <p>Every version is signed with the same certificate, <strong>{CERT_NAME}</strong>. Its SHA-256 fingerprint:</p>
@@ -68,15 +63,7 @@ codesign -dv --verbose=2 /Applications/Dormer.app</pre>
     ('docs/llms.txt',
      '- [Latest release on GitHub](https://github.com/Zerdoxy741/dormer/releases/latest): Dormer.zip',
      '- [Download Dormer](https://dormernotch.com/download): Dormer.dmg, signed and notarized by Apple'),
-    ('README.md',
-     '<a href="https://github.com/Zerdoxy741/dormer/releases/latest"><img',
-     '<a href="https://dormernotch.com/download"><img'),
-    ("README.md",
-     "1. **[Download the latest version](https://github.com/Zerdoxy741/dormer/releases/latest)** (`Dormer-….zip`), unzip it and drag **Dormer.app** into **Applications**.\n2. Open Dormer. It isn't on the App Store, so macOS blocks it the first time: go to **System Settings › Privacy & Security** and click **Open Anyway**. If the button isn't there, run this in Terminal, then open Dormer again:\n   ```bash\n   xattr -dr com.apple.quarantine /Applications/Dormer.app\n   ```\n",
-     "1. **[Download Dormer](https://dormernotch.com/download)** (`Dormer.dmg`), open it and drag **Dormer** onto **Applications**.\n2. Open Dormer. It's notarized by Apple: if macOS asks to confirm, click **Open**.\n"),
-    ("README.md",
-     '1. [Télécharge la dernière version](https://github.com/Zerdoxy741/dormer/releases/latest), décompresse et glisse **Dormer.app** dans **Applications**.\n2. Ouvre Dormer. macOS le bloque la première fois : **Réglages Système › Confidentialité et sécurité › Ouvrir quand même**. Sinon, colle ceci dans Terminal puis rouvre Dormer :\n   ```bash\n   xattr -dr com.apple.quarantine /Applications/Dormer.app\n   ```\n',
-     "1. [Télécharge Dormer](https://dormernotch.com/download) (`Dormer.dmg`), ouvre l'image et glisse **Dormer** sur **Applications**.\n2. Ouvre Dormer. Il est notarisé par Apple : si macOS demande de confirmer, clique sur **Ouvrir**.\n"),
+    # README.md parle déjà du DMG notarisé (refait en décembre 2026) : plus rien à remplacer.
 ]
 
 

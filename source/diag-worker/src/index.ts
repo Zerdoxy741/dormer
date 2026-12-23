@@ -158,7 +158,8 @@ async function receive(request: Request): Promise<Response> {
 			.bind(await sha256(token), number, new Date().toISOString())
 			.run();
 	} catch {
-		return json({ error: "storage" }, 502);
+		// Le ticket existe déjà : une erreur ferait renvoyer le rapport, en double. Sans code, l'app annonce une réponse par e-mail.
+		return json({ number }, 201);
 	}
 	return json({ number, token }, 201);
 }
@@ -176,8 +177,12 @@ type Comment = {
 	issue_url?: string;
 };
 
-/// Code secret (Bearer) → ticket. 401 si le code est inconnu, 410 si le ticket est fermé ou effacé.
-async function authenticate(request: Request): Promise<Thread | Response> {
+/// Titre laissé par la purge quand la clé GitHub ne peut pas supprimer un ticket.
+const ERASED = "[effacé]";
+
+/// Code secret (Bearer) → ticket. 401 si le code est inconnu, 410 si le ticket est effacé, ou fermé quand on veut écrire.
+/// Un ticket fermé se lit encore : la dernière réponse part souvent avec la fermeture.
+async function authenticate(request: Request, writing = false): Promise<Thread | Response> {
 	const token = /^Bearer ([0-9a-f]{64})$/.exec(request.headers.get("Authorization") ?? "")?.[1];
 	if (!token) return json({ error: "auth" }, 401);
 	await threadsTable();
@@ -190,7 +195,8 @@ async function authenticate(request: Request): Promise<Thread | Response> {
 	if (res.status === 404 || res.status === 410) return json({ error: "gone" }, 410);
 	if (!res.ok) return json({ error: "github" }, 502);
 	const issue = (await res.json()) as { state?: string; title?: string };
-	if (issue.state !== "open" || issue.title === "[effacé]") return json({ error: "gone" }, 410);
+	if (issue.title === ERASED || (writing && issue.state !== "open"))
+		return json({ error: "gone" }, 410);
 	return { issue: row.issue };
 }
 
@@ -318,7 +324,7 @@ async function writeReply(request: Request): Promise<Response> {
 	if (text.length > MAX_REPLY) return json({ error: "size" }, 413);
 	const images = checkImages(data.images);
 	if (images instanceof Response) return images;
-	const thread = await authenticate(request);
+	const thread = await authenticate(request, true);
 	if (thread instanceof Response) return thread;
 
 	const captures = await storeImages(images);
@@ -336,12 +342,18 @@ async function writeReply(request: Request): Promise<Response> {
 async function purge(): Promise<void> {
 	const before = new Date(Date.now() - KEEP_DAYS * 86_400_000).toISOString().slice(0, 10);
 	const q = encodeURIComponent(`repo:${env.REPO} is:issue created:<${before}`);
-	const res = await gh(`/search/issues?q=${q}&per_page=50`);
-	if (!res.ok) return;
-	const { items = [] } = (await res.json()) as {
-		items?: { number: number; node_id: string; body?: string | null }[];
-	};
-	for (const issue of items) {
+	// Les tickets déjà effacés, mais pas supprimés, sortent encore de la recherche : on les saute et on lit plus loin,
+	// sinon ils prendraient toutes les places. Les derniers arrivés à un an d'abord. 1 000 résultats au plus chez GitHub.
+	type Old = { number: number; node_id: string; title?: string; body?: string | null };
+	const old: Old[] = [];
+	for (let page = 1; page <= 10 && old.length < 50; page++) {
+		const res = await gh(`/search/issues?q=${q}&sort=created&order=desc&per_page=100&page=${page}`);
+		if (!res.ok) break;
+		const { items = [] } = (await res.json()) as { items?: Old[] };
+		old.push(...items.filter((i) => i.title !== ERASED));
+		if (items.length < 100) break;
+	}
+	for (const issue of old.slice(0, 50)) {
 		await purgeImages(issue.number, issue.body ?? "");
 		await threadsTable()
 			.then(() =>
@@ -361,7 +373,7 @@ async function purge(): Promise<void> {
 		await gh(`/repos/${env.REPO}/issues/${issue.number}`, {
 			method: "PATCH",
 			body: JSON.stringify({
-				title: "[effacé]",
+				title: ERASED,
 				body: "Diagnostic effacé après un an.",
 				state: "closed",
 			}),

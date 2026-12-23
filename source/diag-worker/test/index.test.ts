@@ -297,7 +297,7 @@ it("GET /replies : seulement Dormer et l'utilisateur, texte nettoyé", async () 
 	expect(list.headers.get("Accept")).toBe("application/vnd.github.full+json");
 });
 
-it("GET /replies : code inconnu, ticket fermé ou effacé", async () => {
+it("GET /replies : code inconnu ou ticket effacé", async () => {
 	const spy = vi.spyOn(globalThis, "fetch");
 	expect((await get("/replies")).status).toBe(401);
 	expect((await get("/replies", "a".repeat(64))).status).toBe(401);
@@ -306,11 +306,57 @@ it("GET /replies : code inconnu, ticket fermé ou effacé", async () => {
 	expect(spy).not.toHaveBeenCalled();
 	spy.mockRestore();
 	const token = await newThread();
-	github(() => ok({ state: "closed", title: "t" }));
+	github(() => ok({ state: "closed", title: "[effacé]" }));
 	expect((await get("/replies", token)).status).toBe(410);
 	vi.restoreAllMocks();
 	github(() => undefined);
 	expect((await get("/replies", token)).status).toBe(410);
+});
+
+it("ticket fermé : la dernière réponse et son image se lisent, mais on n'y écrit plus", async () => {
+	const token = await newThread();
+	const signed = "https://private-user-images.githubusercontent.com/1/a.png?jwt=abc";
+	const last = comment(8, "Corrigé, je ferme.", { html: `<img src="${signed}">` });
+	const calls = github((c) => {
+		if (c.url.endsWith("/issues/12")) return ok({ state: "closed", title: "t" });
+		if (c.url.includes("/issues/12/comments")) return ok([last]);
+		if (c.url.endsWith("/issues/comments/8")) return ok(last);
+		if (c.url === signed)
+			return new Response("PNGDATA", { headers: { "Content-Type": "image/png" } });
+	});
+	const res = await get("/replies", token);
+	expect(res.status).toBe(200);
+	// Même forme que pour un ticket ouvert : c'est ce que lit la 1.1.1
+	expect(await res.json()).toEqual({
+		number: 12,
+		messages: [
+			{
+				id: 8,
+				from: "dormer",
+				body: "Corrigé, je ferme.",
+				created: "2026-12-17T14:10:00Z",
+				images: 1,
+			},
+		],
+	});
+	const image = await get("/replies/image?comment=8&n=0", token);
+	expect(image.status).toBe(200);
+	await image.arrayBuffer();
+	expect((await reply(token, { body: "encore moi" })).status).toBe(410);
+	expect(calls.some((c) => c.method !== "GET")).toBe(false);
+});
+
+it("le code n'a pas pu être gardé : le ticket créé est annoncé, sans code, pour ne pas être renvoyé", async () => {
+	const { env } = await import("cloudflare:workers");
+	await newThread(13); // la table existe
+	vi.spyOn(env.STATS, "prepare").mockImplementation(() => {
+		throw new Error("D1");
+	});
+	const calls = github(() => ok({ number: 14 }, 201));
+	const res = await send({ ...good, replies: true });
+	expect(res.status).toBe(201);
+	expect(await res.json()).toEqual({ number: 14 });
+	expect(calls.filter((c) => c.url.endsWith("/issues"))).toHaveLength(1);
 });
 
 it("GET /replies/image : renvoie la n-ième image signée, jamais celle d'un tiers", async () => {
@@ -462,4 +508,39 @@ it("la purge efface aussi les images des tickets effacés et leurs codes", async
 	vi.restoreAllMocks();
 	github(() => undefined);
 	expect(token).toMatch(/^[0-9a-f]{64}$/);
+});
+
+it("la purge saute les tickets déjà effacés et continue plus loin", async () => {
+	const erased = Array.from({ length: 100 }, (_, i) => ({
+		number: 1000 + i,
+		node_id: `E${i}`,
+		title: "[effacé]",
+		body: "Diagnostic effacé après un an.",
+	}));
+	const calls = github((c) => {
+		const url = new URL(c.url);
+		if (url.pathname === "/search/issues")
+			return ok({
+				items:
+					url.searchParams.get("page") === "1"
+						? erased
+						: [{ number: 41, node_id: "N41", title: "[D-1] Texte [effacé] ?", body: "vieux" }],
+			});
+		if (c.url.includes("/issues/41/comments")) return ok([]);
+		// La clé ne peut pas supprimer : le contenu est effacé
+		if (c.url.endsWith("/graphql")) return ok({ errors: [{ message: "interdit" }] });
+		if (c.method === "PATCH") return ok({});
+	});
+	const { default: worker } = await import("../src/index.ts");
+	const waits: Promise<unknown>[] = [];
+	await worker.scheduled!(
+		{} as never,
+		{} as never,
+		{ waitUntil: (p: Promise<unknown>) => waits.push(p) } as never,
+	);
+	await Promise.all(waits);
+	const patches = calls.filter((c) => c.method === "PATCH");
+	expect(patches.map((c) => c.url)).toEqual([`https://api.github.com/repos/${REPO}/issues/41`]);
+	expect(JSON.parse(patches[0].body)).toMatchObject({ title: "[effacé]", state: "closed" });
+	expect(calls.filter((c) => c.url.includes("/search/issues"))).toHaveLength(2);
 });

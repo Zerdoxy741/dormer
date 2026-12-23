@@ -30,6 +30,7 @@ enum Stats {
 	private static let lastActiveDayKey = "stats.lastActiveDay"
 	private static let firstLaunchKey = "stats.firstLaunch"
 	private static let feedbackDoneKey = "stats.feedbackDone"
+	private static let firstEventKey = "stats.firstEvent"
 
 	private static let base = URL(string: "https://diag.dormernotch.com")!
 	private static let defaults = UserDefaults.standard
@@ -38,9 +39,9 @@ enum Stats {
 	/// Dormer avait déjà des réglages sur ce Mac avant la première version avec statistiques.
 	private static var hadDormerBefore = false
 
-	/// Activé par défaut, coupé par le réglage « Envoyer des statistiques anonymes ».
+	/// Désactivé sauf accord via le réglage « Envoyer des statistiques anonymes ».
 	static var isEnabled: Bool {
-		defaults.object(forKey: enabledKey) as? Bool ?? true
+		StatsGate.enabled(defaults.object(forKey: enabledKey))
 	}
 
 	/// Build de développement (`dev.sh`, Xcode, sans numéro de version) : rien n'est envoyé, ni installation, ni mise à jour,
@@ -55,14 +56,16 @@ enum Stats {
 	/// toutes les heures et à chaque réveil du Mac pour compter chaque jour d'utilisation.
 	/// À appeler en tout premier (avant que l'app n'écrive ses réglages) : note si Dormer était déjà là.
 	static func prepare() {
-		hadDormerBefore = hasOtherDormerSettings()
+		guard !defaults.bool(forKey: installSentKey) else { return }
+		// Décidé au tout premier lancement puis gardé (clé « stats. », ignorée par hasOtherDormerSettings)
+		let event = StatsGate.firstEvent(saved: defaults.string(forKey: firstEventKey),
+		                                 hasOtherSettings: hasOtherDormerSettings())
+		defaults.set(event, forKey: firstEventKey)
+		hadDormerBefore = event == "update"
 	}
 
 	static func start(reportProblem: @escaping () -> Void) {
 		self.reportProblem = reportProblem
-		if defaults.object(forKey: firstLaunchKey) == nil {
-			defaults.set(Date(), forKey: firstLaunchKey)
-		}
 		tick()
 		timer = Timer.scheduledTimer(withTimeInterval: 3600, repeats: true) { _ in MainActor.assumeIsolated { tick() } }
 		NSWorkspace.shared.notificationCenter.addObserver(
@@ -72,6 +75,9 @@ enum Stats {
 
 	private static func tick() {
 		guard canSend else { return }
+		if defaults.object(forKey: firstLaunchKey) == nil {
+			defaults.set(Date(), forKey: firstLaunchKey)
+		}
 		let version = appVersion
 		let last = defaults.string(forKey: lastVersionKey)
 		if !defaults.bool(forKey: installSentKey) {
@@ -143,7 +149,7 @@ enum Stats {
 
 	private static func post(_ path: String, _ body: [String: Any], done: @escaping @MainActor (Bool) -> Void) {
 		// Deuxième garde : aucun envoi ne part d'un build de développement, même par un nouvel appel
-		guard !isDevelopmentBuild else { return }
+		guard canSend else { return }
 		var req = URLRequest(url: base.appendingPathComponent(path))
 		req.httpMethod = "POST"
 		req.timeoutInterval = 15
@@ -151,7 +157,7 @@ enum Stats {
 		req.setValue("Dormer/\(appVersion)", forHTTPHeaderField: "User-Agent")
 		req.httpBody = try? JSONSerialization.data(withJSONObject: body)
 		// Session éphémère : ni cookie ni cache, rien qui pourrait servir à reconnaître le Mac
-		URLSession(configuration: .ephemeral).dataTask(with: req) { _, res, _ in
+		PrivateNetwork.direct.dataTask(with: req) { _, res, _ in
 			let ok = (res as? HTTPURLResponse)?.statusCode == 204
 			DispatchQueue.main.async { MainActor.assumeIsolated { done(ok) } }
 		}.resume()
