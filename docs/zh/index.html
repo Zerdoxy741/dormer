@@ -127,10 +127,10 @@ nav .links a:hover{color:var(--ink)}
 .js .st-pin{position:sticky;top:0}
 .st-view{position:absolute;left:0;right:0;top:0;bottom:var(--capH,236px)}
 .house{position:absolute;left:0;top:0;width:1280px;height:800px;transform-origin:0 0;will-change:transform}
-.house .roof{position:absolute;left:-6%;width:112%;bottom:100%;height:auto;display:block;pointer-events:none;overflow:visible}
-.house .roof image,.nest svg image{image-rendering:crisp-edges;image-rendering:pixelated}
-.house .roof .glow{opacity:0;transition:opacity .7s ease-out}
-.house.lit .roof .glow{opacity:1}
+/* the roof is a 336 × 83 image; the Mac is 284 of its pixels wide, and its bottom edge (pixel 77) is the top of the screen */
+.house .roof{--u:calc(1280px / 284);position:absolute;z-index:1;left:calc(-26 * var(--u));top:calc(-77 * var(--u));width:calc(336 * var(--u));height:calc(83 * var(--u));display:block;pointer-events:none}
+.house .roof-still{position:absolute;left:-6%;width:112%;bottom:100%;height:auto;display:block;pointer-events:none;overflow:visible}
+.house .roof,.house .roof-still image,.nest svg image{image-rendering:crisp-edges;image-rendering:pixelated}
 .screen{position:absolute;inset:0;border-radius:0 0 34px 34px;overflow:hidden;background:linear-gradient(180deg,#2c3577 0%,#232a62 45%,#1a1f4a 100%);
   border:12px solid #0b0d1d;border-top:0;box-shadow:0 60px 110px -40px rgba(4,6,20,.85);text-align:start;user-select:none;-webkit-user-select:none}
 .screen{isolation:isolate}
@@ -1646,11 +1646,9 @@ body:has(#plan-info[open]){overflow:hidden}
   <div class="st-pin">
     <div class="st-view" id="stView" aria-hidden="true">
       <div class="house" id="house" data-c="0">
-        <!-- the roof of the house; its dormer window sits right above the notch -->
-        <svg class="roof" viewBox="0 -96 1120 166">
-          <image href="/roof.png" x="0" y="-96" width="1120" height="168" preserveAspectRatio="none"/>
-          <image href="/roof-lit.png" x="0" y="-96" width="1120" height="168" preserveAspectRatio="none" class="glow"/>
-        </svg>
+        <!-- the roof of the house, drawn by /roof.js; its opening sits right above the notch -->
+        <canvas class="roof" id="roof" width="336" height="83"></canvas>
+        <noscript><svg class="roof-still" viewBox="0 -96 1120 166"><image href="/roof.png" x="0" y="-96" width="1120" height="168" preserveAspectRatio="none"/></svg></noscript>
         <div class="screen">
           <svg class="wall" viewBox="0 0 1000 200" preserveAspectRatio="none">
             <path d="M0 200V120h60v-30l40-30 40 30v30h50v-50h70v60h40V90l35-28 35 28v50h60V80h30v-20h20v20h30v70h50v-40l45-36 45 36v30h60v-60h80v80h50V100l40-30 40 30v100z" fill="#151a40"/>
@@ -2781,7 +2779,7 @@ function drawCat(cv, eyes){ // eyes: 'open' | 'left' | 'right' | 'closed' | 'hap
   const views = [...nt.querySelectorAll('.nv')], cat = document.getElementById('stCat'), ball = document.getElementById('stBall');
   if (!sec || !house) return;
   const RM = matchMedia('(prefers-reduced-motion: reduce)');
-  const N = 21, ROOF = 212.5, HW = 1434, HH = 800 + ROOF;
+  const N = 21, ROOF = 302, HW = 1452, HH = 800 + ROOF;
   // per moment: notch [w, h, radius] on a large screen, then on a phone; how wide it should look; light; night sky
   const M = [
     null,
@@ -3316,6 +3314,7 @@ document.fonts&&document.fonts.ready.then(()=>all.forEach(o=>o.minH()));
 /* the film card in the hero: the click also starts the film */
 document.getElementById('hfilm').addEventListener('click',()=>{const v=document.querySelector('#film video');if(v)v.play().catch(()=>{})});
 </script>
+<script src="/roof.js" defer></script>
 <script src="/price.js" defer></script>
 </body>
 </html>
