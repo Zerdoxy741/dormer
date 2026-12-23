@@ -53,7 +53,7 @@ Your **14-day Pro trial** starts when you first open Dormer. After the trial, th
 
 ## What's new in 1.2
 
-Tes messages dans la notch, un village à visiter, des compagnons redessinés et le même Dormer sur tous tes Mac.
+Your messages in the notch, a village to visit, redrawn companions and the same Dormer on all your Macs.
 
 [Full release notes](https://dormernotch.com/changelog/)
 
