@@ -32,3 +32,5 @@ jobs:
           git add docs data
           git commit -m "Update prices"
           git push
+          # A push made by this robot does not start the IndexNow workflow: tell the search engines from here
+          python3 scripts/indexnow.py --base HEAD~1 --send

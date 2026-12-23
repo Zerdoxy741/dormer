@@ -43,6 +43,12 @@ for u in pages:
         errors.append(f"{u}: missing from sitemap")
 for u in locs - set(pages):
     errors.append(f"sitemap: {u} has no file")
+# robots read the same date in the page as in the sitemap
+lastmod = dict(re.findall(r"<loc>([^<]+)</loc><lastmod>([^<]+)</lastmod>", sm))
+for u, f in pages.items():
+    seen = set(re.findall(r'"dateModified": "([^"]+)"', f.read_text()))
+    if seen != {lastmod.get(u)}:
+        errors.append(f"{u}: dateModified {sorted(seen)}, sitemap {lastmod.get(u)}")
 for u, f in pages.items():
     for h in re.findall(r'href="(/[^"#?]*)', f.read_text()):
         p = ROOT / h.lstrip("/")

@@ -1,0 +1,24 @@
+# After each push that changes the sitemap: tell Bing and the other IndexNow search engines which pages changed
+# (scripts/indexnow.py waits until Cloudflare Pages has put them online). The daily price robot does it from its own job.
+name: IndexNow
+on:
+  push:
+    branches: [main]
+    paths: [docs/sitemap.xml]
+permissions:
+  contents: read
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Send the changed pages
+        env:
+          BEFORE: ${{ github.event.before }}
+        run: |
+          git fetch --depth=1 origin "$BEFORE"
+          python3 scripts/indexnow.py --base "$BEFORE" --send

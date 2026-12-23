@@ -798,6 +798,40 @@ def alt_page(lang: str) -> str:
 """
 
 
+LD_BLOCK = re.compile(r'(<script type="application/ld\+json">\s*)(.*?)(\s*</script>)', re.S)
+CHANGELOG_DAY = "2026-11-26"  # the day written in pages.UPDATED and its translations, swapped for the latest version's
+
+
+def stamp(key: str, loc: str, lang: str, day_: str):
+    """Tell robots the day a page last changed (the sitemap's), and which articles the blog page lists.
+    Done on the finished file, after its hash is taken, so the date never counts as a change of the page."""
+    f = ROOT / loc.strip("/") / "index.html"
+    page = f.read_text()
+    m = LD_BLOCK.search(page)
+    d = json.loads(m[2])
+    if key == "home":  # the graph holds the app, the company and the film: the page itself is one more node
+        title = html.unescape(re.search(r"<title>(.*?)</title>", page, re.S)[1])
+        d["@graph"].append({"@type": "WebPage", "@id": SITE + loc, "url": SITE + loc, "name": title,
+                            "inLanguage": i18n.LANGS[lang][1], "dateModified": day_})
+    else:
+        assert d["@type"] in ("WebPage", "CollectionPage"), (loc, d["@type"])
+        d["dateModified"] = day_
+    if key == "blog":
+        posts = re.search(r'<ul class="posts">(.*?)</ul>', page, re.S)[1]
+        links = re.findall(r'<li><a href="([^"]+)">(.*?)</a>', posts, re.S)
+        assert len(links) == posts.count("<li>") > 0, loc
+        d["mainEntity"] = {"@type": "ItemList", "numberOfItems": len(links), "itemListElement": [
+            {"@type": "ListItem", "position": n, "url": SITE + u, "name": html.unescape(t)} for n, (u, t) in enumerate(links, 1)]}
+    ld = json.dumps(d, ensure_ascii=False).replace("</", "<\\/")
+    page = page[:m.start(2)] + ld + page[m.end(2):]
+    if key == "changelog":
+        latest = max(x["date"] for x in json.loads((ROOT.parent / "data" / "releases.json").read_text()))
+        old, new = (note_date(x, lang) for x in (CHANGELOG_DAY, latest))
+        page, n = re.subn(rf'(<p class="updated">[^<]*?){re.escape(old)}', lambda x: x[1] + new, page)
+        assert n == 1, (loc, old)
+    f.write_text(page)
+
+
 def sitemap() -> str:
     out = ['<?xml version="1.0" encoding="UTF-8"?>',
            '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">']
@@ -816,6 +850,8 @@ def sitemap() -> str:
         for lang in i18n.langs_of(key):
             loc = i18n.path(key, lang)
             lm = blog_dates.get(key) or changed_on(loc)
+            if not key.startswith("blog:"):  # an article already carries its own dates
+                stamp(key, loc, lang, lm)
             out.append(f"  <url><loc>{SITE}{loc}</loc><lastmod>{lm}</lastmod>")
             for l2 in i18n.langs_of(key):
                 out.append(f'    <xhtml:link rel="alternate" hreflang="{i18n.LANGS[l2][1]}" href="{SITE}{i18n.path(key, l2)}"/>')
