@@ -235,6 +235,32 @@ it("range les images dans le dépôt et renvoie un code quand on veut des répon
 	expect(results.some((r) => /^[0-9a-f]{64}$/.test(r.token_hash))).toBe(true);
 });
 
+it("un envoi refusé en route n'oublie aucune image dans le dépôt", async () => {
+	const stored = (c: { url: string }) => {
+		const dir = /contents\/(images\/[0-9a-f-]{36})$/.exec(c.url)?.[1];
+		return dir ? ok([{ path: `${dir}/1.jpg`, sha: "s1" }]) : undefined;
+	};
+	// Deuxième image refusée : la première est effacée, aucun ticket n'est créé
+	let puts = 0;
+	const half = github((c) => {
+		if (c.method === "PUT") return ++puts === 1 ? ok({}, 201) : ok({}, 500);
+		if (c.method === "GET") return stored(c);
+		return ok({}, 200);
+	});
+	expect((await send({ ...good, images: [jpeg(), png()] })).status).toBe(502);
+	expect(half.map((c) => c.method)).toEqual(["PUT", "PUT", "GET", "DELETE"]);
+	expect(half[3].url).toMatch(/\/contents\/images\/[0-9a-f-]{36}\/1\.jpg$/);
+	vi.restoreAllMocks();
+	// Ticket refusé : ses images sont effacées
+	const refused = github((c) => {
+		if (c.method === "PUT") return ok({}, 201);
+		if (c.method === "GET") return stored(c);
+		return c.method === "POST" ? ok({}, 503) : ok({}, 200);
+	});
+	expect((await send({ ...good, images: [jpeg()] })).status).toBe(502);
+	expect(refused.map((c) => c.method)).toEqual(["PUT", "POST", "GET", "DELETE"]);
+});
+
 it("sans replies, pas de code ; images refusées avant tout appel à GitHub", async () => {
 	const calls = github(() => ok({ number: 5 }, 201));
 	expect(await (await send(good)).json()).toEqual({ number: 5 });

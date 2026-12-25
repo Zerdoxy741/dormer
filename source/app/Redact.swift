@@ -80,7 +80,14 @@ enum Redact {
               let exception = body["exception"] as? [String: Any],
               let type = exception["type"] as? String,
               type.range(of: #"^EXC_[A-Z0-9_]{1,48}$"#, options: .regularExpression) != nil else { return nil }
-        var lines = ["Erreur : " + type]
+        var lines: [String] = []
+        // La version qui a planté (chiffres seuls) : sans elle, les adresses « Dormer + n » ne se relisent pas après une mise à jour
+        if let head = try? JSONSerialization.jsonObject(with: Data(text[..<nl].utf8)) as? [String: Any],
+           let version = head["app_version"] as? String, version.range(of: #"^[0-9]{1,3}(\.[0-9]{1,3}){0,3}$"#, options: .regularExpression) != nil,
+           let build = head["build_version"] as? String, build.range(of: #"^[0-9]{1,6}$"#, options: .regularExpression) != nil {
+            lines.append("Version : \(version) (\(build))")
+        }
+        lines.append("Erreur : " + type)
         if let signal = exception["signal"] as? String,
            signal.range(of: #"^SIG[A-Z0-9]{1,16}$"#, options: .regularExpression) != nil {
             lines.append("Signal : " + signal)

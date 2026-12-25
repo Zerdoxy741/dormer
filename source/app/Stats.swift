@@ -36,6 +36,7 @@ enum Stats {
 	private static let defaults = UserDefaults.standard
 	private static var timer: Timer?
 	private static var reportProblem: (() -> Void)?
+	private static let startedAt = Date()
 	/// Dormer avait déjà des réglages sur ce Mac avant la première version avec statistiques.
 	private static var hadDormerBefore = false
 
@@ -66,18 +67,45 @@ enum Stats {
 
 	static func start(reportProblem: @escaping () -> Void) {
 		self.reportProblem = reportProblem
+		_ = startedAt
 		tick()
+		DispatchQueue.main.asyncAfter(deadline: .now() + StatsConsent.delay + 1) { MainActor.assumeIsolated { askConsentIfDue() } }
 		timer = Timer.scheduledTimer(withTimeInterval: 3600, repeats: true) { _ in MainActor.assumeIsolated { tick() } }
 		NSWorkspace.shared.notificationCenter.addObserver(
 			forName: NSWorkspace.didWakeNotification, object: nil, queue: .main
 		) { _ in MainActor.assumeIsolated { tick() } }
 	}
 
-	private static func tick() {
-		guard canSend else { return }
+	private static var consentPending: Bool {
+		StatsGate.shouldAsk(saved: defaults.object(forKey: enabledKey), countedBefore: defaults.bool(forKey: installSentKey),
+		                    asked: defaults.bool(forKey: StatsConsent.askedKey))
+	}
+
+	/// Une seule fois, chez ceux qui étaient comptés avant la 1.2 (voir StatsConsent).
+	private static func askConsentIfDue() {
+		guard !isDevelopmentBuild, consentPending, Date().timeIntervalSince(startedAt) >= StatsConsent.delay else { return }
+		// « Tout marche bien ? » attend le lendemain : une carte à la fois
+		if !defaults.bool(forKey: feedbackDoneKey) { defaults.set(Date(), forKey: firstLaunchKey) }
+		StatsConsent.ask { yes in
+			guard yes else { return }
+			defaults.set(true, forKey: enabledKey)
+			tick(feedback: false)  // pas une deuxième carte dans la foulée
+		}
+	}
+
+	private static func tick(feedback: Bool = true) {
+		askConsentIfDue()
+		guard !isDevelopmentBuild else { return }
+		// Date gardée sur ce Mac seulement : « Tout marche bien ? » se pose aussi sans statistiques
 		if defaults.object(forKey: firstLaunchKey) == nil {
 			defaults.set(Date(), forKey: firstLaunchKey)
 		}
+		sendCounts()
+		if feedback { askFeedbackIfDue() }
+	}
+
+	private static func sendCounts() {
+		guard canSend else { return }
 		let version = appVersion
 		let last = defaults.string(forKey: lastVersionKey)
 		if !defaults.bool(forKey: installSentKey) {
@@ -101,7 +129,6 @@ enum Stats {
 		if defaults.string(forKey: lastActiveDayKey) != today {
 			hello("active") { ok in if ok { defaults.set(today, forKey: lastActiveDayKey) } }
 		}
-		askFeedbackIfDue()
 	}
 
 	// MARK: - « Tout marche bien ? »
@@ -109,9 +136,8 @@ enum Stats {
 	/// Une seule fois, au moins 24 h après le premier lancement. Si l'app a déjà sa propre bulle
 	/// dans l'encoche, remplace l'alerte par celle-ci et appelle `sendFeedback(ok:)`.
 	private static func askFeedbackIfDue() {
-		guard !defaults.bool(forKey: feedbackDoneKey),
-			let first = defaults.object(forKey: firstLaunchKey) as? Date,
-			Date().timeIntervalSince(first) >= 86_400
+		guard StatsGate.shouldAskFeedback(done: defaults.bool(forKey: feedbackDoneKey), first: defaults.object(forKey: firstLaunchKey) as? Date,
+		                                  consentPending: consentPending, now: Date())
 		else { return }
 		defaults.set(true, forKey: feedbackDoneKey)  // on ne redemande jamais, même sans réponse
 
@@ -120,17 +146,23 @@ enum Stats {
 		let card = DialogRequest(
 			key: "feedback",
 			title: L10n.pick(french: fr, "Tout marche bien avec Dormer ?", "Is everything working with Dormer?"),
-			message: L10n.pick(french: fr, "Ta réponse est anonyme : elle ajoute juste 1 à un compteur 👍 ou 👎.",
+			// Sans accord pour les statistiques, la réponse n'est pas envoyée : pas de phrase sur le compteur
+			message: !canSend ? "" : L10n.pick(french: fr, "Ta réponse est anonyme : elle ajoute juste 1 à un compteur 👍 ou 👎.",
 				"Your answer is anonymous: it just adds 1 to a 👍 or 👎 counter."),
 			choices: [.init(title: L10n.pick(french: fr, "👍 Oui", "👍 Yes")), .init(title: L10n.pick(french: fr, "👎 Pas vraiment", "👎 Not really")),
 				.init(title: L10n.pick(french: fr, "Plus tard", "Not now"))],
-			cancel: 2)
+			cancel: 2,
+			// Elle arrive toute seule : elle ne prend pas le clavier de l'app où la personne écrit
+			clickOnly: true)
 		DialogCenter.shared.ask(card, place: .notch) { reply in
 			switch reply.choice {
-			case 0: sendFeedback(ok: true)
+			case 0:
+				sendFeedback(ok: true)
+				ReviewInvite.ask()
 			case 1:
 				sendFeedback(ok: false)
-				reportProblem?()  // propose d'envoyer un diagnostic pour comprendre ce qui ne va pas
+				// La même invitation qu'après 👍 (règle de Trustpilot, voir ReviewInvite), puis le signalement
+				ReviewInvite.ask { reportProblem?() }
 			default: break
 			}
 		}
@@ -159,6 +191,7 @@ enum Stats {
 		// Session éphémère : ni cookie ni cache, rien qui pourrait servir à reconnaître le Mac
 		PrivateNetwork.direct.dataTask(with: req) { _, res, _ in
 			let ok = (res as? HTTPURLResponse)?.statusCode == 204
+			IncidentTrace.record(.usageStats, ok ? .ok : .failed)
 			DispatchQueue.main.async { MainActor.assumeIsolated { done(ok) } }
 		}.resume()
 	}

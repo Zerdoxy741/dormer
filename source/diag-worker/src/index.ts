@@ -62,10 +62,12 @@ function checkImages(value: unknown): Prepared[] | Response {
 	return out;
 }
 
-/// Range les images dans le dépôt privé et renvoie la section « ### Captures » (ou "" sans image).
-async function storeImages(images: Prepared[]): Promise<string | null> {
-	if (!images.length) return "";
-	const dir = `images/${crypto.randomUUID()}`;
+/// Range les images dans le dépôt privé et renvoie leur dossier et la section « ### Captures » ("" sans image).
+/// Une image refusée en route : celles déjà rangées sont effacées, aucun ticket ne les citerait et la purge ne les verrait pas.
+async function storeImages(images: Prepared[]): Promise<{ dir: string; text: string } | null> {
+	if (!images.length) return { dir: "", text: "" };
+	const uuid = crypto.randomUUID();
+	const dir = `images/${uuid}`;
 	const lines: string[] = [];
 	for (const [i, img] of images.entries()) {
 		const path = `${dir}/${i + 1}.${img.ext}`;
@@ -73,10 +75,26 @@ async function storeImages(images: Prepared[]): Promise<string | null> {
 			method: "PUT",
 			body: JSON.stringify({ message: "capture", content: img.data }),
 		});
-		if (res.status !== 201 && res.status !== 200) return null;
+		if (res.status !== 201 && res.status !== 200) {
+			await dropImages(uuid);
+			return null;
+		}
 		lines.push(`![capture ${i + 1}](https://github.com/${env.REPO}/blob/main/${path}?raw=true)`);
 	}
-	return `\n\n### Captures\n\n${lines.join("\n")}`;
+	return { dir: uuid, text: `\n\n### Captures\n\n${lines.join("\n")}` };
+}
+
+/// Efface du dépôt le dossier `images/<uuid>/`.
+async function dropImages(dir: string): Promise<void> {
+	if (!dir) return;
+	const res = await gh(`/repos/${env.REPO}/contents/images/${dir}`);
+	if (!res.ok) return;
+	const files = (await res.json()) as { path: string; sha: string }[];
+	for (const f of Array.isArray(files) ? files : [])
+		await gh(`/repos/${env.REPO}/contents/${f.path}`, {
+			method: "DELETE",
+			body: JSON.stringify({ message: "effacé", sha: f.sha }),
+		});
 }
 
 const hex = (bytes: Uint8Array) =>
@@ -144,9 +162,12 @@ async function receive(request: Request): Promise<Response> {
 
 	const res = await gh(`/repos/${env.REPO}/issues`, {
 		method: "POST",
-		body: JSON.stringify({ title, body: body + captures }),
+		body: JSON.stringify({ title, body: body + captures.text }),
 	});
-	if (res.status !== 201) return json({ error: "github", status: res.status }, 502);
+	if (res.status !== 201) {
+		await dropImages(captures.dir);
+		return json({ error: "github", status: res.status }, 502);
+	}
 	const issue = (await res.json()) as { number?: number };
 	const number = issue.number ?? 0;
 	if (data.replies !== true) return json({ number }, 201);
@@ -331,9 +352,12 @@ async function writeReply(request: Request): Promise<Response> {
 	if (captures === null) return json({ error: "github" }, 502);
 	const res = await gh(`/repos/${env.REPO}/issues/${thread.issue}/comments`, {
 		method: "POST",
-		body: JSON.stringify({ body: `${USER_MARKER}\n${text}${captures}` }),
+		body: JSON.stringify({ body: `${USER_MARKER}\n${text}${captures.text}` }),
 	});
-	if (res.status !== 201) return json({ error: "github", status: res.status }, 502);
+	if (res.status !== 201) {
+		await dropImages(captures.dir);
+		return json({ error: "github", status: res.status }, 502);
+	}
 	const { id } = (await res.json()) as { id?: number };
 	return json({ id: id ?? 0 }, 201);
 }
@@ -394,16 +418,7 @@ async function purgeImages(issue: number, body: string): Promise<void> {
 	const dirs = new Set(
 		texts.flatMap((t) => Array.from(t.matchAll(/images\/([0-9a-f-]{36})\//g), (m) => m[1])),
 	);
-	for (const dir of dirs) {
-		const res = await gh(`/repos/${env.REPO}/contents/images/${dir}`);
-		if (!res.ok) continue;
-		const files = (await res.json()) as { path: string; sha: string }[];
-		for (const f of Array.isArray(files) ? files : [])
-			await gh(`/repos/${env.REPO}/contents/${f.path}`, {
-				method: "DELETE",
-				body: JSON.stringify({ message: "effacé", sha: f.sha }),
-			});
-	}
+	for (const dir of dirs) await dropImages(dir);
 }
 
 // ── Statistiques anonymes ──────────────────────────────────────────────────────────────────
