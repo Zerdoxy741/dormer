@@ -29,7 +29,7 @@ Use the gear to choose your tabs. To quit, right-click the notch and select **Qu
 brew install --cask zerdoxy741/dormer/dormer
 ```
 
-You can also [download Dormer.zip](https://github.com/Zerdoxy741/dormer/releases/download/v48/Dormer.zip), extract it and move **Dormer** to **Applications**.
+You can also [download Dormer.zip](https://github.com/Zerdoxy741/dormer/releases/latest/download/Dormer.zip), extract it and move **Dormer** to **Applications**.
 
 </details>
 
