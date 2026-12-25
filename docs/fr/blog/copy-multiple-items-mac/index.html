@@ -1,0 +1,281 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Copier plusieurs éléments sur Mac et les coller · Dormer</title>
+<meta name="description" content="Copie plusieurs éléments sur Mac, puis colle-les un par un : sélection dans le Finder et Pages, historique de Spotlight et cinq apps qui collent dans l’ordre.">
+<meta name="theme-color" content="#1b2147">
+<link rel="icon" href="/favicon.ico?v=3" sizes="48x48">
+<link rel="icon" href="/favicon-96.png?v=3" type="image/png" sizes="96x96">
+<link rel="icon" href="/logo.svg?v=3" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3">
+<link rel="canonical" href="https://dormernotch.com/fr/blog/copy-multiple-items-mac/">
+<link rel="alternate" hreflang="en" href="https://dormernotch.com/blog/copy-multiple-items-mac/">
+<link rel="alternate" hreflang="fr" href="https://dormernotch.com/fr/blog/copy-multiple-items-mac/">
+<link rel="alternate" hreflang="de" href="https://dormernotch.com/de/blog/copy-multiple-items-mac/">
+<link rel="alternate" hreflang="es" href="https://dormernotch.com/es/blog/copy-multiple-items-mac/">
+<link rel="alternate" hreflang="it" href="https://dormernotch.com/it/blog/copy-multiple-items-mac/">
+<link rel="alternate" hreflang="pt-BR" href="https://dormernotch.com/pt-br/blog/copy-multiple-items-mac/">
+<link rel="alternate" hreflang="ru" href="https://dormernotch.com/ru/blog/copy-multiple-items-mac/">
+<link rel="alternate" hreflang="ja" href="https://dormernotch.com/ja/blog/copy-multiple-items-mac/">
+<link rel="alternate" hreflang="zh-Hans" href="https://dormernotch.com/zh/blog/copy-multiple-items-mac/">
+<link rel="alternate" hreflang="hi" href="https://dormernotch.com/hi/blog/copy-multiple-items-mac/">
+<link rel="alternate" hreflang="ar" href="https://dormernotch.com/ar/blog/copy-multiple-items-mac/">
+<link rel="alternate" hreflang="x-default" href="https://dormernotch.com/blog/copy-multiple-items-mac/">
+<link rel="alternate" type="application/rss+xml" title="Blog Dormer" href="https://dormernotch.com/blog/feed.xml">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Copier plusieurs éléments sur Mac et les coller dans l’ordre">
+<meta property="og:description" content="Copie plusieurs éléments sur Mac, puis colle-les un par un : sélection dans le Finder et Pages, historique de Spotlight et cinq apps qui collent dans l’ordre.">
+<meta property="og:image" content="https://dormernotch.com/blog/copy-multiple-items-mac/cover.jpg">
+<meta property="og:url" content="https://dormernotch.com/fr/blog/copy-multiple-items-mac/">
+<meta property="og:site_name" content="Dormer">
+<meta property="article:published_time" content="2026-12-25">
+<meta property="article:modified_time" content="2026-12-25">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Copier plusieurs éléments sur Mac et les coller dans l’ordre", "description": "Copie plusieurs éléments sur Mac, puis colle-les un par un : sélection dans le Finder et Pages, historique de Spotlight et cinq apps qui collent dans l’ordre.", "image": "https://dormernotch.com/blog/copy-multiple-items-mac/cover.jpg", "datePublished": "2026-12-25", "dateModified": "2026-12-25", "inLanguage": "fr", "mainEntityOfPage": "https://dormernotch.com/fr/blog/copy-multiple-items-mac/", "author": {"@type": "Organization", "name": "Dormer", "url": "https://dormernotch.com/fr/"}, "publisher": {"@type": "Organization", "name": "Dormer", "logo": {"@type": "ImageObject", "url": "https://dormernotch.com/icon.png"}}}]</script>
+<link rel="preload" href="/fonts/young-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/figtree-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/figtree-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<style>@font-face {font-family: 'Young Serif';font-style: normal;font-weight: 400;font-display: swap;src: url(/fonts/young-serif-latin-400-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}@font-face {font-family: 'Young Serif';font-style: normal;font-weight: 400;font-display: swap;src: url(/fonts/young-serif-latin-ext-400-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 400;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-400-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 400;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-ext-400-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 500;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-500-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 500;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-ext-500-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 600;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-600-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 600;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-ext-600-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 700;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-700-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 700;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-ext-700-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}</style>
+<style>
+:root{--sky:#1b2147;--sky2:#141936;--deep:#0f1330;--lamp:#ffcf70;--lamp-ink:#241c33;--ink:#f3ead8;--mist:#b3b8da;--faint:#8a91bb;--line:rgba(243,234,216,.13);--line2:rgba(243,234,216,.24);--serif:"Young Serif",Georgia,serif;--sans:"Figtree",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{overflow-x:clip;background:var(--deep);scrollbar-color:#6b4a5a var(--deep)}
+body{background:linear-gradient(180deg,var(--sky) 0,var(--sky) 900px,var(--sky2) 2200px,var(--deep) 100%);color:var(--ink);font:17px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
+::selection{background:var(--lamp);color:var(--lamp-ink)}
+:focus-visible{outline:2px solid var(--lamp);outline-offset:3px;border-radius:6px}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+.narrow{max-width:820px}
+nav{position:sticky;top:0;z-index:5;background:rgba(27,33,71,.94);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:16px;height:64px}
+.brand{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-size:21px}
+.brand img{width:30px;height:30px;border-radius:8px}
+.sp{margin-left:auto}
+.lang{display:inline-block;border:1px solid var(--line2);border-radius:8px;padding:4px 9px;font-size:13px;font-weight:600;color:var(--mist)}
+.lang:hover{color:var(--ink);border-color:var(--ink)}
+.navlink{font-size:15px;font-weight:600;color:var(--mist)}
+.navlink:hover,.navlink[aria-current]{color:var(--lamp)}
+.btn{display:inline-flex;align-items:center;gap:9px;border-radius:12px;padding:14px 22px;font-weight:600;font-size:16px;background:var(--lamp);color:var(--lamp-ink);transition:background .2s,box-shadow .2s}
+.btn:hover{background:#ffdb8f;box-shadow:0 10px 28px -8px rgba(255,207,112,.55)}
+.btn.sm{padding:9px 15px;font-size:14.5px;border-radius:10px}
+header{padding:84px 0 20px}
+h1,h2{font-family:var(--serif);font-weight:400;letter-spacing:-.012em;text-wrap:balance}
+h1{font-size:clamp(38px,5.8vw,68px);line-height:1.02;max-width:16ch}
+.lead{color:var(--mist);font-size:19px;margin-top:20px;max-width:62ch}
+section{padding:56px 0}
+h2{font-size:clamp(28px,3.4vw,38px);line-height:1.12;margin-bottom:22px}
+footer{border-top:1px solid var(--line);padding:30px 0 44px;font-size:14.5px;color:var(--faint)}
+footer .wrap{display:flex;gap:20px;flex-wrap:wrap}
+footer a:hover{color:var(--ink)}
+.doc h2{margin-top:44px}.doc h2:first-child{margin-top:0}.doc h3{font-size:18px;font-weight:600;margin-top:22px}
+.doc p,.doc li{color:var(--mist);max-width:68ch}.doc p+p{margin-top:12px}.doc ul{margin:10px 0 0 22px}.doc li{margin-top:6px}
+.doc strong{color:var(--ink);font-weight:600}.doc a{text-decoration:underline;text-underline-offset:3px}.doc a:hover{color:var(--ink)}
+.doc code{font-size:14px;background:rgba(243,234,216,.08);border-radius:6px;padding:2px 6px;word-break:break-all}
+.doc pre{background:rgba(243,234,216,.06);border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-top:10px;overflow-x:auto;font-size:14px;color:var(--ink)}
+.updated{color:var(--faint);font-size:14px;margin-top:14px}
+.rel{border-top:1px solid var(--line);padding-top:22px;margin-top:26px}.rel:first-of-type{border-top:0;margin-top:0;padding-top:0}
+.rel h3{margin-top:0;font-family:var(--serif);font-weight:400;font-size:24px}.rel .when{color:var(--faint);font-size:14px;margin-top:2px}
+.rel h4{margin:18px 0 6px;font-size:16px;font-weight:600;color:var(--lamp)}
+.rel .sum{color:var(--faint);font-size:13.5px;margin-top:10px}
+@media (max-width:640px){header{padding-top:56px}.wrap{padding:0 18px}.brand span{display:none}nav .wrap{gap:12px}}
+.doc h2{scroll-margin-top:80px}.doc ol{margin:10px 0 0 22px}.doc ol li{padding-left:4px}
+.doc figure{margin:28px 0 0}.doc figure img,.cover img{display:block;width:100%;height:auto;border-radius:14px;border:1px solid var(--line)}
+.cover{margin:26px 0 8px}.byline{color:var(--faint);font-size:14px;margin-top:14px}
+.cta{margin-top:44px;padding:22px 24px;border:1px solid var(--line);border-radius:14px;background:rgba(243,234,216,.04)}
+.cta p{margin:0}.cta a.btn{display:inline-block;margin-top:14px;background:var(--lamp,#ffcf70);color:#1b2147;font-weight:600;
+text-decoration:none;padding:10px 18px;border-radius:10px}.cta a.btn:hover{color:#1b2147;filter:brightness(1.05)}
+.posts{list-style:none;margin:0!important;padding:0}.posts li{border-top:1px solid var(--line);padding:22px 0;margin:0!important;max-width:none}
+.posts li:first-child{border-top:0;padding-top:0}.posts a{text-decoration:none!important;color:var(--ink);font-family:var(--serif);font-size:24px;line-height:1.25}
+.doc table{width:100%;border-collapse:collapse;margin-top:18px;font-size:15px}.doc th,.doc td{text-align:left;vertical-align:top;padding:10px 12px;border-bottom:1px solid var(--line)}
+.doc th{color:var(--ink);font-weight:600;border-bottom-color:var(--line2)}.doc .tbl{overflow-x:auto}
+.posts a:hover{text-decoration:underline!important}.posts p{margin-top:6px}.posts .when{color:var(--faint);font-size:14px;margin-top:6px}
+</style>
+<style id="lm-css">
+.lm{position:relative;font-size:13px;font-family:inherit}
+.lm summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:7px;border:1px solid var(--line2,rgba(243,234,216,.24));border-radius:8px;padding:4px 9px;font-weight:600;color:var(--mist,#b3b8da);user-select:none}
+.lm summary::-webkit-details-marker{display:none}
+.lm summary::after{content:"";width:5px;height:5px;border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(45deg) translateY(-2px)}
+.lm summary:hover,.lm[open] summary{color:var(--ink,#f3ead8);border-color:var(--ink,#f3ead8)}
+.lm ul{position:absolute;inset-inline-end:0;top:calc(100% + 8px);z-index:80;list-style:none;margin:0;padding:6px;min-width:200px;max-height:75vh;overflow:auto;background:#141936;border:1px solid var(--line2,rgba(243,234,216,.24));border-radius:12px;box-shadow:0 14px 34px rgba(0,0,0,.45)}
+.lm li{margin:0;padding:0}
+.lm li a{display:block;padding:9px 12px;border-radius:8px;color:var(--ink,#f3ead8);white-space:nowrap;text-decoration:none;font-size:15px}
+.lm li a:hover,.lm li a:focus-visible{background:rgba(243,234,216,.12)}
+.lm li a[aria-current]{color:var(--lamp,#ffcf70);font-weight:600}
+.mt{max-width:1120px;margin:0 auto;padding:12px 24px}
+.mt p{margin:0;padding:10px 14px;border:1px solid var(--line2,rgba(243,234,216,.24));border-inline-start:4px solid var(--lamp,#ffcf70);border-radius:10px;background:rgba(255,207,112,.1);color:var(--ink,#f3ead8);font-size:15px;line-height:1.5}
+.mt a{text-decoration:underline;text-underline-offset:3px}
+</style>
+<script>document.addEventListener('keydown',function(e){if(e.key==='Escape'){var m=document.querySelector('.lm[open]');if(m){m.open=false;m.querySelector('summary').focus()}}});
+document.addEventListener('click',function(e){var m=document.querySelector('.lm[open]');if(m&&!m.contains(e.target))m.open=false});</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "fr", "mainEntity": [{"@type": "Question", "name": "Comment copier plusieurs choses sur Mac et les coller séparément ?", "acceptedAnswer": {"@type": "Answer", "text": "Copie-les l’une après l’autre. Sous macOS 26 ou version ultérieure, appuie sur Commande-Espace, puis sur Commande-4, copie de nouveau l’élément voulu et colle-le. Avec une app à file de collage, chaque collage passe tout seul au suivant."}}, {"@type": "Question", "name": "Peut-on coller plusieurs éléments en même temps ?", "acceptedAnswer": {"@type": "Answer", "text": "macOS ne le fait pas pour des copies séparées. Paste sait le faire : sa commande Paste All dépose toute la pile d’un coup, avec une ligne par texte."}}, {"@type": "Question", "name": "Pourquoi mon Mac ne colle-t-il que la dernière chose copiée ?", "acceptedAnswer": {"@type": "Answer", "text": "Le presse-papiers normal garde un seul élément, et chaque Commande-C le remplace. Tes copies d’avant ne sont que dans l’historique de Spotlight, si tu l’as autorisé, ou dans une app de presse-papiers."}}, {"@type": "Question", "name": "Existe-t-il un équivalent de Windows + V sur Mac ?", "acceptedAnswer": {"@type": "Answer", "text": "Le plus proche est Commande-Espace, puis Commande-4, sous macOS 26 ou version ultérieure. Sur une version plus ancienne, une app de presse-papiers comme Paste It! ouvre sa liste avec Majuscule-Commande-V."}}, {"@type": "Question", "name": "Puis-je copier plusieurs éléments sur mon iPhone et les coller sur mon Mac ?", "acceptedAnswer": {"@type": "Answer", "text": "Le presse-papiers universel envoie une copie à la fois entre tes appareils Apple. Pour en envoyer plusieurs, mets-les dans une note et copie-les depuis là."}}]}</script>
+</head>
+<body>
+<style>#launchbar a{display:block;background:#ffcf70;color:#241c33;text-align:center;padding:11px 16px;font:15px/1.4 "Figtree",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;text-decoration:none}#launchbar b{font-weight:700}#launchbar strong{margin-inline-start:10px;white-space:nowrap}</style><div id="launchbar"><a href="/fr/#pricing">Offre de lancement : <b>10,99 €</b> avec le code <b>LAUNCH</b> jusqu’au 25 décembre 2026, puis 19,99 €. <strong>Voir Pro →</strong></a><script>(function(s){var n=Date.now();if(n<Date.parse('2026-12-14T00:00:00')||n>Date.parse('2026-12-25T23:59:59'))s.parentNode.remove()})(document.currentScript)</script></div>
+<nav><div class="wrap">
+  <a class="brand" href="/fr/" aria-label="Dormer"><img src="/icon-64.png?v=2" alt="Logo Dormer" width="32" height="32"><span>Dormer</span></a> <span class="sp"></span> <!--langmenu--><details class="lm"><summary aria-label="Langue : Français">FR</summary><ul><li><a href="/fr/blog/copy-multiple-items-mac/" lang="en" hreflang="en" onclick="try{localStorage.setItem('lang','en')}catch(e){}">English</a></li><li><a href="/fr/blog/copy-multiple-items-mac/" lang="fr" hreflang="fr" aria-current="true" onclick="try{localStorage.setItem('lang','fr')}catch(e){}">Français</a></li><li><a href="/de/blog/copy-multiple-items-mac/" lang="de" hreflang="de" onclick="try{localStorage.setItem('lang','de')}catch(e){}">Deutsch</a></li><li><a href="/es/blog/copy-multiple-items-mac/" lang="es" hreflang="es" onclick="try{localStorage.setItem('lang','es')}catch(e){}">Español</a></li><li><a href="/it/blog/copy-multiple-items-mac/" lang="it" hreflang="it" onclick="try{localStorage.setItem('lang','it')}catch(e){}">Italiano</a></li><li><a href="/pt-br/blog/copy-multiple-items-mac/" lang="pt-BR" hreflang="pt-BR" onclick="try{localStorage.setItem('lang','pt-BR')}catch(e){}">Português (Brasil)</a></li><li><a href="/ru/blog/copy-multiple-items-mac/" lang="ru" hreflang="ru" onclick="try{localStorage.setItem('lang','ru')}catch(e){}">Русский</a></li><li><a href="/ja/blog/copy-multiple-items-mac/" lang="ja" hreflang="ja" onclick="try{localStorage.setItem('lang','ja')}catch(e){}">日本語</a></li><li><a href="/zh/blog/copy-multiple-items-mac/" lang="zh-Hans" hreflang="zh-Hans" onclick="try{localStorage.setItem('lang','zh-Hans')}catch(e){}">简体中文</a></li><li><a href="/hi/blog/copy-multiple-items-mac/" lang="hi" hreflang="hi" onclick="try{localStorage.setItem('lang','hi')}catch(e){}">हिन्दी</a></li><li><a href="/ar/blog/copy-multiple-items-mac/" lang="ar" hreflang="ar" onclick="try{localStorage.setItem('lang','ar')}catch(e){}">العربية</a></li></ul></details><!--/langmenu--> <a class="navlink" href="/fr/blog/">Blog</a> <a class="navlink" href="/fr/">Accueil</a>
+</div></nav>
+<header><div class="wrap narrow">
+  <h1>Copier plusieurs éléments sur Mac et les coller dans l’ordre</h1>
+  <p class="byline">Par l’équipe Dormer · <time datetime="2026-12-25">25 décembre 2026</time></p>
+  <figure class="cover"><img src="/blog/copy-multiple-items-mac/cover.jpg" alt="Un MacBook avec un formulaire à l’écran et quatre cartes numérotées à côté, prêtes à aller dans les champs" width="1260" height="720" fetchpriority="high"></figure>
+</div></header>
+<main class="wrap narrow doc">
+<section>
+<p>Pour copier plusieurs éléments sur Mac et les coller plus tard, il te faut un endroit où les garder, car Commande-C ne retient que la dernière copie. Les versions récentes de macOS en ont un, l’historique du presse-papiers dans Spotlight. Il te rend tes copies une par une. Si tu veux copier cinq choses à la suite et les coller dans l’ordre, par exemple dans un formulaire, il te faut une app qui sait le faire. Ce guide explique les deux, et les cas où tu n’as besoin ni de l’un ni de l’autre.</p>
+
+<h2 id="tldr">En bref</h2>
+<ul>
+<li>Des fichiers dans un même dossier : maintiens Commande, clique sur chaque fichier, puis copie une seule fois.</li>
+<li>Des passages dans un même document Pages : maintiens Commande pendant que tu les sélectionnes, puis copie une seule fois.</li>
+<li>Des copies venues de plusieurs endroits : sous macOS 26 ou version ultérieure, appuie sur Commande-Espace, puis sur Commande-4, et choisis-les une par une dans la liste.</li>
+<li>Plusieurs textes à coller dans l’ordre : prends une app avec une file de collage. Paste It!, Raycast et Dormer le font gratuitement. Paste et Pastebot sont payantes.</li>
+<li>Dormer est notre app. Tu numérotes les copies dans l’encoche du MacBook, puis chaque Commande-V colle la suivante.</li>
+</ul>
+<h2 id="table-of-contents">Sommaire</h2>
+<ul>
+<li><a href="#at-once">Peut-on copier plusieurs éléments à la fois sur Mac ?</a></li>
+<li><a href="#spotlight">Comment coller plusieurs copies avec Spotlight ?</a></li>
+<li><a href="#history-or-queue">Quelle différence entre un historique et une file de collage ?</a></li>
+<li><a href="#apps">Quelles apps Mac collent plusieurs copies dans l’ordre ?</a></li>
+<li><a href="#dormer">Comment coller dans l’ordre depuis l’encoche du MacBook ?</a></li>
+<li><a href="#problems">Qu’est-ce qui peut mal se passer quand tu colles une série ?</a></li>
+<li><a href="#which-one">Quelle méthode choisir ?</a></li>
+<li><a href="#faq">FAQ</a></li>
+<li><a href="#sources">Sources</a></li>
+</ul>
+
+<h2 id="at-once">Peut-on copier plusieurs éléments à la fois sur Mac ?</h2>
+<p>Oui, si tu peux les sélectionner ensemble. Un seul Commande-C copie toute la sélection, qu’elle contienne un fichier ou trente. Si les éléments sont dans des fenêtres différentes, chaque nouvelle copie remplace la précédente.</p>
+<p>La première question est donc de savoir où sont tes éléments. Les deux premières méthodes ne demandent ni app ni réglage.</p>
+
+<h3>Plusieurs fichiers dans le Finder</h3>
+<ol>
+<li>Maintiens Commande et clique sur chaque fichier. Ils n’ont pas besoin d’être côte à côte.</li>
+<li>Pour toute une rangée de fichiers, clique sur le premier, puis maintiens Majuscule et clique sur le dernier.</li>
+<li>Appuie sur Commande-C, ouvre l’autre dossier et appuie sur Commande-V.</li>
+</ol>
+<p>Apple liste les autres façons de sélectionner dans <a href="https://support.apple.com/guide/mac-help/select-items-mchlp1378/mac">Sélectionner des éléments sur l’écran du Mac</a>.</p>
+
+<h3>Plusieurs passages dans un même document</h3>
+<p>Dans Pages, maintiens Commande pendant que tu sélectionnes deux passages ou plus qui ne se touchent pas. Copie-les ensuite ensemble. Ils doivent être dans la même partie du document, comme le corps du texte ou une seule zone de texte, selon <a href="https://support.apple.com/guide/pages/select-text-tan0a80d512e/mac">le guide de Pages d’Apple</a>. Beaucoup d’apps et la plupart des pages web ne le permettent pas. Là, tu copies les passages un par un.</p>
+
+<h2 id="spotlight">Comment coller plusieurs copies avec Spotlight ?</h2>
+<p>Depuis macOS 26, Spotlight peut lister ce que tu as copié. Tu copies tout d’abord, puis tu vas à l’endroit où tu veux coller :</p>
+<ol>
+<li>Appuie sur Commande-Espace, puis sur Commande-4.</li>
+<li>La première fois, clique sur Autoriser si ton Mac te demande d’afficher les résultats du presse-papiers.</li>
+<li>Sélectionne un élément et appuie sur Commande-C.</li>
+<li>Clique à l’endroit voulu, puis appuie sur Commande-V.</li>
+<li>Fais la même chose pour l’élément suivant.</li>
+</ol>
+<p>Ce sont les étapes du <a href="https://support.apple.com/guide/mac-help/search-your-clipboard-history-mchl40d5b86b/mac">guide Spotlight d’Apple</a>. Dans Réglages Système, sous Spotlight, tu choisis jusqu’où remonte la liste : 30 minutes, 8 heures ou 7 jours. Notre guide sur <a href="/fr/blog/copy-paste-history-mac/">l’historique du copier-coller sur Mac</a> détaille ces réglages et la confidentialité.</p>
+<p>Ça marche bien pour deux ou trois éléments. Pour dix, tu ouvres Spotlight dix fois.</p>
+
+<h3>Le second presse-papiers, pour deux passages</h3>
+<p>Ton Mac a un autre petit presse-papiers pour le texte. Contrôle-K coupe le texte sélectionné et Contrôle-Y le colle, sans toucher à ce que tu as copié avec Commande-C. Il ne marche qu’à l’intérieur d’une même app, selon <a href="https://support.apple.com/en-us/102650">la liste des raccourcis d’Apple</a>. Il aide à échanger deux phrases dans un document.</p>
+
+<h2 id="history-or-queue">Quelle différence entre un historique et une file de collage ?</h2>
+<p>Un historique est une liste. Tu l’ouvres, tu cherches le bon élément et tu le colles, autant de fois que tu veux. Une file garde les éléments que tu as choisis, dans l’ordre. Tu colles, elle passe au suivant, et tu ne retournes jamais à la liste.</p>
+
+<figure><img src="/blog/copy-multiple-items-mac/history-or-queue.jpg" alt="Deux façons de remplir un formulaire : en haut, une liste de copies avec un aller-retour pour chaque champ ; en bas, quatre cartes numérotées qui vont droit dans quatre champs" width="1600" height="900" loading="lazy" decoding="async"></figure>
+
+<p>Prends le nom, l’e-mail, le téléphone et le numéro de commande d’un client, que tu passes d’un e-mail à un formulaire. Avec un historique, tu cherches quatre fois dans la liste. Avec une file, tu cliques dans le premier champ et tu fais Commande-V, Tab, Commande-V, Tab jusqu’au bout du formulaire.</p>
+
+<h2 id="apps">Quelles apps Mac collent plusieurs copies dans l’ordre ?</h2>
+<p>Nous avons lu les pages de chaque app le 25 décembre 2026. Nous n’avons pas fait de test de vitesse.</p>
+<div class="tbl"><table>
+<thead><tr><th>App</th><th>Pour coller l’élément suivant</th><th>Lequel vient en premier</th><th>Prix</th></tr></thead>
+<tbody>
+<tr><td><a href="https://paste-it.app/">Paste It!</a></td><td>Commande-V, avec Paste Stack ouvert</td><td>Le plus ancien ou le plus récent, au choix</td><td>Gratuit, open source</td></tr>
+<tr><td><a href="https://manual.raycast.com/clipboard-history">Raycast</a></td><td>La commande Paste Sequentially</td><td>Le plus récent</td><td>Gratuit, avec une offre Pro</td></tr>
+<tr><td><a href="https://pasteapp.io/help/using-paste-stack">Paste</a></td><td>Commande-V, avec Paste Stack ouvert</td><td>Le haut de la pile</td><td>29,99 $ par an ou 89,99 $ une fois</td></tr>
+<tr><td><a href="https://tapbots.com/pastebot/">Pastebot</a></td><td>Contrôle-Commande-V</td><td>L’ordre de la pile</td><td>39 $ une fois ou 24,99 $ par an</td></tr>
+<tr><td><a href="/fr/">Dormer</a></td><td>Commande-V</td><td>L’ordre de tes clics</td><td>Gratuit pour cette fonction</td></tr>
+</tbody></table></div>
+<p>Deux détails comptent dans Raycast. Il commence par ta dernière copie et remonte, donc copie les champs du dernier au premier. Il ajoute aussi un retour à la ligne après chaque texte. Désactive « Add a new line after pasting text » dans ses réglages avant de remplir un formulaire.</p>
+<p>Maccy, une app de presse-papiers gratuite et connue, n’est pas dans ce tableau, et c’est voulu. En juillet 2025, son développeur a écrit dans <a href="https://github.com/p0deje/Maccy/discussions/1127">une discussion sur GitHub</a> que l’app ne le faisait pas encore, et a partagé un raccourci à installer à la place.</p>
+
+<h2 id="dormer">Comment coller dans l’ordre depuis l’encoche du MacBook ?</h2>
+<p>Dormer garde tes copies récentes en cartes dans l’encoche et, depuis la version 1.2, il peut les coller dans l’ordre. C’est notre app, donc pèse notre avis en conséquence.</p>
+
+<figure><img src="/blog/copy-multiple-items-mac/cards-in-order.jpg" alt="Une encoche de MacBook ouverte avec quatre cartes copiées, dont trois numérotées 1, 2 et 3, au-dessus d’un formulaire où deux champs sont déjà remplis" width="1600" height="900" loading="lazy" decoding="async"></figure>
+
+<ol>
+<li>Copie tes textes comme d’habitude, dans n’importe quel ordre.</li>
+<li>Ouvre l’encoche et va dans l’onglet Presse-papiers.</li>
+<li>Clique sur le rond de chaque carte, dans l’ordre voulu. Un numéro apparaît dans le rond.</li>
+<li>Clique sur <strong>Coller dans l’ordre</strong>. La première fois, macOS te demande d’autoriser Dormer dans Accessibilité.</li>
+<li>Clique dans le premier champ et appuie sur Commande-V. Passe au champ suivant et recommence.</li>
+</ol>
+<p>Une petite bulle à côté de l’encoche compte les textes, par exemple « 2 sur 4 ». De là, tu peux revenir d’un texte, en passer un ou arrêter. La touche Échap arrête aussi la série. À la fin, ce que tu avais copié avant revient dans le presse-papiers.</p>
+<p>Il a des limites à connaître :</p>
+<ul>
+<li>Il ne colle que du texte. Pour les images, prends Paste.</li>
+<li>Il laisse de côté les textes de 5 000 caractères ou plus, et ceux qui semblent sensibles, comme un numéro de carte.</li>
+<li>Il garde tes 20 dernières copies, et tu peux monter à 50 dans les Réglages. La version gratuite montre les 25 dernières. Dormer Pro (19,99 €, payé une fois) les montre toutes.</li>
+<li>Dormer demande macOS 14.2 ou version ultérieure et un Mac avec une puce Apple.</li>
+</ul>
+
+<h2 id="problems">Qu’est-ce qui peut mal se passer quand tu colles une série ?</h2>
+<ul>
+<li><strong>Le même texte sort deux fois.</strong> Tu as appuyé sur Commande-V avant que l’app ait fini. Attends que le compte change, puis colle de nouveau.</li>
+<li><strong>Il manque un mot de passe.</strong> Dormer n’ajoute jamais à une série les mots de passe d’un gestionnaire. Laisse cette app remplir le champ.</li>
+<li><strong>Tu as copié autre chose au milieu.</strong> Ta nouvelle copie prend la place dans le presse-papiers. Dans Dormer, la série se met en pause, et le bouton Coller de la bulle la reprend.</li>
+<li><strong>Les champs sont dans un autre ordre.</strong> Regarde le formulaire avant de numéroter les cartes. Dans Dormer, un clic sur un rond retire la carte de l’ordre.</li>
+</ul>
+
+<h2 id="which-one">Quelle méthode choisir ?</h2>
+<p>Sélectionne tout ensemble quand les éléments sont dans un même dossier ou un même document. Prends Spotlight quand il te faut deux ou trois copies d’avant. Si tu remplis le même genre de formulaire chaque semaine, installe une app avec une file. Paste It! est un bon premier essai si tu veux une app de presse-papiers et rien d’autre. Dormer a plus de sens si tu veux aussi la musique, un minuteur ou une <a href="/fr/blog/mac-file-shelf-airdrop/">étagère à fichiers</a> dans l’encoche.</p>
+
+<h2 id="faq">FAQ</h2>
+<h3>Comment copier plusieurs choses sur Mac et les coller séparément ?</h3>
+<p>Copie-les l’une après l’autre. Sous macOS 26 ou version ultérieure, appuie sur Commande-Espace, puis sur Commande-4, copie de nouveau l’élément voulu et colle-le. Avec une app à file de collage, chaque collage passe tout seul au suivant.</p>
+<h3>Peut-on coller plusieurs éléments en même temps ?</h3>
+<p>macOS ne le fait pas pour des copies séparées. Paste sait le faire : sa commande Paste All dépose toute la pile d’un coup, avec une ligne par texte.</p>
+<h3>Pourquoi mon Mac ne colle-t-il que la dernière chose copiée ?</h3>
+<p>Le presse-papiers normal garde un seul élément, et chaque Commande-C le remplace. Tes copies d’avant ne sont que dans l’historique de Spotlight, si tu l’as autorisé, ou dans une app de presse-papiers.</p>
+<h3>Existe-t-il un équivalent de Windows + V sur Mac ?</h3>
+<p>Le plus proche est Commande-Espace, puis Commande-4, sous macOS 26 ou version ultérieure. Sur une version plus ancienne, une app de presse-papiers comme Paste It! ouvre sa liste avec Majuscule-Commande-V.</p>
+<h3>Puis-je copier plusieurs éléments sur mon iPhone et les coller sur mon Mac ?</h3>
+<p>Le presse-papiers universel envoie une copie à la fois entre tes appareils Apple. Pour en envoyer plusieurs, mets-les dans une note et copie-les depuis là.</p>
+
+<h2 id="sources">Sources</h2>
+<ul>
+<li><a href="https://support.apple.com/fr-fr/guide/mac-help/mchl40d5b86b/mac">Rechercher dans l’historique du presse-papiers avec Spotlight sur Mac, Assistance Apple</a></li>
+<li><a href="https://support.apple.com/guide/mac-help/select-items-mchlp1378/mac">Sélectionner des éléments sur l’écran du Mac, Assistance Apple</a></li>
+<li><a href="https://support.apple.com/en-us/102650">Raccourcis clavier du Mac, Assistance Apple</a></li>
+<li><a href="https://manual.raycast.com/clipboard-history">Clipboard History, manuel de Raycast (en anglais)</a></li>
+<li><a href="https://pasteapp.io/help/using-paste-stack">Using Paste Stack, aide de Paste (en anglais)</a></li>
+</ul>
+<h2 id="related">Guides liés</h2>
+<ul>
+<li><a href="/fr/blog/mac-menu-bar-productivity-apps/">Apps de productivité pour la barre des menus du Mac : 8 choix par usage</a></li>
+<li><a href="/fr/blog/mac-notch-music-player/">Lecteur de musique dans l’encoche du Mac : 5 apps comparées et comment l’installer</a></li>
+<li><a href="/fr/blog/verification-codes-mac/">Codes de validation sur Mac : remplir, copier, dépanner</a></li>
+<li><a href="/fr/blog/ai-assistant-sees-screen-mac/">Un assistant IA qui voit ton écran sur Mac : 5 options</a></li>
+<li><a href="/fr/blog/reply-to-messages-mac/">Comment répondre aux messages sur Mac : 4 méthodes</a></li>
+<li><a href="/fr/blog/hide-the-notch-mac/">Comment cacher l’encoche sur un Mac : 5 méthodes qui marchent</a></li>
+<li><a href="/fr/blog/listen-together-mac/">Écouter ensemble sur Mac : SharePlay, Spotify Jam et plus</a></li>
+<li><a href="/fr/blog/mac-weather-widget/">Widget météo Mac : bureau, barre des menus et encoche</a></li>
+<li><a href="/fr/blog/mac-menu-bar-calendar/">Calendrier dans la barre des menus sur Mac : voir sa journée d'un coup d'œil</a></li>
+<li><a href="/fr/blog/mac-desktop-pets/">Animaux de bureau pour Mac : apps gratuites et un compagnon dans ta notch</a></li>
+<li><a href="/fr/blog/mac-desktop-widgets/">Widgets sur le bureau du Mac : ajoute-les et garde-les en vue</a></li>
+<li><a href="/fr/blog/macbook-notch-customization/">Personnaliser l’encoche du MacBook : dispositions, widgets et couleurs</a></li>
+<li><a href="/fr/blog/mac-timer-widget/">Minuteur sur Mac : garder le décompte sous les yeux</a></li>
+<li><a href="/fr/blog/mac-file-shelf-airdrop/">Étagère à fichiers sur Mac : AirDrop depuis l’encoche</a></li>
+<li><a href="/fr/blog/mac-alt-tab/">Alt Tab sur Mac : changer de fenêtre comme sous Windows</a></li>
+<li><a href="/fr/blog/mac-volume-mixer/">Mélangeur de volume sur Mac : régler le son de chaque app</a></li>
+<li><a href="/fr/blog/copy-paste-history-mac/">Historique du copier-coller sur Mac : retrouver ce que tu as copié</a></li>
+</ul>
+
+<div class="cta"><p><strong>Essaie Dormer gratuitement.</strong> Pour les MacBook avec Apple silicon et une encoche, sous macOS 14.2 ou une version plus récente. L’essai de 14 jours de Dormer Pro démarre à la première ouverture de Dormer. Sans compte, sans carte.</p><a class="btn" href="/fr/">Obtenir Dormer</a></div>
+</section>
+</main>
+<footer><div class="wrap">
+  <span>© 2026 Dormer</span> <a href="/fr/">Retour à Dormer</a> <a href="/fr/blog/">Blog</a> <a href="/fr/compare/">Comparatif des apps de notch</a> <a href="/fr/versions/">Versions</a> <a href="/fr/confidentialite/">Confidentialité</a> <a href="https://github.com/Zerdoxy741/dormer">GitHub</a>
+</div></footer>
+<script src="/price.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,282 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Как скопировать несколько элементов на Mac · Dormer</title>
+<meta name="description" content="Скопируй несколько элементов на Mac и вставь их по одному: выделение в Finder и Pages, история буфера обмена в Spotlight и пять приложений со вставкой по порядку.">
+<meta name="theme-color" content="#1b2147">
+<link rel="icon" href="/favicon.ico?v=3" sizes="48x48">
+<link rel="icon" href="/favicon-96.png?v=3" type="image/png" sizes="96x96">
+<link rel="icon" href="/logo.svg?v=3" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3">
+<link rel="canonical" href="https://dormernotch.com/ru/blog/copy-multiple-items-mac/">
+<link rel="alternate" hreflang="en" href="https://dormernotch.com/blog/copy-multiple-items-mac/">
+<link rel="alternate" hreflang="fr" href="https://dormernotch.com/fr/blog/copy-multiple-items-mac/">
+<link rel="alternate" hreflang="de" href="https://dormernotch.com/de/blog/copy-multiple-items-mac/">
+<link rel="alternate" hreflang="es" href="https://dormernotch.com/es/blog/copy-multiple-items-mac/">
+<link rel="alternate" hreflang="it" href="https://dormernotch.com/it/blog/copy-multiple-items-mac/">
+<link rel="alternate" hreflang="pt-BR" href="https://dormernotch.com/pt-br/blog/copy-multiple-items-mac/">
+<link rel="alternate" hreflang="ru" href="https://dormernotch.com/ru/blog/copy-multiple-items-mac/">
+<link rel="alternate" hreflang="ja" href="https://dormernotch.com/ja/blog/copy-multiple-items-mac/">
+<link rel="alternate" hreflang="zh-Hans" href="https://dormernotch.com/zh/blog/copy-multiple-items-mac/">
+<link rel="alternate" hreflang="hi" href="https://dormernotch.com/hi/blog/copy-multiple-items-mac/">
+<link rel="alternate" hreflang="ar" href="https://dormernotch.com/ar/blog/copy-multiple-items-mac/">
+<link rel="alternate" hreflang="x-default" href="https://dormernotch.com/blog/copy-multiple-items-mac/">
+<link rel="alternate" type="application/rss+xml" title="Блог Dormer" href="https://dormernotch.com/blog/feed.xml">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Как скопировать несколько элементов на Mac и вставить их по порядку">
+<meta property="og:description" content="Скопируй несколько элементов на Mac и вставь их по одному: выделение в Finder и Pages, история буфера обмена в Spotlight и пять приложений со вставкой по порядку.">
+<meta property="og:image" content="https://dormernotch.com/blog/copy-multiple-items-mac/cover.jpg">
+<meta property="og:url" content="https://dormernotch.com/ru/blog/copy-multiple-items-mac/">
+<meta property="og:site_name" content="Dormer">
+<meta property="article:published_time" content="2026-12-25">
+<meta property="article:modified_time" content="2026-12-25">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Как скопировать несколько элементов на Mac и вставить их по порядку", "description": "Скопируй несколько элементов на Mac и вставь их по одному: выделение в Finder и Pages, история буфера обмена в Spotlight и пять приложений со вставкой по порядку.", "image": "https://dormernotch.com/blog/copy-multiple-items-mac/cover.jpg", "datePublished": "2026-12-25", "dateModified": "2026-12-25", "inLanguage": "ru", "mainEntityOfPage": "https://dormernotch.com/ru/blog/copy-multiple-items-mac/", "author": {"@type": "Organization", "name": "Dormer", "url": "https://dormernotch.com/ru/"}, "publisher": {"@type": "Organization", "name": "Dormer", "logo": {"@type": "ImageObject", "url": "https://dormernotch.com/icon.png"}}}]</script>
+<link rel="preload" href="/fonts/young-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/figtree-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/figtree-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<style>@font-face {font-family: 'Young Serif';font-style: normal;font-weight: 400;font-display: swap;src: url(/fonts/young-serif-latin-400-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}@font-face {font-family: 'Young Serif';font-style: normal;font-weight: 400;font-display: swap;src: url(/fonts/young-serif-latin-ext-400-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 400;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-400-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 400;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-ext-400-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 500;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-500-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 500;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-ext-500-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 600;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-600-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 600;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-ext-600-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 700;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-700-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 700;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-ext-700-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}</style>
+<style>
+:root{--sky:#1b2147;--sky2:#141936;--deep:#0f1330;--lamp:#ffcf70;--lamp-ink:#241c33;--ink:#f3ead8;--mist:#b3b8da;--faint:#8a91bb;--line:rgba(243,234,216,.13);--line2:rgba(243,234,216,.24);--serif:"Young Serif",Georgia,serif;--sans:"Figtree",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{overflow-x:clip;background:var(--deep);scrollbar-color:#6b4a5a var(--deep)}
+body{background:linear-gradient(180deg,var(--sky) 0,var(--sky) 900px,var(--sky2) 2200px,var(--deep) 100%);color:var(--ink);font:17px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
+::selection{background:var(--lamp);color:var(--lamp-ink)}
+:focus-visible{outline:2px solid var(--lamp);outline-offset:3px;border-radius:6px}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+.narrow{max-width:820px}
+nav{position:sticky;top:0;z-index:5;background:rgba(27,33,71,.94);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:16px;height:64px}
+.brand{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-size:21px}
+.brand img{width:30px;height:30px;border-radius:8px}
+.sp{margin-left:auto}
+.lang{display:inline-block;border:1px solid var(--line2);border-radius:8px;padding:4px 9px;font-size:13px;font-weight:600;color:var(--mist)}
+.lang:hover{color:var(--ink);border-color:var(--ink)}
+.navlink{font-size:15px;font-weight:600;color:var(--mist)}
+.navlink:hover,.navlink[aria-current]{color:var(--lamp)}
+.btn{display:inline-flex;align-items:center;gap:9px;border-radius:12px;padding:14px 22px;font-weight:600;font-size:16px;background:var(--lamp);color:var(--lamp-ink);transition:background .2s,box-shadow .2s}
+.btn:hover{background:#ffdb8f;box-shadow:0 10px 28px -8px rgba(255,207,112,.55)}
+.btn.sm{padding:9px 15px;font-size:14.5px;border-radius:10px}
+header{padding:84px 0 20px}
+h1,h2{font-family:var(--serif);font-weight:400;letter-spacing:-.012em;text-wrap:balance}
+h1{font-size:clamp(38px,5.8vw,68px);line-height:1.02;max-width:16ch}
+.lead{color:var(--mist);font-size:19px;margin-top:20px;max-width:62ch}
+section{padding:56px 0}
+h2{font-size:clamp(28px,3.4vw,38px);line-height:1.12;margin-bottom:22px}
+footer{border-top:1px solid var(--line);padding:30px 0 44px;font-size:14.5px;color:var(--faint)}
+footer .wrap{display:flex;gap:20px;flex-wrap:wrap}
+footer a:hover{color:var(--ink)}
+.doc h2{margin-top:44px}.doc h2:first-child{margin-top:0}.doc h3{font-size:18px;font-weight:600;margin-top:22px}
+.doc p,.doc li{color:var(--mist);max-width:68ch}.doc p+p{margin-top:12px}.doc ul{margin:10px 0 0 22px}.doc li{margin-top:6px}
+.doc strong{color:var(--ink);font-weight:600}.doc a{text-decoration:underline;text-underline-offset:3px}.doc a:hover{color:var(--ink)}
+.doc code{font-size:14px;background:rgba(243,234,216,.08);border-radius:6px;padding:2px 6px;word-break:break-all}
+.doc pre{background:rgba(243,234,216,.06);border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-top:10px;overflow-x:auto;font-size:14px;color:var(--ink)}
+.updated{color:var(--faint);font-size:14px;margin-top:14px}
+.rel{border-top:1px solid var(--line);padding-top:22px;margin-top:26px}.rel:first-of-type{border-top:0;margin-top:0;padding-top:0}
+.rel h3{margin-top:0;font-family:var(--serif);font-weight:400;font-size:24px}.rel .when{color:var(--faint);font-size:14px;margin-top:2px}
+.rel h4{margin:18px 0 6px;font-size:16px;font-weight:600;color:var(--lamp)}
+.rel .sum{color:var(--faint);font-size:13.5px;margin-top:10px}
+@media (max-width:640px){header{padding-top:56px}.wrap{padding:0 18px}.brand span{display:none}nav .wrap{gap:12px}}
+.doc h2{scroll-margin-top:80px}.doc ol{margin:10px 0 0 22px}.doc ol li{padding-left:4px}
+.doc figure{margin:28px 0 0}.doc figure img,.cover img{display:block;width:100%;height:auto;border-radius:14px;border:1px solid var(--line)}
+.cover{margin:26px 0 8px}.byline{color:var(--faint);font-size:14px;margin-top:14px}
+.cta{margin-top:44px;padding:22px 24px;border:1px solid var(--line);border-radius:14px;background:rgba(243,234,216,.04)}
+.cta p{margin:0}.cta a.btn{display:inline-block;margin-top:14px;background:var(--lamp,#ffcf70);color:#1b2147;font-weight:600;
+text-decoration:none;padding:10px 18px;border-radius:10px}.cta a.btn:hover{color:#1b2147;filter:brightness(1.05)}
+.posts{list-style:none;margin:0!important;padding:0}.posts li{border-top:1px solid var(--line);padding:22px 0;margin:0!important;max-width:none}
+.posts li:first-child{border-top:0;padding-top:0}.posts a{text-decoration:none!important;color:var(--ink);font-family:var(--serif);font-size:24px;line-height:1.25}
+.doc table{width:100%;border-collapse:collapse;margin-top:18px;font-size:15px}.doc th,.doc td{text-align:left;vertical-align:top;padding:10px 12px;border-bottom:1px solid var(--line)}
+.doc th{color:var(--ink);font-weight:600;border-bottom-color:var(--line2)}.doc .tbl{overflow-x:auto}
+.posts a:hover{text-decoration:underline!important}.posts p{margin-top:6px}.posts .when{color:var(--faint);font-size:14px;margin-top:6px}
+</style>
+<style id="lm-css">
+.lm{position:relative;font-size:13px;font-family:inherit}
+.lm summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:7px;border:1px solid var(--line2,rgba(243,234,216,.24));border-radius:8px;padding:4px 9px;font-weight:600;color:var(--mist,#b3b8da);user-select:none}
+.lm summary::-webkit-details-marker{display:none}
+.lm summary::after{content:"";width:5px;height:5px;border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(45deg) translateY(-2px)}
+.lm summary:hover,.lm[open] summary{color:var(--ink,#f3ead8);border-color:var(--ink,#f3ead8)}
+.lm ul{position:absolute;inset-inline-end:0;top:calc(100% + 8px);z-index:80;list-style:none;margin:0;padding:6px;min-width:200px;max-height:75vh;overflow:auto;background:#141936;border:1px solid var(--line2,rgba(243,234,216,.24));border-radius:12px;box-shadow:0 14px 34px rgba(0,0,0,.45)}
+.lm li{margin:0;padding:0}
+.lm li a{display:block;padding:9px 12px;border-radius:8px;color:var(--ink,#f3ead8);white-space:nowrap;text-decoration:none;font-size:15px}
+.lm li a:hover,.lm li a:focus-visible{background:rgba(243,234,216,.12)}
+.lm li a[aria-current]{color:var(--lamp,#ffcf70);font-weight:600}
+.mt{max-width:1120px;margin:0 auto;padding:12px 24px}
+.mt p{margin:0;padding:10px 14px;border:1px solid var(--line2,rgba(243,234,216,.24));border-inline-start:4px solid var(--lamp,#ffcf70);border-radius:10px;background:rgba(255,207,112,.1);color:var(--ink,#f3ead8);font-size:15px;line-height:1.5}
+.mt a{text-decoration:underline;text-underline-offset:3px}
+</style>
+<script>document.addEventListener('keydown',function(e){if(e.key==='Escape'){var m=document.querySelector('.lm[open]');if(m){m.open=false;m.querySelector('summary').focus()}}});
+document.addEventListener('click',function(e){var m=document.querySelector('.lm[open]');if(m&&!m.contains(e.target))m.open=false});</script>
+<style id="lx">html:lang(ru){--serif:Georgia,"Times New Roman",serif;--sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}html:lang(de) body,html:lang(ru) body,html:lang(hi) body{overflow-wrap:break-word;hyphens:auto}html:lang(de) :is(h1,h2,h3,h4,.btn,.card,li,td,th),html:lang(ru) :is(h1,h2,h3,h4,.btn,.card,li,td,th),html:lang(hi) :is(h1,h2,h3,h4,.btn,.card,li,td,th){overflow-wrap:break-word;hyphens:auto;min-width:0}html:lang(de) h1,html:lang(ru) h1,html:lang(de) h2,html:lang(ru) h2{font-size-adjust:none}</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "ru", "mainEntity": [{"@type": "Question", "name": "Как скопировать на Mac несколько вещей и вставить их по отдельности?", "acceptedAnswer": {"@type": "Answer", "text": "Скопируй их одну за другой. В macOS 26 или новее нажми Command-Пробел, затем Command-4, снова скопируй нужный элемент и вставь его. В приложении с очередью после каждой вставки следующий элемент готов сам."}}, {"@type": "Question", "name": "Можно ли вставить несколько элементов одновременно?", "acceptedAnswer": {"@type": "Answer", "text": "С отдельными копиями macOS так не умеет. Paste умеет: команда Paste All вставляет всю стопку сразу, каждый текст с новой строки."}}, {"@type": "Question", "name": "Почему Mac вставляет только последнее, что я копирую?", "acceptedAnswer": {"@type": "Answer", "text": "Обычный буфер обмена хранит один элемент, и каждое нажатие Command-C его заменяет. Прежние копии есть только в истории Spotlight, если она разрешена, или в приложении для буфера обмена."}}, {"@type": "Question", "name": "Есть ли на Mac аналог Windows + V?", "acceptedAnswer": {"@type": "Answer", "text": "Ближе всего Command-Пробел, затем Command-4 в macOS 26 или новее. В более старой версии приложение вроде Paste It! открывает свой список по Shift-Command-V."}}, {"@type": "Question", "name": "Можно ли скопировать несколько элементов на iPhone и вставить их на Mac?", "acceptedAnswer": {"@type": "Answer", "text": "Универсальный буфер обмена передаёт между устройствами Apple по одной копии. Если их несколько, сложи всё в заметку и копируй оттуда."}}]}</script>
+</head>
+<body>
+<style>#launchbar a{display:block;background:#ffcf70;color:#241c33;text-align:center;padding:11px 16px;font:15px/1.4 "Figtree",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;text-decoration:none}#launchbar b{font-weight:700}#launchbar strong{margin-inline-start:10px;white-space:nowrap}</style><div id="launchbar"><a href="/ru/#pricing">Цена запуска: <b>10,99 €</b> с кодом <b>LAUNCH</b> до 25 декабря 2026, затем 19,99 €. <strong>Подробнее о Pro →</strong></a><script>(function(s){var n=Date.now();if(n<Date.parse('2026-12-14T00:00:00')||n>Date.parse('2026-12-25T23:59:59'))s.parentNode.remove()})(document.currentScript)</script></div>
+<nav><div class="wrap">
+  <a class="brand" href="/ru/" aria-label="Dormer"><img src="/icon-64.png?v=2" alt="Dormer logo" width="32" height="32"><span>Dormer</span></a> <span class="sp"></span> <!--langmenu--><details class="lm"><summary aria-label="Язык: Русский">RU</summary><ul><li><a href="/ru/blog/copy-multiple-items-mac/" lang="en" hreflang="en" onclick="try{localStorage.setItem('lang','en')}catch(e){}">English</a></li><li><a href="/fr/blog/copy-multiple-items-mac/" lang="fr" hreflang="fr" onclick="try{localStorage.setItem('lang','fr')}catch(e){}">Français</a></li><li><a href="/de/blog/copy-multiple-items-mac/" lang="de" hreflang="de" onclick="try{localStorage.setItem('lang','de')}catch(e){}">Deutsch</a></li><li><a href="/es/blog/copy-multiple-items-mac/" lang="es" hreflang="es" onclick="try{localStorage.setItem('lang','es')}catch(e){}">Español</a></li><li><a href="/it/blog/copy-multiple-items-mac/" lang="it" hreflang="it" onclick="try{localStorage.setItem('lang','it')}catch(e){}">Italiano</a></li><li><a href="/pt-br/blog/copy-multiple-items-mac/" lang="pt-BR" hreflang="pt-BR" onclick="try{localStorage.setItem('lang','pt-BR')}catch(e){}">Português (Brasil)</a></li><li><a href="/ru/blog/copy-multiple-items-mac/" lang="ru" hreflang="ru" aria-current="true" onclick="try{localStorage.setItem('lang','ru')}catch(e){}">Русский</a></li><li><a href="/ja/blog/copy-multiple-items-mac/" lang="ja" hreflang="ja" onclick="try{localStorage.setItem('lang','ja')}catch(e){}">日本語</a></li><li><a href="/zh/blog/copy-multiple-items-mac/" lang="zh-Hans" hreflang="zh-Hans" onclick="try{localStorage.setItem('lang','zh-Hans')}catch(e){}">简体中文</a></li><li><a href="/hi/blog/copy-multiple-items-mac/" lang="hi" hreflang="hi" onclick="try{localStorage.setItem('lang','hi')}catch(e){}">हिन्दी</a></li><li><a href="/ar/blog/copy-multiple-items-mac/" lang="ar" hreflang="ar" onclick="try{localStorage.setItem('lang','ar')}catch(e){}">العربية</a></li></ul></details><!--/langmenu--> <a class="navlink" href="/ru/blog/">Блог</a> <a class="navlink" href="/ru/">Главная</a>
+</div></nav>
+<header><div class="wrap narrow">
+  <h1>Как скопировать несколько элементов на Mac и вставить их по порядку</h1>
+  <p class="byline">Команда Dormer · <time datetime="2026-12-25">25 декабря 2026 г.</time></p>
+  <figure class="cover"><img src="/blog/copy-multiple-items-mac/cover.jpg" alt="MacBook с формой на экране, а рядом четыре пронумерованные карточки, готовые попасть в поля" width="1260" height="720" fetchpriority="high"></figure>
+</div></header>
+<main class="wrap narrow doc">
+<section>
+<p>Чтобы скопировать несколько элементов на Mac и вставить их позже, нужно место, где они будут храниться: Command-C помнит только последнюю копию. В новых версиях macOS такое место есть, это история буфера обмена в Spotlight. Она возвращает копии по одной. Если ты хочешь скопировать подряд пять вещей и вставить их по порядку, например в форму, понадобится приложение, которое это умеет. В этом руководстве описаны оба способа и случаи, когда не нужен ни один.</p>
+
+<h2 id="tldr">Коротко</h2>
+<ul>
+<li>Файлы в одной папке: удерживай Command, нажми на каждый файл и скопируй один раз.</li>
+<li>Фрагменты в одном документе Pages: удерживай Command, пока выделяешь их, и скопируй один раз.</li>
+<li>Копии из разных мест: в macOS 26 или новее нажми Command-Пробел, затем Command-4 и выбирай их в списке по одной.</li>
+<li>Несколько текстов, которые надо вставить по порядку: возьми приложение с очередью вставки. Paste It!, Raycast и Dormer делают это бесплатно. Paste и Pastebot платные.</li>
+<li>Dormer делаем мы. Ты нумеруешь копии в вырезе MacBook, и каждое нажатие Command-V вставляет следующую.</li>
+</ul>
+<h2 id="table-of-contents">Содержание</h2>
+<ul>
+<li><a href="#at-once">Можно ли скопировать на Mac несколько элементов сразу?</a></li>
+<li><a href="#spotlight">Как вставить несколько копий с помощью Spotlight?</a></li>
+<li><a href="#history-or-queue">Чем история отличается от очереди вставки?</a></li>
+<li><a href="#apps">Какие приложения для Mac вставляют копии по порядку?</a></li>
+<li><a href="#dormer">Как вставлять по порядку из выреза MacBook?</a></li>
+<li><a href="#problems">Что может пойти не так при вставке серии?</a></li>
+<li><a href="#which-one">Какой способ выбрать?</a></li>
+<li><a href="#faq">Частые вопросы</a></li>
+<li><a href="#sources">Источники</a></li>
+</ul>
+
+<h2 id="at-once">Можно ли скопировать на Mac несколько элементов сразу?</h2>
+<p>Да, если их можно выделить вместе. Одно нажатие Command-C копирует всё выделенное, будь там один файл или тридцать. Если элементы находятся в разных окнах, каждая новая копия заменяет предыдущую.</p>
+<p>Поэтому сначала посмотри, где лежат твои элементы. Для первых двух способов не нужны ни приложения, ни настройки.</p>
+
+<h3>Несколько файлов в Finder</h3>
+<ol>
+<li>Удерживай Command и нажми на каждый файл. Им не обязательно стоять рядом.</li>
+<li>Чтобы выделить целый ряд файлов, нажми на первый, затем удерживай Shift и нажми на последний.</li>
+<li>Нажми Command-C, открой другую папку и нажми Command-V.</li>
+</ol>
+<p>Другие способы выделения Apple перечисляет в статье <a href="https://support.apple.com/guide/mac-help/select-items-mchlp1378/mac">«Выбор объектов на экране Mac»</a>.</p>
+
+<h3>Несколько фрагментов в одном документе</h3>
+<p>В Pages удерживай Command, пока выделяешь два или больше отдельных фрагментов. Потом скопируй их вместе. Они должны быть в одной части документа, например в основном тексте или в одном текстовом блоке, как объясняет <a href="https://support.apple.com/guide/pages/select-text-tan0a80d512e/mac">руководство Apple по Pages</a>. Многие приложения и большинство веб-страниц этого не позволяют. Там фрагменты копируют по одному.</p>
+
+<h2 id="spotlight">Как вставить несколько копий с помощью Spotlight?</h2>
+<p>Начиная с macOS 26 Spotlight может показать список того, что ты копируешь. Сначала скопируй всё, а потом перейди туда, куда хочешь вставить:</p>
+<ol>
+<li>Нажми Command-Пробел, затем Command-4.</li>
+<li>В первый раз нажми «Разрешить», если Mac спросит о результатах из буфера обмена.</li>
+<li>Выбери элемент и нажми Command-C.</li>
+<li>Нажми в нужном месте, затем нажми Command-V.</li>
+<li>Сделай то же самое со следующим элементом.</li>
+</ol>
+<p>Это шаги из <a href="https://support.apple.com/guide/mac-help/search-your-clipboard-history-mchl40d5b86b/mac">руководства Apple по Spotlight</a>. В Системных настройках, в разделе Spotlight, можно выбрать, за какое время хранить список: 30 минут, 8 часов или 7 дней. Эти настройки и вопросы конфиденциальности разбирает наше руководство по <a href="/ru/blog/copy-paste-history-mac/">истории копирования на Mac</a>.</p>
+<p>Для двух-трёх элементов это удобно. Если их десять, Spotlight придётся открыть десять раз.</p>
+
+<h3>Второй буфер обмена для двух фрагментов</h3>
+<p>На Mac есть ещё один небольшой буфер обмена для текста. Control-K вырезает выделенный текст, а Control-Y вставляет его и не трогает то, что скопировано через Command-C. По <a href="https://support.apple.com/en-us/102650">списку сочетаний клавиш Apple</a>, он работает только внутри одного приложения. Он помогает поменять местами два предложения в документе.</p>
+
+<h2 id="history-or-queue">Чем история отличается от очереди вставки?</h2>
+<p>История представляет собой список. Ты открываешь его, находишь нужный элемент и вставляешь сколько угодно раз. Очередь хранит выбранные элементы по порядку. Ты вставляешь один, она переходит к следующему, и к списку возвращаться не нужно.</p>
+
+<figure><img src="/blog/copy-multiple-items-mac/history-or-queue.jpg" alt="Два способа заполнить форму: сверху список копий и путь туда и обратно для каждого поля, снизу четыре пронумерованные карточки, которые сразу попадают в четыре поля" width="1600" height="900" loading="lazy" decoding="async"></figure>
+
+<p>Представь имя, почту, телефон и номер заказа клиента, которые надо перенести из письма в форму. С историей ты ищешь в списке четыре раза. С очередью ты нажимаешь на первое поле, а потом Command-V, Tab, Command-V, Tab, пока форма не заполнится.</p>
+
+<h2 id="apps">Какие приложения для Mac вставляют копии по порядку?</h2>
+<p>Мы прочитали страницы каждого приложения 25 декабря 2026 года. Скорость мы не проверяли.</p>
+<div class="tbl"><table>
+<thead><tr><th>Приложение</th><th>Как вставить следующий элемент</th><th>Какой идёт первым</th><th>Цена</th></tr></thead>
+<tbody>
+<tr><td><a href="https://paste-it.app/">Paste It!</a></td><td>Command-V при открытом Paste Stack</td><td>Самый старый или самый новый, на выбор</td><td>Бесплатно, открытый код</td></tr>
+<tr><td><a href="https://manual.raycast.com/clipboard-history">Raycast</a></td><td>Команда Paste Sequentially</td><td>Самый новый</td><td>Бесплатно, есть тариф Pro</td></tr>
+<tr><td><a href="https://pasteapp.io/help/using-paste-stack">Paste</a></td><td>Command-V при открытом Paste Stack</td><td>Верхний в стопке</td><td>29,99 $ в год или 89,99 $ один раз</td></tr>
+<tr><td><a href="https://tapbots.com/pastebot/">Pastebot</a></td><td>Control-Command-V</td><td>По порядку стопки</td><td>39 $ один раз или 24,99 $ в год</td></tr>
+<tr><td><a href="/ru/">Dormer</a></td><td>Command-V</td><td>В порядке твоих нажатий</td><td>Эта функция бесплатна</td></tr>
+</tbody></table></div>
+<p>В Raycast важны две детали. Он начинает с последней копии и идёт назад, поэтому копируй поля от последнего к первому. Ещё он добавляет перенос строки после каждого текста. Перед заполнением формы выключи в его настройках «Add a new line after pasting text».</p>
+<p>Maccy, популярного бесплатного приложения для буфера обмена, в таблице нет намеренно. В июле 2025 года разработчик написал в <a href="https://github.com/p0deje/Maccy/discussions/1127">обсуждении на GitHub</a>, что приложение этого пока не умеет, и поделился быстрой командой, которую можно установить вместо этого.</p>
+
+<h2 id="dormer">Как вставлять по порядку из выреза MacBook?</h2>
+<p>Dormer хранит недавние копии карточками в вырезе, а с версии 1.2 умеет вставлять их по порядку. Это наше приложение, учитывай это, когда читаешь наше мнение.</p>
+
+<figure><img src="/blog/copy-multiple-items-mac/cards-in-order.jpg" alt="Открытый вырез MacBook с четырьмя скопированными карточками, три из них с номерами 1, 2 и 3, над формой, где два поля уже заполнены" width="1600" height="900" loading="lazy" decoding="async"></figure>
+
+<ol>
+<li>Скопируй тексты как обычно, в любом порядке.</li>
+<li>Открой вырез и перейди на вкладку «Буфер обмена».</li>
+<li>Нажми на кружок на каждой карточке в нужном порядке. В кружке появится номер.</li>
+<li>Нажми <strong>Вставить по порядку</strong>. В первый раз macOS попросит разрешить Dormer в разделе «Универсальный доступ».</li>
+<li>Нажми на первое поле и нажми Command-V. Перейди к следующему полю и нажми ещё раз.</li>
+</ol>
+<p>Маленький пузырёк рядом с вырезом считает тексты, например «2 из 4». В нём можно вернуться на один текст назад, пропустить текст или остановиться. Клавиша Escape тоже останавливает серию. В конце в буфер обмена возвращается то, что было скопировано раньше.</p>
+<p>У него есть ограничения:</p>
+<ul>
+<li>Он вставляет только текст. Для изображений возьми Paste.</li>
+<li>Он пропускает тексты от 5000 знаков и те, что похожи на конфиденциальные, например номер карты.</li>
+<li>Он хранит последние 20 копий, в Настройках можно поднять до 50. Бесплатная версия показывает последние 25. Dormer Pro (19,99 €, один платёж) показывает все.</li>
+<li>Dormer нужны macOS 14.2 или новее и Mac с чипом Apple.</li>
+</ul>
+
+<h2 id="problems">Что может пойти не так при вставке серии?</h2>
+<ul>
+<li><strong>Один и тот же текст появляется дважды.</strong> Команда Command-V пришла раньше, чем приложение закончило. Подожди, пока сменится номер, и вставь снова.</li>
+<li><strong>Не хватает пароля.</strong> Dormer никогда не добавляет в серию пароли из менеджера паролей. Пусть это приложение само заполнит поле.</li>
+<li><strong>Посреди серии скопировалось что-то ещё.</strong> Новая копия занимает буфер обмена. В Dormer серия встаёт на паузу, а кнопка вставки в пузырьке продолжает её.</li>
+<li><strong>Поля идут в другом порядке.</strong> Посмотри на форму, прежде чем нумеровать карточки. В Dormer одно нажатие на кружок убирает карточку из очереди.</li>
+</ul>
+
+<h2 id="which-one">Какой способ выбрать?</h2>
+<p>Выделяй всё вместе, когда элементы лежат в одной папке или в одном документе. Бери Spotlight, когда нужны две-три прежние копии. Если ты каждую неделю заполняешь похожие формы, установи приложение с очередью. Paste It! хорошо подойдёт для начала, если нужен только буфер обмена. Dormer имеет больше смысла, если тебе нужны ещё музыка, таймер или <a href="/ru/blog/mac-file-shelf-airdrop/">полка для файлов</a> в вырезе.</p>
+
+<h2 id="faq">Частые вопросы</h2>
+<h3>Как скопировать на Mac несколько вещей и вставить их по отдельности?</h3>
+<p>Скопируй их одну за другой. В macOS 26 или новее нажми Command-Пробел, затем Command-4, снова скопируй нужный элемент и вставь его. В приложении с очередью после каждой вставки следующий элемент готов сам.</p>
+<h3>Можно ли вставить несколько элементов одновременно?</h3>
+<p>С отдельными копиями macOS так не умеет. Paste умеет: команда Paste All вставляет всю стопку сразу, каждый текст с новой строки.</p>
+<h3>Почему Mac вставляет только последнее, что я копирую?</h3>
+<p>Обычный буфер обмена хранит один элемент, и каждое нажатие Command-C его заменяет. Прежние копии есть только в истории Spotlight, если она разрешена, или в приложении для буфера обмена.</p>
+<h3>Есть ли на Mac аналог Windows + V?</h3>
+<p>Ближе всего Command-Пробел, затем Command-4 в macOS 26 или новее. В более старой версии приложение вроде Paste It! открывает свой список по Shift-Command-V.</p>
+<h3>Можно ли скопировать несколько элементов на iPhone и вставить их на Mac?</h3>
+<p>Универсальный буфер обмена передаёт между устройствами Apple по одной копии. Если их несколько, сложи всё в заметку и копируй оттуда.</p>
+
+<h2 id="sources">Источники</h2>
+<ul>
+<li><a href="https://support.apple.com/guide/mac-help/search-your-clipboard-history-mchl40d5b86b/mac">Поиск по истории буфера обмена в Spotlight на Mac, поддержка Apple</a></li>
+<li><a href="https://support.apple.com/guide/mac-help/select-items-mchlp1378/mac">Выбор объектов на экране Mac, поддержка Apple</a></li>
+<li><a href="https://support.apple.com/en-us/102650">Сочетания клавиш на Mac, поддержка Apple</a></li>
+<li><a href="https://manual.raycast.com/clipboard-history">Clipboard History, руководство Raycast (на английском)</a></li>
+<li><a href="https://pasteapp.io/help/using-paste-stack">Using Paste Stack, справка Paste (на английском)</a></li>
+</ul>
+<h2 id="related">Другие руководства</h2>
+<ul>
+<li><a href="/ru/blog/mac-menu-bar-productivity-apps/">Приложения для продуктивности в строке меню Mac: 8 вариантов по задачам</a></li>
+<li><a href="/ru/blog/mac-notch-music-player/">Музыкальный плеер в чёлке Mac: сравнение 5 приложений и настройка</a></li>
+<li><a href="/ru/blog/verification-codes-mac/">Коды подтверждения на Mac: как подставлять, копировать и чинить</a></li>
+<li><a href="/ru/blog/ai-assistant-sees-screen-mac/">ИИ-помощник, который видит твой экран на Mac: 5 вариантов</a></li>
+<li><a href="/ru/blog/reply-to-messages-mac/">Как отвечать на сообщения на Mac: 4 способа</a></li>
+<li><a href="/ru/blog/hide-the-notch-mac/">Как скрыть чёлку на Mac: 5 рабочих способов</a></li>
+<li><a href="/ru/blog/listen-together-mac/">Слушать вместе на Mac: SharePlay, Spotify Jam и другие способы</a></li>
+<li><a href="/ru/blog/mac-weather-widget/">Виджет погоды для Mac: рабочий стол, строка меню и чёлка</a></li>
+<li><a href="/ru/blog/mac-menu-bar-calendar/">Календарь в строке меню Mac: весь день с одного взгляда</a></li>
+<li><a href="/ru/blog/mac-desktop-pets/">Питомцы на Рабочем столе Mac: бесплатные приложения и питомец в твоей чёлке</a></li>
+<li><a href="/ru/blog/mac-desktop-widgets/">Виджеты на Рабочем столе Mac: как добавить и не терять из виду</a></li>
+<li><a href="/ru/blog/macbook-notch-customization/">Настройка чёлки MacBook: расположения, виджеты и цвета</a></li>
+<li><a href="/ru/blog/mac-timer-widget/">Виджет таймера для Mac: отсчёт всегда на виду</a></li>
+<li><a href="/ru/blog/mac-file-shelf-airdrop/">Полка для файлов на Mac: AirDrop прямо из чёлки</a></li>
+<li><a href="/ru/blog/mac-alt-tab/">Alt Tab на Mac: переключайте окна как в Windows</a></li>
+<li><a href="/ru/blog/mac-volume-mixer/">Микшер громкости для Mac: громкость каждого приложения</a></li>
+<li><a href="/ru/blog/copy-paste-history-mac/">История буфера обмена на Mac: как увидеть, что ты скопировал</a></li>
+</ul>
+
+<div class="cta"><p><strong>Попробуй Dormer бесплатно.</strong> Для MacBook с чипом Apple и вырезом, на macOS 14.2 или новее. 14-дневный пробный период Dormer Pro начинается при первом открытии Dormer. Без учётной записи и без карты.</p><a class="btn" href="/ru/">Получить Dormer</a></div>
+</section>
+</main>
+<footer><div class="wrap">
+  <span>© 2026 Dormer</span> <a href="/ru/">Назад к Dormer</a> <a href="/ru/blog/">Блог</a> <a href="/ru/compare/">Сравнить приложения для выреза</a> <a href="/ru/changelog/">Версии</a> <a href="/ru/privacy/">Конфиденциальность</a> <a href="https://github.com/Zerdoxy741/dormer">GitHub</a>
+</div></footer>
+<script src="/price.js" defer></script>
+</body>
+</html>

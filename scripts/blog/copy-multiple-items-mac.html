@@ -1,0 +1,114 @@
+<p>To copy multiple items on Mac and paste them later, you need a place to keep them, because Command-C only remembers the last thing you copied. Recent versions of macOS have one, a clipboard history in Spotlight. It gives your copies back one by one. If you want to copy five things in a row and paste them in order, for example into a form, you need an app that does it. This guide covers both, and the cases where you need neither.</p>
+
+<h2 id="tldr">TL;DR</h2>
+<ul>
+<li>Files in one folder: hold Command, click each file, then copy once.</li>
+<li>Passages in one Pages document: hold Command while you select them, then copy once.</li>
+<li>Copies from several places: on macOS 26 or later, press Command-Space, then Command-4, and pick each one from the list.</li>
+<li>Several texts to paste in order: use an app with a paste queue. Paste It!, Raycast and Dormer do it for free. Paste and Pastebot are paid.</li>
+<li>Dormer is our app. You number the copies in the MacBook notch, then each Command-V pastes the next one.</li>
+</ul>
+
+<h2 id="at-once">Can you copy multiple items at once on a Mac?</h2>
+<p>Yes, if you can select them together. One Command-C copies the whole selection, whether it holds one file or thirty. If the items are in different windows, each new copy replaces the one before.</p>
+<p>So the first question is where your items are. The first two methods below need no app and no setting.</p>
+
+<h3>Several files in the Finder</h3>
+<ol>
+<li>Hold Command and click each file. They don't need to be next to each other.</li>
+<li>For a whole row of files, click the first, then hold Shift and click the last.</li>
+<li>Press Command-C, open the other folder and press Command-V.</li>
+</ol>
+<p>Apple lists the other ways to select in <a href="https://support.apple.com/guide/mac-help/select-items-mchlp1378/mac">Select items on your Mac screen</a>.</p>
+
+<h3>Several passages in one document</h3>
+<p>In Pages, hold Command while you select two or more passages that don't touch. Then copy them together. They must be in the same part of the document, such as the body or a single text box, as <a href="https://support.apple.com/guide/pages/select-text-tan0a80d512e/mac">Apple's Pages guide</a> explains. Many apps and most web pages don't allow this. There, you copy the passages one at a time.</p>
+
+<h2 id="spotlight">How do you paste several copies with Spotlight?</h2>
+<p>Since macOS 26, Spotlight can list what you copied. You copy everything first, then you go to the place where you want to paste:</p>
+<ol>
+<li>Press Command-Space, then Command-4.</li>
+<li>The first time, click Allow if your Mac asks about results from the Clipboard.</li>
+<li>Select an item and press Command-C.</li>
+<li>Click where you want it, then press Command-V.</li>
+<li>Do the same for the next item.</li>
+</ol>
+<p>These are the steps in <a href="https://support.apple.com/guide/mac-help/search-your-clipboard-history-mchl40d5b86b/mac">Apple's Spotlight guide</a>. In System Settings, under Spotlight, you choose how long the list goes back: 30 minutes, 8 hours or 7 days. Our guide to <a href="/blog/copy-paste-history-mac/">copy and paste history on Mac</a> covers those settings and the privacy side.</p>
+<p>This works well for two or three items. For ten, you open Spotlight ten times.</p>
+
+<h3>The second clipboard for two passages</h3>
+<p>Your Mac has another small clipboard for text. Control-K cuts the selected text and Control-Y pastes it, without touching what you copied with Command-C. It only works inside one app, according to <a href="https://support.apple.com/en-us/102650">Apple's list of shortcuts</a>. It helps when you want to swap two sentences in the same document.</p>
+
+<h2 id="history-or-queue">What is the difference between a history and a paste queue?</h2>
+<p>A history is a list. You open it, look for the right item and paste it, as many times as you need. A queue holds the items you chose, in order. You paste, it moves to the next one, and you never go back to the list.</p>
+
+<figure><img src="/blog/copy-multiple-items-mac/history-or-queue.jpg" alt="Two ways to fill in a form: on top, a list of copies with an arrow going back and forth for each field; below, four numbered cards that go straight into four fields" width="1600" height="900" loading="lazy" decoding="async"></figure>
+
+<p>Take a customer's name, email, phone number and order number that you move from an email to a form. With a history, you search the list four times. With a queue, you click the first field and press Command-V, Tab, Command-V, Tab until the form is full.</p>
+
+<h2 id="apps">Which Mac apps paste several copies in order?</h2>
+<p>We read each app's own pages on December 25, 2026. We didn't run speed tests.</p>
+<div class="tbl"><table>
+<thead><tr><th>App</th><th>How you paste the next item</th><th>Which one comes first</th><th>Price</th></tr></thead>
+<tbody>
+<tr><td><a href="https://paste-it.app/">Paste It!</a></td><td>Command-V, with Paste Stack open</td><td>Oldest or newest, you choose</td><td>Free, open source</td></tr>
+<tr><td><a href="https://manual.raycast.com/clipboard-history">Raycast</a></td><td>The Paste Sequentially command</td><td>The newest</td><td>Free, with a Pro plan</td></tr>
+<tr><td><a href="https://pasteapp.io/help/using-paste-stack">Paste</a></td><td>Command-V, with Paste Stack open</td><td>The top of the stack</td><td>$29.99 a year or $89.99 once</td></tr>
+<tr><td><a href="https://tapbots.com/pastebot/">Pastebot</a></td><td>Control-Command-V</td><td>The order of the stack</td><td>$39 once or $24.99 a year</td></tr>
+<tr><td><a href="/">Dormer</a></td><td>Command-V</td><td>The order of your clicks</td><td>Free for this feature</td></tr>
+</tbody></table></div>
+<p>Two details matter in Raycast. It starts with your last copy and works backwards, so copy the fields from last to first. It also adds a line break after each text by default. Turn off "Add a new line after pasting text" in its settings before you fill in a form.</p>
+<p>Maccy, a popular free clipboard app, is missing from this table on purpose. In July 2025, its developer wrote in <a href="https://github.com/p0deje/Maccy/discussions/1127">a GitHub discussion</a> that the app didn't have it yet, and shared a shortcut to install instead.</p>
+
+<h2 id="dormer">How do you paste in order from the MacBook notch?</h2>
+<p>Dormer keeps your recent copies as cards in the notch, and since version 1.2 it can paste them in order. We make it, so weigh our view accordingly.</p>
+
+<figure><img src="/blog/copy-multiple-items-mac/cards-in-order.jpg" alt="An open MacBook notch with four copied cards, three of them numbered 1, 2 and 3, above a form with two fields already filled in" width="1600" height="900" loading="lazy" decoding="async"></figure>
+
+<ol>
+<li>Copy your texts as usual, in any order.</li>
+<li>Open the notch and go to the Clipboard tab.</li>
+<li>Click the circle on each card, in the order you want. A number appears in the circle.</li>
+<li>Click <strong>Paste in order</strong>. The first time, macOS asks you to allow Dormer in Accessibility.</li>
+<li>Click the first field and press Command-V. Move to the next field and press it again.</li>
+</ol>
+<p>A small bubble next to the notch counts the texts, such as "2 of 4". From it you can go back one text, skip one or stop. The Escape key stops the series too. At the end, what you had copied before returns to the clipboard.</p>
+<p>It has limits you should know:</p>
+<ul>
+<li>It pastes text only. For images, use Paste.</li>
+<li>It leaves out texts of 5,000 characters or more, and those that look sensitive, such as a card number.</li>
+<li>It keeps your last 20 copies, and you can raise that to 50 in Settings. The free version shows the last 25. Dormer Pro (€@PRO@, paid once) shows them all.</li>
+<li>Dormer needs macOS 14.2 or later and a Mac with Apple silicon.</li>
+</ul>
+
+<h2 id="problems">What can go wrong when you paste a series?</h2>
+<ul>
+<li><strong>The same text comes out twice.</strong> You pressed Command-V before the app had finished. Wait for the count to change, then paste again.</li>
+<li><strong>A password is missing.</strong> Dormer never adds passwords from a password manager to a series. Let that app fill in the field.</li>
+<li><strong>You copied something in the middle.</strong> Your new copy takes over the clipboard. In Dormer, the series pauses, and the Paste button in the bubble resumes it.</li>
+<li><strong>The fields are in a different order.</strong> Check the form before you number the cards. In Dormer, one click on a circle removes a card from the order.</li>
+</ul>
+
+<h2 id="which-one">Which method should you use?</h2>
+<p>Select everything together when the items are in one folder or one document. Use Spotlight when you need two or three earlier copies. If you fill in the same kind of form every week, install an app with a queue. Paste It! is a good first try if you want a clipboard app and nothing else. Dormer makes more sense if you also want music, a timer or a <a href="/blog/mac-file-shelf-airdrop/">file shelf</a> in the notch.</p>
+
+<h2 id="faq">FAQ</h2>
+<h3>How do I copy multiple things on a Mac and paste them separately?</h3>
+<p>Copy them one after another. On macOS 26 or later, press Command-Space, then Command-4, copy the item you want again and paste it. With a paste queue app, each paste moves to the next item for you.</p>
+<h3>Can I paste several items at the same time?</h3>
+<p>macOS doesn't do it for separate copies. Paste can: its Paste All command drops the whole stack at once, with one line for each text.</p>
+<h3>Why does my Mac only paste the last thing I copied?</h3>
+<p>The standard clipboard holds one item, and each Command-C replaces it. Your earlier copies are only in the Spotlight history, if you allowed it, or in a clipboard app.</p>
+<h3>Is there a Windows + V for Mac?</h3>
+<p>The closest thing is Command-Space, then Command-4, on macOS 26 or later. On an older version, a clipboard app such as Paste It! opens its list with Shift-Command-V.</p>
+<h3>Can I copy several items on my iPhone and paste them on my Mac?</h3>
+<p>Universal Clipboard sends one copy at a time between your Apple devices. For several, put them in a note and copy them from there.</p>
+
+<h2 id="sources">Sources</h2>
+<ul>
+<li><a href="https://support.apple.com/guide/mac-help/search-your-clipboard-history-mchl40d5b86b/mac">Search your Clipboard history in Spotlight on Mac, Apple Support</a></li>
+<li><a href="https://support.apple.com/guide/mac-help/select-items-mchlp1378/mac">Select items on your Mac screen, Apple Support</a></li>
+<li><a href="https://support.apple.com/en-us/102650">Mac keyboard shortcuts, Apple Support</a></li>
+<li><a href="https://manual.raycast.com/clipboard-history">Clipboard History, Raycast Manual</a></li>
+<li><a href="https://pasteapp.io/help/using-paste-stack">Using Paste Stack, Paste Help</a></li>
+</ul>
