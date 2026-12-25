@@ -29,7 +29,7 @@
 <meta property="og:site_name" content="Dormer">
 <meta property="og:locale" content="ru_RU">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Конфиденциальность: что остается на Mac · Dormer", "description": "Что Dormer, приложение для челки Mac, хранит на компьютере, что отправляет в интернет, какие разрешения просит и как работает диагностика.", "url": "https://dormernotch.com/ru/privacy/", "inLanguage": "ru", "isPartOf": {"@type": "WebSite", "name": "Dormer", "url": "https://dormernotch.com/ru/"}, "publisher": {"@type": "Organization", "name": "Dormer", "url": "https://dormernotch.com/ru/", "logo": "https://dormernotch.com/icon.png", "sameAs": ["https://github.com/Zerdoxy741/dormer", "https://github.com/Zerdoxy741/homebrew-dormer"], "email": "info@dormernotch.com"}, "dateModified": "2026-12-23"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Конфиденциальность: что остается на Mac · Dormer", "description": "Что Dormer, приложение для челки Mac, хранит на компьютере, что отправляет в интернет, какие разрешения просит и как работает диагностика.", "url": "https://dormernotch.com/ru/privacy/", "inLanguage": "ru", "isPartOf": {"@type": "WebSite", "name": "Dormer", "url": "https://dormernotch.com/ru/"}, "publisher": {"@type": "Organization", "name": "Dormer", "url": "https://dormernotch.com/ru/", "logo": "https://dormernotch.com/icon.png", "sameAs": ["https://github.com/Zerdoxy741/dormer", "https://github.com/Zerdoxy741/homebrew-dormer"], "email": "info@dormernotch.com"}, "dateModified": "2026-12-25"}</script>
 <link rel="preload" href="/fonts/young-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/figtree-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/figtree-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
@@ -104,13 +104,13 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
 <header><div class="wrap narrow">
   <h1>Конфиденциальность</h1>
   <p class="lead">Dormer хранит почти всё на твоём Mac. Здесь точно сказано, что и когда его покидает.</p>
-  <p class="updated">Обновлено 23 декабря 2026</p>
+  <p class="updated">Обновлено 25 декабря 2026</p>
 </div></header>
 <main class="wrap narrow doc">
 <section>
 <h2>Главное</h2>
 <p>Вопросы о твоих данных: <a href="mailto:info@dormernotch.com">info@dormernotch.com</a>.</p>
-<p>У Dormer нет учётных записей и рекламы. Он не следит за вами: сам по себе он отправляет только <a href="#statistics">анонимные счётчики</a> («ещё одна установка», «ещё одно обновление», «ещё один Mac сегодня пользовался Dormer») без какого-либо идентификатора, и их можно отключить. Почти всё остаётся на вашем Mac. Когда функции нужен интернет, она отправляет только необходимое. <a href="#internet">Полный список</a> приведён ниже.</p>
+<p>У Dormer нет учётных записей и рекламы. Он не следит за вами: только с вашего согласия он отправляет <a href="#statistics">анонимные счётчики</a> («ещё одна установка», «ещё одно обновление», «ещё один Mac сегодня пользовался Dormer») без какого-либо идентификатора, и их можно отключить в любой момент. Почти всё остаётся на вашем Mac. Когда функции нужен интернет, она отправляет только необходимое. <a href="#internet">Полный список</a> приведён ниже.</p>
 
 <h2>Разрешения</h2>
 <p>macOS запрашивает каждое разрешение, когда оно нужно функции. Ты можешь отказать: перестанут работать только те функции, которым оно нужно.</p>
@@ -173,7 +173,7 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
 <p><strong>Зачем:</strong> чтобы понять и исправить проблему, о которой ты сообщаешь, и ответить тебе. Это единственное использование, с согласием, которое ты даёшь, нажимая «Отправить». Твой e-mail больше ни для чего не используется: никакой рекламы и рассылок.</p>
 
 <h2 id="statistics">Анонимная статистика</h2>
-<p>Чтобы знать, сколько людей пользуется Dormer, приложение отправляет на <code>diag.dormernotch.com</code>:</p>
+<p>Начиная с версии 1.2 эта статистика выключена, пока вы не скажете «да». Раньше она была включена по умолчанию: если вы уже пользовались Dormer, версия 1.2.1 спросит один раз и ничего не отправит без вашего согласия. Она показывает, сколько людей пользуется Dormer. Если её включить, приложение отправляет на <code>diag.dormernotch.com</code>:</p>
 <ul>
 <li>при самом первом запуске: «установлено», с версиями Dormer и macOS;</li>
 <li>при первом запуске после обновления: «обновлено», с новой версией;</li>
@@ -247,7 +247,7 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
 <p>Ответственный за эти данные — издатель Dormer: см. <a href="/ru/legal/">юридическую информацию</a>.</p>
 
 <h2>Правовые основания и передача данных</h2>
-<p>Диагностика отправляется с твоего согласия (кнопка «Отправить»); ты можешь отозвать его в любой момент, попросив её удалить. Анонимная статистика и подсчёт посещений сайта основаны на законном интересе Dormer знать, сколько людей им пользуется: в них нет персональных данных, а статистику можно выключить. Проверка лицензии Pro нужна, чтобы предоставить то, что ты купил (договор).</p>
+<p>Диагностика отправляется с твоего согласия (кнопка «Отправить»); ты можешь отозвать его в любой момент, попросив её удалить. Анонимная статистика тоже отправляется с твоего согласия, и её можно выключить в любой момент. Подсчёт посещений сайта основан на законном интересе Dormer знать, сколько людей его посещает: в нём нет персональных данных. Проверка лицензии Pro нужна, чтобы предоставить то, что ты купил (договор).</p>
 <p>Polar обрабатывает покупки как продавец (Merchant of Record): имя, адрес почты, платёжный адрес и платёжные данные, которые ты вводишь при оплате, Polar обрабатывает как самостоятельный оператор, по своей политике конфиденциальности. Dormer получает от Polar твою почту и лицензионный ключ, чтобы помочь, если что-то пойдёт не так.</p>
 <p>Cloudflare, GitHub и Polar могут обрабатывать данные в США. Такая передача основана на рамочной программе EU–US Data Privacy Framework для сертифицированных компаний или на стандартных договорных условиях Европейской комиссии.</p>
 </section>

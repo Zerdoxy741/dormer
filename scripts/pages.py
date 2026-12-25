@@ -12,7 +12,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent / "docs"
 SITE = "https://dormernotch.com"
 UPDATED = {"en": "Updated November 26, 2026", "fr": "Mis à jour le 26 novembre 2026"}
-UPDATED_PRIVACY = {"en": "Updated December 23, 2026", "fr": "Mis à jour le 23 décembre 2026"}
+UPDATED_PRIVACY = {"en": "Updated December 25, 2026", "fr": "Mis à jour le 25 décembre 2026"}
 UPDATED_TERMS = {"en": "Updated December 23, 2026", "fr": "Mis à jour le 23 décembre 2026"}
 CHANGELOG_CSS = ".rel .sum code{color:var(--ink);display:block;width:fit-content;max-width:100%;box-sizing:border-box;margin-top:4px;user-select:all}"
 PRESS_CSS = """.shots{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px;margin-top:16px}
@@ -156,7 +156,7 @@ def _page(key: str, lang: str, title: str, desc: str, h1: str, lead: str, body: 
 PRIVACY = {
 "fr": f"""<h2>L'essentiel</h2>
 <p>Pour toute question sur tes données : {CONTACT}.</p>
-<p>Dormer n'a pas de compte et pas de publicité. Il ne te suit pas : la seule chose qu'il envoie de lui-même, ce sont des <a href="#statistiques">compteurs anonymes</a> (« une installation de plus », « une mise à jour de plus », « un Mac de plus a utilisé Dormer aujourd'hui »), sans aucun identifiant, et tu peux les couper. Presque tout reste sur ton Mac. Quand une fonction a besoin d'Internet, elle n'envoie que le strict nécessaire. La <a href="#internet">liste complète</a> est plus bas.</p>
+<p>Dormer n'a pas de compte et pas de publicité. Il ne te suit pas : seulement si tu es d'accord, il envoie des <a href="#statistiques">compteurs anonymes</a> (« une installation de plus », « une mise à jour de plus », « un Mac de plus a utilisé Dormer aujourd'hui »), sans aucun identifiant, et tu peux les couper à tout moment. Presque tout reste sur ton Mac. Quand une fonction a besoin d'Internet, elle n'envoie que le strict nécessaire. La <a href="#internet">liste complète</a> est plus bas.</p>
 
 <h2>Les autorisations demandées</h2>
 <p>macOS te demande chaque autorisation au moment où une fonction en a besoin. Tu peux en refuser : seules les fonctions concernées ne marcheront pas.</p>
@@ -219,7 +219,7 @@ PRIVACY = {
 <p><strong>Pourquoi :</strong> pour comprendre et corriger le problème que tu signales, et te répondre. C'est la seule utilisation, avec ton accord, que tu donnes en cliquant sur Envoyer. Ton e-mail ne sert qu'à ça : jamais de publicité ni de liste de diffusion.</p>
 
 <h2 id="statistiques">Statistiques anonymes</h2>
-<p>Pour savoir combien de personnes utilisent Dormer, l'app envoie à <code>diag.dormernotch.com</code> :</p>
+<p>Depuis la version 1.2, ces statistiques sont éteintes tant que tu n'as pas dit oui. Avant, elles étaient allumées par défaut : si tu utilisais déjà Dormer, la version 1.2.1 te pose la question une seule fois, et n'envoie rien sans ton accord. Elles disent combien de personnes utilisent Dormer. Si tu les allumes, l'app envoie à <code>diag.dormernotch.com</code> :</p>
 <ul>
 <li>au tout premier lancement : « installé », avec la version de Dormer et de macOS ;</li>
 <li>au premier lancement après une mise à jour : « mis à jour », avec la nouvelle version ;</li>
@@ -293,13 +293,13 @@ PRIVACY = {
 <p>Le responsable de ces données est l'éditeur de Dormer : voir les <a href="{PATHS['legal']['fr']}">mentions légales</a>.</p>
 
 <h2>Bases légales et transferts</h2>
-<p>Les diagnostics sont envoyés avec ton consentement (le bouton Envoyer) ; tu peux le retirer à tout moment en demandant leur suppression. Les statistiques anonymes et le comptage des visites du site reposent sur l'intérêt légitime de Dormer à savoir combien de personnes l'utilisent : ils ne contiennent aucune donnée personnelle, et tu peux couper les statistiques. La vérification de la licence Pro sert à te fournir ce que tu as acheté (le contrat).</p>
+<p>Les diagnostics sont envoyés avec ton consentement (le bouton Envoyer) ; tu peux le retirer à tout moment en demandant leur suppression. Les statistiques anonymes sont envoyées elles aussi avec ton consentement, et tu peux les couper à tout moment. Le comptage des visites du site repose sur l'intérêt légitime de Dormer à savoir combien de personnes le visitent : il ne contient aucune donnée personnelle. La vérification de la licence Pro sert à te fournir ce que tu as acheté (le contrat).</p>
 <p>Polar encaisse les achats en tant que revendeur officiel : le nom, l'e-mail, l'adresse de facturation et le moyen de paiement saisis au moment de l'achat sont traités par Polar, comme responsable de traitement, selon sa propre politique de confidentialité. Dormer reçoit de Polar ton e-mail et ta clé de licence, pour pouvoir t'aider en cas de problème.</p>
 <p>Cloudflare, GitHub et Polar peuvent traiter des données aux États-Unis. Ces transferts reposent sur le cadre de protection des données UE–États-Unis (Data Privacy Framework) pour les sociétés certifiées, ou sur les clauses contractuelles types de la Commission européenne.</p>""",
 
 "en": f"""<h2>The short version</h2>
 <p>Questions about your data: {CONTACT}.</p>
-<p>Dormer has no account and no ads. It doesn't track you: the only thing it sends on its own is <a href="#statistics">anonymous counts</a> ("one more install", "one more update", "one more Mac used Dormer today"), with no identifier, and you can turn them off. Almost everything stays on your Mac. When a feature needs the internet, it sends only what it needs. The <a href="#internet">full list</a> is below.</p>
+<p>Dormer has no account and no ads. It doesn't track you: only if you agree, it sends <a href="#statistics">anonymous counts</a> ("one more install", "one more update", "one more Mac used Dormer today"), with no identifier, and you can turn them off at any time. Almost everything stays on your Mac. When a feature needs the internet, it sends only what it needs. The <a href="#internet">full list</a> is below.</p>
 
 <h2>Permissions</h2>
 <p>macOS asks for each permission when a feature needs it. You can say no: only the features that need it won't work.</p>
@@ -362,7 +362,7 @@ PRIVACY = {
 <p><strong>Why:</strong> to understand and fix the problem you report, and to reply to you. That's its only use, with the consent you give by clicking Send. Your email is used for nothing else: never ads or a mailing list.</p>
 
 <h2 id="statistics">Anonymous statistics</h2>
-<p>To know how many people use Dormer, the app sends to <code>diag.dormernotch.com</code>:</p>
+<p>Since version 1.2, these statistics are off until you say yes. Before that, they were on by default: if you already used Dormer, version 1.2.1 asks you once, and sends nothing until you agree. They tell how many people use Dormer. If you turn them on, the app sends to <code>diag.dormernotch.com</code>:</p>
 <ul>
 <li>on the very first launch: "installed", with the Dormer and macOS versions;</li>
 <li>on the first launch after an update: "updated", with the new version;</li>
@@ -436,7 +436,7 @@ PRIVACY = {
 <p>The controller of this data is Dormer's publisher: see the <a href="{PATHS['legal']['en']}">legal notice</a>.</p>
 
 <h2>Legal bases and transfers</h2>
-<p>Diagnostics are sent with your consent (the Send button); you can withdraw it at any time by asking for their deletion. The anonymous statistics and the website's visit counts rely on Dormer's legitimate interest in knowing how many people use it: they contain no personal data, and you can turn the statistics off. Checking a Pro license is needed to provide what you bought (the contract).</p>
+<p>Diagnostics are sent with your consent (the Send button); you can withdraw it at any time by asking for their deletion. The anonymous statistics are also sent with your consent, and you can turn them off at any time. The website's visit counts rely on Dormer's legitimate interest in knowing how many people visit it: they contain no personal data. Checking a Pro license is needed to provide what you bought (the contract).</p>
 <p>Polar processes purchases as Merchant of Record: the name, email, billing address and payment details you enter at checkout are handled by Polar as its own controller, under its own privacy policy. Dormer receives your email and license key from Polar, to help you if something goes wrong.</p>
 <p>Cloudflare, GitHub and Polar may process data in the United States. These transfers rely on the EU–US Data Privacy Framework for certified companies, or on the European Commission's standard contractual clauses.</p>""",
 }

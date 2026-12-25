@@ -29,7 +29,7 @@
 <meta property="og:site_name" content="Dormer">
 <meta property="og:locale" content="zh_CN">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "隐私政策：哪些数据留在你的 Mac 上，哪些会发送 · Dormer", "description": "详细说明 Mac 刘海应用 Dormer 在电脑上保存哪些内容、向互联网发送哪些信息、需要哪些系统权限以及诊断功能如何工作，让你清楚知道每项功能何时联网。", "url": "https://dormernotch.com/zh/privacy/", "inLanguage": "zh-Hans", "isPartOf": {"@type": "WebSite", "name": "Dormer", "url": "https://dormernotch.com/zh/"}, "publisher": {"@type": "Organization", "name": "Dormer", "url": "https://dormernotch.com/zh/", "logo": "https://dormernotch.com/icon.png", "sameAs": ["https://github.com/Zerdoxy741/dormer", "https://github.com/Zerdoxy741/homebrew-dormer"], "email": "info@dormernotch.com"}, "dateModified": "2026-12-23"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "隐私政策：哪些数据留在你的 Mac 上，哪些会发送 · Dormer", "description": "详细说明 Mac 刘海应用 Dormer 在电脑上保存哪些内容、向互联网发送哪些信息、需要哪些系统权限以及诊断功能如何工作，让你清楚知道每项功能何时联网。", "url": "https://dormernotch.com/zh/privacy/", "inLanguage": "zh-Hans", "isPartOf": {"@type": "WebSite", "name": "Dormer", "url": "https://dormernotch.com/zh/"}, "publisher": {"@type": "Organization", "name": "Dormer", "url": "https://dormernotch.com/zh/", "logo": "https://dormernotch.com/icon.png", "sameAs": ["https://github.com/Zerdoxy741/dormer", "https://github.com/Zerdoxy741/homebrew-dormer"], "email": "info@dormernotch.com"}, "dateModified": "2026-12-25"}</script>
 <link rel="preload" href="/fonts/young-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/figtree-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/figtree-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
@@ -104,13 +104,13 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
 <header><div class="wrap narrow">
   <h1>隐私</h1>
   <p class="lead">Dormer 把几乎所有内容都留在你的 Mac 上。下面准确说明哪些内容会离开，以及何时离开。</p>
-  <p class="updated">更新于 2026年12月23日</p>
+  <p class="updated">更新于 2026年12月25日</p>
 </div></header>
 <main class="wrap narrow doc">
 <section>
 <h2>要点</h2>
 <p>关于你的数据有疑问：<a href="mailto:info@dormernotch.com">info@dormernotch.com</a>。</p>
-<p>Dormer 没有账户，也没有广告。它不追踪你：它自行发送的只有<a href="#statistics">匿名计数</a>（“多了一次安装”“多了一次更新”“今天又有一台 Mac 使用了 Dormer”），不含任何标识符，并且可以关闭。几乎所有内容都留在你的 Mac 上。功能需要联网时，只发送必要内容。<a href="#internet">完整列表</a>见下文。</p>
+<p>Dormer 没有账户，也没有广告。它不追踪你：只有在你同意后，它才会发送<a href="#statistics">匿名计数</a>（“多了一次安装”“多了一次更新”“今天又有一台 Mac 使用了 Dormer”），不含任何标识符，并且可以随时关闭。几乎所有内容都留在你的 Mac 上。功能需要联网时，只发送必要内容。<a href="#internet">完整列表</a>见下文。</p>
 
 <h2>权限</h2>
 <p>当某项功能需要权限时，macOS 才会请求。你可以拒绝：只有需要该权限的功能无法使用。</p>
@@ -173,7 +173,7 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
 <p><strong>用途：</strong>为了理解并修复你报告的问题，并回复你。这是唯一的用途，你点击“发送”即表示同意。你的邮箱不作他用：绝不用于广告或邮件列表。</p>
 
 <h2 id="statistics">匿名统计</h2>
-<p>为了了解有多少人在使用 Dormer，应用会向 <code>diag.dormernotch.com</code> 发送：</p>
+<p>从 1.2 版本起，在你同意之前，这些统计一直关闭。此前它们默认开启：如果你当时已在使用 Dormer，1.2.1 版本会询问一次，未经你同意不会发送任何内容。它们用于了解有多少人在使用 Dormer。如果你开启统计，应用会向 <code>diag.dormernotch.com</code> 发送：</p>
 <ul>
 <li>首次启动时：“已安装”，附带 Dormer 和 macOS 的版本；</li>
 <li>更新后首次启动时：“已更新”，附带新版本；</li>
@@ -247,7 +247,7 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
 <p>这些数据的控制者是 Dormer 的发布者：见<a href="/zh/legal/">法律声明</a>。</p>
 
 <h2>法律依据与跨境传输</h2>
-<p>诊断信息基于你的同意发送（“发送”按钮）；你可以随时要求删除，以撤回同意。匿名统计和网站访问计数基于 Dormer 了解有多少人在使用它的正当利益：其中不含任何个人数据，你也可以关闭统计。校验 Pro 许可证是为了向你提供你所购买的内容（合同）。</p>
+<p>诊断信息基于你的同意发送（“发送”按钮）；你可以随时要求删除，以撤回同意。匿名统计同样基于你的同意发送，你可以随时关闭。网站访问计数基于 Dormer 了解有多少人访问网站的正当利益：其中不含任何个人数据。校验 Pro 许可证是为了向你提供你所购买的内容（合同）。</p>
 <p>Polar 作为记录商户（Merchant of Record）处理购买：你在结账时填写的姓名、电子邮件、账单地址和付款信息由 Polar 作为独立的控制者，按其自己的隐私政策处理。Dormer 会从 Polar 收到你的电子邮件和许可证密钥，以便在出问题时帮助你。</p>
 <p>Cloudflare、GitHub 和 Polar 可能在美国处理数据。对于已获认证的公司，这些传输依据欧盟—美国数据隐私框架（Data Privacy Framework）；否则依据欧盟委员会的标准合同条款。</p>
 </section>
