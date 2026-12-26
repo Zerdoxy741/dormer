@@ -1,4 +1,17 @@
 [
+ {
+  "slug": "calls-mac-notch",
+  "title": "Calls on Mac: How to Answer Your iPhone From the Notch",
+  "desc": "Get iPhone and FaceTime calls on your Mac, answer them without your phone, mute yourself fast, and see calls in the Mac notch with the right app.",
+  "date": "2026-12-26",
+  "cover": "cover.jpg",
+  "cover_alt": "A MacBook with an incoming call showing under its notch, next to an iPhone that is ringing",
+  "cover_size": [
+   1260,
+   720
+  ],
+  "seo_title": "Calls on Mac: Answer Your iPhone From the Notch"
+ },
   {
     "slug": "copy-multiple-items-mac",
     "title": "How to Copy Multiple Items on Mac and Paste Them in Order",

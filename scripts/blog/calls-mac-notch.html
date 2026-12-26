@@ -1,0 +1,121 @@
+<p>You can take calls on your Mac without touching your iPhone. FaceTime calls ring on it once you sign in, and your phone calls can ring there too after a short setup. A notch app goes one step further: it shows calls in the Mac notch, with the buttons to answer, mute and hang up. This guide covers the setup, the controls macOS gives you, and what a notch app adds.</p>
+
+<h2 id="tldr">TL;DR</h2>
+<ul>
+<li>To get iPhone calls on your Mac, turn on Calls on Other Devices on the iPhone, then Calls from iPhone in the FaceTime settings of the Mac.</li>
+<li>Both devices need the same Apple Account and the same network.</li>
+<li>macOS shows a notification to answer or decline. During the call, the controls are in the call window.</li>
+<li>Your Mac doesn't show calls in the notch by itself. DynamicLake and Dormer add that.</li>
+<li>Dormer is our app. Calls are a Pro feature, off by default and still marked experimental.</li>
+</ul>
+
+<h2 id="set-up">How do you get iPhone calls on your Mac?</h2>
+<p>The iPhone relays its calls to the Mac. You set up the phone first, then the Mac.</p>
+
+<figure><img src="/blog/calls-mac-notch/iphone-to-mac.jpg" alt="A ringing iPhone on the left, connected by Wi-Fi to a MacBook that shows the same call in a notification with a red and a green button" width="1600" height="900" loading="lazy" decoding="async"></figure>
+
+<h3>On your iPhone</h3>
+<ol>
+<li>Connect the iPhone to the same network as your Mac.</li>
+<li>Open Settings, tap Apps, then FaceTime. Check that FaceTime is on and that your phone number is selected.</li>
+<li>Go back to Apps, tap Phone, then Calls on Other Devices.</li>
+<li>Turn on Allow Calls on Other Devices, then turn on your Mac in the list.</li>
+</ol>
+
+<h3>On your Mac</h3>
+<ol>
+<li>Check that the Mac uses the same Apple Account as the iPhone.</li>
+<li>Open FaceTime and choose FaceTime &gt; Settings.</li>
+<li>In General, select Calls from iPhone.</li>
+</ol>
+<p>These steps come from <a href="https://support.apple.com/en-us/102405">Apple's guide to phone calls on Mac</a>. A Mac mini, Mac Studio or Mac Pro also needs an external microphone or a headset.</p>
+<p>Your iPhone must be on and nearby. Some carriers lift that limit with Wi-Fi Calling for other devices. If yours does, an Upgrade to Wi-Fi Calling button appears in the FaceTime settings of the Mac, according to <a href="https://support.apple.com/guide/facetime/set-up-your-iphone-and-mac-for-phone-calls-fctm264ce831/mac">Apple's FaceTime guide</a>.</p>
+
+<h2 id="answer">How do you answer a call on a Mac?</h2>
+<p>When someone calls, a notification appears on the screen. Click the green button to answer or the red one to decline. FaceTime doesn't need to be open. The menu next to the red button lets you reply with a message or set a reminder to call back.</p>
+<p>If your AirPods have a stem you can press, press it to answer. During the call, one press mutes your mic and another turns it back on. <a href="https://support.apple.com/guide/airpods/answer-calls-airpods3-4-5-airpodspro-devac96438de/web">Apple lists the models</a> that work this way.</p>
+<p>Since macOS 26, the Mac also has a Phone app. You can call from it, mute yourself, or put a call on hold by holding down the Mute button. If a second call arrives, it offers Hold &amp; Accept or End &amp; Accept. Apple describes all of this in the <a href="https://support.apple.com/guide/phoneapp/while-on-a-call-phn4828a6/mac">Phone app guide</a>.</p>
+
+<h2 id="notch">Can you see calls in the Mac notch?</h2>
+<p>Not with macOS alone. On an iPhone, a call can sit at the top of the screen while you do something else. On a Mac, the call window can end up behind your other windows. When you want to mute yourself, you have to find it first.</p>
+<p>A notch app keeps the call around the camera, above every window. We read the apps' own pages on December 26, 2026, and found two that say they handle calls. We didn't test DynamicLake.</p>
+<div class="tbl"><table>
+<thead><tr><th>What you use</th><th>Where the call shows</th><th>Which calls</th><th>Price</th></tr></thead>
+<tbody>
+<tr><td>macOS</td><td>A notification, then the call window</td><td>iPhone and FaceTime</td><td>Included</td></tr>
+<tr><td><a href="https://www.dynamiclake.com/dynacall">DynamicLake</a></td><td>The notch, or a floating island</td><td>iPhone, FaceTime and browser meetings</td><td>One-time purchase</td></tr>
+<tr><td><a href="/">Dormer</a></td><td>The notch, or a pill at the top of the screen</td><td>iPhone, FaceTime, WhatsApp, and meetings such as Zoom, Teams and Meet</td><td>€@PRO@, paid once</td></tr>
+</tbody></table></div>
+<p>If you take one call a week on your Mac, the macOS notification is enough. A notch app helps when you are on calls every day and work in other windows at the same time.</p>
+
+<h2 id="dormer">How do calls work in the notch with Dormer?</h2>
+<p>When a call comes in, the notch shows the caller with the Answer and Decline buttons. If music is playing, Dormer pauses it. It starts again after you hang up.</p>
+
+<figure><img src="/blog/calls-mac-notch/call-in-notch.jpg" alt="An open MacBook notch during a call, with the caller's picture, a sound level and four round buttons for mute, keypad, hold and hang up" width="1600" height="900" loading="lazy" decoding="async"></figure>
+
+<p>Once you answer, a Call tab appears in the notch. It shows:</p>
+<ul>
+<li>who you are talking to and for how long;</li>
+<li>your mic level, in red when you are muted, with a warning if you talk while muted;</li>
+<li>the buttons to mute, change the audio output and hang up;</li>
+<li>the keypad, hold and camera buttons, when the call app offers them.</li>
+</ul>
+<p>With the notch open on a ringing call, Return answers and Esc declines. Option-Shift-M mutes your mic from any app, only while a call is in progress. You can choose another shortcut in Settings.</p>
+
+<h3>Turn it on</h3>
+<ol>
+<li>Set up your iPhone and your Mac as described above. Dormer only sees calls that already ring on the Mac.</li>
+<li>In Dormer, open Settings, then Calls &amp; meetings.</li>
+<li>Turn on <strong>iPhone, FaceTime and WhatsApp calls in the notch</strong>.</li>
+<li>Click <strong>Allow</strong> and turn on Dormer in the Accessibility list of your Mac.</li>
+</ol>
+<p>For video meetings, turn on <strong>Meeting in progress (Zoom, Teams, Meet…)</strong> on the same page. The notch then shows the length of the meeting and a button to go back to its window.</p>
+
+<h3>What it can't do</h3>
+<p>Apple gives apps no official access to calls. Dormer reads the call notification and the call window through Accessibility, and presses the buttons it finds there. This has consequences:</p>
+<ul>
+<li>If the calling app doesn't make its Answer button accessible, you see the call but you answer from the notification. The macOS notification always stays available.</li>
+<li>A macOS update can break a button until we adapt Dormer. That's why the settings say "experimental".</li>
+<li>Calls are part of Dormer Pro (€@PRO@, paid once). You can try everything for 14 days first.</li>
+<li>Dormer needs macOS 14.2 or later and a Mac with Apple silicon.</li>
+</ul>
+
+<h2 id="mute">How do you mute yourself fast during a call?</h2>
+<p>macOS has no keyboard shortcut to mute the microphone everywhere. You have these options:</p>
+<ul>
+<li>Click Mute in the call window. It's free, but you have to find the window.</li>
+<li>Press the stem of your AirPods.</li>
+<li>Use the shortcut of a notch app, such as Option-Shift-M in Dormer.</li>
+<li>Build a shortcut in Apple's Shortcuts app. Developer Sindre Sorhus <a href="https://sindresorhus.com/guides/mute-microphone-shortcut-mac">explains the steps</a>, and also sells an app that does it.</li>
+</ul>
+
+<h2 id="problems">Why don't my iPhone calls ring on my Mac?</h2>
+<p>Check these points in order:</p>
+<ol>
+<li>Both devices are on the same Wi-Fi network, or the Mac is connected to it by Ethernet.</li>
+<li>FaceTime uses the same Apple Account on both.</li>
+<li>Your phone number is selected in the FaceTime settings of both devices.</li>
+<li>Your Mac is turned on in the Calls on Other Devices list of the iPhone.</li>
+<li>No Focus is on. A Focus such as Do Not Disturb can silence calls.</li>
+</ol>
+<p>If your Mac rings but the notch stays empty, check that the setting is on in Dormer and that Dormer is allowed in Accessibility.</p>
+
+<h2 id="faq">FAQ</h2>
+<h3>Can I answer phone calls on my Mac without my iPhone?</h3>
+<p>You need an iPhone, because the call goes through it. It can stay in another room on the same network. With a carrier that supports Wi-Fi Calling on other devices, it can even be off.</p>
+<h3>How do I stop my Mac from ringing when someone calls my iPhone?</h3>
+<p>Open FaceTime on the Mac, choose FaceTime &gt; Settings, click General and deselect Calls from iPhone. FaceTime calls will still ring.</p>
+<h3>Do phone calls on a Mac cost extra?</h3>
+<p>They use the minutes of your iPhone plan, like any other call. FaceTime calls use your internet connection.</p>
+<h3>Can I get WhatsApp calls in the Mac notch?</h3>
+<p>Yes, with Dormer and the WhatsApp app on your Mac. The Answer button appears in the notch only if WhatsApp makes it accessible.</p>
+<h3>Does Dormer record my calls?</h3>
+<p>No. Showing a call in the notch records nothing. Dormer has a separate tool to record and transcribe meetings. It is off by default, and you have to start each recording yourself.</p>
+
+<h2 id="sources">Sources</h2>
+<ul>
+<li><a href="https://support.apple.com/en-us/102405">Make and receive phone calls on Mac, iPad, and Apple Vision Pro, Apple Support</a></li>
+<li><a href="https://support.apple.com/guide/facetime/make-and-receive-calls-in-facetime-fctm35828/mac">Make and receive calls in FaceTime on Mac, Apple Support</a></li>
+<li><a href="https://support.apple.com/guide/phoneapp/while-on-a-call-phn4828a6/mac">While on a call in the Phone app on Mac, Apple Support</a></li>
+<li><a href="https://www.dynamiclake.com/dynacall">DynaCall, DynamicLake</a></li>
+</ul>
