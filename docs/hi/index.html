@@ -1242,8 +1242,21 @@ html:not(.js) .vg-ui{display:none}
 .plan .pr{color:var(--mist);margin-top:10px}
 .plan .amount .was{font-size:.5em;color:var(--mist);margin-right:6px;text-decoration-thickness:2px}
 .plan .amount .vat{font-family:var(--sans);font-size:13px;font-weight:500;letter-spacing:0;color:var(--mist);margin-left:8px;vertical-align:middle}
-#launchbar a{display:block;background:var(--lamp);color:#241c33;text-align:center;padding:11px 16px;font:15px/1.4 var(--sans);text-decoration:none}
-#launchbar strong{margin-inline-start:10px;white-space:nowrap}
+#launchbar a{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:6px 14px;background:var(--lamp);color:#241c33;text-align:center;padding:14px 18px;font:500 17px/1.45 var(--sans);text-decoration:none}
+#launchbar strong{white-space:nowrap;text-decoration:underline;text-underline-offset:4px}
+.opct{display:inline-block;background:#241c33;color:#ffcf70;border-radius:8px;padding:3px 10px;font-family:var(--sans);font-weight:700;white-space:nowrap}
+.ocode{display:inline-block;border:1.5px dashed currentColor;border-radius:7px;padding:0 8px;letter-spacing:.04em}
+.offer-hero{display:inline-flex;align-items:center;justify-content:center;gap:12px;margin-top:22px;padding:9px 18px 9px 9px;border:1.5px solid var(--lamp);border-radius:14px;color:var(--ink);font-size:17px;line-height:1.35;text-decoration:none;background:rgba(255,207,112,.1)}
+.offer-hero:hover{background:rgba(255,207,112,.18)}
+.offer-hero .opct{background:var(--lamp);color:#241c33}
+.offer-hero .op{color:var(--lamp)}
+.offer-hero+.mac-spec{display:block}
+[data-regular][hidden]{display:none}
+.plan .amount [data-offer] .op{font-size:1.45em;font-weight:inherit;white-space:nowrap}
+.plan .amount [data-offer]>.opct{display:table;font-size:16px;line-height:1.4;margin-bottom:12px}
+.plan .amount [data-offer] .vat{display:inline-block;white-space:nowrap}
+.plan .ofilled{margin-top:10px;text-align:center;color:#5b4a3a;font-size:14px;line-height:1.4}
+@media(max-width:640px){#launchbar a{display:block;font-size:15.5px;line-height:30px;padding:8px 12px}#launchbar .opct,#launchbar .ocode{line-height:22px}#launchbar .opct{padding:0 8px;margin-inline-end:6px}#launchbar strong{display:none}.offer-hero{font-size:15.5px}}
 .plan .amount .offer{display:block;margin-top:8px;font-family:var(--sans);font-size:13px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:var(--mist)}
 .plan ul{list-style:none;margin:26px 0 30px;display:flex;flex-direction:column;gap:11px}
 .plan li{display:flex;gap:12px;align-items:baseline}
@@ -1619,7 +1632,7 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
 .plans{max-width:none;margin-top:32px;grid-template-columns:1fr}
 .plan{display:grid;grid-template-columns:1fr 1.2fr .85fr;align-items:center;gap:22px;padding:26px 30px}
 .plan .amount{font-size:35px}
-.plan .amount .offer{text-transform:none;line-height:1.4;letter-spacing:0}
+.plan .amount .offer{text-transform:none;line-height:1.6;letter-spacing:0;font-size:15px;margin-top:10px}
 .plan .pr{font-size:16px;line-height:1.5}
 .plan ul{gap:9px;font-size:16px;line-height:1.45;margin:0}
 .plan-actions{display:flex;flex-direction:column;min-width:0}
@@ -1725,7 +1738,7 @@ body:has(#plan-info[open]){overflow:hidden}
 </head>
 <body>
 
-<!--launchbar--><div id="launchbar"><a href="#pricing">साल के अंत का ऑफ़र: 2 जनवरी 2027 तक कोड <b>NEWYEAR</b> के साथ <b>€14.99</b>, उसके बाद €19.99। <strong>Pro देखें →</strong></a><script>(function(s){var n=Date.now();if(n<Date.parse('2026-12-27T00:00:00')||n>Date.parse('2027-01-02T23:59:59'))s.parentNode.remove()})(document.currentScript)</script></div><!--/launchbar-->
+<!--launchbar--><div id="launchbar" data-offer><a href="#pricing"><span class="opct">25% छूट</span><span class="otext">2 जनवरी 2027 तक कोड <b class="ocode">NEWYEAR</b> से Dormer Pro <b class="op">€14.99</b> में</span> <strong>ऑफ़र देखें →</strong></a></div><!--/launchbar-->
 <nav id="nav">
   <div class="wrap">
     <a class="brand" href="#" aria-label="Dormer"><img src="/icon-64.png?v=2" alt="Dormer logo" width="32" height="32"><span>Dormer</span></a>
@@ -1749,6 +1762,7 @@ body:has(#plan-info[open]){overflow:hidden}
         <div class="ctas">
           <a class="btn pri" href="/download"> <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3a1 1 0 0 1 1 1v9.6l3.3-3.3a1 1 0 1 1 1.4 1.4l-5 5a1 1 0 0 1-1.4 0l-5-5a1 1 0 1 1 1.4-1.4L11 13.6V4a1 1 0 0 1 1-1zM5 19h14a1 1 0 1 1 0 2H5a1 1 0 1 1 0-2z"/></svg> Mac के लिए डाउनलोड करें</a> <a class="tlink" href="#pricing">14 दिन का Pro मुफ़्त</a>
         </div>
+        <a class="offer-hero" data-offer href="#pricing"><span class="opct">25% छूट</span><span>2 जनवरी 2027 तक Dormer Pro <b class="op">€14.99</b> में</span><span aria-hidden="true">→</span></a>
         <small class="mac-spec">Apple चिप · macOS 14.2 या नया · खाते की ज़रूरत नहीं</small>
         <div class="press-pair">
         <a class="fazier" href="https://fazier.com/launches/dormer" target="_blank" rel="noopener noreferrer"><img src="https://fazier.com/api/v1/public/badges/embed_image.svg?launch_id=21124&amp;badge_type=featured&amp;theme=dark" width="270" alt="Fazier बैज"></a>
@@ -2805,12 +2819,12 @@ body:has(#plan-info[open]){overflow:hidden}
       </div>
       <div class="plan lit">
         <div class="plan-title"><h3>Dormer Pro</h3>
-        <div class="amount"><!--pro-price-->€19.99<span class="vat">VAT सहित</span><div class="offer">2 जनवरी 2027 तक कोड NEWYEAR से €14.99<script>(function(s){var n=Date.now();if(n<Date.parse('2026-12-27T00:00:00')||n>Date.parse('2027-01-02T23:59:59'))s.parentNode.remove()})(document.currentScript)</script></div><!--/pro-price--></div>
+        <div class="amount"><!--pro-price--><div data-offer><span class="opct">25% छूट</span><b class="op">€14.99</b><span class="vat">VAT सहित</span><div class="offer">2 जनवरी 2027 तक कोड <b class="ocode">NEWYEAR</b> से, उसके बाद €19.99</div></div><div data-regular hidden>€19.99<span class="vat">VAT सहित</span></div><!--/pro-price--></div>
         <div class="pr">एक बार भुगतान, हमेशा तुम्हारा। दो Mac के लिए एक लाइसेंस, 14 दिन के मुफ़्त ट्रायल के साथ।</div>
         </div>
         <ul><li>असीमित शेल्फ़ और क्लिपबोर्ड</li><li>पिक्सेल साथी और गेम</li><li>स्क्रीन रिकॉर्डिंग और डिक्टेशन</li><li>मनचाहे विजेट और लाइव स्कोर</li><li>कॉपी की गई तस्वीरों के लिए AI से नाम</li><li>मीटिंग नोट्स और रिमाइंडर</li><li>स्क्रीनशॉट का अनुवाद और सारांश</li><li>हर ऐप की अलग आवाज़</li><li>एन्क्रिप्टेड 2FA कोड और निजी मोड</li><li>ऑटोमेशन और Smart Notch</li><li><a href="#all-pro" data-plan="all-pro" aria-haspopup="dialog">और भी…</a></li></ul>
         <div class="plan-actions">
-        <a class="btn pri" href="https://buy.polar.sh/polar_cl_i0J4wAjf6ZKOnhGaEk4EFbYijV0jW689W7zpv001BK6">Dormer Pro लें</a>
+        <a class="btn pri" data-offer href="https://buy.polar.sh/polar_cl_i0J4wAjf6ZKOnhGaEk4EFbYijV0jW689W7zpv001BK6?discount_code=NEWYEAR"><span><b class="op">€14.99</b> में Pro लें</span></a><small class="ofilled" data-offer>भुगतान के समय कोड पहले से भरा होता है।</small><a class="btn pri" data-regular hidden href="https://buy.polar.sh/polar_cl_i0J4wAjf6ZKOnhGaEk4EFbYijV0jW689W7zpv001BK6">Dormer Pro लें</a>
         </div>
       </div>
     </div>
@@ -3547,6 +3561,7 @@ document.fonts&&document.fonts.ready.then(()=>all.forEach(o=>o.minH()));
 </script>
 <script src="/roof.js" defer></script>
 <script src="/village/play.js" defer></script>
+<script>(function(){var n=Date.now();if(n>=Date.parse('2026-12-27T00:00:00')&&n<=Date.parse('2027-01-02T23:59:59'))return;document.querySelectorAll('[data-offer]').forEach(function(e){e.remove()});document.querySelectorAll('[data-regular]').forEach(function(e){e.hidden=false})})()</script>
 <script src="/price.js" defer></script>
 </body>
 </html>

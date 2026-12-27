@@ -1242,8 +1242,21 @@ html:not(.js) .vg-ui{display:none}
 .plan .pr{color:var(--mist);margin-top:10px}
 .plan .amount .was{font-size:.5em;color:var(--mist);margin-right:6px;text-decoration-thickness:2px}
 .plan .amount .vat{font-family:var(--sans);font-size:13px;font-weight:500;letter-spacing:0;color:var(--mist);margin-left:8px;vertical-align:middle}
-#launchbar a{display:block;background:var(--lamp);color:#241c33;text-align:center;padding:11px 16px;font:15px/1.4 var(--sans);text-decoration:none}
-#launchbar strong{margin-inline-start:10px;white-space:nowrap}
+#launchbar a{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:6px 14px;background:var(--lamp);color:#241c33;text-align:center;padding:14px 18px;font:500 17px/1.45 var(--sans);text-decoration:none}
+#launchbar strong{white-space:nowrap;text-decoration:underline;text-underline-offset:4px}
+.opct{display:inline-block;background:#241c33;color:#ffcf70;border-radius:8px;padding:3px 10px;font-family:var(--sans);font-weight:700;white-space:nowrap}
+.ocode{display:inline-block;border:1.5px dashed currentColor;border-radius:7px;padding:0 8px;letter-spacing:.04em}
+.offer-hero{display:inline-flex;align-items:center;justify-content:center;gap:12px;margin-top:22px;padding:9px 18px 9px 9px;border:1.5px solid var(--lamp);border-radius:14px;color:var(--ink);font-size:17px;line-height:1.35;text-decoration:none;background:rgba(255,207,112,.1)}
+.offer-hero:hover{background:rgba(255,207,112,.18)}
+.offer-hero .opct{background:var(--lamp);color:#241c33}
+.offer-hero .op{color:var(--lamp)}
+.offer-hero+.mac-spec{display:block}
+[data-regular][hidden]{display:none}
+.plan .amount [data-offer] .op{font-size:1.45em;font-weight:inherit;white-space:nowrap}
+.plan .amount [data-offer]>.opct{display:table;font-size:16px;line-height:1.4;margin-bottom:12px}
+.plan .amount [data-offer] .vat{display:inline-block;white-space:nowrap}
+.plan .ofilled{margin-top:10px;text-align:center;color:#5b4a3a;font-size:14px;line-height:1.4}
+@media(max-width:640px){#launchbar a{display:block;font-size:15.5px;line-height:30px;padding:8px 12px}#launchbar .opct,#launchbar .ocode{line-height:22px}#launchbar .opct{padding:0 8px;margin-inline-end:6px}#launchbar strong{display:none}.offer-hero{font-size:15.5px}}
 .plan .amount .offer{display:block;margin-top:8px;font-family:var(--sans);font-size:13px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:var(--mist)}
 .plan ul{list-style:none;margin:26px 0 30px;display:flex;flex-direction:column;gap:11px}
 .plan li{display:flex;gap:12px;align-items:baseline}
@@ -1619,7 +1632,7 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
 .plans{max-width:none;margin-top:32px;grid-template-columns:1fr}
 .plan{display:grid;grid-template-columns:1fr 1.2fr .85fr;align-items:center;gap:22px;padding:26px 30px}
 .plan .amount{font-size:35px}
-.plan .amount .offer{text-transform:none;line-height:1.4;letter-spacing:0}
+.plan .amount .offer{text-transform:none;line-height:1.6;letter-spacing:0;font-size:15px;margin-top:10px}
 .plan .pr{font-size:16px;line-height:1.5}
 .plan ul{gap:9px;font-size:16px;line-height:1.45;margin:0}
 .plan-actions{display:flex;flex-direction:column;min-width:0}
@@ -1723,7 +1736,7 @@ body:has(#plan-info[open]){overflow:hidden}
 </head>
 <body>
 
-<!--launchbar--><div id="launchbar"><a href="#pricing"><span lang="en">Year-end offer: <b>€@OFFERAMT@</b> with the code <b>@OFFERCODE@</b> until @OFFERUNTIL@, then €19.99. <strong>See Pro →</strong></span><span lang="fr">Offre de fin d’année : <b>14,99 €</b> avec le code <b>NEWYEAR</b> jusqu’au 2 janvier 2027, puis 19,99 €. <strong>Voir Pro →</strong></span></a><script>(function(s){var n=Date.now();if(n<Date.parse('2026-12-27T00:00:00')||n>Date.parse('2027-01-02T23:59:59'))s.parentNode.remove()})(document.currentScript)</script></div><!--/launchbar-->
+<!--launchbar--><div id="launchbar"></div><!--/launchbar-->
 <nav id="nav">
   <div class="wrap">
     <a class="brand" href="#" aria-label="Dormer"><img src="icon-64.png?v=2" alt="Dormer logo" width="32" height="32"><span>Dormer</span></a>
@@ -1755,6 +1768,7 @@ body:has(#plan-info[open]){overflow:hidden}
             <span lang="en">Download for Mac</span><span lang="fr">Télécharger pour Mac</span></a>
           <a class="tlink" href="#pricing"><span lang="en">14 days of Pro, free</span><span lang="fr">14 jours de Pro offerts</span></a>
         </div>
+        <!--offer-hero-->
         <small class="mac-spec"><!--mac-spec--></small>
         <div class="press-pair">
         <a class="fazier" href="https://fazier.com/launches/dormer" target="_blank" rel="noopener noreferrer"><img src="https://fazier.com/api/v1/public/badges/embed_image.svg?launch_id=21124&amp;badge_type=featured&amp;theme=dark" width="270" alt="Fazier badge"></a>
@@ -2818,7 +2832,7 @@ body:has(#plan-info[open]){overflow:hidden}
       </div>
       <div class="plan lit">
         <div class="plan-title"><h3>Dormer Pro</h3>
-        <div class="amount"><!--pro-price--><span lang="en">€19.99</span><span lang="fr">19,99 €</span><span class="vat"><span lang="en">VAT included</span><span lang="fr">TVA comprise</span></span><div class="offer"><span lang="en">€@OFFERAMT@ until @OFFERUNTIL@ with the code @OFFERCODE@</span><span lang="fr">14,99 € jusqu’au 2 janvier 2027 avec le code NEWYEAR</span><script>(function(s){var n=Date.now();if(n<Date.parse('2026-12-27T00:00:00')||n>Date.parse('2027-01-02T23:59:59'))s.parentNode.remove()})(document.currentScript)</script></div><!--/pro-price--></div>
+        <div class="amount"><!--pro-price--><span lang="en">€19.99</span><span lang="fr">19,99 €</span><span class="vat"><span lang="en">VAT included</span><span lang="fr">TVA comprise</span></span><div class="offer"></div><!--/pro-price--></div>
         <div class="pr"><span lang="en">Paid once, yours to keep. One license for two Macs, with a 14-day free trial.</span><span lang="fr">Payé une fois, à toi pour de bon. Une licence pour deux Mac, avec 14 jours d'essai gratuit.</span></div>
         </div>
         <ul><!--pro-highlights--></ul>

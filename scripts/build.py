@@ -86,18 +86,8 @@ def offer_on() -> bool:
 
 
 def launch_bar() -> str:
-    """Golden strip above the menu of the home page while the launch code runs. Same tokens as offer_tag()."""
-    if not offer_on():
-        return ""
-    o, p = OFFER, PRICES["Dormer"]["lifetime"]
-    code, amt = html.escape(o["code"]), money(o["amount"], o["currency"], "fr")
-    hide = (f"<script>(function(s){{var n=Date.now();if(n<Date.parse('{o['from']}T00:00:00')||"
-            f"n>Date.parse('{o['until']}T23:59:59'))s.parentNode.remove()}})(document.currentScript)</script>")
-    return (f'<div id="launchbar"><a href="#pricing">'
-            f'<span lang="en">Year-end offer: <b>€{OFFER_AMT}</b> with the code <b>{OFFER_CODE}</b> until {OFFER_UNTIL}, '
-            f'then {money(p, "EUR", "en")}. <strong>See Pro →</strong></span>'
-            f'<span lang="fr">Offre de fin d’année : <b>{amt}</b> avec le code <b>{code}</b> jusqu’au {day(o["until"], "fr")}, '
-            f'puis {money(p, "EUR", "fr")}. <strong>Voir Pro →</strong></span></a>{hide}</div>')
+    """Empty marker while an offer runs: fill_offer() writes the strip in the page's language (data/i18n/offer.json)."""
+    return '<div id="launchbar"></div>' if offer_on() else ""
 
 
 def set_launch_bar(src: str) -> str:
@@ -108,17 +98,59 @@ def set_launch_bar(src: str) -> str:
 
 
 def offer_tag() -> str:
-    """The launch code under the Pro price. No "instead of": the 30-day reference price rule (Omnibus) would apply.
-    English keeps tokens so its translations survive a new code or date; the page hides it itself after 'until'."""
-    if not offer_on():
-        return ""
-    o = OFFER
-    fr = f'{money(o["amount"], o["currency"], "fr")} jusqu’au {day(o["until"], "fr")} avec le code {html.escape(o["code"])}'
-    hide = (f"<script>(function(s){{var n=Date.now();if(n<Date.parse('{o['from']}T00:00:00')||"
-            f"n>Date.parse('{o['until']}T23:59:59'))s.parentNode.remove()}})(document.currentScript)</script>")
-    return (f'<div class="offer">'  # a block: its own segment, apart from the price
-            f'<span lang="en">€{OFFER_AMT} until {OFFER_UNTIL} with the code {OFFER_CODE}</span>'
-            f'<span lang="fr">{fr}</span>{hide}</div>')
+    """Empty marker after the Pro price, a block of its own: see fill_offer()."""
+    return '<div class="offer"></div>' if offer_on() else ""
+
+
+OFFER_COPY = json.loads((ROOT.parent / "data" / "i18n" / "offer.json").read_text())
+
+
+def offer_text(lang: str, key: str) -> str:
+    """One text of the current offer. Prices keep the "€14.99" / "14,99 €" forms that docs/price.js converts."""
+    comma, after = lang in ("fr", "de", "es", "it", "pt-BR", "ru"), lang in ("fr", "de", "es", "it", "ru")
+
+    def amount(v):
+        n = f"{v:.2f}".replace(".", ",") if comma else f"{v:.2f}"
+        return f"{n}\u00a0€" if after else f"€{n}"
+    return html.escape(OFFER_COPY[lang][key], quote=False).format(
+        price=f'<b class="op">{amount(OFFER["amount"])}</b>', regular=amount(PRICES["Dormer"]["lifetime"]),
+        code=f'<b class="ocode">{html.escape(OFFER["code"])}</b>', until=note_date(OFFER["until"], lang))
+
+
+def offer_bar(lang: str, href: str) -> str:
+    return (f'<div id="launchbar" data-offer><a href="{href}"><span class="opct">{offer_text(lang, "pct")}</span>'
+            f'<span class="otext">{offer_text(lang, "bar")}</span> <strong>{offer_text(lang, "see")}</strong></a></div>')
+
+
+def offer_js() -> str:
+    """After the last day, removes the offer and shows the regular price and button again, without a new build."""
+    return ("<script>(function(){var n=Date.now();if(n>=Date.parse('%sT00:00:00')&&n<=Date.parse('%sT23:59:59'))return;"
+            "document.querySelectorAll('[data-offer]').forEach(function(e){e.remove()});"
+            "document.querySelectorAll('[data-regular]').forEach(function(e){e.hidden=false})})()</script>"
+            % (OFFER["from"], OFFER["until"]))
+
+
+def fill_offer(rel: str, page: str) -> str:
+    """The home page's strip, hero reminder, Pro price and buy button while an offer runs, after translation."""
+    if not offer_on() or '<div id="launchbar"></div>' not in page:
+        return page.replace("<!--offer-hero-->", "")
+    lang = PATH_LANG.get(rel.split("/")[0], "fr" if rel.startswith("fr/") else "en")
+    t = lambda k: offer_text(lang, k)
+    page = page.replace('<div id="launchbar"></div>', offer_bar(lang, "#pricing"))
+    page = page.replace("<!--offer-hero-->", f'<a class="offer-hero" data-offer href="#pricing"><span class="opct">{t("pct")}</span>'
+                                             f'<span>{t("hero")}</span><span aria-hidden="true">{"←" if lang == "ar" else "→"}</span></a>')
+
+    def price(m):
+        vat = re.search(r'<span class="vat">.*?</span>', m[1], re.S)
+        return (f'<!--pro-price--><div data-offer><span class="opct">{t("pct")}</span>{t("price")}{vat[0] if vat else ""}'
+                f'<div class="offer">{t("tag")}</div></div><div data-regular hidden>{m[1]}</div>')
+    page, n = re.subn(r'<!--pro-price-->((?:(?!<!--pro-price-->).)*?)<div class="offer"></div>', price, page, flags=re.S)
+    page, k = re.subn(rf'<a class="btn pri" href="{re.escape(BUY)}">(.*?)</a>',
+                      lambda m: (f'<a class="btn pri" data-offer href="{BUY}?discount_code={html.escape(OFFER["code"])}">'
+                                 f'<span>{t("btn")}</span></a><small class="ofilled" data-offer>{t("filled")}</small>'
+                                 + m[0].replace('<a class="btn pri"', '<a class="btn pri" data-regular hidden')), page, flags=re.S)
+    assert n == 1 and k == 1, (rel, "offer", n, k)
+    return page.replace("</body>", offer_js() + "\n</body>", 1)
 
 
 def pro_price_spec() -> dict:
@@ -968,31 +1000,25 @@ def finish_blog():
 
 
 PRICE_JS = '<script src="/price.js" defer></script>'
-BAR_CSS = ('<style>#launchbar a{display:block;background:#ffcf70;color:#241c33;text-align:center;padding:11px 16px;'
-           'font:15px/1.4 "Figtree",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;text-decoration:none}'
-           '#launchbar b{font-weight:700}#launchbar strong{margin-inline-start:10px;white-space:nowrap}</style>')
+BAR_CSS = ('<style>#launchbar a{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:6px 14px;background:#ffcf70;color:#241c33;'
+           'text-align:center;padding:14px 18px;font:500 17px/1.45 "Figtree",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;text-decoration:none}'
+           '#launchbar strong{white-space:nowrap;text-decoration:underline;text-underline-offset:4px}'
+           '.opct{display:inline-block;background:#241c33;color:#ffcf70;border-radius:8px;padding:3px 10px;font-weight:700;white-space:nowrap}'
+           '.ocode{display:inline-block;border:1.5px dashed currentColor;border-radius:7px;padding:0 8px;letter-spacing:.04em}'
+           '@media(max-width:640px){#launchbar a{display:block;font-size:15.5px;line-height:30px;padding:8px 12px}#launchbar .opct,#launchbar .ocode{line-height:22px}#launchbar .opct{padding:0 8px;margin-inline-end:6px}#launchbar strong{display:none}}</style>')
 
 
 def page_launch_bar(rel: str) -> str:
-    """The home page's launch strip, for the comparison and blog pages: same words, already translated for the home page,
-    with the link going to the pricing of the home page in the page's language."""
-    bar = launch_bar()
-    if not bar:
+    """The home page's offer strip, for the comparison and blog pages, with the link going to the home page's pricing."""
+    if not offer_on():
         return ""
     first = rel.split("/")[0]
     lang = PATH_LANG.get(first, "en")
-    home = "/" if lang == "en" else f"/{first}/"
-    hide = bar[bar.index("<script>"):-len("</div>")]
-    if lang in ("en", "fr"):
-        end = '</span><span lang="fr">' if lang == "en" else "</span></a>"
-        inner = re.search(rf'<span lang="{lang}">(.*?){re.escape(end)}', bar, re.S).group(1)
-        link = f'<a href="{home}#pricing">{inner}</a>'
-    else:
-        t = json.loads((ROOT.parent / "data" / "i18n" / f"{lang}.json").read_text()).get("site.home.a97bb8cae9")
-        if not t:
-            return ""
-        link = t.replace('href="#pricing"', f'href="{home}#pricing"')
-    return f'{BAR_CSS}<div id="launchbar">{link}{hide}</div>'
+    return BAR_CSS + offer_bar(lang, ("/" if lang == "en" else f"/{first}/") + "#pricing") + offer_js_bar()
+
+
+def offer_js_bar() -> str:
+    return offer_js().replace("<script>", "<script data-bar>", 1)
 
 
 def with_launch_bar(rel: str, c: str) -> str:
@@ -1047,7 +1073,7 @@ def write(rel: str, content: str, serve=None):
     path = ROOT / rel
     if rel.endswith(".html"):  # prices follow the visitor's currency on every page (docs/price.js)
         plain = serve
-        serve = lambda c: with_launch_bar(rel, fill_plans(rel, plain(c) if plain else c)).replace("</body>", PRICE_JS + "\n</body>", 1)
+        serve = lambda c: with_launch_bar(rel, fill_offer(rel, fill_plans(rel, plain(c) if plain else c))).replace("</body>", PRICE_JS + "\n</body>", 1)
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(fill_pro_amount(rel, fill_duels(rel, fill_toc(rel, serve(content) if serve else content))))  # GENERATED keeps the token
     print("wrote", path.relative_to(ROOT.parent))

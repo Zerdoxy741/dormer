@@ -1,0 +1,112 @@
+{
+ "en": {
+  "pct": "25% off",
+  "bar": "Dormer Pro for {price} with the code {code} until {until}",
+  "see": "See the offer →",
+  "hero": "Dormer Pro for {price} until {until}",
+  "tag": "with the code {code} until {until}, then {regular}",
+  "btn": "Get Pro for {price}",
+  "filled": "The code is already filled in at checkout.",
+  "price": "{price}"
+ },
+ "fr": {
+  "pct": "-25 %",
+  "bar": "Dormer Pro à {price} avec le code {code} jusqu’au {until}",
+  "see": "Voir l’offre →",
+  "hero": "Dormer Pro à {price} jusqu’au {until}",
+  "tag": "avec le code {code} jusqu’au {until}, puis {regular}",
+  "btn": "Obtenir Pro à {price}",
+  "filled": "Le code est déjà rempli au paiement.",
+  "price": "{price}"
+ },
+ "de": {
+  "pct": "-25 %",
+  "bar": "Dormer Pro für {price} mit dem Code {code} bis zum {until}",
+  "see": "Zum Angebot →",
+  "hero": "Dormer Pro für {price} bis zum {until}",
+  "tag": "mit dem Code {code} bis zum {until}, danach {regular}",
+  "btn": "Pro für {price} holen",
+  "filled": "Der Code ist beim Bezahlen schon eingetragen.",
+  "price": "{price}"
+ },
+ "es": {
+  "pct": "-25 %",
+  "bar": "Dormer Pro por {price} con el código {code} hasta el {until}",
+  "see": "Ver la oferta →",
+  "hero": "Dormer Pro por {price} hasta el {until}",
+  "tag": "con el código {code} hasta el {until}, después {regular}",
+  "btn": "Obtener Pro por {price}",
+  "filled": "El código ya aparece puesto al pagar.",
+  "price": "{price}"
+ },
+ "it": {
+  "pct": "-25%",
+  "bar": "Dormer Pro a {price} con il codice {code} fino al {until}",
+  "see": "Vedi l’offerta →",
+  "hero": "Dormer Pro a {price} fino al {until}",
+  "tag": "con il codice {code} fino al {until}, poi {regular}",
+  "btn": "Ottieni Pro a {price}",
+  "filled": "Il codice è già inserito al momento di pagare.",
+  "price": "{price}"
+ },
+ "pt-BR": {
+  "pct": "-25%",
+  "bar": "Dormer Pro por {price} com o código {code} até {until}",
+  "see": "Ver a oferta →",
+  "hero": "Dormer Pro por {price} até {until}",
+  "tag": "com o código {code} até {until}, depois {regular}",
+  "btn": "Obter o Pro por {price}",
+  "filled": "O código já vem preenchido no pagamento.",
+  "price": "{price}"
+ },
+ "ru": {
+  "pct": "-25 %",
+  "bar": "Dormer Pro за {price} с кодом {code} до {until}",
+  "see": "Подробнее →",
+  "hero": "Dormer Pro за {price} до {until}",
+  "tag": "с кодом {code} до {until}, затем {regular}",
+  "btn": "Получить Pro за {price}",
+  "filled": "Код уже подставлен при оплате.",
+  "price": "{price}"
+ },
+ "ja": {
+  "pct": "25%オフ",
+  "bar": "{until}まで、コード {code} で Dormer Pro が {price}",
+  "see": "詳しく見る →",
+  "hero": "{until}まで Dormer Pro が {price}",
+  "tag": "コード {code} で{until}まで、その後は {regular}",
+  "btn": "{price} で Pro を入手",
+  "filled": "お支払い画面でコードは入力済みです。",
+  "price": "{price}"
+ },
+ "zh-Hans": {
+  "pct": "立减 25%",
+  "bar": "{until}前使用代码 {code}，Dormer Pro 仅需 {price}",
+  "see": "查看优惠 →",
+  "hero": "{until}前 Dormer Pro 仅需 {price}",
+  "tag": "{until}前使用代码 {code}，之后 {regular}",
+  "btn": "以 {price} 获取 Pro",
+  "filled": "付款时优惠码已自动填好。",
+  "price": "{price}"
+ },
+ "hi": {
+  "pct": "25% छूट",
+  "bar": "{until} तक कोड {code} से Dormer Pro {price} में",
+  "see": "ऑफ़र देखें →",
+  "hero": "{until} तक Dormer Pro {price} में",
+  "tag": "{until} तक कोड {code} से, उसके बाद {regular}",
+  "btn": "{price} में Pro लें",
+  "filled": "भुगतान के समय कोड पहले से भरा होता है।",
+  "price": "{price}"
+ },
+ "ar": {
+  "pct": "خصم 25%",
+  "bar": "Dormer Pro مقابل {price} بالرمز {code} حتى {until}",
+  "see": "اطّلع على العرض ←",
+  "hero": "Dormer Pro مقابل {price} حتى {until}",
+  "tag": "بالرمز {code} حتى {until}، ثم {regular}",
+  "btn": "احصل على Pro مقابل {price}",
+  "filled": "الرمز مُدخَل مسبقًا عند الدفع.",
+  "price": "{price}"
+ }
+}
