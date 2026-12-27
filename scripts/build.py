@@ -141,7 +141,7 @@ def fill_offer(rel: str, page: str) -> str:
                                              f'<span>{t("hero")}</span><span aria-hidden="true">{"←" if lang == "ar" else "→"}</span></a>')
 
     def price(m):
-        vat = re.search(r'<span class="vat">.*?</span>', m[1], re.S)
+        vat = re.search(r'<span class="vat">(?:<span[^>]*>.*?</span>|[^<])*</span>', m[1], re.S)  # en, fr: a span inside the span
         return (f'<!--pro-price--><div data-offer><span class="opct">{t("pct")}</span>{t("price")}{vat[0] if vat else ""}'
                 f'<div class="offer">{t("tag")}</div></div><div data-regular hidden>{m[1]}</div>')
     page, n = re.subn(r'<!--pro-price-->((?:(?!<!--pro-price-->).)*?)<div class="offer"></div>', price, page, flags=re.S)
