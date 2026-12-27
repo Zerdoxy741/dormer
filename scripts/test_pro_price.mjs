@@ -5,6 +5,7 @@ import { onRequestGet } from "../functions/api/pro-price.js";
 
 const PRODUCT = "b7c81bb9-b807-46da-b618-b20a12aea518";
 const day = 86400000;
+Date.now = () => Date.parse("2026-12-20T12:00:00Z"); // date fixe : les codes d'essai finissent le 22/12/2026
 const iso = (ms) => new Date(ms).toISOString();
 
 const product = {
@@ -16,7 +17,7 @@ const product = {
   ],
 };
 const launch = (extra = {}) => ({
-  code: "LAUNCH", type: "fixed", amount: 600, currency: "eur", amounts: { eur: 600, usd: 700 },
+  code: "NEWYEAR", type: "fixed", amount: 600, currency: "eur", amounts: { eur: 600, usd: 700 },
   starts_at: iso(Date.now() - day), ends_at: "2026-12-22T23:00:00Z", // minuit à Paris le 23 : dernier jour le 22
   max_redemptions: null, redemptions_count: 3, products: [{ id: PRODUCT }], ...extra,
 });
@@ -52,18 +53,21 @@ async function get(query, { env = { POLAR_PRICE_TOKEN: "test-token" }, ...opts }
 }
 
 const cases = {
-  "EUR avec le code LAUNCH actif": async () => {
+  "EUR avec le code NEWYEAR actif": async () => {
     const { res, body } = await get("?currency=EUR");
     assert.equal(res.status, 200);
-    assert.deepEqual(body, { currency: "EUR", amount: 15.99, offer: 9.99, offerUntil: "2026-12-22" });
+    assert.deepEqual(body, { currency: "EUR", amount: 15.99, offer: 9.99, code: "NEWYEAR", offerUntil: "2026-12-22" });
     assert.equal(res.headers.get("cache-control"), "public, max-age=3600");
   },
   "USD : montant du code en dollars": async () => {
-    assert.deepEqual((await get("?currency=usd")).body, { currency: "USD", amount: 17.99, offer: 10.99, offerUntil: "2026-12-22" });
+    assert.deepEqual((await get("?currency=usd")).body, { currency: "USD", amount: 17.99, offer: 10.99, code: "NEWYEAR", offerUntil: "2026-12-22" });
   },
   "sans paramètre : EUR": async () => assert.equal((await get("")).body.currency, "EUR"),
   "CHF sans prix dans Polar : 404": async () => assert.equal((await get("?currency=CHF")).res.status, 404),
   "monnaie inconnue : 400": async () => assert.equal((await get("?currency=GBP")).res.status, 400),
+  "code éteint le lendemain matin : le dernier jour annoncé reste la veille": async () => {
+    assert.equal((await get("", { discounts: [launch({ ends_at: "2027-01-03T08:00:00Z" })] })).body.offerUntil, "2027-01-02");
+  },
   "code pas encore commencé : pas d'offre": async () => {
     assert.deepEqual((await get("", { discounts: [launch({ starts_at: iso(Date.now() + day) })] })).body, { currency: "EUR", amount: 15.99 });
   },
@@ -76,17 +80,17 @@ const cases = {
   "code réservé à un autre produit : pas d'offre": async () => {
     assert.equal((await get("", { discounts: [launch({ products: [{ id: "autre" }] })] })).body.offer, undefined);
   },
-  "pas de code LAUNCH : pas d'offre": async () => assert.equal((await get("", { discounts: [] })).body.offer, undefined),
+  "pas de code NEWYEAR : pas d'offre": async () => assert.equal((await get("", { discounts: [] })).body.offer, undefined),
   "code sans montant pour cette monnaie : pas d'offre": async () => {
     assert.equal((await get("?currency=USD", { discounts: [launch({ amounts: { eur: 600 } })] })).body.offer, undefined);
   },
   "ancien format (amount + currency) et code en minuscules": async () => {
-    const d = launch({ code: "launch", amounts: undefined });
+    const d = launch({ code: "newyear", amounts: undefined });
     assert.equal((await get("", { discounts: [d] })).body.offer, 9.99);
   },
   "code en pourcentage, sans date de fin": async () => {
     const d = launch({ type: "percentage", basis_points: 2500, amounts: undefined, ends_at: null });
-    assert.deepEqual((await get("", { discounts: [d] })).body, { currency: "EUR", amount: 15.99, offer: 11.99 });
+    assert.deepEqual((await get("", { discounts: [d] })).body, { currency: "EUR", amount: 15.99, offer: 11.99, code: "NEWYEAR" });
   },
   "code trouvé en page 2": async () => assert.equal((await get("", { pages: 2 })).body.offer, 9.99),
   "sans jeton : 503": async () => {

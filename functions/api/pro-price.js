@@ -4,12 +4,13 @@
 // La clé Polar reste ici, côté serveur : variable secrète POLAR_PRICE_TOKEN du projet Pages
 // (jeton d'organisation Polar avec les permissions products:read et discounts:read). Réponse gardée 1 h en cache.
 //
-// Réponse : {"currency":"EUR","amount":15.99,"offer":9.99,"offerUntil":"2026-12-22"}
+// Réponse : {"currency":"EUR","amount":19.99,"offer":14.99,"code":"NEWYEAR","offerUntil":"2027-01-02"}
 //   amount      prix du produit Dormer dans cette monnaie
-//   offer       prix avec le code LAUNCH, seulement quand il est actif (dates, nombre d'utilisations, produit)
+//   offer       prix avec le code de l'offre (OFFER_CODE), seulement quand il est actif (dates, nombre d'utilisations, produit)
+//   code        nom du code, que l'app affiche (elle écrit LAUNCH quand il manque)
 //   offerUntil  dernier jour du code (heure de Paris), seulement s'il a une date de fin
 const PRODUCT_ID = "b7c81bb9-b807-46da-b618-b20a12aea518"; // Dormer, voir data/prices.json
-const LAUNCH_CODE = "LAUNCH";
+const OFFER_CODE = "NEWYEAR"; // le même que data/offer.json ; à changer à chaque nouvelle offre
 const CURRENCIES = ["EUR", "USD", "CHF"];
 const POLAR = "https://api.polar.sh/v1";
 // Version de l'API figée : sans elle, Polar passe à la suivante tout seul (2027-01 le 11/01/2027).
@@ -63,7 +64,7 @@ export async function onRequestGet({ request, env, waitUntil }) {
   try {
     [product, launch] = await Promise.all([
       polar(`/products/${PRODUCT_ID}`, env.POLAR_PRICE_TOKEN),
-      findDiscount(LAUNCH_CODE, env.POLAR_PRICE_TOKEN),
+      findDiscount(OFFER_CODE, env.POLAR_PRICE_TOKEN),
     ]);
   } catch (e) {
     return reply({ error: e.message.startsWith("polar ") ? e.message : "polar unreachable" }, 502, 30);
@@ -86,8 +87,9 @@ export async function onRequestGet({ request, env, waitUntil }) {
     const cents = discounted(price.price_amount, launch, cur);
     if (cents != null && cents >= 0 && cents < price.price_amount) {
       body.offer = cents / 100;
-      // ends_at est l'instant où le code s'éteint : le dernier jour valable est celui de l'instant d'avant.
-      if (launch.ends_at) body.offerUntil = parisDay(Date.parse(launch.ends_at) - 1);
+      body.code = OFFER_CODE;
+      // Le code peut s'éteindre le matin suivant (fin du dernier jour en Californie) : 12 h plus tôt, on est le dernier jour annoncé.
+      if (launch.ends_at) body.offerUntil = parisDay(Date.parse(launch.ends_at) - 12 * 3600e3);
     }
   }
 
