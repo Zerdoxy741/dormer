@@ -35,7 +35,6 @@ BUY = "https://buy.polar.sh/polar_cl_i0J4wAjf6ZKOnhGaEk4EFbYijV0jW689W7zpv001BK6
 LASTMOD = "2026-11-27"  # fallback; real dates come from data/lastmod.json (see sitemap())
 HOME_SRC = ROOT.parent / "data" / "home.src.html"  # the bilingual source of the home page
 LASTMOD_FILE = ROOT.parent / "data" / "lastmod.json"
-FILM_DATE = "2026-12-14T09:00:00+01:00"
 
 PRICES = json.loads((ROOT.parent / "data" / "prices.json").read_text())["apps"]
 OFFER = json.loads((ROOT.parent / "data" / "offer.json").read_text())  # launch code, shown under the Pro price
@@ -161,8 +160,6 @@ TEXT = {
         "app_desc": "A Dynamic Island for your MacBook notch with a free music player, file shelf and clipboard history, plus optional Pro features.",
         "offer": "Free version, plus a 14-day free trial of Dormer Pro",
         "pro_offer": "One-time purchase, yours for life: one license for 2 Macs, after a 14-day free trial",
-        "film_name": "Dormer: everything, right in your notch",
-        "film_desc": "A two-minute film showing Dormer on a MacBook: files, clipboard, palette, windows, music, notifications and AI, all in the notch.",
     },
     "fr": {
         "title": "Dynamic Island pour Mac : ta notch enfin réveillée | Dormer",
@@ -175,8 +172,6 @@ TEXT = {
         "app_desc": "Une Dynamic Island pour l’encoche de ton MacBook avec lecteur, étagère et presse-papiers gratuits, et des fonctions Pro en option.",
         "offer": "Version gratuite, plus 14 jours d'essai gratuit de Dormer Pro",
         "pro_offer": "Achat unique, à vie : une licence pour 2 Mac, après 14 jours d'essai gratuit",
-        "film_name": "Dormer : tout, dans ta notch",
-        "film_desc": "Un film de deux minutes qui montre Dormer sur un MacBook : fichiers, presse-papiers, palette, fenêtres, musique, notifications et IA, tout dans l'encoche.",
     },
 }
 
@@ -258,9 +253,6 @@ def seo_block(page: str, lang: str) -> str:
          "image": [f"{SITE}/icon-1024.png", f"{SITE}/banner.png?v=3"]},
         {"@type": "WebSite", "@id": SITE + "/#website", "name": "Dormer", "url": SITE + "/", "inLanguage": lang,
          "publisher": {"@id": SITE + "/#organization"}},
-        {"@type": "VideoObject", "name": t["film_name"], "description": t["film_desc"],
-         "thumbnailUrl": f"{SITE}/film/poster.jpg", "uploadDate": FILM_DATE, "duration": "PT2M16S",
-         "contentUrl": f"{SITE}/film/dormer.mp4", "embedUrl": f"{url}#film", "inLanguage": lang},
         {"@type": "FAQPage", "inLanguage": lang, "mainEntity": faq_items(page, lang)},
     ]
     ld = json.dumps({"@context": "https://schema.org", "@graph": graph}, ensure_ascii=False)
@@ -295,7 +287,7 @@ def french(page: str) -> str:
     s = s.replace('<meta property="og:locale" content="en_US">', '<meta property="og:locale" content="fr_FR">', 1)
     # the French page sits one folder down: make asset paths absolute
     for a, b in [('href="favicon.png?v=3"', 'href="/favicon.png?v=3"'), ('src="icon-64.png?v=2"', 'src="/icon-64.png?v=2"'),
-                 ('poster="film/poster-768.jpg"', 'poster="/film/poster-768.jpg"'), ('src="film/dormer.mp4"', 'src="/film/dormer.mp4"')]:
+                 ]:
         s = s.replace(a, b)
     s = s.replace('href="/compare/"', 'href="/fr/compare/"')
     for key, p in pages.PATHS.items():
@@ -1026,7 +1018,7 @@ def fill_plans(rel, page):
         hero, rest = hero.split('</header>', 1)
         middle, plans = rest.split('<section id="pricing">', 1)
         plans, after = plans.split('</section>', 1)
-        for original, field in (("Watch the film", "film"), ("Get Dormer Pro", "buy"),
+        for original, field in (("Get Dormer Pro", "buy"),
                                 ("Seen on", "seen"), ("Download", "download")):
             old, new = ">" + original + "<", ">" + html.escape(copy[field]) + "<"
             hero, plans = hero.replace(old, new), plans.replace(old, new)
@@ -1040,10 +1032,10 @@ def fill_plans(rel, page):
         extras = copy["extra" + plan.title()]
         page = page.replace(f"<!--{plan}-extras-->", "".join(f"<li>{html.escape(label)}</li>" for label in extras))
     if lang == "fr":
-        page = page.replace("Ta notch, enfin réveillée.</span></h1>", "Ta notch,<br><em>enfin réveillée.</em></span></h1>")
+        page = page.replace("Ta notch, enfin réveillée.</span></h1>", "Ta notch, <br><em>enfin réveillée.</em></span></h1>")
         page = page.replace("titres des images copiées", "nommage des images copiées par IA")
     elif lang == "en":
-        page = page.replace("Your notch, wide awake.</span></h1>", "Your notch,<br><em>wide awake.</em></span></h1>")
+        page = page.replace("Your notch, wide awake.</span></h1>", "Your notch, <br><em>wide awake.</em></span></h1>")
     return page
 
 
