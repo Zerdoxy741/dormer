@@ -28,7 +28,7 @@
   "w3h": "No rush",
   "w3p": "During the 14-day trial you get all of Pro, no card needed. After that, the basics stay free.",
   "ask": "A question before you buy? Write to {mail}.",
-  "launch": "Launch offer: {amount} until {until}",
+  "launch": "Year-end offer: {amount} until {until}",
   "launch_small": "It fills in by itself if you go back to checkout from here.",
   "launch_cta": "Go back to checkout for {amount}",
   "lede_offer": "To help you decide: 25% off."
@@ -54,7 +54,7 @@
   "w3h": "Rien ne presse",
   "w3p": "Pendant les 14 jours d’essai, tu as tout Pro, sans carte bancaire. Après, les fonctions de base restent gratuites.",
   "ask": "Une question avant d’acheter ? Écris à {mail}.",
-  "launch": "Offre de lancement : {amount} jusqu’au {until}",
+  "launch": "Offre de fin d’année : {amount} jusqu’au {until}",
   "launch_small": "Il se remplit tout seul si tu reprends l’achat ici.",
   "launch_cta": "Reprendre l’achat à {amount}",
   "lede_offer": "Pour t’aider à te décider : 25 % de moins."
@@ -80,7 +80,7 @@
   "w3h": "Keine Eile",
   "w3p": "In den 14 Testtagen hast du alles von Pro, ohne Kreditkarte. Danach bleiben die Grundfunktionen kostenlos.",
   "ask": "Eine Frage vor dem Kauf? Schreib an {mail}.",
-  "launch": "Launch-Angebot: {amount} bis zum {until}",
+  "launch": "Jahresend-Angebot: {amount} bis zum {until}",
   "launch_small": "Er wird automatisch eingetragen, wenn du von hier zum Kauf zurückkehrst.",
   "launch_cta": "Für {amount} zurück zum Kauf",
   "lede_offer": "Als kleine Entscheidungshilfe: 25 % weniger."
@@ -106,7 +106,7 @@
   "w3h": "Sin prisa",
   "w3p": "Durante los 14 días de prueba tienes todo Pro, sin tarjeta. Después, las funciones básicas siguen siendo gratis.",
   "ask": "¿Alguna pregunta antes de comprar? Escribe a {mail}.",
-  "launch": "Oferta de lanzamiento: {amount} hasta el {until}",
+  "launch": "Oferta de fin de año: {amount} hasta el {until}",
   "launch_small": "Se rellena solo si vuelves a la compra desde aquí.",
   "launch_cta": "Volver a la compra por {amount}",
   "lede_offer": "Para ayudarte a decidir: un 25 % menos."
@@ -132,7 +132,7 @@
   "w3h": "Nessuna fretta",
   "w3p": "Nei 14 giorni di prova hai tutto Pro, senza carta. Dopo, le funzioni di base restano gratuite.",
   "ask": "Una domanda prima di comprare? Scrivi a {mail}.",
-  "launch": "Offerta di lancio: {amount} fino al {until}",
+  "launch": "Offerta di fine anno: {amount} fino al {until}",
   "launch_small": "Si compila da solo se torni all’acquisto da qui.",
   "launch_cta": "Torna all’acquisto a {amount}",
   "lede_offer": "Per aiutarti a decidere: il 25% in meno."
@@ -158,7 +158,7 @@
   "w3h": "Sem pressa",
   "w3p": "Durante os 14 dias de teste, você tem todo o Pro, sem cartão. Depois, os recursos básicos continuam grátis.",
   "ask": "Alguma dúvida antes de comprar? Escreva para {mail}.",
-  "launch": "Oferta de lançamento: {amount} até {until}",
+  "launch": "Oferta de fim de ano: {amount} até {until}",
   "launch_small": "Ele é preenchido sozinho se você voltar à compra por aqui.",
   "launch_cta": "Voltar à compra por {amount}",
   "lede_offer": "Para ajudar na decisão: 25% de desconto."
@@ -184,7 +184,7 @@
   "w3h": "Не торопись",
   "w3p": "Все 14 дней пробного периода у тебя весь Pro, без карты. Потом базовые функции остаются бесплатными.",
   "ask": "Есть вопрос перед покупкой? Пиши на {mail}.",
-  "launch": "Стартовое предложение: {amount} до {until}",
+  "launch": "Новогоднее предложение: {amount} до {until}",
   "launch_small": "Подставится сам, если вернуться к покупке отсюда.",
   "launch_cta": "Вернуться к покупке за {amount}",
   "lede_offer": "Чтобы было проще решиться: скидка 25 %."
@@ -210,7 +210,7 @@
   "w3h": "急がなくて大丈夫",
   "w3p": "14日間のトライアル中は Pro のすべてをカード不要で使えます。その後も基本機能は無料です。",
   "ask": "購入前のご質問は {mail} までどうぞ。",
-  "launch": "ローンチ記念：{until}まで {amount}",
+  "launch": "年末年始セール：{until}まで {amount}",
   "launch_small": "ここから購入に戻ると自動で入力されます。",
   "launch_cta": "{amount} で購入に戻る",
   "lede_offer": "決める後押しに、25% オフをどうぞ。"
@@ -236,7 +236,7 @@
   "w3h": "不着急",
   "w3p": "14 天试用期内可使用全部 Pro 功能，无需银行卡。之后基础功能依然免费。",
   "ask": "购买前有问题？写信到 {mail}。",
-  "launch": "发布优惠：{until}前仅需 {amount}",
+  "launch": "年末优惠：{until}前仅需 {amount}",
   "launch_small": "从这里回到购买页面会自动填好。",
   "launch_cta": "以 {amount} 回到购买",
   "lede_offer": "帮你做个决定：立减 25%。"
@@ -262,7 +262,7 @@
   "w3h": "कोई जल्दी नहीं",
   "w3p": "14 दिन के ट्रायल में आपको पूरा Pro मिलता है, बिना कार्ड के। उसके बाद बुनियादी सुविधाएँ मुफ़्त रहती हैं।",
   "ask": "ख़रीदने से पहले कोई सवाल? {mail} पर लिखें।",
-  "launch": "लॉन्च ऑफ़र: {until} तक {amount}",
+  "launch": "साल के अंत का ऑफ़र: {until} तक {amount}",
   "launch_small": "यहाँ से ख़रीदारी पर लौटने पर यह अपने-आप भर जाता है।",
   "launch_cta": "{amount} में ख़रीदारी पर लौटें",
   "lede_offer": "फ़ैसला आसान करने के लिए: 25% की छूट।"
@@ -288,7 +288,7 @@
   "w3h": "لا داعي للعجلة",
   "w3p": "خلال تجربة الـ14 يومًا تحصل على كل ميزات Pro، دون بطاقة. بعدها تبقى الميزات الأساسية مجانية.",
   "ask": "لديك سؤال قبل الشراء؟ راسلنا على {mail}.",
-  "launch": "عرض الإطلاق: {amount} حتى {until}",
+  "launch": "عرض نهاية العام: {amount} حتى {until}",
   "launch_small": "يُملأ تلقائيًا إذا عدت إلى الشراء من هنا.",
   "launch_cta": "عُد إلى الشراء مقابل {amount}",
   "lede_offer": "لنساعدك على القرار: خصم 25%."

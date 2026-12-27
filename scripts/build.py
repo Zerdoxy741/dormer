@@ -94,9 +94,9 @@ def launch_bar() -> str:
     hide = (f"<script>(function(s){{var n=Date.now();if(n<Date.parse('{o['from']}T00:00:00')||"
             f"n>Date.parse('{o['until']}T23:59:59'))s.parentNode.remove()}})(document.currentScript)</script>")
     return (f'<div id="launchbar"><a href="#pricing">'
-            f'<span lang="en">Launch offer: <b>€{OFFER_AMT}</b> with the code <b>{OFFER_CODE}</b> until {OFFER_UNTIL}, '
+            f'<span lang="en">Year-end offer: <b>€{OFFER_AMT}</b> with the code <b>{OFFER_CODE}</b> until {OFFER_UNTIL}, '
             f'then {money(p, "EUR", "en")}. <strong>See Pro →</strong></span>'
-            f'<span lang="fr">Offre de lancement : <b>{amt}</b> avec le code <b>{code}</b> jusqu’au {day(o["until"], "fr")}, '
+            f'<span lang="fr">Offre de fin d’année : <b>{amt}</b> avec le code <b>{code}</b> jusqu’au {day(o["until"], "fr")}, '
             f'puis {money(p, "EUR", "fr")}. <strong>Voir Pro →</strong></span></a>{hide}</div>')
 
 
@@ -988,7 +988,7 @@ def page_launch_bar(rel: str) -> str:
         inner = re.search(rf'<span lang="{lang}">(.*?){re.escape(end)}', bar, re.S).group(1)
         link = f'<a href="{home}#pricing">{inner}</a>'
     else:
-        t = json.loads((ROOT.parent / "data" / "i18n" / f"{lang}.json").read_text()).get("site.home.eb3091a9fb")
+        t = json.loads((ROOT.parent / "data" / "i18n" / f"{lang}.json").read_text()).get("site.home.a97bb8cae9")
         if not t:
             return ""
         link = t.replace('href="#pricing"', f'href="{home}#pricing"')

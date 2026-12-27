@@ -2486,7 +2486,7 @@
  "site.releases.e3a996c6b6": "圆形放大镜：跟随指针，最高放大 12 倍，并显示像素颜色。",
  "site.releases.a2893610dc": "隐私模式：共享屏幕时，刘海隐藏你选择的内容。",
  "site.releases.b26ff9045d": "分应用音量：单独调节每个应用，也可从声音按钮进入。",
- "site.home.eb3091a9fb": "<a href=\"#pricing\">发布优惠：@OFFERUNTIL@前使用代码 <b>@OFFERCODE@</b> 仅需 <b>€@OFFERAMT@</b>，之后 €19.99。 <strong>了解 Pro →</strong></a>",
+ "site.home.a97bb8cae9": "<a href=\"#pricing\">年末优惠：@OFFERUNTIL@前使用代码 <b>@OFFERCODE@</b> 仅需 <b>€@OFFERAMT@</b>，之后 €19.99。 <strong>了解 Pro →</strong></a>",
  "site.blog.cb343874b5": "<a href=\"/blog/mac-desktop-widgets/\">Mac 桌面小组件：添加并始终看得到</a>",
  "site.blog.435a366450": "Mac 桌面小组件：如何添加、移动和移除，使用 iPhone 小组件，以及在打开窗口时仍能看到信息。",
  "site.blog.0657833427": "2026年12月14日",

@@ -1,8 +1,8 @@
 {
-  "_about": "Offre de lancement affichée sous le prix de Dormer Pro. Rien ne s'affiche tant que 'code' est vide. Montrée du jour 'from' au jour 'until' inclus : la construction la retire hors de ces dates et la page la masque d'elle-même après 'until'. Le code doit exister dans Polar avec les mêmes dates.",
-  "code": "",
-  "amount": 0,
+  "_about": "Offre du moment affichée sous le prix de Dormer Pro. Rien ne s'affiche tant que 'code' est vide. Montrée du jour 'from' au jour 'until' inclus : la construction la retire hors de ces dates et la page la masque d'elle-même après 'until'. Le code doit exister dans Polar avec les mêmes dates.",
+  "code": "NEWYEAR",
+  "amount": 14.99,
   "currency": "EUR",
-  "from": "",
-  "until": ""
+  "from": "2026-12-27",
+  "until": "2027-01-02"
 }
