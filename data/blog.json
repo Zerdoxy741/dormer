@@ -1,5 +1,18 @@
 [
  {
+  "slug": "clean-mac-keyboard",
+  "title": "How to Clean a Mac Keyboard Without Typing Nonsense",
+  "desc": "Clean a Mac keyboard the way Apple recommends, stop your MacBook from turning on while you wipe it, and lock the keys for free with the right app.",
+  "date": "2026-12-27",
+  "cover": "cover.jpg",
+  "cover_alt": "A cloth on the keyboard of a MacBook whose black screen shows a padlock, with a can of compressed air beside it",
+  "cover_size": [
+   1260,
+   720
+  ],
+  "seo_title": "Clean a Mac Keyboard: Steps and a Free Key Lock"
+ },
+ {
   "slug": "calls-mac-notch",
   "title": "Calls on Mac: How to Answer Your iPhone From the Notch",
   "desc": "Get iPhone and FaceTime calls on your Mac, answer them without your phone, mute yourself fast, and see calls in the Mac notch with the right app.",

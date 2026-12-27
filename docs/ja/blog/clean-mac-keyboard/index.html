@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Macのキーボード掃除：手順とキーの無料ロック · Dormer</title>
+<meta name="description" content="Appleがすすめる方法でMacのキーボードを掃除し、拭いている間にMacBookが起動するのを防ぎ、ぴったりのアプリでキーを無料でロックする方法を紹介します。">
+<meta name="theme-color" content="#1b2147">
+<link rel="icon" href="/favicon.ico?v=3" sizes="48x48">
+<link rel="icon" href="/favicon-96.png?v=3" type="image/png" sizes="96x96">
+<link rel="icon" href="/logo.svg?v=3" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3">
+<link rel="canonical" href="https://dormernotch.com/ja/blog/clean-mac-keyboard/">
+<link rel="alternate" hreflang="en" href="https://dormernotch.com/blog/clean-mac-keyboard/">
+<link rel="alternate" hreflang="fr" href="https://dormernotch.com/fr/blog/clean-mac-keyboard/">
+<link rel="alternate" hreflang="de" href="https://dormernotch.com/de/blog/clean-mac-keyboard/">
+<link rel="alternate" hreflang="es" href="https://dormernotch.com/es/blog/clean-mac-keyboard/">
+<link rel="alternate" hreflang="it" href="https://dormernotch.com/it/blog/clean-mac-keyboard/">
+<link rel="alternate" hreflang="pt-BR" href="https://dormernotch.com/pt-br/blog/clean-mac-keyboard/">
+<link rel="alternate" hreflang="ru" href="https://dormernotch.com/ru/blog/clean-mac-keyboard/">
+<link rel="alternate" hreflang="ja" href="https://dormernotch.com/ja/blog/clean-mac-keyboard/">
+<link rel="alternate" hreflang="zh-Hans" href="https://dormernotch.com/zh/blog/clean-mac-keyboard/">
+<link rel="alternate" hreflang="hi" href="https://dormernotch.com/hi/blog/clean-mac-keyboard/">
+<link rel="alternate" hreflang="ar" href="https://dormernotch.com/ar/blog/clean-mac-keyboard/">
+<link rel="alternate" hreflang="x-default" href="https://dormernotch.com/blog/clean-mac-keyboard/">
+<link rel="alternate" type="application/rss+xml" title="Dormer ブログ" href="https://dormernotch.com/blog/feed.xml">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Macのキーボードを誤入力なしで掃除する方法">
+<meta property="og:description" content="Appleがすすめる方法でMacのキーボードを掃除し、拭いている間にMacBookが起動するのを防ぎ、ぴったりのアプリでキーを無料でロックする方法を紹介します。">
+<meta property="og:image" content="https://dormernotch.com/blog/clean-mac-keyboard/cover.jpg">
+<meta property="og:url" content="https://dormernotch.com/ja/blog/clean-mac-keyboard/">
+<meta property="og:site_name" content="Dormer">
+<meta property="article:published_time" content="2026-12-27">
+<meta property="article:modified_time" content="2026-12-27">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Macのキーボードを誤入力なしで掃除する方法", "description": "Appleがすすめる方法でMacのキーボードを掃除し、拭いている間にMacBookが起動するのを防ぎ、ぴったりのアプリでキーを無料でロックする方法を紹介します。", "image": "https://dormernotch.com/blog/clean-mac-keyboard/cover.jpg", "datePublished": "2026-12-27", "dateModified": "2026-12-27", "inLanguage": "ja", "mainEntityOfPage": "https://dormernotch.com/ja/blog/clean-mac-keyboard/", "author": {"@type": "Organization", "name": "Dormer", "url": "https://dormernotch.com/ja/"}, "publisher": {"@type": "Organization", "name": "Dormer", "logo": {"@type": "ImageObject", "url": "https://dormernotch.com/icon.png"}}}]</script>
+<link rel="preload" href="/fonts/young-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/figtree-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/figtree-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<style>@font-face {font-family: 'Young Serif';font-style: normal;font-weight: 400;font-display: swap;src: url(/fonts/young-serif-latin-400-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}@font-face {font-family: 'Young Serif';font-style: normal;font-weight: 400;font-display: swap;src: url(/fonts/young-serif-latin-ext-400-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 400;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-400-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 400;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-ext-400-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 500;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-500-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 500;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-ext-500-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 600;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-600-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 600;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-ext-600-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 700;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-700-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 700;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-ext-700-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}</style>
+<style>
+:root{--sky:#1b2147;--sky2:#141936;--deep:#0f1330;--lamp:#ffcf70;--lamp-ink:#241c33;--ink:#f3ead8;--mist:#b3b8da;--faint:#8a91bb;--line:rgba(243,234,216,.13);--line2:rgba(243,234,216,.24);--serif:"Young Serif",Georgia,serif;--sans:"Figtree",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{overflow-x:clip;background:var(--deep);scrollbar-color:#6b4a5a var(--deep)}
+body{background:linear-gradient(180deg,var(--sky) 0,var(--sky) 900px,var(--sky2) 2200px,var(--deep) 100%);color:var(--ink);font:17px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
+::selection{background:var(--lamp);color:var(--lamp-ink)}
+:focus-visible{outline:2px solid var(--lamp);outline-offset:3px;border-radius:6px}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+.narrow{max-width:820px}
+nav{position:sticky;top:0;z-index:5;background:rgba(27,33,71,.94);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:16px;height:64px}
+.brand{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-size:21px}
+.brand img{width:30px;height:30px;border-radius:8px}
+.sp{margin-left:auto}
+.lang{display:inline-block;border:1px solid var(--line2);border-radius:8px;padding:4px 9px;font-size:13px;font-weight:600;color:var(--mist)}
+.lang:hover{color:var(--ink);border-color:var(--ink)}
+.navlink{font-size:15px;font-weight:600;color:var(--mist)}
+.navlink:hover,.navlink[aria-current]{color:var(--lamp)}
+.btn{display:inline-flex;align-items:center;gap:9px;border-radius:12px;padding:14px 22px;font-weight:600;font-size:16px;background:var(--lamp);color:var(--lamp-ink);transition:background .2s,box-shadow .2s}
+.btn:hover{background:#ffdb8f;box-shadow:0 10px 28px -8px rgba(255,207,112,.55)}
+.btn.sm{padding:9px 15px;font-size:14.5px;border-radius:10px}
+header{padding:84px 0 20px}
+h1,h2{font-family:var(--serif);font-weight:400;letter-spacing:-.012em;text-wrap:balance}
+h1{font-size:clamp(38px,5.8vw,68px);line-height:1.02;max-width:16ch}
+.lead{color:var(--mist);font-size:19px;margin-top:20px;max-width:62ch}
+section{padding:56px 0}
+h2{font-size:clamp(28px,3.4vw,38px);line-height:1.12;margin-bottom:22px}
+footer{border-top:1px solid var(--line);padding:30px 0 44px;font-size:14.5px;color:var(--faint)}
+footer .wrap{display:flex;gap:20px;flex-wrap:wrap}
+footer a:hover{color:var(--ink)}
+.doc h2{margin-top:44px}.doc h2:first-child{margin-top:0}.doc h3{font-size:18px;font-weight:600;margin-top:22px}
+.doc p,.doc li{color:var(--mist);max-width:68ch}.doc p+p{margin-top:12px}.doc ul{margin:10px 0 0 22px}.doc li{margin-top:6px}
+.doc strong{color:var(--ink);font-weight:600}.doc a{text-decoration:underline;text-underline-offset:3px}.doc a:hover{color:var(--ink)}
+.doc code{font-size:14px;background:rgba(243,234,216,.08);border-radius:6px;padding:2px 6px;word-break:break-all}
+.doc pre{background:rgba(243,234,216,.06);border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-top:10px;overflow-x:auto;font-size:14px;color:var(--ink)}
+.updated{color:var(--faint);font-size:14px;margin-top:14px}
+.rel{border-top:1px solid var(--line);padding-top:22px;margin-top:26px}.rel:first-of-type{border-top:0;margin-top:0;padding-top:0}
+.rel h3{margin-top:0;font-family:var(--serif);font-weight:400;font-size:24px}.rel .when{color:var(--faint);font-size:14px;margin-top:2px}
+.rel h4{margin:18px 0 6px;font-size:16px;font-weight:600;color:var(--lamp)}
+.rel .sum{color:var(--faint);font-size:13.5px;margin-top:10px}
+@media (max-width:640px){header{padding-top:56px}.wrap{padding:0 18px}.brand span{display:none}nav .wrap{gap:12px}}
+.doc h2{scroll-margin-top:80px}.doc ol{margin:10px 0 0 22px}.doc ol li{padding-left:4px}
+.doc figure{margin:28px 0 0}.doc figure img,.cover img{display:block;width:100%;height:auto;border-radius:14px;border:1px solid var(--line)}
+.cover{margin:26px 0 8px}.byline{color:var(--faint);font-size:14px;margin-top:14px}
+.cta{margin-top:44px;padding:22px 24px;border:1px solid var(--line);border-radius:14px;background:rgba(243,234,216,.04)}
+.cta p{margin:0}.cta a.btn{display:inline-block;margin-top:14px;background:var(--lamp,#ffcf70);color:#1b2147;font-weight:600;
+text-decoration:none;padding:10px 18px;border-radius:10px}.cta a.btn:hover{color:#1b2147;filter:brightness(1.05)}
+.posts{list-style:none;margin:0!important;padding:0}.posts li{border-top:1px solid var(--line);padding:22px 0;margin:0!important;max-width:none}
+.posts li:first-child{border-top:0;padding-top:0}.posts a{text-decoration:none!important;color:var(--ink);font-family:var(--serif);font-size:24px;line-height:1.25}
+.doc table{width:100%;border-collapse:collapse;margin-top:18px;font-size:15px}.doc th,.doc td{text-align:left;vertical-align:top;padding:10px 12px;border-bottom:1px solid var(--line)}
+.doc th{color:var(--ink);font-weight:600;border-bottom-color:var(--line2)}.doc .tbl{overflow-x:auto}
+.posts a:hover{text-decoration:underline!important}.posts p{margin-top:6px}.posts .when{color:var(--faint);font-size:14px;margin-top:6px}
+</style>
+<style id="lm-css">
+.lm{position:relative;font-size:13px;font-family:inherit}
+.lm summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:7px;border:1px solid var(--line2,rgba(243,234,216,.24));border-radius:8px;padding:4px 9px;font-weight:600;color:var(--mist,#b3b8da);user-select:none}
+.lm summary::-webkit-details-marker{display:none}
+.lm summary::after{content:"";width:5px;height:5px;border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(45deg) translateY(-2px)}
+.lm summary:hover,.lm[open] summary{color:var(--ink,#f3ead8);border-color:var(--ink,#f3ead8)}
+.lm ul{position:absolute;inset-inline-end:0;top:calc(100% + 8px);z-index:80;list-style:none;margin:0;padding:6px;min-width:200px;max-height:75vh;overflow:auto;background:#141936;border:1px solid var(--line2,rgba(243,234,216,.24));border-radius:12px;box-shadow:0 14px 34px rgba(0,0,0,.45)}
+.lm li{margin:0;padding:0}
+.lm li a{display:block;padding:9px 12px;border-radius:8px;color:var(--ink,#f3ead8);white-space:nowrap;text-decoration:none;font-size:15px}
+.lm li a:hover,.lm li a:focus-visible{background:rgba(243,234,216,.12)}
+.lm li a[aria-current]{color:var(--lamp,#ffcf70);font-weight:600}
+.mt{max-width:1120px;margin:0 auto;padding:12px 24px}
+.mt p{margin:0;padding:10px 14px;border:1px solid var(--line2,rgba(243,234,216,.24));border-inline-start:4px solid var(--lamp,#ffcf70);border-radius:10px;background:rgba(255,207,112,.1);color:var(--ink,#f3ead8);font-size:15px;line-height:1.5}
+.mt a{text-decoration:underline;text-underline-offset:3px}
+</style>
+<script>document.addEventListener('keydown',function(e){if(e.key==='Escape'){var m=document.querySelector('.lm[open]');if(m){m.open=false;m.querySelector('summary').focus()}}});
+document.addEventListener('click',function(e){var m=document.querySelector('.lm[open]');if(m&&!m.contains(e.target))m.open=false});</script>
+<style id="lx">html:lang(ja){--serif:"Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif;--sans:-apple-system,"Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic",Meiryo,"Noto Sans JP",sans-serif}html:lang(ja) :is(h1,h2,h3,p,li){word-break:auto-phrase}html:lang(de) body,html:lang(ru) body,html:lang(hi) body{overflow-wrap:break-word;hyphens:auto}html:lang(de) :is(h1,h2,h3,h4,.btn,.card,li,td,th),html:lang(ru) :is(h1,h2,h3,h4,.btn,.card,li,td,th),html:lang(hi) :is(h1,h2,h3,h4,.btn,.card,li,td,th){overflow-wrap:break-word;hyphens:auto;min-width:0}html:lang(de) h1,html:lang(ru) h1,html:lang(de) h2,html:lang(ru) h2{font-size-adjust:none}</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "ja", "mainEntity": [{"@type": "Question", "name": "MacBookの電源を切らずにキーボードを掃除できますか？", "acceptedAnswer": {"@type": "Answer", "text": "アプリでキーをロックすれば、乾いた布かごくわずかに湿らせた布で拭けます。アルコールシートやエアダスターを使うときは、Appleの案内どおり、先に電源を切ってケーブルを外してください。"}}, {"@type": "Question", "name": "MacBookのキーボードにアルコールを使えますか？", "acceptedAnswer": {"@type": "Answer", "text": "はい。70%イソプロピルアルコールのシートで、やさしく拭きます。アルコールをキーにかけたり吹きつけたりせず、すき間に流れ込まないようにしてください。"}}, {"@type": "Question", "name": "赤ちゃん用おしりふきやガラスクリーナーは使えますか？", "acceptedAnswer": {"@type": "Answer", "text": "おしりふきは、Appleが認める製品の一覧にありません。少量の水をつけた布のほうが安全です。ガラスクリーナーは使わないでください。Appleはスプレーと溶剤を避けるよう求めています。"}}, {"@type": "Question", "name": "MacBookのキーがくっつくときは？", "acceptedAnswer": {"@type": "Answer", "text": "上で説明した3つの向きでエアダスターを試します。それでもくっつくなら、キーを無理に外さないでください。下の留め具は折れやすい部品です。Appleか正規サービスプロバイダに見てもらいましょう。"}}, {"@type": "Question", "name": "猫や子どもに触られないようにMacのキーボードをロックするには？", "acceptedAnswer": {"@type": "Answer", "text": "Dormerのロックは最長1分なので、この用途には向きません。KeyboardCleanToolはもっと長く使えますが、画面が暗くなります。席を離れるだけなら、ロック画面で十分です。"}}]}</script>
+</head>
+<body>
+
+<nav><div class="wrap">
+  <a class="brand" href="/ja/" aria-label="Dormer"><img src="/icon-64.png?v=2" alt="Dormer logo" width="32" height="32"><span>Dormer</span></a> <span class="sp"></span> <!--langmenu--><details class="lm"><summary aria-label="言語: 日本語">JA</summary><ul><li><a href="/ja/blog/clean-mac-keyboard/" lang="en" hreflang="en" onclick="try{localStorage.setItem('lang','en')}catch(e){}">English</a></li><li><a href="/fr/blog/clean-mac-keyboard/" lang="fr" hreflang="fr" onclick="try{localStorage.setItem('lang','fr')}catch(e){}">Français</a></li><li><a href="/de/blog/clean-mac-keyboard/" lang="de" hreflang="de" onclick="try{localStorage.setItem('lang','de')}catch(e){}">Deutsch</a></li><li><a href="/es/blog/clean-mac-keyboard/" lang="es" hreflang="es" onclick="try{localStorage.setItem('lang','es')}catch(e){}">Español</a></li><li><a href="/it/blog/clean-mac-keyboard/" lang="it" hreflang="it" onclick="try{localStorage.setItem('lang','it')}catch(e){}">Italiano</a></li><li><a href="/pt-br/blog/clean-mac-keyboard/" lang="pt-BR" hreflang="pt-BR" onclick="try{localStorage.setItem('lang','pt-BR')}catch(e){}">Português (Brasil)</a></li><li><a href="/ru/blog/clean-mac-keyboard/" lang="ru" hreflang="ru" onclick="try{localStorage.setItem('lang','ru')}catch(e){}">Русский</a></li><li><a href="/ja/blog/clean-mac-keyboard/" lang="ja" hreflang="ja" aria-current="true" onclick="try{localStorage.setItem('lang','ja')}catch(e){}">日本語</a></li><li><a href="/zh/blog/clean-mac-keyboard/" lang="zh-Hans" hreflang="zh-Hans" onclick="try{localStorage.setItem('lang','zh-Hans')}catch(e){}">简体中文</a></li><li><a href="/hi/blog/clean-mac-keyboard/" lang="hi" hreflang="hi" onclick="try{localStorage.setItem('lang','hi')}catch(e){}">हिन्दी</a></li><li><a href="/ar/blog/clean-mac-keyboard/" lang="ar" hreflang="ar" onclick="try{localStorage.setItem('lang','ar')}catch(e){}">العربية</a></li></ul></details><!--/langmenu--> <a class="navlink" href="/ja/blog/">ブログ</a> <a class="navlink" href="/ja/">ホーム</a>
+</div></nav>
+<header><div class="wrap narrow">
+  <h1>Macのキーボードを誤入力なしで掃除する方法</h1>
+  <p class="byline">Dormerチーム · <time datetime="2026-12-27">2026年12月27日</time></p>
+  <figure class="cover"><img src="/blog/clean-mac-keyboard/cover.jpg" alt="黒い画面に南京錠が表示されたMacBookのキーボードに布が置かれ、横にエアダスターがある" width="1260" height="720" fetchpriority="high"></figure>
+</div></header>
+<main class="wrap narrow doc">
+<section>
+<p>Macのキーボードを掃除するには、Macの電源を切って電源ケーブルを外し、エアダスターでくずを吹き飛ばしてから、少し湿らせた糸くずの出ない布でキーを拭きます。電源を切らずにさっと拭きたいだけなら、小さなアプリでキーボードをロックできます。このガイドでは、両方の方法、キーに使ってはいけないもの、布による誤入力を防ぐ無料アプリを紹介します。</p>
+
+<h2 id="tldr">要点</h2>
+<ul>
+<li>しっかり掃除するなら、Macの電源を切って電源ケーブルを外します。Appleもそうすすめています。</li>
+<li>柔らかくて糸くずの出ない布を使います。汚れや菌には、70%イソプロピルアルコールのシートを使います。漂白剤と過酸化水素は使いません。</li>
+<li>くずには、MacBookを75度に傾けて、左から右へエアダスターを吹きかけます。</li>
+<li>キーを押すとMacBookの電源が入ることがあります。さっと拭くだけなら、キーボードをロックするほうが簡単なことが多いです。</li>
+<li>macOSに掃除用のモードはありません。KeyboardCleanToolは無料です。私たちのアプリDormerには、30秒または60秒の無料ロックがあります。</li>
+</ul>
+<h2 id="table-of-contents">目次</h2>
+<ul>
+<li><a href="#need">Macのキーボード掃除に必要なものは？</a></li>
+<li><a href="#macbook">MacBookのキーボードを掃除する手順は？</a></li>
+<li><a href="#magic">Magic Keyboardを掃除するには？</a></li>
+<li><a href="#turns-on">掃除中にMacBookの電源が入るのはなぜ？</a></li>
+<li><a href="#lock">掃除のためにMacのキーボードをロックするには？</a></li>
+<li><a href="#dormer">Dormerのクリーニングロックの仕組みは？</a></li>
+<li><a href="#often">キーボードはどのくらいの頻度で掃除する？</a></li>
+<li><a href="#faq">よくある質問</a></li>
+<li><a href="#sources">出典</a></li>
+</ul>
+
+<h2 id="need">Macのキーボード掃除に必要なものは？</h2>
+<p>必要なものはわずかで、もう家にあるかもしれません。</p>
+<ul>
+<li>マイクロファイバーなど、柔らかくて糸くずの出ない布</li>
+<li>少量の水</li>
+<li>くずやほこり用の、ノズル付きエアダスター</li>
+<li>皮脂や菌用の、70%イソプロピルアルコールのシート</li>
+</ul>
+<p>キーボードなどの硬い表面には、75%エチルアルコールのシートとCloroxの除菌シートもAppleが認めています。Appleの<a href="https://support.apple.com/en-us/103258">お手入れガイド</a>では、ペーパータオル、研磨性のある布、エアロゾルスプレー、漂白剤、過酸化水素を含むものは使えません。液体をキーに直接吹きかけないでください。布につけて、しずくが垂れるなら絞ります。</p>
+
+<h2 id="macbook">MacBookのキーボードを掃除する手順は？</h2>
+<ol>
+<li>作業内容を保存し、MacBookの電源を切って、充電器とすべてのケーブルを外します。</li>
+<li>MacBookを75度に傾けて持ちます。完全な垂直にはしません。</li>
+<li>キーボードに左から右へエアダスターを吹きかけます。ノズルはキーから約1.5 cm離し、缶を逆さにしないでください。</li>
+<li>MacBookを右側面が下になるように回し、もう一度左から右へ吹きかけます。次に左側面を下にして同じことをします。</li>
+<li>湿らせた布でキーを拭きます。力を入れず、キーのすき間やポートに水分が入らないようにします。</li>
+<li>皮脂のついたキーはアルコールシートで拭き、全体が乾いてからMacの電源を入れます。</li>
+</ol>
+
+<figure><img src="/blog/clean-mac-keyboard/compressed-air.jpg" alt="大きく傾けたMacBookのキーボードから、エアダスターがくずを吹き飛ばしている。横にたたんだ布がある" width="1600" height="900" loading="lazy" decoding="async"></figure>
+
+<p>エアダスターの手順は、<a href="https://support.apple.com/en-us/102365">MacBookのキーボードに関するAppleのページ</a>によるものです。Appleは、2015年以降のMacBookまたは2016年以降のMacBook Proで、反応しないキーや感触が違うキーがある場合の手順として書いています。それでもキーが動かない場合、AppleはApple Storeか正規サービスプロバイダへの相談を案内しています。</p>
+
+<h2 id="magic">Magic Keyboardを掃除するには？</h2>
+<p>外付けキーボードはMacから切り離せるので、もっと簡単です。</p>
+<ol>
+<li>スイッチでキーボードの電源を切ります。取り外せる電池があれば抜き、ケーブルがあれば外します。</li>
+<li>水で軽く湿らせた、糸くずの出ない布で拭きます。</li>
+<li>乾いてから、もう一度電源を入れます。</li>
+</ol>
+<p>その間Macはつけたままで、押したキーは何も伝わりません。</p>
+
+<h2 id="turns-on">掃除中にMacBookの電源が入るのはなぜ？</h2>
+<p>最近のMacBookは、画面を開いた状態でどのキーを押しても起動することがあります。電源を切って拭き始めると、また画面がつきます。面倒なうえ、ログイン画面でキーを押すことになります。</p>
+<p>Appleは、画面を開いたときや電源につないだときにAppleシリコン搭載MacBookが起動しないようにする「ターミナル」のコマンドを公開しています。ただし、掃除には役立ちません。<a href="https://support.apple.com/en-us/120622">Appleのページ</a>には、キーボードとトラックパッドでは引き続き電源が入ると書かれています。<a href="https://eclecticlight.co/2025/02/03/how-to-change-lid-behaviour-on-macbook-air-and-pro/">The Eclectic Light Company</a>も、掃除について同じ点を指摘しています。</p>
+<p>拭いている間にMacBookが起動したら、終わってからもう一度電源を切ります。さっと拭くだけなら、電源を入れたままキーボードをロックする方法もあります。</p>
+
+<h2 id="lock">掃除のためにMacのキーボードをロックするには？</h2>
+<p>macOSにそのための設定はありません。いちばん近いのはロック画面です。Control-Command-Qを押すか、アップルメニュー &gt;「画面をロック」を選びます。アプリは守られますが、キーはパスワード欄に入力されます。<a href="https://www.howtogeek.com/814038/how-to-lock-your-macbook-keys-for-cleaning/">How-To Geekによると</a>、明るさと音量のキーも効いたままです。</p>
+<p>アプリなら、キーを実際にブロックできます。2026年12月27日に各開発元のページを確認しました。Dormerは私たちのアプリで、ほかの2つは試していません。</p>
+
+<div class="tbl"><table>
+<thead><tr><th>使うもの</th><th>ロックするもの</th><th>解除方法</th><th>価格</th></tr></thead>
+<tbody>
+<tr><td>ロック画面</td><td>アプリ。キー自体はロックしない</td><td>パスワードまたはTouch ID</td><td>標準で付属</td></tr>
+<tr><td><a href="https://folivora.ai/keyboardcleantool/">KeyboardCleanTool</a></td><td>キーボードとTouch Bar。必要ならトラックパッド、マウス、タッチディスプレイも</td><td>トラックパッドかマウスのボタンを長押し、またはタイマーを設定</td><td>無料</td></tr>
+<tr><td><a href="https://cleanupbuddy.app/">CleanupBuddy</a></td><td>キーボード、トラックパッドまたはマウス、タッチスクリーン</td><td>左右のCommandキーを長押し</td><td>2.99ドルから</td></tr>
+<tr><td><a href="/ja/">Dormer</a></td><td>キーボード、トラックパッド、マウス。画面は黒くなる</td><td>30秒または60秒後に自動、またはEscを2秒長押し</td><td>無料</td></tr>
+</tbody></table></div>
+
+<p>この機能だけのアプリがほしいなら、KeyboardCleanToolを選んでください。自分で設定しないかぎり時間制限がなく、最新のMacBook Proのタッチディスプレイにも対応しています。Dormerは、すでにノッチ用に使っている人や、必ず自動で終わるロックがほしい人に向いています。</p>
+
+<h2 id="dormer">Dormerのクリーニングロックの仕組みは？</h2>
+<p>すべての画面が黒くなり、中央にカウントダウンが表示され、キーボード、トラックパッド、マウスが反応しなくなります。黒い画面ではほこりや指紋がよく見えるので、画面も一緒に拭けます。</p>
+
+<figure><img src="/blog/clean-mac-keyboard/keyboard-locked.jpg" alt="黒い画面にカウントダウンの輪と南京錠が表示されたMacBook。布がキーボードを拭いている" width="1600" height="900" loading="lazy" decoding="async"></figure>
+
+<h3>オンにする方法</h3>
+<ol>
+<li>Dormerで「設定」を開き、「ツール」を選びます。</li>
+<li>「小さなツール」で<strong>クリーニングロック</strong>をオンにします。</li>
+<li>ロック時間を30秒か60秒から選びます。</li>
+<li>必要ならショートカットを追加します。最初は設定されていません。</li>
+</ol>
+
+<h3>開始する</h3>
+<p>ノッチの「ツール」タブを開き、<strong>掃除モード</strong>をクリックします。コマンドパレットを開いて「clean」と入力し、Returnキーを押す方法もあります。</p>
+<p>初回は、Dormerが「アクセシビリティ」の許可を求めます。アプリがキーをブロックするためにmacOSが必要とする許可です。macOS 27では、このリストの名前は「デバイスの制御とデータへのアクセス」です。許可がないとロックは始まりません。</p>
+
+<h3>できないこと</h3>
+<ul>
+<li>最長1分です。さっと拭くには足りますが、エアダスターを使う本格的な掃除には足りません。その場合はMacの電源を切ってください。</li>
+<li>Touch IDボタンは押さないでください。電源ボタンも兼ねていて、macOSが直接処理します。</li>
+<li>最新のMacBook Proのタッチディスプレイでは、このロックを試していません。</li>
+<li>DormerにはmacOS 14.2以降と、Appleシリコン搭載のMacが必要です。</li>
+</ul>
+<p>ロックに問題が起きても、操作できないままにはなりません。カウントダウンは表示中のウインドウとは別に動き、Dormerが終了すればキーボードはすぐに使えます。</p>
+
+<h2 id="often">キーボードはどのくらいの頻度で掃除する？</h2>
+<p>Appleは頻度を示していません。キーがてかったりべたついたりしたら拭き、くずが見えたりキーの感触が変わってきたりしたらエアダスターを使います。ただしAppleは、拭きすぎると表面を傷めるおそれがあると注意しています。机で食事をするなら、食後にさっと拭くと、くずがキーの下に入りにくくなります。</p>
+
+<h2 id="faq">よくある質問</h2>
+<h3>MacBookの電源を切らずにキーボードを掃除できますか？</h3>
+<p>アプリでキーをロックすれば、乾いた布かごくわずかに湿らせた布で拭けます。アルコールシートやエアダスターを使うときは、Appleの案内どおり、先に電源を切ってケーブルを外してください。</p>
+<h3>MacBookのキーボードにアルコールを使えますか？</h3>
+<p>はい。70%イソプロピルアルコールのシートで、やさしく拭きます。アルコールをキーにかけたり吹きつけたりせず、すき間に流れ込まないようにしてください。</p>
+<h3>赤ちゃん用おしりふきやガラスクリーナーは使えますか？</h3>
+<p>おしりふきは、Appleが認める製品の一覧にありません。少量の水をつけた布のほうが安全です。ガラスクリーナーは使わないでください。Appleはスプレーと溶剤を避けるよう求めています。</p>
+<h3>MacBookのキーがくっつくときは？</h3>
+<p>上で説明した3つの向きでエアダスターを試します。それでもくっつくなら、キーを無理に外さないでください。下の留め具は折れやすい部品です。Appleか正規サービスプロバイダに見てもらいましょう。</p>
+<h3>猫や子どもに触られないようにMacのキーボードをロックするには？</h3>
+<p>Dormerのロックは最長1分なので、この用途には向きません。KeyboardCleanToolはもっと長く使えますが、画面が暗くなります。席を離れるだけなら、ロック画面で十分です。</p>
+
+<h2 id="sources">出典</h2>
+<ul>
+<li><a href="https://support.apple.com/en-us/102365">MacBookやMacBook Proのキーボードのお手入れ方法、Appleサポート</a></li>
+<li><a href="https://support.apple.com/en-us/103258">Apple製品のお手入れ方法、Appleサポート</a></li>
+<li><a href="https://support.apple.com/en-us/120622">画面を開いたときや電源につないだときにMacノートブックが起動しないようにする、Appleサポート</a></li>
+<li><a href="https://folivora.ai/keyboardcleantool/">KeyboardCleanTool, folivora.AI</a></li>
+<li><a href="https://cleanupbuddy.app/">CleanupBuddy</a></li>
+</ul>
+<h2 id="related">関連ガイド</h2>
+<ul>
+<li><a href="/ja/blog/calls-mac-notch/">Macで通話：ノッチからiPhoneの着信に応答する方法</a></li>
+<li><a href="/ja/blog/copy-multiple-items-mac/">Macで複数の項目をコピーして順番にペーストする方法</a></li>
+<li><a href="/ja/blog/mac-menu-bar-productivity-apps/">Macのメニューバーで使える仕事効率化アプリ：用途別の8本</a></li>
+<li><a href="/ja/blog/mac-notch-music-player/">Macのノッチで使う音楽プレーヤー：5つのAppの比較と設定方法</a></li>
+<li><a href="/ja/blog/verification-codes-mac/">Macの確認コード：自動入力、コピー、困ったときの対処法</a></li>
+<li><a href="/ja/blog/ai-assistant-sees-screen-mac/">Mac の画面を見て答える AI アシスタント：5つの選択肢</a></li>
+<li><a href="/ja/blog/reply-to-messages-mac/">Macでメッセージに返信する方法4つ</a></li>
+<li><a href="/ja/blog/hide-the-notch-mac/">Macのノッチを隠す方法：使える5つのやり方</a></li>
+<li><a href="/ja/blog/listen-together-mac/">MacでSharePlay、Spotify Jamなどで一緒に聴く方法</a></li>
+<li><a href="/ja/blog/mac-weather-widget/">Mac 天気ウィジェット：デスクトップ、メニューバー、ノッチに天気を表示する</a></li>
+<li><a href="/ja/blog/mac-menu-bar-calendar/">Mac のメニューバーカレンダー：一日の予定をひと目で確認する方法</a></li>
+<li><a href="/ja/blog/mac-desktop-pets/">Macのデスクトップペット：無料アプリとノッチのペット</a></li>
+<li><a href="/ja/blog/mac-desktop-widgets/">Macのデスクトップウィジェット：追加して、いつも見えるようにする</a></li>
+<li><a href="/ja/blog/macbook-notch-customization/">MacBookのノッチをカスタマイズ：レイアウト、ウィジェット、色</a></li>
+<li><a href="/ja/blog/mac-timer-widget/">Macのタイマーウィジェット：残り時間をいつも見える場所に</a></li>
+<li><a href="/ja/blog/mac-file-shelf-airdrop/">Macのファイルシェルフ：ノッチからAirDropで送る</a></li>
+<li><a href="/ja/blog/mac-alt-tab/">Mac の Alt Tab：Windows のようにウインドウを切り替える</a></li>
+<li><a href="/ja/blog/mac-volume-mixer/">Mac音量ミキサー：アプリごとに音量を設定する</a></li>
+<li><a href="/ja/blog/copy-paste-history-mac/">Mac のクリップボード履歴: コピーした内容を確認する方法</a></li>
+</ul>
+
+<div class="cta"><p><strong>Dormerを無料で試す。</strong>Appleシリコン搭載でノッチのあるMacBook、macOS 14.2以降向けです。14日間のDormer Pro無料体験は、Dormerを初めて開いたときに始まります。アカウントもカードも不要です。</p><a class="btn" href="/ja/">Dormerを入手</a></div>
+</section>
+</main>
+<footer><div class="wrap">
+  <span>© 2026 Dormer</span> <a href="/ja/">Dormer に戻る</a> <a href="/ja/blog/">ブログ</a> <a href="/ja/compare/">ノッチ App を比較</a> <a href="/ja/changelog/">バージョン</a> <a href="/ja/privacy/">プライバシー</a> <a href="https://github.com/Zerdoxy741/dormer">GitHub</a>
+</div></footer>
+<script src="/price.js" defer></script>
+</body>
+</html>

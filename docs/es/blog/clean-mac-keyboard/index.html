@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Limpiar el teclado del Mac y bloquear sus teclas · Dormer</title>
+<meta name="description" content="Limpia el teclado del Mac como recomienda Apple, evita que tu MacBook se encienda mientras lo haces y bloquea las teclas gratis con la app adecuada.">
+<meta name="theme-color" content="#1b2147">
+<link rel="icon" href="/favicon.ico?v=3" sizes="48x48">
+<link rel="icon" href="/favicon-96.png?v=3" type="image/png" sizes="96x96">
+<link rel="icon" href="/logo.svg?v=3" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3">
+<link rel="canonical" href="https://dormernotch.com/es/blog/clean-mac-keyboard/">
+<link rel="alternate" hreflang="en" href="https://dormernotch.com/blog/clean-mac-keyboard/">
+<link rel="alternate" hreflang="fr" href="https://dormernotch.com/fr/blog/clean-mac-keyboard/">
+<link rel="alternate" hreflang="de" href="https://dormernotch.com/de/blog/clean-mac-keyboard/">
+<link rel="alternate" hreflang="es" href="https://dormernotch.com/es/blog/clean-mac-keyboard/">
+<link rel="alternate" hreflang="it" href="https://dormernotch.com/it/blog/clean-mac-keyboard/">
+<link rel="alternate" hreflang="pt-BR" href="https://dormernotch.com/pt-br/blog/clean-mac-keyboard/">
+<link rel="alternate" hreflang="ru" href="https://dormernotch.com/ru/blog/clean-mac-keyboard/">
+<link rel="alternate" hreflang="ja" href="https://dormernotch.com/ja/blog/clean-mac-keyboard/">
+<link rel="alternate" hreflang="zh-Hans" href="https://dormernotch.com/zh/blog/clean-mac-keyboard/">
+<link rel="alternate" hreflang="hi" href="https://dormernotch.com/hi/blog/clean-mac-keyboard/">
+<link rel="alternate" hreflang="ar" href="https://dormernotch.com/ar/blog/clean-mac-keyboard/">
+<link rel="alternate" hreflang="x-default" href="https://dormernotch.com/blog/clean-mac-keyboard/">
+<link rel="alternate" type="application/rss+xml" title="Blog de Dormer" href="https://dormernotch.com/blog/feed.xml">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Cómo limpiar el teclado del Mac sin escribir disparates">
+<meta property="og:description" content="Limpia el teclado del Mac como recomienda Apple, evita que tu MacBook se encienda mientras lo haces y bloquea las teclas gratis con la app adecuada.">
+<meta property="og:image" content="https://dormernotch.com/blog/clean-mac-keyboard/cover.jpg">
+<meta property="og:url" content="https://dormernotch.com/es/blog/clean-mac-keyboard/">
+<meta property="og:site_name" content="Dormer">
+<meta property="article:published_time" content="2026-12-27">
+<meta property="article:modified_time" content="2026-12-27">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Cómo limpiar el teclado del Mac sin escribir disparates", "description": "Limpia el teclado del Mac como recomienda Apple, evita que tu MacBook se encienda mientras lo haces y bloquea las teclas gratis con la app adecuada.", "image": "https://dormernotch.com/blog/clean-mac-keyboard/cover.jpg", "datePublished": "2026-12-27", "dateModified": "2026-12-27", "inLanguage": "es", "mainEntityOfPage": "https://dormernotch.com/es/blog/clean-mac-keyboard/", "author": {"@type": "Organization", "name": "Dormer", "url": "https://dormernotch.com/es/"}, "publisher": {"@type": "Organization", "name": "Dormer", "logo": {"@type": "ImageObject", "url": "https://dormernotch.com/icon.png"}}}]</script>
+<link rel="preload" href="/fonts/young-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/figtree-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/figtree-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<style>@font-face {font-family: 'Young Serif';font-style: normal;font-weight: 400;font-display: swap;src: url(/fonts/young-serif-latin-400-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}@font-face {font-family: 'Young Serif';font-style: normal;font-weight: 400;font-display: swap;src: url(/fonts/young-serif-latin-ext-400-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 400;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-400-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 400;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-ext-400-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 500;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-500-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 500;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-ext-500-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 600;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-600-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 600;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-ext-600-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 700;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-700-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 700;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-ext-700-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}</style>
+<style>
+:root{--sky:#1b2147;--sky2:#141936;--deep:#0f1330;--lamp:#ffcf70;--lamp-ink:#241c33;--ink:#f3ead8;--mist:#b3b8da;--faint:#8a91bb;--line:rgba(243,234,216,.13);--line2:rgba(243,234,216,.24);--serif:"Young Serif",Georgia,serif;--sans:"Figtree",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{overflow-x:clip;background:var(--deep);scrollbar-color:#6b4a5a var(--deep)}
+body{background:linear-gradient(180deg,var(--sky) 0,var(--sky) 900px,var(--sky2) 2200px,var(--deep) 100%);color:var(--ink);font:17px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
+::selection{background:var(--lamp);color:var(--lamp-ink)}
+:focus-visible{outline:2px solid var(--lamp);outline-offset:3px;border-radius:6px}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+.narrow{max-width:820px}
+nav{position:sticky;top:0;z-index:5;background:rgba(27,33,71,.94);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:16px;height:64px}
+.brand{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-size:21px}
+.brand img{width:30px;height:30px;border-radius:8px}
+.sp{margin-left:auto}
+.lang{display:inline-block;border:1px solid var(--line2);border-radius:8px;padding:4px 9px;font-size:13px;font-weight:600;color:var(--mist)}
+.lang:hover{color:var(--ink);border-color:var(--ink)}
+.navlink{font-size:15px;font-weight:600;color:var(--mist)}
+.navlink:hover,.navlink[aria-current]{color:var(--lamp)}
+.btn{display:inline-flex;align-items:center;gap:9px;border-radius:12px;padding:14px 22px;font-weight:600;font-size:16px;background:var(--lamp);color:var(--lamp-ink);transition:background .2s,box-shadow .2s}
+.btn:hover{background:#ffdb8f;box-shadow:0 10px 28px -8px rgba(255,207,112,.55)}
+.btn.sm{padding:9px 15px;font-size:14.5px;border-radius:10px}
+header{padding:84px 0 20px}
+h1,h2{font-family:var(--serif);font-weight:400;letter-spacing:-.012em;text-wrap:balance}
+h1{font-size:clamp(38px,5.8vw,68px);line-height:1.02;max-width:16ch}
+.lead{color:var(--mist);font-size:19px;margin-top:20px;max-width:62ch}
+section{padding:56px 0}
+h2{font-size:clamp(28px,3.4vw,38px);line-height:1.12;margin-bottom:22px}
+footer{border-top:1px solid var(--line);padding:30px 0 44px;font-size:14.5px;color:var(--faint)}
+footer .wrap{display:flex;gap:20px;flex-wrap:wrap}
+footer a:hover{color:var(--ink)}
+.doc h2{margin-top:44px}.doc h2:first-child{margin-top:0}.doc h3{font-size:18px;font-weight:600;margin-top:22px}
+.doc p,.doc li{color:var(--mist);max-width:68ch}.doc p+p{margin-top:12px}.doc ul{margin:10px 0 0 22px}.doc li{margin-top:6px}
+.doc strong{color:var(--ink);font-weight:600}.doc a{text-decoration:underline;text-underline-offset:3px}.doc a:hover{color:var(--ink)}
+.doc code{font-size:14px;background:rgba(243,234,216,.08);border-radius:6px;padding:2px 6px;word-break:break-all}
+.doc pre{background:rgba(243,234,216,.06);border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-top:10px;overflow-x:auto;font-size:14px;color:var(--ink)}
+.updated{color:var(--faint);font-size:14px;margin-top:14px}
+.rel{border-top:1px solid var(--line);padding-top:22px;margin-top:26px}.rel:first-of-type{border-top:0;margin-top:0;padding-top:0}
+.rel h3{margin-top:0;font-family:var(--serif);font-weight:400;font-size:24px}.rel .when{color:var(--faint);font-size:14px;margin-top:2px}
+.rel h4{margin:18px 0 6px;font-size:16px;font-weight:600;color:var(--lamp)}
+.rel .sum{color:var(--faint);font-size:13.5px;margin-top:10px}
+@media (max-width:640px){header{padding-top:56px}.wrap{padding:0 18px}.brand span{display:none}nav .wrap{gap:12px}}
+.doc h2{scroll-margin-top:80px}.doc ol{margin:10px 0 0 22px}.doc ol li{padding-left:4px}
+.doc figure{margin:28px 0 0}.doc figure img,.cover img{display:block;width:100%;height:auto;border-radius:14px;border:1px solid var(--line)}
+.cover{margin:26px 0 8px}.byline{color:var(--faint);font-size:14px;margin-top:14px}
+.cta{margin-top:44px;padding:22px 24px;border:1px solid var(--line);border-radius:14px;background:rgba(243,234,216,.04)}
+.cta p{margin:0}.cta a.btn{display:inline-block;margin-top:14px;background:var(--lamp,#ffcf70);color:#1b2147;font-weight:600;
+text-decoration:none;padding:10px 18px;border-radius:10px}.cta a.btn:hover{color:#1b2147;filter:brightness(1.05)}
+.posts{list-style:none;margin:0!important;padding:0}.posts li{border-top:1px solid var(--line);padding:22px 0;margin:0!important;max-width:none}
+.posts li:first-child{border-top:0;padding-top:0}.posts a{text-decoration:none!important;color:var(--ink);font-family:var(--serif);font-size:24px;line-height:1.25}
+.doc table{width:100%;border-collapse:collapse;margin-top:18px;font-size:15px}.doc th,.doc td{text-align:left;vertical-align:top;padding:10px 12px;border-bottom:1px solid var(--line)}
+.doc th{color:var(--ink);font-weight:600;border-bottom-color:var(--line2)}.doc .tbl{overflow-x:auto}
+.posts a:hover{text-decoration:underline!important}.posts p{margin-top:6px}.posts .when{color:var(--faint);font-size:14px;margin-top:6px}
+</style>
+<style id="lm-css">
+.lm{position:relative;font-size:13px;font-family:inherit}
+.lm summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:7px;border:1px solid var(--line2,rgba(243,234,216,.24));border-radius:8px;padding:4px 9px;font-weight:600;color:var(--mist,#b3b8da);user-select:none}
+.lm summary::-webkit-details-marker{display:none}
+.lm summary::after{content:"";width:5px;height:5px;border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(45deg) translateY(-2px)}
+.lm summary:hover,.lm[open] summary{color:var(--ink,#f3ead8);border-color:var(--ink,#f3ead8)}
+.lm ul{position:absolute;inset-inline-end:0;top:calc(100% + 8px);z-index:80;list-style:none;margin:0;padding:6px;min-width:200px;max-height:75vh;overflow:auto;background:#141936;border:1px solid var(--line2,rgba(243,234,216,.24));border-radius:12px;box-shadow:0 14px 34px rgba(0,0,0,.45)}
+.lm li{margin:0;padding:0}
+.lm li a{display:block;padding:9px 12px;border-radius:8px;color:var(--ink,#f3ead8);white-space:nowrap;text-decoration:none;font-size:15px}
+.lm li a:hover,.lm li a:focus-visible{background:rgba(243,234,216,.12)}
+.lm li a[aria-current]{color:var(--lamp,#ffcf70);font-weight:600}
+.mt{max-width:1120px;margin:0 auto;padding:12px 24px}
+.mt p{margin:0;padding:10px 14px;border:1px solid var(--line2,rgba(243,234,216,.24));border-inline-start:4px solid var(--lamp,#ffcf70);border-radius:10px;background:rgba(255,207,112,.1);color:var(--ink,#f3ead8);font-size:15px;line-height:1.5}
+.mt a{text-decoration:underline;text-underline-offset:3px}
+</style>
+<script>document.addEventListener('keydown',function(e){if(e.key==='Escape'){var m=document.querySelector('.lm[open]');if(m){m.open=false;m.querySelector('summary').focus()}}});
+document.addEventListener('click',function(e){var m=document.querySelector('.lm[open]');if(m&&!m.contains(e.target))m.open=false});</script>
+<style id="lx">html:lang(de) body,html:lang(ru) body,html:lang(hi) body{overflow-wrap:break-word;hyphens:auto}html:lang(de) :is(h1,h2,h3,h4,.btn,.card,li,td,th),html:lang(ru) :is(h1,h2,h3,h4,.btn,.card,li,td,th),html:lang(hi) :is(h1,h2,h3,h4,.btn,.card,li,td,th){overflow-wrap:break-word;hyphens:auto;min-width:0}html:lang(de) h1,html:lang(ru) h1,html:lang(de) h2,html:lang(ru) h2{font-size-adjust:none}</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "es", "mainEntity": [{"@type": "Question", "name": "¿Puedo limpiar el teclado de mi MacBook sin apagarlo?", "acceptedAnswer": {"@type": "Answer", "text": "Puedes pasar un paño seco o apenas húmedo si una app bloquea las teclas. Con toallitas de alcohol o aire comprimido, sigue el consejo de Apple: primero apaga y desenchufa."}}, {"@type": "Question", "name": "¿Puedo usar alcohol en el teclado de un MacBook?", "acceptedAnswer": {"@type": "Answer", "text": "Sí, con una toallita de alcohol isopropílico al 70 % y con suavidad. No viertas ni rocíes alcohol sobre las teclas, y no dejes que se cuele entre ellas."}}, {"@type": "Question", "name": "¿Puedo usar toallitas de bebé o limpiacristales?", "acceptedAnswer": {"@type": "Answer", "text": "Apple no incluye las toallitas de bebé entre los productos que acepta, así que un paño con un poco de agua es más seguro. Descarta el limpiacristales: Apple pide evitar los aerosoles y los disolventes."}}, {"@type": "Question", "name": "¿Cómo arreglo una tecla pegajosa en un MacBook?", "acceptedAnswer": {"@type": "Answer", "text": "Prueba con aire comprimido en las tres posiciones descritas arriba. Si la tecla sigue pegada, no la arranques, porque los enganches de debajo se rompen con facilidad. Llévala a revisar a Apple o a un proveedor de servicios autorizado."}}, {"@type": "Question", "name": "¿Cómo bloqueo el teclado del Mac si tengo un gato o un niño?", "acceptedAnswer": {"@type": "Answer", "text": "El bloqueo de Dormer dura un minuto como máximo, así que no está pensado para eso. KeyboardCleanTool puede seguir activo más tiempo, pero oscurece la pantalla. Para alejarte de la mesa, basta con bloquear la pantalla."}}]}</script>
+</head>
+<body>
+
+<nav><div class="wrap">
+  <a class="brand" href="/es/" aria-label="Dormer"><img src="/icon-64.png?v=2" alt="Dormer logo" width="32" height="32"><span>Dormer</span></a> <span class="sp"></span> <!--langmenu--><details class="lm"><summary aria-label="Idioma: Español">ES</summary><ul><li><a href="/es/blog/clean-mac-keyboard/" lang="en" hreflang="en" onclick="try{localStorage.setItem('lang','en')}catch(e){}">English</a></li><li><a href="/fr/blog/clean-mac-keyboard/" lang="fr" hreflang="fr" onclick="try{localStorage.setItem('lang','fr')}catch(e){}">Français</a></li><li><a href="/de/blog/clean-mac-keyboard/" lang="de" hreflang="de" onclick="try{localStorage.setItem('lang','de')}catch(e){}">Deutsch</a></li><li><a href="/es/blog/clean-mac-keyboard/" lang="es" hreflang="es" aria-current="true" onclick="try{localStorage.setItem('lang','es')}catch(e){}">Español</a></li><li><a href="/it/blog/clean-mac-keyboard/" lang="it" hreflang="it" onclick="try{localStorage.setItem('lang','it')}catch(e){}">Italiano</a></li><li><a href="/pt-br/blog/clean-mac-keyboard/" lang="pt-BR" hreflang="pt-BR" onclick="try{localStorage.setItem('lang','pt-BR')}catch(e){}">Português (Brasil)</a></li><li><a href="/ru/blog/clean-mac-keyboard/" lang="ru" hreflang="ru" onclick="try{localStorage.setItem('lang','ru')}catch(e){}">Русский</a></li><li><a href="/ja/blog/clean-mac-keyboard/" lang="ja" hreflang="ja" onclick="try{localStorage.setItem('lang','ja')}catch(e){}">日本語</a></li><li><a href="/zh/blog/clean-mac-keyboard/" lang="zh-Hans" hreflang="zh-Hans" onclick="try{localStorage.setItem('lang','zh-Hans')}catch(e){}">简体中文</a></li><li><a href="/hi/blog/clean-mac-keyboard/" lang="hi" hreflang="hi" onclick="try{localStorage.setItem('lang','hi')}catch(e){}">हिन्दी</a></li><li><a href="/ar/blog/clean-mac-keyboard/" lang="ar" hreflang="ar" onclick="try{localStorage.setItem('lang','ar')}catch(e){}">العربية</a></li></ul></details><!--/langmenu--> <a class="navlink" href="/es/blog/">Blog</a> <a class="navlink" href="/es/">Inicio</a>
+</div></nav>
+<header><div class="wrap narrow">
+  <h1>Cómo limpiar el teclado del Mac sin escribir disparates</h1>
+  <p class="byline">Por el equipo de Dormer · <time datetime="2026-12-27">27 de diciembre de 2026</time></p>
+  <figure class="cover"><img src="/blog/clean-mac-keyboard/cover.jpg" alt="Un paño sobre el teclado de un MacBook cuya pantalla negra muestra un candado, con un bote de aire comprimido al lado" width="1260" height="720" fetchpriority="high"></figure>
+</div></header>
+<main class="wrap narrow doc">
+<section>
+<p>Para limpiar el teclado de un Mac, apaga el Mac, desenchúfalo, saca las migas con aire comprimido y pasa por las teclas un paño sin pelusa ligeramente húmedo. Si solo quieres pasar un paño rápido sin apagarlo todo, una pequeña app puede bloquear el teclado. Esta guía explica las dos formas, qué no debe tocar las teclas y las apps gratuitas que evitan que el paño escriba.</p>
+
+<h2 id="tldr">En resumen</h2>
+<ul>
+<li>Para una limpieza de verdad, apaga el Mac y desenchúfalo. Es lo que recomienda Apple.</li>
+<li>Usa un paño suave sin pelusa. Para manchas o gérmenes, usa una toallita con alcohol isopropílico al 70 %. Nada de lejía ni de agua oxigenada.</li>
+<li>Para las migas, sujeta el MacBook a 75 grados y aplica aire comprimido de izquierda a derecha.</li>
+<li>Pulsar una tecla puede volver a encender un MacBook. Para una pasada rápida, suele ser más fácil bloquear el teclado.</li>
+<li>macOS no tiene modo de limpieza. KeyboardCleanTool es gratis. Dormer, nuestra app, tiene un bloqueo gratuito de 30 o 60 segundos.</li>
+</ul>
+<h2 id="table-of-contents">Índice</h2>
+<ul>
+<li><a href="#need">¿Qué necesitas para limpiar el teclado de un Mac?</a></li>
+<li><a href="#macbook">¿Cómo se limpia el teclado de un MacBook, paso a paso?</a></li>
+<li><a href="#magic">¿Cómo se limpia un Magic Keyboard?</a></li>
+<li><a href="#turns-on">¿Por qué se enciende tu MacBook mientras lo limpias?</a></li>
+<li><a href="#lock">¿Cómo se bloquea el teclado de un Mac para limpiarlo?</a></li>
+<li><a href="#dormer">¿Cómo funciona el bloqueo para limpiar en Dormer?</a></li>
+<li><a href="#often">¿Cada cuánto deberías limpiar el teclado?</a></li>
+<li><a href="#faq">Preguntas frecuentes</a></li>
+<li><a href="#sources">Fuentes</a></li>
+</ul>
+
+<h2 id="need">¿Qué necesitas para limpiar el teclado de un Mac?</h2>
+<p>Necesitas muy poco, y quizá ya lo tengas en casa:</p>
+<ul>
+<li>un paño suave sin pelusa, por ejemplo de microfibra;</li>
+<li>un poco de agua;</li>
+<li>un bote de aire comprimido con su cánula, para las migas y el polvo;</li>
+<li>toallitas con alcohol isopropílico al 70 %, para la grasa y los gérmenes.</li>
+</ul>
+<p>Apple también acepta toallitas con alcohol etílico al 75 % y toallitas desinfectantes Clorox en superficies duras como el teclado. Su <a href="https://support.apple.com/en-us/103258">guía de limpieza</a> descarta el papel de cocina, los paños abrasivos, los aerosoles, la lejía y cualquier producto con agua oxigenada. Nunca rocíes líquido sobre las teclas. Ponlo en el paño y escúrrelo si gotea.</p>
+
+<h2 id="macbook">¿Cómo se limpia el teclado de un MacBook, paso a paso?</h2>
+<ol>
+<li>Guarda tu trabajo, apaga el MacBook y desconecta el cargador y todos los cables.</li>
+<li>Sujeta el MacBook a 75 grados, es decir, no del todo vertical.</li>
+<li>Aplica aire comprimido sobre el teclado de izquierda a derecha. Mantén la cánula a unos 1,5 cm de las teclas y no pongas el bote boca abajo.</li>
+<li>Gira el MacBook sobre su lado derecho y aplica aire otra vez de izquierda a derecha. Después haz lo mismo sobre su lado izquierdo.</li>
+<li>Pasa el paño húmedo por las teclas. Hazlo con suavidad y mantén la humedad lejos de los huecos entre las teclas y de los puertos.</li>
+<li>Para las teclas grasientas, usa una toallita con alcohol y deja que todo se seque antes de encender el Mac.</li>
+</ol>
+
+<figure><img src="/blog/clean-mac-keyboard/compressed-air.jpg" alt="Un MacBook muy inclinado mientras un bote de aire comprimido saca las migas del teclado, junto a un paño doblado" width="1600" height="900" loading="lazy" decoding="async"></figure>
+
+<p>Los pasos con aire comprimido vienen de <a href="https://support.apple.com/en-us/102365">la página de Apple sobre los teclados de MacBook</a>. Apple los escribió para una tecla que no responde o que se nota distinta de las demás, en un MacBook de 2015 o posterior o un MacBook Pro de 2016 o posterior. Si una tecla sigue sin funcionar, Apple te remite a una Apple Store o a un proveedor de servicios autorizado.</p>
+
+<h2 id="magic">¿Cómo se limpia un Magic Keyboard?</h2>
+<p>Un teclado externo es más fácil, porque puedes desconectarlo del Mac:</p>
+<ol>
+<li>Apaga el teclado con su interruptor. Si lleva pilas extraíbles, quítalas. Si tiene cable, desconéctalo.</li>
+<li>Límpialo con un paño sin pelusa ligeramente humedecido con agua.</li>
+<li>Déjalo secar y vuelve a encenderlo.</li>
+</ol>
+<p>Tu Mac sigue encendido todo el tiempo y no le llega nada de lo que pulsas.</p>
+
+<h2 id="turns-on">¿Por qué se enciende tu MacBook mientras lo limpias?</h2>
+<p>En los MacBook recientes, cualquier tecla puede arrancar el ordenador cuando la tapa está abierta. Lo apagas, empiezas a limpiar y la pantalla vuelve a encenderse. Es molesto, y acabas pulsando teclas en la pantalla de inicio de sesión.</p>
+<p>Apple tiene un comando de Terminal que evita que un MacBook con chip de Apple arranque al abrir la tapa o al enchufarlo. Aquí no ayuda. <a href="https://support.apple.com/en-us/120622">La página de Apple</a> dice que el teclado y el trackpad pueden seguir encendiendo el Mac, y <a href="https://eclecticlight.co/2025/02/03/how-to-change-lid-behaviour-on-macbook-air-and-pro/">The Eclectic Light Company</a> hace la misma observación sobre la limpieza.</p>
+<p>Si tu MacBook arranca mientras lo limpias, apágalo de nuevo al terminar. Para una pasada rápida, también puedes dejarlo encendido y bloquear el teclado.</p>
+
+<h2 id="lock">¿Cómo se bloquea el teclado de un Mac para limpiarlo?</h2>
+<p>macOS no tiene ningún ajuste para esto. Lo más parecido es la pantalla bloqueada: pulsa Control-Comando-Q o elige menú Apple &gt; Bloquear pantalla. Tus apps están a salvo, pero las teclas siguen escribiendo en el campo de la contraseña, y <a href="https://www.howtogeek.com/814038/how-to-lock-your-macbook-keys-for-cleaning/">How-To Geek señala</a> que las teclas de brillo y volumen siguen funcionando.</p>
+<p>Una app puede bloquear las teclas de verdad. Leímos las páginas de los desarrolladores el 27 de diciembre de 2026. Dormer es nuestra app, y no hemos probado las otras dos.</p>
+
+<div class="tbl"><table>
+<thead><tr><th>Qué usas</th><th>Qué bloquea</th><th>Cómo se desbloquea</th><th>Precio</th></tr></thead>
+<tbody>
+<tr><td>Pantalla bloqueada</td><td>Tus apps, pero no las teclas en sí</td><td>Contraseña o Touch ID</td><td>Incluido</td></tr>
+<tr><td><a href="https://folivora.ai/keyboardcleantool/">KeyboardCleanTool</a></td><td>Teclado y Touch Bar, y también trackpad, ratón y pantalla táctil si quieres</td><td>Mantener pulsado un botón del trackpad o del ratón, o poner un temporizador</td><td>Gratis</td></tr>
+<tr><td><a href="https://cleanupbuddy.app/">CleanupBuddy</a></td><td>Teclado, trackpad o ratón, y pantalla táctil</td><td>Mantener pulsadas las dos teclas Comando</td><td>Desde 2,99 $</td></tr>
+<tr><td><a href="/es/">Dormer</a></td><td>Teclado, trackpad y ratón, con las pantallas en negro</td><td>Solo, a los 30 o 60 segundos, o manteniendo Escape 2 segundos</td><td>Gratis</td></tr>
+</tbody></table></div>
+
+<p>Si quieres una app que solo haga esto, elige KeyboardCleanTool. No tiene límite de tiempo salvo que lo pongas tú, y cubre la pantalla táctil del último MacBook Pro. Dormer te conviene si ya lo usas para el notch o si quieres un bloqueo que siempre termine solo.</p>
+
+<h2 id="dormer">¿Cómo funciona el bloqueo para limpiar en Dormer?</h2>
+<p>Todas las pantallas se ponen en negro, aparece una cuenta atrás en el centro, y el teclado, el trackpad y el ratón dejan de responder. El polvo y las huellas se ven bien en una pantalla negra, así que puedes limpiarla también.</p>
+
+<figure><img src="/blog/clean-mac-keyboard/keyboard-locked.jpg" alt="Un MacBook con la pantalla negra, un anillo de cuenta atrás y un candado, mientras un paño limpia el teclado" width="1600" height="900" loading="lazy" decoding="async"></figure>
+
+<h3>Actívalo</h3>
+<ol>
+<li>En Dormer, abre Ajustes y luego Herramientas.</li>
+<li>En Pequeñas herramientas, activa <strong>Bloqueo para limpiar</strong>.</li>
+<li>Elige la duración del bloqueo: 30 o 60 segundos.</li>
+<li>Añade un atajo si quieres. Por defecto no hay ninguno.</li>
+</ol>
+
+<h3>Iniciarlo</h3>
+<p>Abre la pestaña Herramientas en el notch y haz clic en <strong>Modo limpieza</strong>. También puedes abrir la paleta de comandos, escribir «clean» y pulsar Retorno.</p>
+<p>La primera vez, Dormer pide el permiso de Accesibilidad, que macOS exige para que una app pueda bloquear teclas. En macOS 27, esta lista se llama Control de dispositivos y acceso a datos. Sin él, el bloqueo no empieza.</p>
+
+<h3>Lo que no puede hacer</h3>
+<ul>
+<li>Un minuto como máximo. Basta para pasar un paño, pero no para una limpieza completa con aire comprimido. Para eso, apaga el Mac.</li>
+<li>No pulses el botón Touch ID. También es el botón de encendido, y lo gestiona el propio macOS.</li>
+<li>No hemos probado el bloqueo en la pantalla táctil del último MacBook Pro.</li>
+<li>Dormer necesita macOS 14.2 o posterior y un Mac con chip de Apple.</li>
+</ul>
+<p>Si el bloqueo falla alguna vez, no te quedas atrapado. La cuenta atrás funciona aparte de las ventanas que ves y, si Dormer se cierra, el teclado vuelve al instante.</p>
+
+<h2 id="often">¿Cada cuánto deberías limpiar el teclado?</h2>
+<p>Apple no da ninguna frecuencia. Limpia las teclas cuando brillen o estén grasientas, y usa aire comprimido cuando veas migas o cuando una tecla empiece a notarse distinta. Apple sí advierte de que limpiar en exceso puede dañar la superficie. Si comes en tu mesa, una pasada rápida después evita que las migas se cuelen bajo las teclas.</p>
+
+<h2 id="faq">Preguntas frecuentes</h2>
+<h3>¿Puedo limpiar el teclado de mi MacBook sin apagarlo?</h3>
+<p>Puedes pasar un paño seco o apenas húmedo si una app bloquea las teclas. Con toallitas de alcohol o aire comprimido, sigue el consejo de Apple: primero apaga y desenchufa.</p>
+<h3>¿Puedo usar alcohol en el teclado de un MacBook?</h3>
+<p>Sí, con una toallita de alcohol isopropílico al 70 % y con suavidad. No viertas ni rocíes alcohol sobre las teclas, y no dejes que se cuele entre ellas.</p>
+<h3>¿Puedo usar toallitas de bebé o limpiacristales?</h3>
+<p>Apple no incluye las toallitas de bebé entre los productos que acepta, así que un paño con un poco de agua es más seguro. Descarta el limpiacristales: Apple pide evitar los aerosoles y los disolventes.</p>
+<h3>¿Cómo arreglo una tecla pegajosa en un MacBook?</h3>
+<p>Prueba con aire comprimido en las tres posiciones descritas arriba. Si la tecla sigue pegada, no la arranques, porque los enganches de debajo se rompen con facilidad. Llévala a revisar a Apple o a un proveedor de servicios autorizado.</p>
+<h3>¿Cómo bloqueo el teclado del Mac si tengo un gato o un niño?</h3>
+<p>El bloqueo de Dormer dura un minuto como máximo, así que no está pensado para eso. KeyboardCleanTool puede seguir activo más tiempo, pero oscurece la pantalla. Para alejarte de la mesa, basta con bloquear la pantalla.</p>
+
+<h2 id="sources">Fuentes</h2>
+<ul>
+<li><a href="https://support.apple.com/en-us/102365">Cómo limpiar el teclado de tu MacBook o MacBook Pro, Soporte técnico de Apple</a></li>
+<li><a href="https://support.apple.com/en-us/103258">Cómo limpiar tus productos Apple, Soporte técnico de Apple</a></li>
+<li><a href="https://support.apple.com/en-us/120622">Evitar que un portátil Mac se encienda al abrir la tapa o al enchufarlo, Soporte técnico de Apple</a></li>
+<li><a href="https://folivora.ai/keyboardcleantool/">KeyboardCleanTool, folivora.AI</a></li>
+<li><a href="https://cleanupbuddy.app/">CleanupBuddy</a></li>
+</ul>
+<h2 id="related">Guías relacionadas</h2>
+<ul>
+<li><a href="/es/blog/calls-mac-notch/">Llamadas en Mac: cómo contestar tu iPhone desde el notch</a></li>
+<li><a href="/es/blog/copy-multiple-items-mac/">Cómo copiar varios elementos en el Mac y pegarlos en orden</a></li>
+<li><a href="/es/blog/mac-menu-bar-productivity-apps/">Apps de productividad para la barra de menús del Mac: 8 opciones según su uso</a></li>
+<li><a href="/es/blog/mac-notch-music-player/">Reproductor de música en el notch del Mac: 5 apps comparadas y cómo configurarlo</a></li>
+<li><a href="/es/blog/verification-codes-mac/">Códigos de verificación en Mac: rellenarlos, copiarlos y arreglarlos</a></li>
+<li><a href="/es/blog/ai-assistant-sees-screen-mac/">Un asistente de IA que ve tu pantalla en Mac: 5 opciones</a></li>
+<li><a href="/es/blog/reply-to-messages-mac/">Cómo responder a mensajes en el Mac: 4 formas</a></li>
+<li><a href="/es/blog/hide-the-notch-mac/">Cómo ocultar el notch en un Mac: 5 formas que funcionan</a></li>
+<li><a href="/es/blog/listen-together-mac/">Escuchar música juntos en Mac: SharePlay, Spotify Jam y más</a></li>
+<li><a href="/es/blog/mac-weather-widget/">Widget del tiempo para Mac: escritorio, barra de menús y notch</a></li>
+<li><a href="/es/blog/mac-menu-bar-calendar/">Calendario en la barra de menús del Mac: ve tu día de un vistazo</a></li>
+<li><a href="/es/blog/mac-desktop-pets/">Mascotas de escritorio para Mac: apps gratis y una mascota en tu notch</a></li>
+<li><a href="/es/blog/mac-desktop-widgets/">Widgets en el escritorio del Mac: añádelos y tenlos a la vista</a></li>
+<li><a href="/es/blog/macbook-notch-customization/">Personalizar el notch del MacBook: disposiciones, widgets y colores</a></li>
+<li><a href="/es/blog/mac-timer-widget/">Widget de temporizador para Mac: la cuenta atrás a la vista</a></li>
+<li><a href="/es/blog/mac-file-shelf-airdrop/">Estante de archivos para Mac: AirDrop desde el notch</a></li>
+<li><a href="/es/blog/mac-alt-tab/">Alt Tab en Mac: cambia de ventana como en Windows</a></li>
+<li><a href="/es/blog/mac-volume-mixer/">Mezclador de volumen para Mac: ajusta el volumen de cada app</a></li>
+<li><a href="/es/blog/copy-paste-history-mac/">Historial del portapapeles en Mac: cómo ver lo que copiaste</a></li>
+</ul>
+
+<div class="cta"><p><strong>Prueba Dormer gratis.</strong> Para MacBook con chip de Apple y notch, con macOS 14.2 o posterior. La prueba de 14 días de Dormer Pro empieza al abrir Dormer por primera vez. Sin cuenta, sin tarjeta.</p><a class="btn" href="/es/">Consigue Dormer</a></div>
+</section>
+</main>
+<footer><div class="wrap">
+  <span>© 2026 Dormer</span> <a href="/es/">Volver a Dormer</a> <a href="/es/blog/">Blog</a> <a href="/es/compare/">Comparar apps para el notch</a> <a href="/es/changelog/">Versiones</a> <a href="/es/privacy/">Privacidad</a> <a href="https://github.com/Zerdoxy741/dormer">GitHub</a>
+</div></footer>
+<script src="/price.js" defer></script>
+</body>
+</html>
