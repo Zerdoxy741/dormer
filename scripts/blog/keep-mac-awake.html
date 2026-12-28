@@ -1,0 +1,115 @@
+<p>To keep your Mac awake, open System Settings and turn on the option that stops automatic sleep while the display is off. On a MacBook it's under Battery, then Options. For a single task, a Terminal command called caffeinate or a small menu bar app does the job and ends when you're finished. This guide covers all three ways, and what happens when you close the lid.</p>
+
+<h2 id="tldr">TL;DR</h2>
+<ul>
+<li>On a MacBook, turn on "Prevent automatic sleeping on power adapter when the display is off" in System Settings, Battery, Options. It works only while plugged in.</li>
+<li>On a desktop Mac, the same kind of switch is in System Settings, Energy.</li>
+<li>In Terminal, <code>caffeinate -di</code> keeps the Mac and its screen awake until you press Control-C.</li>
+<li>KeepingYouAwake and Amphetamine are free. Dormer, our app, has a free keep-awake mode in the notch.</li>
+<li>Closing a MacBook's lid puts it to sleep. The exception Apple supports is an external display with power, a keyboard and a mouse.</li>
+</ul>
+
+<h2 id="settings">How do you stop your Mac from sleeping in System Settings?</h2>
+<p>Use this if your Mac should stay awake every day, for example to share files or run a backup at night. Apple describes the options in its <a href="https://support.apple.com/guide/mac-help/set-sleep-and-wake-settings-mchle41a6ccd/mac">guide to sleep and wake settings</a>. Some of them may be missing, depending on your Mac.</p>
+
+<h3>On a MacBook</h3>
+<ol>
+<li>Choose Apple menu, then System Settings.</li>
+<li>Click Battery in the sidebar, then click Options.</li>
+<li>Turn on <strong>Prevent automatic sleeping on power adapter when the display is off</strong>.</li>
+</ol>
+<p>The screen can still turn off, but the Mac keeps working. On battery, the switch has no effect.</p>
+
+<h3>On an iMac, Mac mini or Mac Studio</h3>
+<ol>
+<li>Choose Apple menu, then System Settings.</li>
+<li>Click Energy in the sidebar.</li>
+<li>Turn on <strong>Prevent automatic sleeping when the display is off</strong>.</li>
+</ol>
+
+<h3>Keep the screen on longer</h3>
+<p>The display has its own timer. Open System Settings, then Lock Screen. There you can change "Turn display off on battery when inactive" and "Turn display off on power adapter when inactive". A longer delay uses more power, so put it back once your long read or presentation is over.</p>
+
+<h2 id="caffeinate">How do you use the caffeinate command?</h2>
+<p>macOS ships with a command called caffeinate. It stops sleep for as long as it runs, and it changes nothing in your settings. Open Terminal, type this and press Return:</p>
+<pre><code>caffeinate -di</code></pre>
+<p>Leave the window open. You can minimize it. Press Control-C to stop, and your Mac goes back to its normal sleep rules.</p>
+<p>The letters after the dash say what stays awake:</p>
+<ul>
+<li><code>-d</code> keeps the display on;</li>
+<li><code>-i</code> stops the Mac from sleeping when you're idle;</li>
+<li><code>-s</code> stops system sleep, but only on power adapter.</li>
+</ul>
+<p>You can also set a duration in seconds. <code>caffeinate -di -t 3600</code> lasts one hour. To stay awake only while a long command runs, put caffeinate in front of it, as in <code>caffeinate -i make</code>. The full list is in the manual: type <code>man caffeinate</code>.</p>
+
+<figure><img src="/blog/keep-mac-awake/three-ways.jpg" alt="Three ways to keep a Mac awake: a switch in System Settings, a Terminal window and a cup in the menu bar" width="1600" height="900" loading="lazy" decoding="async"></figure>
+
+<h2 id="apps">Which app keeps your Mac awake best?</h2>
+<p>An app is easier than Terminal if you turn sleep prevention on and off often. We read the developers' pages on December 28, 2026. We make Dormer, and we didn't test the other three.</p>
+
+<div class="tbl"><table>
+<thead><tr><th>App</th><th>What it offers</th><th>Lid closed, no external display</th><th>Price</th></tr></thead>
+<tbody>
+<tr><td><a href="https://github.com/newmarcel/KeepingYouAwake">KeepingYouAwake</a></td><td>A menu bar switch, set durations, open source</td><td>No</td><td>Free</td></tr>
+<tr><td><a href="https://apps.apple.com/us/app/amphetamine/id937984704">Amphetamine</a></td><td>Sessions and automatic triggers</td><td>Yes, according to its developer</td><td>Free</td></tr>
+<tr><td><a href="https://sindresorhus.com/lungo">Lungo</a></td><td>A simple menu bar switch, Shortcuts actions</td><td>No</td><td>$4, macOS 26 or later</td></tr>
+<tr><td><a href="/">Dormer</a></td><td>Sessions in the notch, with a battery limit</td><td>No</td><td>Free. Automatic triggers in Pro</td></tr>
+</tbody></table></div>
+
+<p>If you only want a switch, take KeepingYouAwake. If you want rules for many situations, or need to work with the lid closed, look at Amphetamine. Dormer makes sense if you already use your notch for music, files or timers and don't want another icon in the menu bar.</p>
+
+<h2 id="dormer">How does keep-awake work in Dormer?</h2>
+<p>A session stops your Mac from going to sleep when you're not touching it. It asks for no permission. By default the screen stays on too, and you can choose to keep only the Mac awake and let the screen turn off.</p>
+
+<h3>Start a session</h3>
+<ul>
+<li>Open the Tools tab in the notch and click <strong>Keep awake</strong>. The session lasts one hour unless you change that duration.</li>
+<li>Or press Control-Option-A, the default shortcut. Press it again to stop.</li>
+<li>Or open Settings, then Mac, and pick 15 minutes, 1 hour, 4 hours or no limit.</li>
+</ul>
+<p>In the same place you can set an end time, or keep the Mac awake until an app quits or until your browser downloads finish.</p>
+
+<figure><img src="/blog/keep-mac-awake/notch-session.jpg" alt="A MacBook whose notch shows a cup and the time left in a keep-awake session while a download runs" width="1600" height="900" loading="lazy" decoding="async"></figure>
+
+<h3>The battery limit</h3>
+<p>On battery, a session stops by itself when the charge drops to 20 percent. You can set 10 or 30 percent instead, or turn the limit off.</p>
+
+<h3>Automatic sessions</h3>
+<p>With Dormer Pro (€@PRO@, once), a session can start on its own when a chosen app is in front, when sound is playing or when you're on a given Wi-Fi network. It ends when none of these is true anymore. Manual sessions are free.</p>
+
+<h3>What it can't do</h3>
+<ul>
+<li>It doesn't keep a MacBook awake with the lid closed, unless macOS already would.</li>
+<li>It doesn't stop you, or macOS, from putting the Mac to sleep on purpose.</li>
+<li>Dormer needs macOS 14.2 or later and a Mac with Apple silicon.</li>
+</ul>
+
+<h2 id="lid">Can you keep a MacBook awake with the lid closed?</h2>
+<p>Closing the lid puts a MacBook to sleep, and the settings and caffeinate above don't change that. Apple's supported exception is often called clamshell mode: connect an external display, a power adapter, and an external keyboard and mouse or trackpad, then close the lid. Apple covers this in its <a href="https://support.apple.com/en-us/102501">page on external displays</a>. On some Macs, the display itself can supply the power.</p>
+<p>Without a display, you need an app made for it, such as Amphetamine. Think twice before you do it. A MacBook running hard inside a closed bag has little room to get rid of heat. Keep it on a table, in the open.</p>
+
+<h2 id="why-not">Why won't your Mac go to sleep?</h2>
+<p>Sometimes you have the opposite problem. Some app is still holding your Mac awake. Open Activity Monitor, click Energy and look at the Preventing Sleep column. In Terminal, <code>pmset -g assertions</code> lists the same requests with the name of each process. A Dormer session shows up there too.</p>
+<p>If your Mac sleeps or wakes at odd times, Apple has a <a href="https://support.apple.com/guide/mac-help/if-your-mac-sleeps-or-wakes-unexpectedly-mchlp2995/mac">troubleshooting page</a>.</p>
+
+<h2 id="faq">FAQ</h2>
+<h3>Does keeping a Mac awake damage it?</h3>
+<p>A Mac can stay on for long periods. It uses more power, and on a MacBook it drains the battery faster. Let the screen turn off when you don't need to see it.</p>
+<h3>How do I keep my Mac awake during a download?</h3>
+<p>Plug it in, then turn on the option in Battery or Energy settings. Or start a keep-awake session and stop it when the file is done. Dormer can end the session when your browser downloads finish.</p>
+<h3>Is caffeinate safe to use?</h3>
+<p>Yes. It's part of macOS. It only holds off sleep while it runs, and everything returns to normal when you stop it.</p>
+<h3>Why does my Mac still sleep while caffeinate is running?</h3>
+<p>Check the lid first, since closing it puts a MacBook to sleep anyway. The <code>-s</code> option also works only on power adapter.</p>
+<h3>How do I keep my Mac screen from turning off?</h3>
+<p>Change the display timers in Lock Screen settings, or run <code>caffeinate -d</code> for a single session.</p>
+
+<h2 id="sources">Sources</h2>
+<ul>
+<li><a href="https://support.apple.com/guide/mac-help/set-sleep-and-wake-settings-mchle41a6ccd/mac">Set sleep and wake settings for your Mac, Apple Support</a></li>
+<li><a href="https://support.apple.com/en-us/102501">If your external display is dark or low resolution, Apple Support</a></li>
+<li><a href="https://support.apple.com/guide/mac-help/if-your-mac-sleeps-or-wakes-unexpectedly-mchlp2995/mac">If your Mac sleeps or wakes unexpectedly, Apple Support</a></li>
+<li><a href="https://github.com/newmarcel/KeepingYouAwake">KeepingYouAwake, GitHub</a></li>
+<li><a href="https://apps.apple.com/us/app/amphetamine/id937984704">Amphetamine, Mac App Store</a></li>
+<li><a href="https://sindresorhus.com/lungo">Lungo, Sindre Sorhus</a></li>
+</ul>

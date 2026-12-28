@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Impedir o repouso do Mac: ajustes e apps grátis · Dormer</title>
+<meta name="description" content="Mantenha o Mac ativo com um ajuste do sistema, o comando caffeinate ou um app grátis. Passos para MacBook e computador de mesa, e o que muda com a tampa fechada.">
+<meta name="theme-color" content="#1b2147">
+<link rel="icon" href="/favicon.ico?v=3" sizes="48x48">
+<link rel="icon" href="/favicon-96.png?v=3" type="image/png" sizes="96x96">
+<link rel="icon" href="/logo.svg?v=3" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3">
+<link rel="canonical" href="https://dormernotch.com/pt-br/blog/keep-mac-awake/">
+<link rel="alternate" hreflang="en" href="https://dormernotch.com/blog/keep-mac-awake/">
+<link rel="alternate" hreflang="fr" href="https://dormernotch.com/fr/blog/keep-mac-awake/">
+<link rel="alternate" hreflang="de" href="https://dormernotch.com/de/blog/keep-mac-awake/">
+<link rel="alternate" hreflang="es" href="https://dormernotch.com/es/blog/keep-mac-awake/">
+<link rel="alternate" hreflang="it" href="https://dormernotch.com/it/blog/keep-mac-awake/">
+<link rel="alternate" hreflang="pt-BR" href="https://dormernotch.com/pt-br/blog/keep-mac-awake/">
+<link rel="alternate" hreflang="ru" href="https://dormernotch.com/ru/blog/keep-mac-awake/">
+<link rel="alternate" hreflang="ja" href="https://dormernotch.com/ja/blog/keep-mac-awake/">
+<link rel="alternate" hreflang="zh-Hans" href="https://dormernotch.com/zh/blog/keep-mac-awake/">
+<link rel="alternate" hreflang="hi" href="https://dormernotch.com/hi/blog/keep-mac-awake/">
+<link rel="alternate" hreflang="ar" href="https://dormernotch.com/ar/blog/keep-mac-awake/">
+<link rel="alternate" hreflang="x-default" href="https://dormernotch.com/blog/keep-mac-awake/">
+<link rel="alternate" type="application/rss+xml" title="Blog do Dormer" href="https://dormernotch.com/blog/feed.xml">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Como impedir o repouso do Mac: Ajustes, Terminal e apps">
+<meta property="og:description" content="Mantenha o Mac ativo com um ajuste do sistema, o comando caffeinate ou um app grátis. Passos para MacBook e computador de mesa, e o que muda com a tampa fechada.">
+<meta property="og:image" content="https://dormernotch.com/blog/keep-mac-awake/cover.jpg">
+<meta property="og:url" content="https://dormernotch.com/pt-br/blog/keep-mac-awake/">
+<meta property="og:site_name" content="Dormer">
+<meta property="article:published_time" content="2026-12-28">
+<meta property="article:modified_time" content="2026-12-28">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Como impedir o repouso do Mac: Ajustes, Terminal e apps", "description": "Mantenha o Mac ativo com um ajuste do sistema, o comando caffeinate ou um app grátis. Passos para MacBook e computador de mesa, e o que muda com a tampa fechada.", "image": "https://dormernotch.com/blog/keep-mac-awake/cover.jpg", "datePublished": "2026-12-28", "dateModified": "2026-12-28", "inLanguage": "pt-BR", "mainEntityOfPage": "https://dormernotch.com/pt-br/blog/keep-mac-awake/", "author": {"@type": "Organization", "name": "Dormer", "url": "https://dormernotch.com/pt-br/"}, "publisher": {"@type": "Organization", "name": "Dormer", "logo": {"@type": "ImageObject", "url": "https://dormernotch.com/icon.png"}}}]</script>
+<link rel="preload" href="/fonts/young-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/figtree-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/figtree-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<style>@font-face {font-family: 'Young Serif';font-style: normal;font-weight: 400;font-display: swap;src: url(/fonts/young-serif-latin-400-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}@font-face {font-family: 'Young Serif';font-style: normal;font-weight: 400;font-display: swap;src: url(/fonts/young-serif-latin-ext-400-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 400;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-400-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 400;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-ext-400-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 500;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-500-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 500;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-ext-500-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 600;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-600-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 600;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-ext-600-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 700;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-700-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 700;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-ext-700-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}</style>
+<style>
+:root{--sky:#1b2147;--sky2:#141936;--deep:#0f1330;--lamp:#ffcf70;--lamp-ink:#241c33;--ink:#f3ead8;--mist:#b3b8da;--faint:#8a91bb;--line:rgba(243,234,216,.13);--line2:rgba(243,234,216,.24);--serif:"Young Serif",Georgia,serif;--sans:"Figtree",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{overflow-x:clip;background:var(--deep);scrollbar-color:#6b4a5a var(--deep)}
+body{background:linear-gradient(180deg,var(--sky) 0,var(--sky) 900px,var(--sky2) 2200px,var(--deep) 100%);color:var(--ink);font:17px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
+::selection{background:var(--lamp);color:var(--lamp-ink)}
+:focus-visible{outline:2px solid var(--lamp);outline-offset:3px;border-radius:6px}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+.narrow{max-width:820px}
+nav{position:sticky;top:0;z-index:5;background:rgba(27,33,71,.94);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:16px;height:64px}
+.brand{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-size:21px}
+.brand img{width:30px;height:30px;border-radius:8px}
+.sp{margin-left:auto}
+.lang{display:inline-block;border:1px solid var(--line2);border-radius:8px;padding:4px 9px;font-size:13px;font-weight:600;color:var(--mist)}
+.lang:hover{color:var(--ink);border-color:var(--ink)}
+.navlink{font-size:15px;font-weight:600;color:var(--mist)}
+.navlink:hover,.navlink[aria-current]{color:var(--lamp)}
+.btn{display:inline-flex;align-items:center;gap:9px;border-radius:12px;padding:14px 22px;font-weight:600;font-size:16px;background:var(--lamp);color:var(--lamp-ink);transition:background .2s,box-shadow .2s}
+.btn:hover{background:#ffdb8f;box-shadow:0 10px 28px -8px rgba(255,207,112,.55)}
+.btn.sm{padding:9px 15px;font-size:14.5px;border-radius:10px}
+header{padding:84px 0 20px}
+h1,h2{font-family:var(--serif);font-weight:400;letter-spacing:-.012em;text-wrap:balance}
+h1{font-size:clamp(38px,5.8vw,68px);line-height:1.02;max-width:16ch}
+.lead{color:var(--mist);font-size:19px;margin-top:20px;max-width:62ch}
+section{padding:56px 0}
+h2{font-size:clamp(28px,3.4vw,38px);line-height:1.12;margin-bottom:22px}
+footer{border-top:1px solid var(--line);padding:30px 0 44px;font-size:14.5px;color:var(--faint)}
+footer .wrap{display:flex;gap:20px;flex-wrap:wrap}
+footer a:hover{color:var(--ink)}
+.doc h2{margin-top:44px}.doc h2:first-child{margin-top:0}.doc h3{font-size:18px;font-weight:600;margin-top:22px}
+.doc p,.doc li{color:var(--mist);max-width:68ch}.doc p+p{margin-top:12px}.doc ul{margin:10px 0 0 22px}.doc li{margin-top:6px}
+.doc strong{color:var(--ink);font-weight:600}.doc a{text-decoration:underline;text-underline-offset:3px}.doc a:hover{color:var(--ink)}
+.doc code{font-size:14px;background:rgba(243,234,216,.08);border-radius:6px;padding:2px 6px;word-break:break-all}
+.doc pre{background:rgba(243,234,216,.06);border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-top:10px;overflow-x:auto;font-size:14px;color:var(--ink)}
+.updated{color:var(--faint);font-size:14px;margin-top:14px}
+.rel{border-top:1px solid var(--line);padding-top:22px;margin-top:26px}.rel:first-of-type{border-top:0;margin-top:0;padding-top:0}
+.rel h3{margin-top:0;font-family:var(--serif);font-weight:400;font-size:24px}.rel .when{color:var(--faint);font-size:14px;margin-top:2px}
+.rel h4{margin:18px 0 6px;font-size:16px;font-weight:600;color:var(--lamp)}
+.rel .sum{color:var(--faint);font-size:13.5px;margin-top:10px}
+@media (max-width:640px){header{padding-top:56px}.wrap{padding:0 18px}.brand span{display:none}nav .wrap{gap:12px}}
+.doc h2{scroll-margin-top:80px}.doc ol{margin:10px 0 0 22px}.doc ol li{padding-left:4px}
+.doc figure{margin:28px 0 0}.doc figure img,.cover img{display:block;width:100%;height:auto;border-radius:14px;border:1px solid var(--line)}
+.cover{margin:26px 0 8px}.byline{color:var(--faint);font-size:14px;margin-top:14px}
+.cta{margin-top:44px;padding:22px 24px;border:1px solid var(--line);border-radius:14px;background:rgba(243,234,216,.04)}
+.cta p{margin:0}.cta a.btn{display:inline-block;margin-top:14px;background:var(--lamp,#ffcf70);color:#1b2147;font-weight:600;
+text-decoration:none;padding:10px 18px;border-radius:10px}.cta a.btn:hover{color:#1b2147;filter:brightness(1.05)}
+.posts{list-style:none;margin:0!important;padding:0}.posts li{border-top:1px solid var(--line);padding:22px 0;margin:0!important;max-width:none}
+.posts li:first-child{border-top:0;padding-top:0}.posts a{text-decoration:none!important;color:var(--ink);font-family:var(--serif);font-size:24px;line-height:1.25}
+.doc table{width:100%;border-collapse:collapse;margin-top:18px;font-size:15px}.doc th,.doc td{text-align:left;vertical-align:top;padding:10px 12px;border-bottom:1px solid var(--line)}
+.doc th{color:var(--ink);font-weight:600;border-bottom-color:var(--line2)}.doc .tbl{overflow-x:auto}
+.posts a:hover{text-decoration:underline!important}.posts p{margin-top:6px}.posts .when{color:var(--faint);font-size:14px;margin-top:6px}
+</style>
+<style id="lm-css">
+.lm{position:relative;font-size:13px;font-family:inherit}
+.lm summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:7px;border:1px solid var(--line2,rgba(243,234,216,.24));border-radius:8px;padding:4px 9px;font-weight:600;color:var(--mist,#b3b8da);user-select:none}
+.lm summary::-webkit-details-marker{display:none}
+.lm summary::after{content:"";width:5px;height:5px;border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(45deg) translateY(-2px)}
+.lm summary:hover,.lm[open] summary{color:var(--ink,#f3ead8);border-color:var(--ink,#f3ead8)}
+.lm ul{position:absolute;inset-inline-end:0;top:calc(100% + 8px);z-index:80;list-style:none;margin:0;padding:6px;min-width:200px;max-height:75vh;overflow:auto;background:#141936;border:1px solid var(--line2,rgba(243,234,216,.24));border-radius:12px;box-shadow:0 14px 34px rgba(0,0,0,.45)}
+.lm li{margin:0;padding:0}
+.lm li a{display:block;padding:9px 12px;border-radius:8px;color:var(--ink,#f3ead8);white-space:nowrap;text-decoration:none;font-size:15px}
+.lm li a:hover,.lm li a:focus-visible{background:rgba(243,234,216,.12)}
+.lm li a[aria-current]{color:var(--lamp,#ffcf70);font-weight:600}
+.mt{max-width:1120px;margin:0 auto;padding:12px 24px}
+.mt p{margin:0;padding:10px 14px;border:1px solid var(--line2,rgba(243,234,216,.24));border-inline-start:4px solid var(--lamp,#ffcf70);border-radius:10px;background:rgba(255,207,112,.1);color:var(--ink,#f3ead8);font-size:15px;line-height:1.5}
+.mt a{text-decoration:underline;text-underline-offset:3px}
+</style>
+<script>document.addEventListener('keydown',function(e){if(e.key==='Escape'){var m=document.querySelector('.lm[open]');if(m){m.open=false;m.querySelector('summary').focus()}}});
+document.addEventListener('click',function(e){var m=document.querySelector('.lm[open]');if(m&&!m.contains(e.target))m.open=false});</script>
+<style id="lx">html:lang(de) body,html:lang(ru) body,html:lang(hi) body{overflow-wrap:break-word;hyphens:auto}html:lang(de) :is(h1,h2,h3,h4,.btn,.card,li,td,th),html:lang(ru) :is(h1,h2,h3,h4,.btn,.card,li,td,th),html:lang(hi) :is(h1,h2,h3,h4,.btn,.card,li,td,th){overflow-wrap:break-word;hyphens:auto;min-width:0}html:lang(de) h1,html:lang(ru) h1,html:lang(de) h2,html:lang(ru) h2{font-size-adjust:none}</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "pt-BR", "mainEntity": [{"@type": "Question", "name": "Manter o Mac ativo estraga o computador?", "acceptedAnswer": {"@type": "Answer", "text": "Um Mac pode ficar ligado por longos períodos. Ele gasta mais energia e, no MacBook, a bateria acaba mais rápido. Deixe a tela apagar quando não precisar ver."}}, {"@type": "Question", "name": "Como manter o Mac ativo durante um download?", "acceptedAnswer": {"@type": "Answer", "text": "Ligue-o na tomada e ative a opção nos ajustes de Bateria ou Energia. Ou inicie uma sessão e pare quando o arquivo chegar. O Dormer pode encerrar a sessão quando os downloads do navegador terminarem."}}, {"@type": "Question", "name": "O caffeinate é seguro?", "acceptedAnswer": {"@type": "Answer", "text": "Sim. Ele faz parte do macOS. Só segura o repouso enquanto está rodando, e tudo volta ao normal quando você para."}}, {"@type": "Question", "name": "Por que o Mac ainda entra em repouso com o caffeinate rodando?", "acceptedAnswer": {"@type": "Answer", "text": "Veja primeiro a tampa, porque fechá-la coloca o MacBook em repouso de qualquer jeito. Além disso, a opção -s só funciona com o adaptador de energia."}}, {"@type": "Question", "name": "Como impedir que a tela do Mac desligue?", "acceptedAnswer": {"@type": "Answer", "text": "Mude os tempos da tela nos ajustes de Tela Bloqueada, ou rode caffeinate -d para uma única sessão."}}]}</script>
+</head>
+<body>
+<style>#launchbar a{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:6px 14px;background:#ffcf70;color:#241c33;text-align:center;padding:14px 18px;font:500 17px/1.45 "Figtree",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;text-decoration:none}#launchbar strong{white-space:nowrap;text-decoration:underline;text-underline-offset:4px}.opct{display:inline-block;background:#241c33;color:#ffcf70;border-radius:8px;padding:3px 10px;font-weight:700;white-space:nowrap}.ocode{display:inline-block;border:1.5px dashed currentColor;border-radius:7px;padding:0 8px;letter-spacing:.04em}@media(max-width:640px){#launchbar a{display:block;font-size:15.5px;line-height:30px;padding:8px 12px}#launchbar .opct,#launchbar .ocode{line-height:22px}#launchbar .opct{padding:0 8px;margin-inline-end:6px}#launchbar strong{display:none}}</style><div id="launchbar" data-offer><a href="/pt-br/#pricing"><span class="opct">-25%</span><span class="otext">Dormer Pro por <b class="op">€14,99</b> com o código <b class="ocode">NEWYEAR</b> até 2 de janeiro de 2027</span> <strong>Ver a oferta →</strong></a></div><script data-bar>(function(){var n=Date.now();if(n>=Date.parse('2026-12-27T00:00:00')&&n<=Date.parse('2027-01-02T23:59:59'))return;document.querySelectorAll('[data-offer]').forEach(function(e){e.remove()});document.querySelectorAll('[data-regular]').forEach(function(e){e.hidden=false})})()</script>
+<nav><div class="wrap">
+  <a class="brand" href="/pt-br/" aria-label="Dormer"><img src="/icon-64.png?v=2" alt="Dormer logo" width="32" height="32"><span>Dormer</span></a> <span class="sp"></span> <!--langmenu--><details class="lm"><summary aria-label="Idioma: Português (Brasil)">PT</summary><ul><li><a href="/pt-br/blog/keep-mac-awake/" lang="en" hreflang="en" onclick="try{localStorage.setItem('lang','en')}catch(e){}">English</a></li><li><a href="/fr/blog/keep-mac-awake/" lang="fr" hreflang="fr" onclick="try{localStorage.setItem('lang','fr')}catch(e){}">Français</a></li><li><a href="/de/blog/keep-mac-awake/" lang="de" hreflang="de" onclick="try{localStorage.setItem('lang','de')}catch(e){}">Deutsch</a></li><li><a href="/es/blog/keep-mac-awake/" lang="es" hreflang="es" onclick="try{localStorage.setItem('lang','es')}catch(e){}">Español</a></li><li><a href="/it/blog/keep-mac-awake/" lang="it" hreflang="it" onclick="try{localStorage.setItem('lang','it')}catch(e){}">Italiano</a></li><li><a href="/pt-br/blog/keep-mac-awake/" lang="pt-BR" hreflang="pt-BR" aria-current="true" onclick="try{localStorage.setItem('lang','pt-BR')}catch(e){}">Português (Brasil)</a></li><li><a href="/ru/blog/keep-mac-awake/" lang="ru" hreflang="ru" onclick="try{localStorage.setItem('lang','ru')}catch(e){}">Русский</a></li><li><a href="/ja/blog/keep-mac-awake/" lang="ja" hreflang="ja" onclick="try{localStorage.setItem('lang','ja')}catch(e){}">日本語</a></li><li><a href="/zh/blog/keep-mac-awake/" lang="zh-Hans" hreflang="zh-Hans" onclick="try{localStorage.setItem('lang','zh-Hans')}catch(e){}">简体中文</a></li><li><a href="/hi/blog/keep-mac-awake/" lang="hi" hreflang="hi" onclick="try{localStorage.setItem('lang','hi')}catch(e){}">हिन्दी</a></li><li><a href="/ar/blog/keep-mac-awake/" lang="ar" hreflang="ar" onclick="try{localStorage.setItem('lang','ar')}catch(e){}">العربية</a></li></ul></details><!--/langmenu--> <a class="navlink" href="/pt-br/blog/">Blog</a> <a class="navlink" href="/pt-br/">Início</a>
+</div></nav>
+<header><div class="wrap narrow">
+  <h1>Como impedir o repouso do Mac: Ajustes, Terminal e apps</h1>
+  <p class="byline">Pela equipe do Dormer · <time datetime="2026-12-28">28 de dezembro de 2026</time></p>
+  <figure class="cover"><img src="/blog/keep-mac-awake/cover.jpg" alt="Um MacBook com a tela acesa ao lado de uma xícara de café à noite" width="1260" height="720" fetchpriority="high"></figure>
+</div></header>
+<main class="wrap narrow doc">
+<section>
+<p>Para manter o Mac ativo, abra os Ajustes do Sistema e ative a opção que impede o repouso automático quando a tela está desligada. No MacBook, ela fica em Bateria e depois Opções. Para uma única tarefa, um comando do Terminal chamado caffeinate ou um pequeno app da barra de menus resolve e termina quando você termina. Este guia mostra os três jeitos e o que acontece quando você fecha a tampa.</p>
+
+<h2 id="tldr">Resumo</h2>
+<ul>
+<li>No MacBook, ative “Impedir o repouso automático quando a tela estiver desligada e o computador estiver conectado ao adaptador de energia” em Ajustes do Sistema, Bateria, Opções. Só funciona na tomada.</li>
+<li>Em um Mac de mesa, a chave equivalente fica em Ajustes do Sistema, Energia.</li>
+<li>No Terminal, <code>caffeinate -di</code> mantém o Mac e a tela ativos até você pressionar Control-C.</li>
+<li>KeepingYouAwake e Amphetamine são grátis. O Dormer, nosso app, tem um modo grátis no notch para manter o Mac ativo.</li>
+<li>Fechar a tampa do MacBook coloca o computador em repouso. A exceção que a Apple aceita é um monitor externo com energia, teclado e mouse.</li>
+</ul>
+<h2 id="table-of-contents">Índice</h2>
+<ul>
+<li><a href="#settings">Como impedir o repouso do Mac nos Ajustes do Sistema?</a></li>
+<li><a href="#caffeinate">Como usar o comando caffeinate?</a></li>
+<li><a href="#apps">Qual app mantém melhor o Mac ativo?</a></li>
+<li><a href="#dormer">Como funciona o “Manter ativo” no Dormer?</a></li>
+<li><a href="#lid">Dá para manter um MacBook ativo com a tampa fechada?</a></li>
+<li><a href="#why-not">Por que o seu Mac não entra em repouso?</a></li>
+<li><a href="#faq">Perguntas frequentes</a></li>
+<li><a href="#sources">Fontes</a></li>
+</ul>
+
+<h2 id="settings">Como impedir o repouso do Mac nos Ajustes do Sistema?</h2>
+<p>Use este método se o seu Mac precisa ficar ativo todos os dias, por exemplo para compartilhar arquivos ou fazer backup à noite. A Apple descreve as opções no <a href="https://support.apple.com/guide/mac-help/set-sleep-and-wake-settings-mchle41a6ccd/mac">guia de ajustes de repouso</a>. Algumas podem não aparecer, dependendo do seu Mac.</p>
+
+<h3>No MacBook</h3>
+<ol>
+<li>Escolha o menu Apple e depois Ajustes do Sistema.</li>
+<li>Clique em Bateria na barra lateral e depois em Opções.</li>
+<li>Ative <strong>Impedir o repouso automático quando a tela estiver desligada e o computador estiver conectado ao adaptador de energia</strong>.</li>
+</ol>
+<p>A tela ainda pode desligar, mas o Mac continua trabalhando. Na bateria, a chave não tem efeito.</p>
+
+<h3>No iMac, Mac mini ou Mac Studio</h3>
+<ol>
+<li>Escolha o menu Apple e depois Ajustes do Sistema.</li>
+<li>Clique em Energia na barra lateral.</li>
+<li>Ative <strong>Impedir o repouso automático quando a tela estiver desligada</strong>.</li>
+</ol>
+
+<h3>Deixar a tela ligada por mais tempo</h3>
+<p>A tela tem um temporizador próprio. Abra Ajustes do Sistema e depois Tela Bloqueada. Ali você muda quando a tela se apaga por inatividade, na bateria e na tomada. Um prazo maior gasta mais energia, então volte ao valor anterior quando terminar a leitura longa ou a apresentação.</p>
+
+<h2 id="caffeinate">Como usar o comando caffeinate?</h2>
+<p>O macOS vem com um comando chamado caffeinate. Ele impede o repouso enquanto está rodando e não muda nada nos seus ajustes. Abra o Terminal, digite isto e pressione Return:</p>
+<pre><code>caffeinate -di</code></pre>
+<p>Deixe a janela aberta. Você pode minimizá-la. Pressione Control-C para parar, e o Mac volta às regras normais de repouso.</p>
+<p>As letras depois do hífen dizem o que fica ativo:</p>
+<ul>
+<li><code>-d</code> mantém a tela ligada;</li>
+<li><code>-i</code> impede o Mac de entrar em repouso quando você não está usando;</li>
+<li><code>-s</code> impede o repouso do sistema, mas só com o adaptador de energia.</li>
+</ul>
+<p>Você também pode definir uma duração em segundos. <code>caffeinate -di -t 3600</code> dura uma hora. Para ficar ativo só enquanto um comando demorado roda, coloque caffeinate na frente, como em <code>caffeinate -i make</code>. A lista completa está no manual: digite <code>man caffeinate</code>.</p>
+
+<figure><img src="/blog/keep-mac-awake/three-ways.jpg" alt="Três jeitos de manter o Mac ativo: uma chave nos Ajustes, uma janela do Terminal e uma xícara na barra de menus" width="1600" height="900" loading="lazy" decoding="async"></figure>
+
+<h2 id="apps">Qual app mantém melhor o Mac ativo?</h2>
+<p>Um app é mais prático que o Terminal se você liga e desliga o bloqueio de repouso com frequência. Lemos as páginas dos desenvolvedores em 28 de dezembro de 2026. O Dormer é nosso, e não testamos os outros três.</p>
+
+<div class="tbl"><table>
+<thead><tr><th>App</th><th>O que oferece</th><th>Tampa fechada, sem monitor externo</th><th>Preço</th></tr></thead>
+<tbody>
+<tr><td><a href="https://github.com/newmarcel/KeepingYouAwake">KeepingYouAwake</a></td><td>Uma chave na barra de menus, durações definidas, código aberto</td><td>Não</td><td>Gratuito</td></tr>
+<tr><td><a href="https://apps.apple.com/us/app/amphetamine/id937984704">Amphetamine</a></td><td>Sessões e gatilhos automáticos</td><td>Sim, segundo o desenvolvedor</td><td>Gratuito</td></tr>
+<tr><td><a href="https://sindresorhus.com/lungo">Lungo</a></td><td>Uma chave simples na barra de menus, ações do app Atalhos</td><td>Não</td><td>US$ 4, macOS 26 ou posterior</td></tr>
+<tr><td><a href="/pt-br/">Dormer</a></td><td>Sessões no notch, com limite de bateria</td><td>Não</td><td>Grátis. Gatilhos automáticos no Pro</td></tr>
+</tbody></table></div>
+
+<p>Se você só quer uma chave, fique com o KeepingYouAwake. Se quer regras para várias situações ou trabalhar com a tampa fechada, veja o Amphetamine. O Dormer faz sentido se você já usa o notch para música, arquivos ou timers e não quer outro ícone na barra de menus.</p>
+
+<h2 id="dormer">Como funciona o “Manter ativo” no Dormer?</h2>
+<p>Uma sessão impede o Mac de entrar em repouso quando você não está mexendo nele. Não pede nenhuma permissão. Por padrão, a tela também fica ligada, e você pode escolher manter só o Mac ativo e deixar a tela apagar.</p>
+
+<h3>Iniciar uma sessão</h3>
+<ul>
+<li>Abra a aba Ferramentas no notch e clique em <strong>Manter ativo</strong>. A sessão dura uma hora, a menos que você mude essa duração.</li>
+<li>Ou pressione Control-Option-A, o atalho padrão. Pressione de novo para parar.</li>
+<li>Ou abra Ajustes, depois Mac, e escolha 15 minutos, 1 hora, 4 horas ou sem limite.</li>
+</ul>
+<p>No mesmo lugar você pode definir um horário de término, ou manter o Mac ativo até um app fechar ou até os downloads do navegador terminarem.</p>
+
+<figure><img src="/blog/keep-mac-awake/notch-session.jpg" alt="Um MacBook cujo notch mostra uma xícara e o tempo restante de uma sessão enquanto um download acontece" width="1600" height="900" loading="lazy" decoding="async"></figure>
+
+<h3>O limite de bateria</h3>
+<p>Na bateria, uma sessão para sozinha quando a carga cai para 20%. Você pode escolher 10% ou 30%, ou desligar o limite.</p>
+
+<h3>Sessões automáticas</h3>
+<p>Com o Dormer Pro (€19,99, uma única vez), uma sessão pode começar sozinha quando um app escolhido está em primeiro plano, quando há som tocando ou quando você está em uma determinada rede Wi-Fi. Ela termina quando nenhuma dessas condições for verdadeira. As sessões manuais são grátis.</p>
+
+<h3>O que ele não consegue fazer</h3>
+<ul>
+<li>Ele não mantém um MacBook ativo com a tampa fechada, a não ser quando o macOS já faria isso.</li>
+<li>Ele não impede você, nem o macOS, de colocar o Mac em repouso de propósito.</li>
+<li>O Dormer precisa do macOS 14.2 ou posterior e de um Mac com chip da Apple.</li>
+</ul>
+
+<h2 id="lid">Dá para manter um MacBook ativo com a tampa fechada?</h2>
+<p>Fechar a tampa coloca o MacBook em repouso, e os ajustes e o caffeinate não mudam isso. A exceção aceita pela Apple costuma ser chamada de modo clamshell: conecte um monitor externo, o adaptador de energia e um teclado e um mouse ou trackpad externos, depois feche a tampa. A Apple explica isso na <a href="https://support.apple.com/en-us/102501">página sobre monitores externos</a>. Em alguns Macs, o próprio monitor pode fornecer a energia.</p>
+<p>Sem monitor, você precisa de um app feito para isso, como o Amphetamine. Pense duas vezes. Um MacBook trabalhando pesado dentro de uma bolsa fechada quase não consegue liberar o calor. Deixe-o sobre uma mesa, ao ar livre.</p>
+
+<h2 id="why-not">Por que o seu Mac não entra em repouso?</h2>
+<p>Às vezes o problema é o contrário: algum app ainda mantém o Mac ativo. Abra o Monitor de Atividade, clique em Energia e veja a coluna dos apps que impedem o repouso. No Terminal, <code>pmset -g assertions</code> lista os mesmos pedidos com o nome de cada processo. Uma sessão do Dormer também aparece ali.</p>
+<p>Se o seu Mac entra em repouso ou desperta em horários estranhos, a Apple tem uma <a href="https://support.apple.com/guide/mac-help/if-your-mac-sleeps-or-wakes-unexpectedly-mchlp2995/mac">página de solução de problemas</a>.</p>
+
+<h2 id="faq">Perguntas frequentes</h2>
+<h3>Manter o Mac ativo estraga o computador?</h3>
+<p>Um Mac pode ficar ligado por longos períodos. Ele gasta mais energia e, no MacBook, a bateria acaba mais rápido. Deixe a tela apagar quando não precisar ver.</p>
+<h3>Como manter o Mac ativo durante um download?</h3>
+<p>Ligue-o na tomada e ative a opção nos ajustes de Bateria ou Energia. Ou inicie uma sessão e pare quando o arquivo chegar. O Dormer pode encerrar a sessão quando os downloads do navegador terminarem.</p>
+<h3>O caffeinate é seguro?</h3>
+<p>Sim. Ele faz parte do macOS. Só segura o repouso enquanto está rodando, e tudo volta ao normal quando você para.</p>
+<h3>Por que o Mac ainda entra em repouso com o caffeinate rodando?</h3>
+<p>Veja primeiro a tampa, porque fechá-la coloca o MacBook em repouso de qualquer jeito. Além disso, a opção <code>-s</code> só funciona com o adaptador de energia.</p>
+<h3>Como impedir que a tela do Mac desligue?</h3>
+<p>Mude os tempos da tela nos ajustes de Tela Bloqueada, ou rode <code>caffeinate -d</code> para uma única sessão.</p>
+
+<h2 id="sources">Fontes</h2>
+<ul>
+<li><a href="https://support.apple.com/guide/mac-help/set-sleep-and-wake-settings-mchle41a6ccd/mac">Ajustes de repousar e despertar do Mac, Suporte da Apple (em inglês)</a></li>
+<li><a href="https://support.apple.com/en-us/102501">Se o monitor externo estiver escuro ou em baixa resolução, Suporte da Apple (em inglês)</a></li>
+<li><a href="https://support.apple.com/guide/mac-help/if-your-mac-sleeps-or-wakes-unexpectedly-mchlp2995/mac">Se o Mac entrar em repouso ou despertar inesperadamente, Suporte da Apple (em inglês)</a></li>
+<li><a href="https://github.com/newmarcel/KeepingYouAwake">KeepingYouAwake, GitHub</a></li>
+<li><a href="https://apps.apple.com/us/app/amphetamine/id937984704">Amphetamine, Mac App Store</a></li>
+<li><a href="https://sindresorhus.com/lungo">Lungo, Sindre Sorhus</a></li>
+</ul>
+<h2 id="related">Guias relacionados</h2>
+<ul>
+<li><a href="/pt-br/blog/clean-mac-keyboard/">Como limpar o teclado do Mac sem digitar bobagens</a></li>
+<li><a href="/pt-br/blog/calls-mac-notch/">Ligações no Mac: como atender o iPhone pelo notch</a></li>
+<li><a href="/pt-br/blog/copy-multiple-items-mac/">Como copiar vários itens no Mac e colar em ordem</a></li>
+<li><a href="/pt-br/blog/mac-menu-bar-productivity-apps/">Apps de produtividade para a barra de menus do Mac: 8 opções por uso</a></li>
+<li><a href="/pt-br/blog/mac-notch-music-player/">Player de música no notch do Mac: 5 apps comparados e como configurar</a></li>
+<li><a href="/pt-br/blog/verification-codes-mac/">Códigos de verificação no Mac: preencher, copiar e resolver problemas</a></li>
+<li><a href="/pt-br/blog/ai-assistant-sees-screen-mac/">Assistente de IA que vê sua tela no Mac: 5 opções</a></li>
+<li><a href="/pt-br/blog/reply-to-messages-mac/">Como responder mensagens no Mac: 4 maneiras</a></li>
+<li><a href="/pt-br/blog/hide-the-notch-mac/">Como esconder o notch no Mac: 5 jeitos que funcionam</a></li>
+<li><a href="/pt-br/blog/listen-together-mac/">Ouvir juntos no Mac: SharePlay, Spotify Jam e mais</a></li>
+<li><a href="/pt-br/blog/mac-weather-widget/">Widget de clima para Mac: mesa, barra de menus e notch</a></li>
+<li><a href="/pt-br/blog/mac-menu-bar-calendar/">Calendário na barra de menus do Mac: como ver seu dia num relance</a></li>
+<li><a href="/pt-br/blog/mac-desktop-pets/">Pets de mesa para Mac: apps grátis e um pet no seu notch</a></li>
+<li><a href="/pt-br/blog/mac-desktop-widgets/">Widgets na mesa do Mac: adicione e mantenha à vista</a></li>
+<li><a href="/pt-br/blog/macbook-notch-customization/">Personalizar o notch do MacBook: disposições, widgets e cores</a></li>
+<li><a href="/pt-br/blog/mac-timer-widget/">Widget de timer para Mac: a contagem sempre à vista</a></li>
+<li><a href="/pt-br/blog/mac-file-shelf-airdrop/">Prateleira de arquivos para Mac: AirDrop direto do notch</a></li>
+<li><a href="/pt-br/blog/mac-alt-tab/">Alt Tab no Mac: troque de janela como no Windows</a></li>
+<li><a href="/pt-br/blog/mac-volume-mixer/">Mixer de volume para Mac: ajuste o volume de cada app</a></li>
+<li><a href="/pt-br/blog/copy-paste-history-mac/">Histórico da área de transferência no Mac: como ver o que você copiou</a></li>
+</ul>
+
+<div class="cta"><p><strong>Experimente o Dormer grátis.</strong> Para MacBooks com chip Apple e notch, com macOS 14.2 ou posterior. O teste de 14 dias do Dormer Pro começa quando você abre o Dormer pela primeira vez. Sem conta, sem cartão.</p><a class="btn" href="/pt-br/">Baixar o Dormer</a></div>
+</section>
+</main>
+<footer><div class="wrap">
+  <span>© 2026 Dormer</span> <a href="/pt-br/">Voltar ao Dormer</a> <a href="/pt-br/blog/">Blog</a> <a href="/pt-br/compare/">Comparar apps para o notch</a> <a href="/pt-br/changelog/">Versões</a> <a href="/pt-br/privacy/">Privacidade</a> <a href="https://github.com/Zerdoxy741/dormer">GitHub</a>
+</div></footer>
+<script src="/price.js" defer></script>
+</body>
+</html>

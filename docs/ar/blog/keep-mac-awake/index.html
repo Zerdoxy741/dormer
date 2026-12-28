@@ -1,0 +1,293 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>منع Mac من الإسبات: الإعدادات والتطبيقات المجانية · Dormer</title>
+<meta name="description" content="أبقِ Mac مستيقظًا بإعداد في النظام أو بأمر caffeinate أو بتطبيق مجاني. خطوات لـ MacBook والكمبيوتر المكتبي، وما يحدث عند إغلاق الغطاء.">
+<meta name="theme-color" content="#1b2147">
+<link rel="icon" href="/favicon.ico?v=3" sizes="48x48">
+<link rel="icon" href="/favicon-96.png?v=3" type="image/png" sizes="96x96">
+<link rel="icon" href="/logo.svg?v=3" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3">
+<link rel="canonical" href="https://dormernotch.com/ar/blog/keep-mac-awake/">
+<link rel="alternate" hreflang="en" href="https://dormernotch.com/blog/keep-mac-awake/">
+<link rel="alternate" hreflang="fr" href="https://dormernotch.com/fr/blog/keep-mac-awake/">
+<link rel="alternate" hreflang="de" href="https://dormernotch.com/de/blog/keep-mac-awake/">
+<link rel="alternate" hreflang="es" href="https://dormernotch.com/es/blog/keep-mac-awake/">
+<link rel="alternate" hreflang="it" href="https://dormernotch.com/it/blog/keep-mac-awake/">
+<link rel="alternate" hreflang="pt-BR" href="https://dormernotch.com/pt-br/blog/keep-mac-awake/">
+<link rel="alternate" hreflang="ru" href="https://dormernotch.com/ru/blog/keep-mac-awake/">
+<link rel="alternate" hreflang="ja" href="https://dormernotch.com/ja/blog/keep-mac-awake/">
+<link rel="alternate" hreflang="zh-Hans" href="https://dormernotch.com/zh/blog/keep-mac-awake/">
+<link rel="alternate" hreflang="hi" href="https://dormernotch.com/hi/blog/keep-mac-awake/">
+<link rel="alternate" hreflang="ar" href="https://dormernotch.com/ar/blog/keep-mac-awake/">
+<link rel="alternate" hreflang="x-default" href="https://dormernotch.com/blog/keep-mac-awake/">
+<link rel="alternate" type="application/rss+xml" title="مدونة Dormer" href="https://dormernotch.com/blog/feed.xml">
+<meta property="og:type" content="article">
+<meta property="og:title" content="كيف تمنع Mac من الإسبات: الإعدادات وTerminal والتطبيقات">
+<meta property="og:description" content="أبقِ Mac مستيقظًا بإعداد في النظام أو بأمر caffeinate أو بتطبيق مجاني. خطوات لـ MacBook والكمبيوتر المكتبي، وما يحدث عند إغلاق الغطاء.">
+<meta property="og:image" content="https://dormernotch.com/blog/keep-mac-awake/cover.jpg">
+<meta property="og:url" content="https://dormernotch.com/ar/blog/keep-mac-awake/">
+<meta property="og:site_name" content="Dormer">
+<meta property="article:published_time" content="2026-12-28">
+<meta property="article:modified_time" content="2026-12-28">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "كيف تمنع Mac من الإسبات: الإعدادات وTerminal والتطبيقات", "description": "أبقِ Mac مستيقظًا بإعداد في النظام أو بأمر caffeinate أو بتطبيق مجاني. خطوات لـ MacBook والكمبيوتر المكتبي، وما يحدث عند إغلاق الغطاء.", "image": "https://dormernotch.com/blog/keep-mac-awake/cover.jpg", "datePublished": "2026-12-28", "dateModified": "2026-12-28", "inLanguage": "ar", "mainEntityOfPage": "https://dormernotch.com/ar/blog/keep-mac-awake/", "author": {"@type": "Organization", "name": "Dormer", "url": "https://dormernotch.com/ar/"}, "publisher": {"@type": "Organization", "name": "Dormer", "logo": {"@type": "ImageObject", "url": "https://dormernotch.com/icon.png"}}}]</script>
+<link rel="preload" href="/fonts/young-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/figtree-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/figtree-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<style>@font-face {font-family: 'Young Serif';font-style: normal;font-weight: 400;font-display: swap;src: url(/fonts/young-serif-latin-400-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}@font-face {font-family: 'Young Serif';font-style: normal;font-weight: 400;font-display: swap;src: url(/fonts/young-serif-latin-ext-400-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 400;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-400-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 400;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-ext-400-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 500;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-500-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 500;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-ext-500-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 600;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-600-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 600;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-ext-600-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 700;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-700-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 700;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-ext-700-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}</style>
+<style>
+:root{--sky:#1b2147;--sky2:#141936;--deep:#0f1330;--lamp:#ffcf70;--lamp-ink:#241c33;--ink:#f3ead8;--mist:#b3b8da;--faint:#8a91bb;--line:rgba(243,234,216,.13);--line2:rgba(243,234,216,.24);--serif:"Young Serif",Georgia,serif;--sans:"Figtree",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{overflow-x:clip;background:var(--deep);scrollbar-color:#6b4a5a var(--deep)}
+body{background:linear-gradient(180deg,var(--sky) 0,var(--sky) 900px,var(--sky2) 2200px,var(--deep) 100%);color:var(--ink);font:17px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
+::selection{background:var(--lamp);color:var(--lamp-ink)}
+:focus-visible{outline:2px solid var(--lamp);outline-offset:3px;border-radius:6px}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+.narrow{max-width:820px}
+nav{position:sticky;top:0;z-index:5;background:rgba(27,33,71,.94);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:16px;height:64px}
+.brand{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-size:21px}
+.brand img{width:30px;height:30px;border-radius:8px}
+.sp{margin-left:auto}
+.lang{display:inline-block;border:1px solid var(--line2);border-radius:8px;padding:4px 9px;font-size:13px;font-weight:600;color:var(--mist)}
+.lang:hover{color:var(--ink);border-color:var(--ink)}
+.navlink{font-size:15px;font-weight:600;color:var(--mist)}
+.navlink:hover,.navlink[aria-current]{color:var(--lamp)}
+.btn{display:inline-flex;align-items:center;gap:9px;border-radius:12px;padding:14px 22px;font-weight:600;font-size:16px;background:var(--lamp);color:var(--lamp-ink);transition:background .2s,box-shadow .2s}
+.btn:hover{background:#ffdb8f;box-shadow:0 10px 28px -8px rgba(255,207,112,.55)}
+.btn.sm{padding:9px 15px;font-size:14.5px;border-radius:10px}
+header{padding:84px 0 20px}
+h1,h2{font-family:var(--serif);font-weight:400;letter-spacing:-.012em;text-wrap:balance}
+h1{font-size:clamp(38px,5.8vw,68px);line-height:1.02;max-width:16ch}
+.lead{color:var(--mist);font-size:19px;margin-top:20px;max-width:62ch}
+section{padding:56px 0}
+h2{font-size:clamp(28px,3.4vw,38px);line-height:1.12;margin-bottom:22px}
+footer{border-top:1px solid var(--line);padding:30px 0 44px;font-size:14.5px;color:var(--faint)}
+footer .wrap{display:flex;gap:20px;flex-wrap:wrap}
+footer a:hover{color:var(--ink)}
+.doc h2{margin-top:44px}.doc h2:first-child{margin-top:0}.doc h3{font-size:18px;font-weight:600;margin-top:22px}
+.doc p,.doc li{color:var(--mist);max-width:68ch}.doc p+p{margin-top:12px}.doc ul{margin:10px 0 0 22px}.doc li{margin-top:6px}
+.doc strong{color:var(--ink);font-weight:600}.doc a{text-decoration:underline;text-underline-offset:3px}.doc a:hover{color:var(--ink)}
+.doc code{font-size:14px;background:rgba(243,234,216,.08);border-radius:6px;padding:2px 6px;word-break:break-all}
+.doc pre{background:rgba(243,234,216,.06);border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-top:10px;overflow-x:auto;font-size:14px;color:var(--ink)}
+.updated{color:var(--faint);font-size:14px;margin-top:14px}
+.rel{border-top:1px solid var(--line);padding-top:22px;margin-top:26px}.rel:first-of-type{border-top:0;margin-top:0;padding-top:0}
+.rel h3{margin-top:0;font-family:var(--serif);font-weight:400;font-size:24px}.rel .when{color:var(--faint);font-size:14px;margin-top:2px}
+.rel h4{margin:18px 0 6px;font-size:16px;font-weight:600;color:var(--lamp)}
+.rel .sum{color:var(--faint);font-size:13.5px;margin-top:10px}
+@media (max-width:640px){header{padding-top:56px}.wrap{padding:0 18px}.brand span{display:none}nav .wrap{gap:12px}}
+.doc h2{scroll-margin-top:80px}.doc ol{margin:10px 0 0 22px}.doc ol li{padding-left:4px}
+.doc figure{margin:28px 0 0}.doc figure img,.cover img{display:block;width:100%;height:auto;border-radius:14px;border:1px solid var(--line)}
+.cover{margin:26px 0 8px}.byline{color:var(--faint);font-size:14px;margin-top:14px}
+.cta{margin-top:44px;padding:22px 24px;border:1px solid var(--line);border-radius:14px;background:rgba(243,234,216,.04)}
+.cta p{margin:0}.cta a.btn{display:inline-block;margin-top:14px;background:var(--lamp,#ffcf70);color:#1b2147;font-weight:600;
+text-decoration:none;padding:10px 18px;border-radius:10px}.cta a.btn:hover{color:#1b2147;filter:brightness(1.05)}
+.posts{list-style:none;margin:0!important;padding:0}.posts li{border-top:1px solid var(--line);padding:22px 0;margin:0!important;max-width:none}
+.posts li:first-child{border-top:0;padding-top:0}.posts a{text-decoration:none!important;color:var(--ink);font-family:var(--serif);font-size:24px;line-height:1.25}
+.doc table{width:100%;border-collapse:collapse;margin-top:18px;font-size:15px}.doc th,.doc td{text-align:left;vertical-align:top;padding:10px 12px;border-bottom:1px solid var(--line)}
+.doc th{color:var(--ink);font-weight:600;border-bottom-color:var(--line2)}.doc .tbl{overflow-x:auto}
+.posts a:hover{text-decoration:underline!important}.posts p{margin-top:6px}.posts .when{color:var(--faint);font-size:14px;margin-top:6px}
+</style>
+<style id="lm-css">
+.lm{position:relative;font-size:13px;font-family:inherit}
+.lm summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:7px;border:1px solid var(--line2,rgba(243,234,216,.24));border-radius:8px;padding:4px 9px;font-weight:600;color:var(--mist,#b3b8da);user-select:none}
+.lm summary::-webkit-details-marker{display:none}
+.lm summary::after{content:"";width:5px;height:5px;border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(45deg) translateY(-2px)}
+.lm summary:hover,.lm[open] summary{color:var(--ink,#f3ead8);border-color:var(--ink,#f3ead8)}
+.lm ul{position:absolute;inset-inline-end:0;top:calc(100% + 8px);z-index:80;list-style:none;margin:0;padding:6px;min-width:200px;max-height:75vh;overflow:auto;background:#141936;border:1px solid var(--line2,rgba(243,234,216,.24));border-radius:12px;box-shadow:0 14px 34px rgba(0,0,0,.45)}
+.lm li{margin:0;padding:0}
+.lm li a{display:block;padding:9px 12px;border-radius:8px;color:var(--ink,#f3ead8);white-space:nowrap;text-decoration:none;font-size:15px}
+.lm li a:hover,.lm li a:focus-visible{background:rgba(243,234,216,.12)}
+.lm li a[aria-current]{color:var(--lamp,#ffcf70);font-weight:600}
+.mt{max-width:1120px;margin:0 auto;padding:12px 24px}
+.mt p{margin:0;padding:10px 14px;border:1px solid var(--line2,rgba(243,234,216,.24));border-inline-start:4px solid var(--lamp,#ffcf70);border-radius:10px;background:rgba(255,207,112,.1);color:var(--ink,#f3ead8);font-size:15px;line-height:1.5}
+.mt a{text-decoration:underline;text-underline-offset:3px}
+</style>
+<script>document.addEventListener('keydown',function(e){if(e.key==='Escape'){var m=document.querySelector('.lm[open]');if(m){m.open=false;m.querySelector('summary').focus()}}});
+document.addEventListener('click',function(e){var m=document.querySelector('.lm[open]');if(m&&!m.contains(e.target))m.open=false});</script>
+<style id="lx">html:lang(ar){--serif:"Geeza Pro","Noto Naskh Arabic","Segoe UI",Tahoma,serif;--sans:-apple-system,"Geeza Pro","Noto Sans Arabic","Segoe UI",Tahoma,sans-serif}html:lang(ar) body{line-height:1.75}html:lang(de) body,html:lang(ru) body,html:lang(hi) body{overflow-wrap:break-word;hyphens:auto}html:lang(de) :is(h1,h2,h3,h4,.btn,.card,li,td,th),html:lang(ru) :is(h1,h2,h3,h4,.btn,.card,li,td,th),html:lang(hi) :is(h1,h2,h3,h4,.btn,.card,li,td,th){overflow-wrap:break-word;hyphens:auto;min-width:0}html:lang(de) h1,html:lang(ru) h1,html:lang(de) h2,html:lang(ru) h2{font-size-adjust:none}html:lang(ar) *,html:lang(hi) *{letter-spacing:0!important}html:lang(ar) :is(code,pre,kbd,samp,.ltr){direction:ltr;unicode-bidi:isolate;text-align:left}[dir=rtl] :is(.arrow,.chev){transform:scaleX(-1)}[dir=rtl] :is(nav .links,footer .r){margin-left:0;margin-inline-start:auto}
+[dir=rtl] :is(.bdg,.rest .pro){margin-left:0;margin-inline-start:6px}
+[dir=rtl] :is(.stagewrap,.stage,.macscreen){direction:ltr}
+[dir=rtl] :is(.stagewrap,.stage,.macscreen) :is(p,b,span,small,em,strong,button,label,li,h4,div){unicode-bidi:plaintext}
+[dir=rtl] .plan li:before{transform:translateY(-3px) rotate(-45deg)}
+[dir=rtl] .mw b{direction:ltr;text-align:right}
+[dir=rtl] :is(.mcode,.mel){direction:ltr;unicode-bidi:isolate}
+[dir=rtl] #nt :is(.prog,.ctl){direction:ltr}
+[dir=rtl] #nt :is(.cal small,.secs,.cmd){unicode-bidi:isolate;direction:ltr}</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "ar", "mainEntity": [{"@type": "Question", "name": "هل يضرّ إبقاء Mac مستيقظًا به؟", "acceptedAnswer": {"@type": "Answer", "text": "يمكن أن يبقى Mac مشغّلًا مدة طويلة. لكنه يستهلك طاقة أكثر، وتنفد بطارية MacBook أسرع. دع الشاشة تنطفئ حين لا تحتاج إلى رؤيتها."}}, {"@type": "Question", "name": "كيف أُبقي Mac مستيقظًا أثناء تنزيل؟", "acceptedAnswer": {"@type": "Answer", "text": "صِله بالكهرباء ثم شغّل الخيار في إعدادات البطارية أو الطاقة. أو ابدأ جلسة وأوقفها حين يكتمل الملف. ويستطيع Dormer إنهاء الجلسة حين تنتهي تنزيلات المتصفح."}}, {"@type": "Question", "name": "هل استخدام caffeinate آمن؟", "acceptedAnswer": {"@type": "Answer", "text": "نعم. إنه جزء من macOS، ولا يؤخر الإسبات إلا أثناء عمله، ويعود كل شيء إلى طبيعته حين توقفه."}}, {"@type": "Question", "name": "لماذا يدخل Mac في الإسبات رغم تشغيل caffeinate؟", "acceptedAnswer": {"@type": "Answer", "text": "تحقق من الغطاء أولًا، فإغلاقه يُدخل MacBook في الإسبات على أي حال. كما أن الخيار -s لا يعمل إلا على محوّل الطاقة."}}, {"@type": "Question", "name": "كيف أمنع شاشة Mac من الانطفاء؟", "acceptedAnswer": {"@type": "Answer", "text": "غيّر مدد الشاشة في إعدادات شاشة القفل، أو شغّل caffeinate -d لجلسة واحدة."}}]}</script>
+</head>
+<body>
+<style>#launchbar a{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:6px 14px;background:#ffcf70;color:#241c33;text-align:center;padding:14px 18px;font:500 17px/1.45 "Figtree",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;text-decoration:none}#launchbar strong{white-space:nowrap;text-decoration:underline;text-underline-offset:4px}.opct{display:inline-block;background:#241c33;color:#ffcf70;border-radius:8px;padding:3px 10px;font-weight:700;white-space:nowrap}.ocode{display:inline-block;border:1.5px dashed currentColor;border-radius:7px;padding:0 8px;letter-spacing:.04em}@media(max-width:640px){#launchbar a{display:block;font-size:15.5px;line-height:30px;padding:8px 12px}#launchbar .opct,#launchbar .ocode{line-height:22px}#launchbar .opct{padding:0 8px;margin-inline-end:6px}#launchbar strong{display:none}}</style><div id="launchbar" data-offer><a href="/ar/#pricing"><span class="opct">خصم 25%</span><span class="otext">Dormer Pro مقابل <b class="op">€14.99</b> بالرمز <b class="ocode">NEWYEAR</b> حتى 2 يناير 2027</span> <strong>اطّلع على العرض ←</strong></a></div><script data-bar>(function(){var n=Date.now();if(n>=Date.parse('2026-12-27T00:00:00')&&n<=Date.parse('2027-01-02T23:59:59'))return;document.querySelectorAll('[data-offer]').forEach(function(e){e.remove()});document.querySelectorAll('[data-regular]').forEach(function(e){e.hidden=false})})()</script>
+<nav><div class="wrap">
+  <a class="brand" href="/ar/" aria-label="Dormer"><img src="/icon-64.png?v=2" alt="Dormer logo" width="32" height="32"><span>Dormer</span></a> <span class="sp"></span> <!--langmenu--><details class="lm"><summary aria-label="اللغة: العربية">AR</summary><ul><li><a href="/ar/blog/keep-mac-awake/" lang="en" hreflang="en" onclick="try{localStorage.setItem('lang','en')}catch(e){}">English</a></li><li><a href="/fr/blog/keep-mac-awake/" lang="fr" hreflang="fr" onclick="try{localStorage.setItem('lang','fr')}catch(e){}">Français</a></li><li><a href="/de/blog/keep-mac-awake/" lang="de" hreflang="de" onclick="try{localStorage.setItem('lang','de')}catch(e){}">Deutsch</a></li><li><a href="/es/blog/keep-mac-awake/" lang="es" hreflang="es" onclick="try{localStorage.setItem('lang','es')}catch(e){}">Español</a></li><li><a href="/it/blog/keep-mac-awake/" lang="it" hreflang="it" onclick="try{localStorage.setItem('lang','it')}catch(e){}">Italiano</a></li><li><a href="/pt-br/blog/keep-mac-awake/" lang="pt-BR" hreflang="pt-BR" onclick="try{localStorage.setItem('lang','pt-BR')}catch(e){}">Português (Brasil)</a></li><li><a href="/ru/blog/keep-mac-awake/" lang="ru" hreflang="ru" onclick="try{localStorage.setItem('lang','ru')}catch(e){}">Русский</a></li><li><a href="/ja/blog/keep-mac-awake/" lang="ja" hreflang="ja" onclick="try{localStorage.setItem('lang','ja')}catch(e){}">日本語</a></li><li><a href="/zh/blog/keep-mac-awake/" lang="zh-Hans" hreflang="zh-Hans" onclick="try{localStorage.setItem('lang','zh-Hans')}catch(e){}">简体中文</a></li><li><a href="/hi/blog/keep-mac-awake/" lang="hi" hreflang="hi" onclick="try{localStorage.setItem('lang','hi')}catch(e){}">हिन्दी</a></li><li><a href="/ar/blog/keep-mac-awake/" lang="ar" hreflang="ar" aria-current="true" onclick="try{localStorage.setItem('lang','ar')}catch(e){}">العربية</a></li></ul></details><!--/langmenu--> <a class="navlink" href="/ar/blog/">المدونة</a> <a class="navlink" href="/ar/">الرئيسية</a>
+</div></nav>
+<header><div class="wrap narrow">
+  <h1>كيف تمنع Mac من الإسبات: الإعدادات وTerminal والتطبيقات</h1>
+  <p class="byline">فريق Dormer · <time datetime="2026-12-28">28 ديسمبر 2026</time></p>
+  <figure class="cover"><img src="/blog/keep-mac-awake/cover.jpg" alt="MacBook بشاشة مضاءة بجانب فنجان قهوة ليلًا" width="1260" height="720" fetchpriority="high"></figure>
+</div></header>
+<main class="wrap narrow doc">
+<section>
+<p>لإبقاء Mac مستيقظًا، افتح إعدادات النظام وشغّل الخيار الذي يمنع الإسبات التلقائي عند توقف الشاشة. تجده في MacBook ضمن البطارية ثم خيارات. ولمهمة واحدة يكفي أمر في Terminal اسمه caffeinate أو تطبيق صغير في شريط القائمة، وينتهي حين تنتهي. يشرح هذا الدليل الطرق الثلاث وما يحدث عند إغلاق الغطاء.</p>
+
+<h2 id="tldr">باختصار</h2>
+<ul>
+<li>في MacBook، شغّل "منع الإسبات التلقائي أثناء التشغيل على محول الطاقة عند توقف الشاشة" من إعدادات النظام ثم البطارية ثم خيارات. لا يعمل هذا إلا عند التوصيل بالكهرباء.</li>
+<li>في أجهزة Mac المكتبية، يوجد المفتاح المماثل في إعدادات النظام ضمن الطاقة.</li>
+<li>في Terminal، يُبقي <code>caffeinate -di</code> جهاز Mac وشاشته مستيقظين حتى تضغط Control-C.</li>
+<li>التطبيقان KeepingYouAwake وAmphetamine مجانيان. ويوفر تطبيقنا Dormer وضعًا مجانيًا لإبقاء Mac مستيقظًا من النوتش.</li>
+<li>إغلاق غطاء MacBook يُدخله في الإسبات. الاستثناء الذي تدعمه Apple هو شاشة خارجية موصولة بالطاقة ولوحة مفاتيح وماوس.</li>
+</ul>
+<h2 id="table-of-contents">المحتويات</h2>
+<ul>
+<li><a href="#settings">كيف تمنع Mac من الإسبات من إعدادات النظام؟</a></li>
+<li><a href="#caffeinate">كيف تستخدم أمر caffeinate؟</a></li>
+<li><a href="#apps">أي تطبيق يُبقي Mac مستيقظًا على أفضل وجه؟</a></li>
+<li><a href="#dormer">كيف تعمل ميزة "إبقاء مستيقظًا" في Dormer؟</a></li>
+<li><a href="#lid">هل يمكن إبقاء MacBook مستيقظًا والغطاء مغلق؟</a></li>
+<li><a href="#why-not">لماذا لا يدخل Mac في الإسبات؟</a></li>
+<li><a href="#faq">الأسئلة الشائعة</a></li>
+<li><a href="#sources">المصادر</a></li>
+</ul>
+
+<h2 id="settings">كيف تمنع Mac من الإسبات من إعدادات النظام؟</h2>
+<p>استخدم هذه الطريقة إذا كان على Mac أن يبقى مستيقظًا كل يوم، مثلًا لمشاركة الملفات أو لنسخ احتياطي ليلًا. تشرح Apple الخيارات في <a href="https://support.apple.com/guide/mac-help/set-sleep-and-wake-settings-mchle41a6ccd/mac">دليل إعدادات الإسبات والتنبيه</a>. وقد لا تظهر بعضها حسب جهازك.</p>
+
+<h3>في MacBook</h3>
+<ol>
+<li>اختر قائمة Apple ثم إعدادات النظام.</li>
+<li>انقر على البطارية في الشريط الجانبي، ثم انقر على خيارات.</li>
+<li>شغّل <strong>منع الإسبات التلقائي أثناء التشغيل على محول الطاقة عند توقف الشاشة</strong>.</li>
+</ol>
+<p>يمكن للشاشة أن تنطفئ، لكن Mac يواصل العمل. وعلى البطارية لا يكون لهذا المفتاح أي أثر.</p>
+
+<h3>في iMac أو Mac mini أو Mac Studio</h3>
+<ol>
+<li>اختر قائمة Apple ثم إعدادات النظام.</li>
+<li>انقر على الطاقة في الشريط الجانبي.</li>
+<li>شغّل <strong>منع الإسبات التلقائي عند توقف الشاشة</strong>.</li>
+</ol>
+
+<h3>إبقاء الشاشة مضاءة مدة أطول</h3>
+<p>للشاشة مؤقت خاص بها. افتح إعدادات النظام ثم شاشة القفل. هناك تحدد متى تنطفئ الشاشة وهي غير نشطة، على البطارية وعلى محوّل الطاقة. المدة الأطول تستهلك طاقة أكثر، فأعدها كما كانت بعد انتهاء القراءة الطويلة أو العرض.</p>
+
+<h2 id="caffeinate">كيف تستخدم أمر caffeinate؟</h2>
+<p>يأتي macOS بأمر اسمه caffeinate. يمنع الإسبات ما دام يعمل، ولا يغيّر شيئًا في إعداداتك. افتح Terminal واكتب هذا ثم اضغط Return:</p>
+<pre><code>caffeinate -di</code></pre>
+<p>اترك النافذة مفتوحة، ويمكنك تصغيرها. اضغط Control-C للإيقاف، فيعود Mac إلى قواعد الإسبات المعتادة.</p>
+<p>تحدد الحروف بعد الشرطة ما يبقى مستيقظًا:</p>
+<ul>
+<li><code>-d</code> يُبقي الشاشة مضاءة؛</li>
+<li><code>-i</code> يمنع Mac من الإسبات وأنت لا تستخدمه؛</li>
+<li><code>-s</code> يمنع إسبات النظام، لكن على محوّل الطاقة فقط.</li>
+</ul>
+<p>يمكنك أيضًا تحديد المدة بالثواني. <code>caffeinate -di -t 3600</code> يستمر ساعة واحدة. ولإبقاء الجهاز مستيقظًا أثناء أمر طويل فقط، ضع caffeinate أمامه كما في <code>caffeinate -i make</code>. القائمة الكاملة في الدليل: اكتب <code>man caffeinate</code>.</p>
+
+<figure><img src="/blog/keep-mac-awake/three-ways.jpg" alt="ثلاث طرق لإبقاء Mac مستيقظًا: مفتاح في الإعدادات ونافذة Terminal وفنجان في شريط القائمة" width="1600" height="900" loading="lazy" decoding="async"></figure>
+
+<h2 id="apps">أي تطبيق يُبقي Mac مستيقظًا على أفضل وجه؟</h2>
+<p>التطبيق أسهل من Terminal إذا كنت تشغّل منع الإسبات وتوقفه كثيرًا. قرأنا صفحات المطورين في 28 ديسمبر 2026. Dormer تطبيقنا، ولم نختبر الثلاثة الآخرين.</p>
+
+<div class="tbl"><table>
+<thead><tr><th>التطبيق</th><th>ما يقدمه</th><th>الغطاء مغلق، دون شاشة خارجية</th><th>السعر</th></tr></thead>
+<tbody>
+<tr><td><a href="https://github.com/newmarcel/KeepingYouAwake">KeepingYouAwake</a></td><td>مفتاح في شريط القائمة، مدد محددة، مفتوح المصدر</td><td>لا</td><td>مجاني</td></tr>
+<tr><td><a href="https://apps.apple.com/us/app/amphetamine/id937984704">Amphetamine</a></td><td>جلسات ومشغّلات تلقائية</td><td>نعم، بحسب مطوّره</td><td>مجاني</td></tr>
+<tr><td><a href="https://sindresorhus.com/lungo">Lungo</a></td><td>مفتاح بسيط في شريط القائمة، وإجراءات لتطبيق الاختصارات</td><td>لا</td><td>4 دولارات، macOS 26 أو أحدث</td></tr>
+<tr><td><a href="/ar/">Dormer</a></td><td>جلسات في النوتش مع حد للبطارية</td><td>لا</td><td>مجاني. المشغّلات التلقائية في Pro</td></tr>
+</tbody></table></div>
+
+<p>إن أردت مفتاحًا فقط فاختر KeepingYouAwake. وإن أردت قواعد لحالات كثيرة أو العمل والغطاء مغلق فانظر إلى Amphetamine. أما Dormer فمناسب إذا كنت تستخدم النوتش للموسيقى أو الملفات أو المؤقتات ولا تريد أيقونة أخرى في شريط القائمة.</p>
+
+<h2 id="dormer">كيف تعمل ميزة "إبقاء مستيقظًا" في Dormer؟</h2>
+<p>تمنع الجلسة Mac من الإسبات وأنت لا تلمسه، ولا تطلب أي إذن. تبقى الشاشة مضاءة أيضًا بشكل افتراضي، ويمكنك اختيار إبقاء Mac وحده مستيقظًا وترك الشاشة تنطفئ.</p>
+
+<h3>بدء جلسة</h3>
+<ul>
+<li>افتح علامة تبويب الأدوات في النوتش وانقر على <strong>إبقاء مستيقظًا</strong>. تستمر الجلسة ساعة واحدة ما لم تغيّر المدة.</li>
+<li>أو اضغط Control-Option-A، وهو الاختصار الافتراضي. واضغطه مرة أخرى للإيقاف.</li>
+<li>أو افتح الإعدادات ثم Mac، واختر 15 دقيقة أو ساعة أو 4 ساعات أو دون حد.</li>
+</ul>
+<p>وفي المكان نفسه يمكنك تحديد وقت للانتهاء، أو إبقاء Mac مستيقظًا حتى يُغلق تطبيق ما أو تنتهي تنزيلات المتصفح.</p>
+
+<figure><img src="/blog/keep-mac-awake/notch-session.jpg" alt="MacBook يظهر في نوتشه فنجان والوقت المتبقي من الجلسة أثناء تنزيل" width="1600" height="900" loading="lazy" decoding="async"></figure>
+
+<h3>حد البطارية</h3>
+<p>على البطارية تتوقف الجلسة من نفسها حين تنخفض الشحنة إلى 20%. يمكنك اختيار 10% أو 30% بدلًا من ذلك، أو إيقاف الحد.</p>
+
+<h3>الجلسات التلقائية</h3>
+<p>مع Dormer Pro (€19.99 مرة واحدة) يمكن أن تبدأ الجلسة وحدها حين يكون تطبيق محدد في المقدمة أو حين يُشغَّل صوت أو حين تكون على شبكة Wi-Fi معينة. وتنتهي حين لا يتحقق أي من هذه الشروط. الجلسات اليدوية مجانية.</p>
+
+<h3>ما لا يستطيع فعله</h3>
+<ul>
+<li>لا يُبقي MacBook مستيقظًا وغطاؤه مغلق، إلا إذا كان macOS سيفعل ذلك أصلًا.</li>
+<li>لا يمنعك أنت ولا macOS من إدخال Mac في الإسبات عمدًا.</li>
+<li>يحتاج Dormer إلى macOS 14.2 أو أحدث وجهاز Mac بشريحة Apple.</li>
+</ul>
+
+<h2 id="lid">هل يمكن إبقاء MacBook مستيقظًا والغطاء مغلق؟</h2>
+<p>إغلاق الغطاء يُدخل MacBook في الإسبات، ولا تغيّر الإعدادات ولا caffeinate ذلك. الاستثناء الذي تدعمه Apple يسمى غالبًا وضع الغطاء المغلق: صِل شاشة خارجية ومحوّل طاقة ولوحة مفاتيح وماوس أو لوحة تعقّب خارجية، ثم أغلق الغطاء. تشرح Apple ذلك في <a href="https://support.apple.com/en-us/102501">صفحتها عن الشاشات الخارجية</a>. وفي بعض أجهزة Mac يمكن للشاشة نفسها تزويد الطاقة.</p>
+<p>دون شاشة تحتاج إلى تطبيق مخصص لذلك مثل Amphetamine. فكّر جيدًا قبل ذلك، فـ MacBook الذي يعمل بجهد داخل حقيبة مغلقة لا يصرّف حرارته بسهولة. ضعه على طاولة في مكان مفتوح.</p>
+
+<h2 id="why-not">لماذا لا يدخل Mac في الإسبات؟</h2>
+<p>أحيانًا تكون المشكلة معكوسة، إذ يُبقي تطبيق ما جهاز Mac مستيقظًا. افتح مراقب النشاط وانقر على الطاقة وانظر إلى عمود التطبيقات التي تمنع الإسبات. وفي Terminal يعرض <code>pmset -g assertions</code> الطلبات نفسها مع اسم كل عملية. وتظهر جلسة Dormer هناك أيضًا.</p>
+<p>إذا كان Mac يدخل في الإسبات أو يستيقظ في أوقات غريبة، فلدى Apple <a href="https://support.apple.com/guide/mac-help/if-your-mac-sleeps-or-wakes-unexpectedly-mchlp2995/mac">صفحة لحل المشكلات</a>.</p>
+
+<h2 id="faq">الأسئلة الشائعة</h2>
+<h3>هل يضرّ إبقاء Mac مستيقظًا به؟</h3>
+<p>يمكن أن يبقى Mac مشغّلًا مدة طويلة. لكنه يستهلك طاقة أكثر، وتنفد بطارية MacBook أسرع. دع الشاشة تنطفئ حين لا تحتاج إلى رؤيتها.</p>
+<h3>كيف أُبقي Mac مستيقظًا أثناء تنزيل؟</h3>
+<p>صِله بالكهرباء ثم شغّل الخيار في إعدادات البطارية أو الطاقة. أو ابدأ جلسة وأوقفها حين يكتمل الملف. ويستطيع Dormer إنهاء الجلسة حين تنتهي تنزيلات المتصفح.</p>
+<h3>هل استخدام caffeinate آمن؟</h3>
+<p>نعم. إنه جزء من macOS، ولا يؤخر الإسبات إلا أثناء عمله، ويعود كل شيء إلى طبيعته حين توقفه.</p>
+<h3>لماذا يدخل Mac في الإسبات رغم تشغيل caffeinate؟</h3>
+<p>تحقق من الغطاء أولًا، فإغلاقه يُدخل MacBook في الإسبات على أي حال. كما أن الخيار <code>-s</code> لا يعمل إلا على محوّل الطاقة.</p>
+<h3>كيف أمنع شاشة Mac من الانطفاء؟</h3>
+<p>غيّر مدد الشاشة في إعدادات شاشة القفل، أو شغّل <code>caffeinate -d</code> لجلسة واحدة.</p>
+
+<h2 id="sources">المصادر</h2>
+<ul>
+<li><a href="https://support.apple.com/guide/mac-help/set-sleep-and-wake-settings-mchle41a6ccd/mac">تعيين إعدادات الإسبات والتنبيه لـ Mac، دعم Apple (بالإنجليزية)</a></li>
+<li><a href="https://support.apple.com/en-us/102501">إذا كانت الشاشة الخارجية معتمة أو منخفضة الدقة، دعم Apple (بالإنجليزية)</a></li>
+<li><a href="https://support.apple.com/guide/mac-help/if-your-mac-sleeps-or-wakes-unexpectedly-mchlp2995/mac">إذا دخل Mac في الإسبات أو استيقظ فجأة، دعم Apple (بالإنجليزية)</a></li>
+<li><a href="https://github.com/newmarcel/KeepingYouAwake">KeepingYouAwake, GitHub</a></li>
+<li><a href="https://apps.apple.com/us/app/amphetamine/id937984704">Amphetamine, Mac App Store</a></li>
+<li><a href="https://sindresorhus.com/lungo">Lungo, Sindre Sorhus</a></li>
+</ul>
+<h2 id="related">أدلة ذات صلة</h2>
+<ul>
+<li><a href="/ar/blog/clean-mac-keyboard/">كيف تنظّف لوحة مفاتيح Mac دون كتابة عشوائية</a></li>
+<li><a href="/ar/blog/calls-mac-notch/">المكالمات على Mac: كيف ترد على iPhone من النوتش</a></li>
+<li><a href="/ar/blog/copy-multiple-items-mac/">كيف تنسخ عدة عناصر على Mac وتلصقها بالترتيب</a></li>
+<li><a href="/ar/blog/mac-menu-bar-productivity-apps/">تطبيقات الإنتاجية لشريط القوائم على Mac: ‏8 خيارات حسب المهمة</a></li>
+<li><a href="/ar/blog/mac-notch-music-player/">مشغّل موسيقى في نوتش Mac: مقارنة بين 5 تطبيقات وطريقة الإعداد</a></li>
+<li><a href="/ar/blog/verification-codes-mac/">رموز التحقق على Mac: تعبئتها ونسخها وحل مشاكلها</a></li>
+<li><a href="/ar/blog/ai-assistant-sees-screen-mac/">مساعد ذكاء اصطناعي يرى شاشتك على Mac: 5 خيارات</a></li>
+<li><a href="/ar/blog/reply-to-messages-mac/">كيفية الرد على الرسائل على Mac: 4 طرق</a></li>
+<li><a href="/ar/blog/hide-the-notch-mac/">كيف تخفي الشق في Mac: ‏5 طرق تعمل فعلًا</a></li>
+<li><a href="/ar/blog/listen-together-mac/">الاستماع معًا على Mac: SharePlay وSpotify Jam وغيرها</a></li>
+<li><a href="/ar/blog/mac-weather-widget/">ودجت الطقس لماك: على سطح المكتب وفي شريط القوائم وفي النوتش</a></li>
+<li><a href="/ar/blog/mac-menu-bar-calendar/">تقويم شريط القوائم على Mac: كيف ترى يومك بنظرة واحدة</a></li>
+<li><a href="/ar/blog/mac-desktop-pets/">الحيوانات الأليفة لسطح مكتب Mac: تطبيقات مجانية وحيوان في النوتش</a></li>
+<li><a href="/ar/blog/mac-desktop-widgets/">أدوات سطح المكتب على Mac: أضفها وأبقِها أمام عينيك</a></li>
+<li><a href="/ar/blog/macbook-notch-customization/">تخصيص نوتش MacBook: التخطيطات والودجات والألوان</a></li>
+<li><a href="/ar/blog/mac-timer-widget/">ودجت مؤقت Mac: العد التنازلي أمام عينيك</a></li>
+<li><a href="/ar/blog/mac-file-shelf-airdrop/">رف ملفات Mac: إرسال عبر AirDrop من النوتش</a></li>
+<li><a href="/ar/blog/mac-alt-tab/">‏Alt Tab على Mac: بدّل بين النوافذ كما في Windows</a></li>
+<li><a href="/ar/blog/mac-volume-mixer/">خالط الصوت على Mac: اضبط صوت كل تطبيق</a></li>
+<li><a href="/ar/blog/copy-paste-history-mac/">سجل الحافظة في Mac: كيف ترى ما نسخته</a></li>
+</ul>
+
+<div class="cta"><p><strong>جرّب Dormer مجانًا.</strong> لأجهزة MacBook بمعالج Apple silicon ونوتش، على macOS 14.2 أو أحدث. تبدأ الفترة التجريبية لـ Dormer Pro مدة 14 يومًا عند فتح Dormer أول مرة. بلا حساب وبلا بطاقة.</p><a class="btn" href="/ar/">احصل على Dormer</a></div>
+</section>
+</main>
+<footer><div class="wrap">
+  <span>© 2026 Dormer</span> <a href="/ar/">العودة إلى Dormer</a> <a href="/ar/blog/">المدونة</a> <a href="/ar/compare/">قارن تطبيقات النوتش</a> <a href="/ar/changelog/">الإصدارات</a> <a href="/ar/privacy/">الخصوصية</a> <a href="https://github.com/Zerdoxy741/dormer">GitHub</a>
+</div></footer>
+<script src="/price.js" defer></script>
+</body>
+</html>

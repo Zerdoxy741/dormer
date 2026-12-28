@@ -1,5 +1,18 @@
 [
  {
+  "slug": "keep-mac-awake",
+  "title": "How to Keep Your Mac Awake: Settings, Terminal and Apps",
+  "desc": "Keep your Mac awake with a setting in System Settings, the caffeinate command or a free app. Steps for MacBook and desktop, and what the closed lid changes.",
+  "date": "2026-12-28",
+  "cover": "cover.jpg",
+  "cover_alt": "A MacBook with a lit screen next to a cup of coffee at night",
+  "cover_size": [
+   1260,
+   720
+  ],
+  "seo_title": "Keep Mac Awake: Settings, caffeinate and Free Apps"
+ },
+ {
   "slug": "clean-mac-keyboard",
   "title": "How to Clean a Mac Keyboard Without Typing Nonsense",
   "desc": "Clean a Mac keyboard the way Apple recommends, stop your MacBook from turning on while you wipe it, and lock the keys for free with the right app.",
