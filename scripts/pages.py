@@ -12,7 +12,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent / "docs"
 SITE = "https://dormernotch.com"
 UPDATED = {"en": "Updated November 26, 2026", "fr": "Mis à jour le 26 novembre 2026"}
-UPDATED_PRIVACY = {"en": "Updated December 25, 2026", "fr": "Mis à jour le 25 décembre 2026"}
+UPDATED_PRIVACY = {"en": "Updated December 28, 2026", "fr": "Mis à jour le 28 décembre 2026"}
 UPDATED_TERMS = {"en": "Updated December 23, 2026", "fr": "Mis à jour le 23 décembre 2026"}
 CHANGELOG_CSS = ".rel .sum code{color:var(--ink);display:block;width:fit-content;max-width:100%;box-sizing:border-box;margin-top:4px;user-select:all}"
 PRESS_CSS = """.shots{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px;margin-top:16px}
@@ -258,6 +258,21 @@ PRIVACY = {
 <li><strong>Où :</strong> un service hébergé par Cloudflare. Ton adresse IP sert seulement à limiter le nombre de demandes par minute. Elle n'est pas enregistrée.</li>
 </ul>
 
+<h2 id="sondages">Les sondages des Actualités</h2>
+<p>Rien ne part tant que tu ne votes pas. Quand tu votes, ton Mac envoie ton choix et une clé tirée au hasard, différente pour chaque sondage. Elle sert seulement à remplacer ton vote si tu changes d'avis. Le serveur garde ton choix avec cette clé, sans ton nom ni ton adresse IP. Dormer ne montre que les totaux.</p>
+
+<h2 id="atelier">L'Atelier (facultatif)</h2>
+<p>Ce que tu fabriques dans l'Atelier reste sur ton Mac tant que tu ne le partages pas.</p>
+<ul>
+<li><strong>Ce qui part si tu partages :</strong> le contenu de l'élément (un dessin et ses images, une règle, une extension ou une commande), son nom, sa phrase, son symbole et ton pseudo.</li>
+<li><strong>La relecture :</strong> le créateur de Dormer lit chaque élément avant qu'il soit visible. Un envoi qui n'est pas relu est effacé après 30 jours. Un nouveau pseudo passe aussi par un filtre automatique chez Cloudflare.</li>
+<li><strong>Ce que les autres voient :</strong> l'élément, son nom, sa phrase et ton pseudo.</li>
+<li><strong>Ton profil :</strong> le serveur garde une empreinte de la clé de ton profil, pour reconnaître tes envois. La clé reste sur ton Mac.</li>
+<li><strong>Ajouter ou signaler un élément :</strong> le serveur ajoute 1 à un total. Il ne garde pas qui l'a fait.</li>
+<li><strong>Retirer un élément :</strong> son contenu, sa phrase et ton pseudo sont effacés du serveur. S'il a été en ligne, son nom, son symbole et son empreinte restent, pour pouvoir le bloquer en cas de danger. Ceux qui l'ont déjà ajouté gardent leur copie.</li>
+<li><strong>Où :</strong> un service hébergé par Cloudflare. Ton adresse IP sert seulement à limiter le nombre de demandes par minute. Elle n'est pas enregistrée.</li>
+</ul>
+
 <h2>Le site dormernotch.com</h2>
 <p>Le site utilise Cloudflare Web Analytics pour compter ses visites : nombre de pages vues, pays, navigateur, site d'où vient le visiteur. Il n'y a ni cookie ni suivi d'une page à l'autre ou d'un site à l'autre, et aucune donnée n'est utilisée pour te reconnaître ni pour de la publicité. On ne voit que des totaux.</p>
 <p>En bas de l'accueil, les badges des sites qui présentent Dormer (comme MacTools Pro) sont chargés depuis ces sites : ils voient l'adresse IP utilisée pour se connecter, comme pour toute image d'un autre site.</p>
@@ -398,6 +413,21 @@ PRIVACY = {
 <li><strong>Backup:</strong> your progress is encrypted on your Mac before it's sent. The server doesn't keep the key. You can delete the backup in My profile.</li>
 <li><strong>iCloud (optional):</strong> only your profile key goes through your iCloud, so your other Macs can find your house. Keep your recovery code to yourself: it opens your profile.</li>
 <li><strong>Leaving the village:</strong> your house, your card and your mail are erased right away. The backup stays until you delete it.</li>
+<li><strong>Where:</strong> a service hosted by Cloudflare. Your IP address is only used to limit the number of requests per minute. It isn't stored.</li>
+</ul>
+
+<h2 id="polls">Polls in News</h2>
+<p>Nothing is sent until you vote. When you vote, your Mac sends your choice and a random key, different for each poll. The key is only used to replace your vote if you change your mind. The server keeps your choice with that key, without your name or your IP address. Dormer only shows totals.</p>
+
+<h2 id="workshop">The Workshop (optional)</h2>
+<p>What you make in the Workshop stays on your Mac until you share it.</p>
+<ul>
+<li><strong>What is sent if you share:</strong> the content of the item (a drawing and its images, a rule, an extension or a command), its name, its sentence, its symbol and your nickname.</li>
+<li><strong>Review:</strong> the maker of Dormer reads every item before anyone can see it. A submission that isn't reviewed is erased after 30 days. A new nickname also goes through an automatic filter at Cloudflare.</li>
+<li><strong>What others see:</strong> the item, its name, its sentence and your nickname.</li>
+<li><strong>Your profile:</strong> the server keeps a fingerprint of your profile key, to recognize your submissions. The key stays on your Mac.</li>
+<li><strong>Adding or reporting an item:</strong> the server adds 1 to a total. It doesn't keep who did it.</li>
+<li><strong>Withdrawing an item:</strong> its content, its sentence and your nickname are erased from the server. If it was online, its name, symbol and fingerprint stay, so it can be blocked if it's dangerous. People who already added it keep their copy.</li>
 <li><strong>Where:</strong> a service hosted by Cloudflare. Your IP address is only used to limit the number of requests per minute. It isn't stored.</li>
 </ul>
 

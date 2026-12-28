@@ -4477,5 +4477,16 @@
  "site.blog-keep-mac-awake.40a74e1a2f": "<span>© 2026 Dormer</span> <a href=\"/\">Zurück zu Dormer</a> <a href=\"/blog/\">Blog</a> <a href=\"/compare/\">Notch-Apps vergleichen</a> <a href=\"/changelog/\">Versionen</a> <a href=\"/privacy/\">Datenschutz</a> <a href=\"https://github.com/Zerdoxy741/dormer\">GitHub</a>",
  "site.blog.6a657bd708": "<a href=\"/blog/keep-mac-awake/\">So hältst du deinen Mac wach: Einstellungen, Terminal und Apps</a>",
  "site.blog.ccd1452a11": "Halte deinen Mac wach: mit einer Systemeinstellung, dem Befehl caffeinate oder einer kostenlosen App. Schritte für MacBook und Desktop und was beim Zuklappen gilt.",
- "site.blog.27f9c04295": "28. Dezember 2026"
+ "site.blog.27f9c04295": "28. Dezember 2026",
+ "site.privacy.148f6bdb71": "Stand: 28. Dezember 2026",
+ "site.privacy.e492ef614a": "Umfragen in den Neuigkeiten",
+ "site.privacy.0ecc3e9bdd": "Solange du nicht abstimmst, wird nichts gesendet. Wenn du abstimmst, sendet dein Mac deine Wahl und einen zufälligen Schlüssel, der bei jeder Umfrage anders ist. Er dient nur dazu, deine Stimme zu ersetzen, falls du es dir anders überlegst. Der Server speichert deine Wahl mit diesem Schlüssel, ohne deinen Namen und ohne deine IP-Adresse. Dormer zeigt nur die Gesamtzahlen.",
+ "site.privacy.1d9d8dd864": "Die Werkstatt (optional)",
+ "site.privacy.ed5bfb9dce": "Was du in der Werkstatt baust, bleibt auf deinem Mac, bis du es teilst.",
+ "site.privacy.b6db024731": "<strong>Was gesendet wird, wenn du teilst:</strong> der Inhalt des Elements (eine Zeichnung und ihre Bilder, eine Regel, eine Erweiterung oder ein Befehl), sein Name, sein Satz, sein Symbol und dein Spitzname.",
+ "site.privacy.50a846bb0d": "<strong>Die Prüfung:</strong> Der Entwickler von Dormer liest jedes Element, bevor es sichtbar wird. Eine Einsendung, die nicht geprüft wird, wird nach 30 Tagen gelöscht. Ein neuer Spitzname läuft außerdem durch einen automatischen Filter bei Cloudflare.",
+ "site.privacy.e55401e586": "<strong>Was andere sehen:</strong> das Element, seinen Namen, seinen Satz und deinen Spitznamen.",
+ "site.privacy.f2c83605fe": "<strong>Dein Profil:</strong> Der Server speichert einen Fingerabdruck deines Profilschlüssels, um deine Einsendungen zu erkennen. Der Schlüssel bleibt auf deinem Mac.",
+ "site.privacy.d4d24cc07a": "<strong>Ein Element hinzufügen oder melden:</strong> Der Server zählt eine Gesamtzahl um 1 hoch. Er speichert nicht, wer es war.",
+ "site.privacy.768e0deead": "<strong>Ein Element zurückziehen:</strong> Sein Inhalt, sein Satz und dein Spitzname werden vom Server gelöscht. War es online, bleiben Name, Symbol und Fingerabdruck erhalten, damit es bei Gefahr gesperrt werden kann. Wer es schon hinzugefügt hat, behält seine Kopie."
 }

@@ -29,7 +29,7 @@
 <meta property="og:site_name" content="Dormer">
 <meta property="og:locale" content="fr_FR">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Confidentialité : ce qui reste sur ton Mac · Dormer", "description": "Ce que Dormer garde sur ton Mac, ce qu'il envoie sur Internet, les autorisations demandées et le fonctionnement du diagnostic.", "url": "https://dormernotch.com/fr/confidentialite/", "inLanguage": "fr", "isPartOf": {"@type": "WebSite", "name": "Dormer", "url": "https://dormernotch.com/"}, "publisher": {"@type": "Organization", "name": "Dormer", "url": "https://dormernotch.com/", "logo": "https://dormernotch.com/icon.png", "sameAs": ["https://github.com/Zerdoxy741/dormer", "https://github.com/Zerdoxy741/homebrew-dormer"], "email": "info@dormernotch.com"}, "dateModified": "2026-12-25"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Confidentialité : ce qui reste sur ton Mac · Dormer", "description": "Ce que Dormer garde sur ton Mac, ce qu'il envoie sur Internet, les autorisations demandées et le fonctionnement du diagnostic.", "url": "https://dormernotch.com/fr/confidentialite/", "inLanguage": "fr", "isPartOf": {"@type": "WebSite", "name": "Dormer", "url": "https://dormernotch.com/"}, "publisher": {"@type": "Organization", "name": "Dormer", "url": "https://dormernotch.com/", "logo": "https://dormernotch.com/icon.png", "sameAs": ["https://github.com/Zerdoxy741/dormer", "https://github.com/Zerdoxy741/homebrew-dormer"], "email": "info@dormernotch.com"}, "dateModified": "2026-12-28"}</script>
 <link rel="preload" href="/fonts/young-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/figtree-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/figtree-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
@@ -105,7 +105,7 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
 <header><div class="wrap narrow">
   <h1>Confidentialité</h1>
   <p class="lead">Dormer garde presque tout sur ton Mac. Voici exactement ce qui en sort, et quand.</p>
-  <p class="updated">Mis à jour le 25 décembre 2026</p>
+  <p class="updated">Mis à jour le 28 décembre 2026</p>
 </div></header>
 <main class="wrap narrow doc">
 <section>
@@ -210,6 +210,21 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
 <li><strong>La sauvegarde :</strong> ta progression est chiffrée sur ton Mac avant d'être envoyée. Le serveur ne garde pas la clé. Tu peux la supprimer dans Mon profil.</li>
 <li><strong>iCloud (facultatif) :</strong> seule la clé de ton profil passe par ton iCloud, pour retrouver ta maison sur tes autres Mac. Garde ton code de récupération pour toi : il ouvre ton profil.</li>
 <li><strong>Quitter le village :</strong> ta maison, ta fiche et ton courrier sont effacés aussitôt. La sauvegarde reste jusqu'à ce que tu la supprimes.</li>
+<li><strong>Où :</strong> un service hébergé par Cloudflare. Ton adresse IP sert seulement à limiter le nombre de demandes par minute. Elle n'est pas enregistrée.</li>
+</ul>
+
+<h2 id="sondages">Les sondages des Actualités</h2>
+<p>Rien ne part tant que tu ne votes pas. Quand tu votes, ton Mac envoie ton choix et une clé tirée au hasard, différente pour chaque sondage. Elle sert seulement à remplacer ton vote si tu changes d'avis. Le serveur garde ton choix avec cette clé, sans ton nom ni ton adresse IP. Dormer ne montre que les totaux.</p>
+
+<h2 id="atelier">L'Atelier (facultatif)</h2>
+<p>Ce que tu fabriques dans l'Atelier reste sur ton Mac tant que tu ne le partages pas.</p>
+<ul>
+<li><strong>Ce qui part si tu partages :</strong> le contenu de l'élément (un dessin et ses images, une règle, une extension ou une commande), son nom, sa phrase, son symbole et ton pseudo.</li>
+<li><strong>La relecture :</strong> le créateur de Dormer lit chaque élément avant qu'il soit visible. Un envoi qui n'est pas relu est effacé après 30 jours. Un nouveau pseudo passe aussi par un filtre automatique chez Cloudflare.</li>
+<li><strong>Ce que les autres voient :</strong> l'élément, son nom, sa phrase et ton pseudo.</li>
+<li><strong>Ton profil :</strong> le serveur garde une empreinte de la clé de ton profil, pour reconnaître tes envois. La clé reste sur ton Mac.</li>
+<li><strong>Ajouter ou signaler un élément :</strong> le serveur ajoute 1 à un total. Il ne garde pas qui l'a fait.</li>
+<li><strong>Retirer un élément :</strong> son contenu, sa phrase et ton pseudo sont effacés du serveur. S'il a été en ligne, son nom, son symbole et son empreinte restent, pour pouvoir le bloquer en cas de danger. Ceux qui l'ont déjà ajouté gardent leur copie.</li>
 <li><strong>Où :</strong> un service hébergé par Cloudflare. Ton adresse IP sert seulement à limiter le nombre de demandes par minute. Elle n'est pas enregistrée.</li>
 </ul>
 

@@ -29,7 +29,7 @@
 <meta property="og:site_name" content="Dormer">
 <meta property="og:locale" content="pt_BR">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Privacidade no Mac: Dados, Permissões e Proteção no Dormer", "description": "O que o Dormer, o app de notch para Mac, guarda no seu computador, o que envia pela internet, quais permissões pede e como funciona o diagnóstico.", "url": "https://dormernotch.com/pt-br/privacy/", "inLanguage": "pt-BR", "isPartOf": {"@type": "WebSite", "name": "Dormer", "url": "https://dormernotch.com/pt-br/"}, "publisher": {"@type": "Organization", "name": "Dormer", "url": "https://dormernotch.com/pt-br/", "logo": "https://dormernotch.com/icon.png", "sameAs": ["https://github.com/Zerdoxy741/dormer", "https://github.com/Zerdoxy741/homebrew-dormer"], "email": "info@dormernotch.com"}, "dateModified": "2026-12-25"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Privacidade no Mac: Dados, Permissões e Proteção no Dormer", "description": "O que o Dormer, o app de notch para Mac, guarda no seu computador, o que envia pela internet, quais permissões pede e como funciona o diagnóstico.", "url": "https://dormernotch.com/pt-br/privacy/", "inLanguage": "pt-BR", "isPartOf": {"@type": "WebSite", "name": "Dormer", "url": "https://dormernotch.com/pt-br/"}, "publisher": {"@type": "Organization", "name": "Dormer", "url": "https://dormernotch.com/pt-br/", "logo": "https://dormernotch.com/icon.png", "sameAs": ["https://github.com/Zerdoxy741/dormer", "https://github.com/Zerdoxy741/homebrew-dormer"], "email": "info@dormernotch.com"}, "dateModified": "2026-12-28"}</script>
 <link rel="preload" href="/fonts/young-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/figtree-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/figtree-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
@@ -104,7 +104,7 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
 <header><div class="wrap narrow">
   <h1>Privacidade</h1>
   <p class="lead">O Dormer guarda quase tudo no seu Mac. Aqui está exatamente o que sai dele e quando.</p>
-  <p class="updated">Atualizado em 25 de dezembro de 2026</p>
+  <p class="updated">Atualizado em 28 de dezembro de 2026</p>
 </div></header>
 <main class="wrap narrow doc">
 <section>
@@ -209,6 +209,21 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
 <li><strong>O backup:</strong> seu progresso é criptografado no seu Mac antes de ser enviado. O servidor não guarda a chave. Você pode apagar o backup em Meu perfil.</li>
 <li><strong>iCloud (opcional):</strong> só a chave do seu perfil passa pelo seu iCloud, para que seus outros Macs encontrem sua casa. Guarde seu código de recuperação só para você: ele abre seu perfil.</li>
 <li><strong>Sair da vila:</strong> sua casa, sua ficha e sua correspondência são apagadas na hora. O backup fica até você apagá-lo.</li>
+<li><strong>Onde:</strong> um serviço hospedado pela Cloudflare. Seu endereço IP serve só para limitar o número de pedidos por minuto. Ele não é guardado.</li>
+</ul>
+
+<h2 id="polls">As enquetes das Novidades</h2>
+<p>Nada é enviado até você votar. Quando você vota, seu Mac envia sua escolha e uma chave aleatória, diferente em cada enquete. Ela só serve para substituir seu voto se você mudar de ideia. O servidor guarda sua escolha com essa chave, sem seu nome nem seu endereço IP. O Dormer só mostra os totais.</p>
+
+<h2 id="workshop">A Oficina (opcional)</h2>
+<p>O que você cria na Oficina fica no seu Mac até você compartilhar.</p>
+<ul>
+<li><strong>O que é enviado se você compartilhar:</strong> o conteúdo do item (um desenho e suas imagens, uma regra, uma extensão ou um comando), o nome, a frase, o símbolo e o seu apelido.</li>
+<li><strong>A revisão:</strong> o criador do Dormer lê cada item antes que ele fique visível. Um envio que não é revisado é apagado após 30 dias. Um apelido novo também passa por um filtro automático na Cloudflare.</li>
+<li><strong>O que os outros veem:</strong> o item, o nome, a frase e o seu apelido.</li>
+<li><strong>Seu perfil:</strong> o servidor guarda uma impressão digital da chave do seu perfil, para reconhecer seus envios. A chave fica no seu Mac.</li>
+<li><strong>Adicionar ou denunciar um item:</strong> o servidor soma 1 a um total. Ele não guarda quem fez isso.</li>
+<li><strong>Retirar um item:</strong> o conteúdo, a frase e o seu apelido são apagados do servidor. Se ele esteve no ar, o nome, o símbolo e a impressão digital ficam, para que possa ser bloqueado em caso de perigo. Quem já o adicionou mantém sua cópia.</li>
 <li><strong>Onde:</strong> um serviço hospedado pela Cloudflare. Seu endereço IP serve só para limitar o número de pedidos por minuto. Ele não é guardado.</li>
 </ul>
 

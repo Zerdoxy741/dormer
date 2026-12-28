@@ -4477,5 +4477,16 @@
  "site.blog-keep-mac-awake.40a74e1a2f": "<span>© 2026 Dormer</span> <a href=\"/\">Torna a Dormer</a> <a href=\"/blog/\">Blog</a> <a href=\"/compare/\">Confronta le app per il notch</a> <a href=\"/changelog/\">Versioni</a> <a href=\"/privacy/\">Privacy</a> <a href=\"https://github.com/Zerdoxy741/dormer\">GitHub</a>",
  "site.blog.6a657bd708": "<a href=\"/blog/keep-mac-awake/\">Come impedire lo standby del Mac: Impostazioni, Terminale e app</a>",
  "site.blog.ccd1452a11": "Tieni sveglio il Mac con un'impostazione di sistema, il comando caffeinate o un'app gratuita. Passaggi per MacBook e desktop, e cosa cambia a coperchio chiuso.",
- "site.blog.27f9c04295": "28 dicembre 2026"
+ "site.blog.27f9c04295": "28 dicembre 2026",
+ "site.privacy.148f6bdb71": "Aggiornato il 28 dicembre 2026",
+ "site.privacy.e492ef614a": "I sondaggi delle Novità",
+ "site.privacy.0ecc3e9bdd": "Non parte nulla finché non voti. Quando voti, il Mac invia la tua scelta e una chiave casuale, diversa per ogni sondaggio. Serve solo a sostituire il tuo voto se cambi idea. Il server conserva la tua scelta con quella chiave, senza il tuo nome né il tuo indirizzo IP. Dormer mostra solo i totali.",
+ "site.privacy.1d9d8dd864": "L'Officina (facoltativa)",
+ "site.privacy.ed5bfb9dce": "Quello che crei nell'Officina resta sul tuo Mac finché non lo condividi.",
+ "site.privacy.b6db024731": "<strong>Cosa parte se condividi:</strong> il contenuto dell'elemento (un disegno e le sue immagini, una regola, un'estensione o un comando), il suo nome, la sua frase, il suo simbolo e il tuo nickname.",
+ "site.privacy.50a846bb0d": "<strong>La revisione:</strong> il creatore di Dormer legge ogni elemento prima che sia visibile. Un invio non revisionato viene cancellato dopo 30 giorni. Un nuovo nickname passa anche da un filtro automatico presso Cloudflare.",
+ "site.privacy.e55401e586": "<strong>Cosa vedono gli altri:</strong> l'elemento, il suo nome, la sua frase e il tuo nickname.",
+ "site.privacy.f2c83605fe": "<strong>Il tuo profilo:</strong> il server conserva un'impronta della chiave del tuo profilo, per riconoscere i tuoi invii. La chiave resta sul tuo Mac.",
+ "site.privacy.d4d24cc07a": "<strong>Aggiungere o segnalare un elemento:</strong> il server aggiunge 1 a un totale. Non conserva chi l'ha fatto.",
+ "site.privacy.768e0deead": "<strong>Ritirare un elemento:</strong> il contenuto, la frase e il tuo nickname vengono cancellati dal server. Se è stato online, il nome, il simbolo e l'impronta restano, per poterlo bloccare in caso di pericolo. Chi l'ha già aggiunto conserva la sua copia."
 }

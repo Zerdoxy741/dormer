@@ -4477,5 +4477,16 @@
  "site.blog-keep-mac-awake.40a74e1a2f": "<span>© 2026 Dormer</span> <a href=\"/\">返回 Dormer</a> <a href=\"/blog/\">博客</a> <a href=\"/compare/\">对比刘海应用</a> <a href=\"/changelog/\">版本</a> <a href=\"/privacy/\">隐私</a> <a href=\"https://github.com/Zerdoxy741/dormer\">GitHub</a>",
  "site.blog.6a657bd708": "<a href=\"/blog/keep-mac-awake/\">如何让 Mac 不进入睡眠：系统设置、终端和应用</a>",
  "site.blog.ccd1452a11": "通过系统设置、caffeinate 命令或免费应用让 Mac 保持唤醒。适用于 MacBook 和台式机的步骤，以及合上盖子后的情况。",
- "site.blog.27f9c04295": "2026年12月28日"
+ "site.blog.27f9c04295": "2026年12月28日",
+ "site.privacy.148f6bdb71": "更新于 2026年12月28日",
+ "site.privacy.e492ef614a": "新闻中的投票",
+ "site.privacy.0ecc3e9bdd": "在你投票之前，不会发送任何内容。投票时，你的 Mac 会发送你的选择和一个随机密钥，每次投票的密钥都不同。它只用于在你改变主意时替换你的投票。服务器会将你的选择与该密钥一起保存，不包含你的姓名或 IP 地址。Dormer 只显示总数。",
+ "site.privacy.1d9d8dd864": "工坊（可选）",
+ "site.privacy.ed5bfb9dce": "你在工坊中制作的内容会留在你的 Mac 上，直到你分享它。",
+ "site.privacy.b6db024731": "<strong>分享时会发送的内容：</strong>项目的内容（图稿及其图片、规则、扩展或命令）、名称、一句话介绍、符号和你的昵称。",
+ "site.privacy.50a846bb0d": "<strong>审核：</strong>每个项目在公开之前，Dormer 的开发者都会阅读。未经审核的提交会在 30 天后删除。新昵称还会经过 Cloudflare 的自动过滤。",
+ "site.privacy.e55401e586": "<strong>其他人能看到的内容：</strong>项目、名称、一句话介绍和你的昵称。",
+ "site.privacy.f2c83605fe": "<strong>你的个人资料：</strong>服务器会保存你个人资料密钥的指纹，用来识别你的提交。密钥本身留在你的 Mac 上。",
+ "site.privacy.d4d24cc07a": "<strong>添加或举报项目：</strong>服务器只会将总数加 1，不会保存是谁操作的。",
+ "site.privacy.768e0deead": "<strong>撤回项目：</strong>其内容、一句话介绍和你的昵称会从服务器删除。如果它曾经公开，名称、符号和指纹会保留，以便在有危险时将其屏蔽。已经添加它的人会保留自己的副本。"
 }

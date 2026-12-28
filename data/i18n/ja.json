@@ -4477,5 +4477,16 @@
  "site.blog-keep-mac-awake.40a74e1a2f": "<span>© 2026 Dormer</span> <a href=\"/\">Dormer に戻る</a> <a href=\"/blog/\">ブログ</a> <a href=\"/compare/\">ノッチ App を比較</a> <a href=\"/changelog/\">バージョン</a> <a href=\"/privacy/\">プライバシー</a> <a href=\"https://github.com/Zerdoxy741/dormer\">GitHub</a>",
  "site.blog.6a657bd708": "<a href=\"/blog/keep-mac-awake/\">Macをスリープさせない方法：システム設定、ターミナル、アプリ</a>",
  "site.blog.ccd1452a11": "システム設定、caffeinateコマンド、無料アプリでMacをスリープさせない方法。MacBookとデスクトップの手順と、ふたを閉じた場合を解説します。",
- "site.blog.27f9c04295": "2026年12月28日"
+ "site.blog.27f9c04295": "2026年12月28日",
+ "site.privacy.148f6bdb71": "2026年12月28日更新",
+ "site.privacy.e492ef614a": "お知らせのアンケート",
+ "site.privacy.0ecc3e9bdd": "投票するまで、何も送信されません。投票すると、Mac は選んだ項目と、アンケートごとに異なるランダムなキーを送信します。このキーは、気が変わったときに投票を置き換えるためだけに使います。サーバーは選んだ項目をこのキーとともに保存し、名前や IP アドレスは保存しません。Dormer に表示されるのは合計だけです。",
+ "site.privacy.1d9d8dd864": "工房（任意）",
+ "site.privacy.ed5bfb9dce": "工房で作ったものは、共有するまで Mac の中に残ります。",
+ "site.privacy.b6db024731": "<strong>共有すると送信されるもの:</strong> アイテムの内容（デザインとその画像、ルール、拡張機能、またはコマンド）、名前、ひとこと、シンボル、ニックネーム。",
+ "site.privacy.50a846bb0d": "<strong>審査:</strong> Dormer の開発者が、公開前にすべてのアイテムを確認します。確認されなかった投稿は 30 日後に削除されます。新しいニックネームは Cloudflare の自動フィルターも通ります。",
+ "site.privacy.e55401e586": "<strong>ほかの人に見えるもの:</strong> アイテム、その名前、ひとこと、ニックネーム。",
+ "site.privacy.f2c83605fe": "<strong>プロフィール:</strong> サーバーは、投稿を見分けるためにプロフィールキーのフィンガープリントを保存します。キー自体は Mac に残ります。",
+ "site.privacy.d4d24cc07a": "<strong>アイテムの追加と報告:</strong> サーバーは合計に 1 を足すだけです。誰が行ったかは保存しません。",
+ "site.privacy.768e0deead": "<strong>アイテムの取り下げ:</strong> 内容、ひとこと、ニックネームはサーバーから削除されます。公開されたことがある場合は、危険なときにブロックできるよう、名前、シンボル、フィンガープリントが残ります。すでに追加した人の手元にはコピーが残ります。"
 }

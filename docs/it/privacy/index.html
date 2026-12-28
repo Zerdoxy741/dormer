@@ -29,7 +29,7 @@
 <meta property="og:site_name" content="Dormer">
 <meta property="og:locale" content="it_IT">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Privacy: cosa resta sul tuo Mac · Dormer", "description": "Cosa Dormer, l'app per il notch del Mac, conserva sul computer, cosa invia online, quali permessi chiede e come funziona la diagnostica.", "url": "https://dormernotch.com/it/privacy/", "inLanguage": "it", "isPartOf": {"@type": "WebSite", "name": "Dormer", "url": "https://dormernotch.com/it/"}, "publisher": {"@type": "Organization", "name": "Dormer", "url": "https://dormernotch.com/it/", "logo": "https://dormernotch.com/icon.png", "sameAs": ["https://github.com/Zerdoxy741/dormer", "https://github.com/Zerdoxy741/homebrew-dormer"], "email": "info@dormernotch.com"}, "dateModified": "2026-12-25"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Privacy: cosa resta sul tuo Mac · Dormer", "description": "Cosa Dormer, l'app per il notch del Mac, conserva sul computer, cosa invia online, quali permessi chiede e come funziona la diagnostica.", "url": "https://dormernotch.com/it/privacy/", "inLanguage": "it", "isPartOf": {"@type": "WebSite", "name": "Dormer", "url": "https://dormernotch.com/it/"}, "publisher": {"@type": "Organization", "name": "Dormer", "url": "https://dormernotch.com/it/", "logo": "https://dormernotch.com/icon.png", "sameAs": ["https://github.com/Zerdoxy741/dormer", "https://github.com/Zerdoxy741/homebrew-dormer"], "email": "info@dormernotch.com"}, "dateModified": "2026-12-28"}</script>
 <link rel="preload" href="/fonts/young-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/figtree-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/figtree-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
@@ -104,7 +104,7 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
 <header><div class="wrap narrow">
   <h1>Privacy</h1>
   <p class="lead">Dormer tiene quasi tutto sul tuo Mac. Ecco esattamente cosa ne esce e quando.</p>
-  <p class="updated">Aggiornato il 25 dicembre 2026</p>
+  <p class="updated">Aggiornato il 28 dicembre 2026</p>
 </div></header>
 <main class="wrap narrow doc">
 <section>
@@ -209,6 +209,21 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
 <li><strong>Il backup:</strong> i tuoi progressi vengono cifrati sul tuo Mac prima di essere inviati. Il server non conserva la chiave. Puoi eliminare il backup in Il mio profilo.</li>
 <li><strong>iCloud (facoltativo):</strong> solo la chiave del tuo profilo passa dal tuo iCloud, così gli altri tuoi Mac ritrovano la tua casa. Tieni per te il codice di recupero: apre il tuo profilo.</li>
 <li><strong>Lasciare il villaggio:</strong> la tua casa, la tua scheda e la tua posta vengono cancellate subito. Il backup resta finché non lo elimini.</li>
+<li><strong>Dove:</strong> un servizio ospitato da Cloudflare. Il tuo indirizzo IP serve solo a limitare il numero di richieste al minuto. Non viene conservato.</li>
+</ul>
+
+<h2 id="polls">I sondaggi delle Novità</h2>
+<p>Non parte nulla finché non voti. Quando voti, il Mac invia la tua scelta e una chiave casuale, diversa per ogni sondaggio. Serve solo a sostituire il tuo voto se cambi idea. Il server conserva la tua scelta con quella chiave, senza il tuo nome né il tuo indirizzo IP. Dormer mostra solo i totali.</p>
+
+<h2 id="workshop">L'Officina (facoltativa)</h2>
+<p>Quello che crei nell'Officina resta sul tuo Mac finché non lo condividi.</p>
+<ul>
+<li><strong>Cosa parte se condividi:</strong> il contenuto dell'elemento (un disegno e le sue immagini, una regola, un'estensione o un comando), il suo nome, la sua frase, il suo simbolo e il tuo nickname.</li>
+<li><strong>La revisione:</strong> il creatore di Dormer legge ogni elemento prima che sia visibile. Un invio non revisionato viene cancellato dopo 30 giorni. Un nuovo nickname passa anche da un filtro automatico presso Cloudflare.</li>
+<li><strong>Cosa vedono gli altri:</strong> l'elemento, il suo nome, la sua frase e il tuo nickname.</li>
+<li><strong>Il tuo profilo:</strong> il server conserva un'impronta della chiave del tuo profilo, per riconoscere i tuoi invii. La chiave resta sul tuo Mac.</li>
+<li><strong>Aggiungere o segnalare un elemento:</strong> il server aggiunge 1 a un totale. Non conserva chi l'ha fatto.</li>
+<li><strong>Ritirare un elemento:</strong> il contenuto, la frase e il tuo nickname vengono cancellati dal server. Se è stato online, il nome, il simbolo e l'impronta restano, per poterlo bloccare in caso di pericolo. Chi l'ha già aggiunto conserva la sua copia.</li>
 <li><strong>Dove:</strong> un servizio ospitato da Cloudflare. Il tuo indirizzo IP serve solo a limitare il numero di richieste al minuto. Non viene conservato.</li>
 </ul>
 

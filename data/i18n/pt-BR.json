@@ -4477,5 +4477,16 @@
  "site.blog-keep-mac-awake.40a74e1a2f": "<span>© 2026 Dormer</span> <a href=\"/\">Voltar ao Dormer</a> <a href=\"/blog/\">Blog</a> <a href=\"/compare/\">Comparar apps para o notch</a> <a href=\"/changelog/\">Versões</a> <a href=\"/privacy/\">Privacidade</a> <a href=\"https://github.com/Zerdoxy741/dormer\">GitHub</a>",
  "site.blog.6a657bd708": "<a href=\"/blog/keep-mac-awake/\">Como impedir o repouso do Mac: Ajustes, Terminal e apps</a>",
  "site.blog.ccd1452a11": "Mantenha o Mac ativo com um ajuste do sistema, o comando caffeinate ou um app grátis. Passos para MacBook e computador de mesa, e o que muda com a tampa fechada.",
- "site.blog.27f9c04295": "28 de dezembro de 2026"
+ "site.blog.27f9c04295": "28 de dezembro de 2026",
+ "site.privacy.148f6bdb71": "Atualizado em 28 de dezembro de 2026",
+ "site.privacy.e492ef614a": "As enquetes das Novidades",
+ "site.privacy.0ecc3e9bdd": "Nada é enviado até você votar. Quando você vota, seu Mac envia sua escolha e uma chave aleatória, diferente em cada enquete. Ela só serve para substituir seu voto se você mudar de ideia. O servidor guarda sua escolha com essa chave, sem seu nome nem seu endereço IP. O Dormer só mostra os totais.",
+ "site.privacy.1d9d8dd864": "A Oficina (opcional)",
+ "site.privacy.ed5bfb9dce": "O que você cria na Oficina fica no seu Mac até você compartilhar.",
+ "site.privacy.b6db024731": "<strong>O que é enviado se você compartilhar:</strong> o conteúdo do item (um desenho e suas imagens, uma regra, uma extensão ou um comando), o nome, a frase, o símbolo e o seu apelido.",
+ "site.privacy.50a846bb0d": "<strong>A revisão:</strong> o criador do Dormer lê cada item antes que ele fique visível. Um envio que não é revisado é apagado após 30 dias. Um apelido novo também passa por um filtro automático na Cloudflare.",
+ "site.privacy.e55401e586": "<strong>O que os outros veem:</strong> o item, o nome, a frase e o seu apelido.",
+ "site.privacy.f2c83605fe": "<strong>Seu perfil:</strong> o servidor guarda uma impressão digital da chave do seu perfil, para reconhecer seus envios. A chave fica no seu Mac.",
+ "site.privacy.d4d24cc07a": "<strong>Adicionar ou denunciar um item:</strong> o servidor soma 1 a um total. Ele não guarda quem fez isso.",
+ "site.privacy.768e0deead": "<strong>Retirar um item:</strong> o conteúdo, a frase e o seu apelido são apagados do servidor. Se ele esteve no ar, o nome, o símbolo e a impressão digital ficam, para que possa ser bloqueado em caso de perigo. Quem já o adicionou mantém sua cópia."
 }

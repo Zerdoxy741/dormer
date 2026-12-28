@@ -4477,5 +4477,16 @@
  "site.blog-keep-mac-awake.40a74e1a2f": "<span>© 2026 Dormer</span> <a href=\"/\">Volver a Dormer</a> <a href=\"/blog/\">Blog</a> <a href=\"/compare/\">Comparar apps para el notch</a> <a href=\"/changelog/\">Versiones</a> <a href=\"/privacy/\">Privacidad</a> <a href=\"https://github.com/Zerdoxy741/dormer\">GitHub</a>",
  "site.blog.6a657bd708": "<a href=\"/blog/keep-mac-awake/\">Cómo evitar que tu Mac entre en reposo: Ajustes, Terminal y apps</a>",
  "site.blog.ccd1452a11": "Evita que tu Mac entre en reposo con un ajuste del sistema, el comando caffeinate o una app gratuita. Pasos para MacBook y sobremesa, y qué pasa al cerrar la tapa.",
- "site.blog.27f9c04295": "28 de diciembre de 2026"
+ "site.blog.27f9c04295": "28 de diciembre de 2026",
+ "site.privacy.148f6bdb71": "Actualizado el 28 de diciembre de 2026",
+ "site.privacy.e492ef614a": "Las encuestas de Novedades",
+ "site.privacy.0ecc3e9bdd": "No se envía nada hasta que votas. Cuando votas, tu Mac envía tu elección y una clave al azar, distinta en cada encuesta. Solo sirve para sustituir tu voto si cambias de opinión. El servidor guarda tu elección con esa clave, sin tu nombre ni tu dirección IP. Dormer solo muestra los totales.",
+ "site.privacy.1d9d8dd864": "El Taller (opcional)",
+ "site.privacy.ed5bfb9dce": "Lo que creas en el Taller se queda en tu Mac hasta que lo compartes.",
+ "site.privacy.b6db024731": "<strong>Lo que se envía si compartes:</strong> el contenido del elemento (un dibujo y sus imágenes, una regla, una extensión o un comando), su nombre, su frase, su símbolo y tu apodo.",
+ "site.privacy.50a846bb0d": "<strong>La revisión:</strong> el creador de Dormer lee cada elemento antes de que sea visible. Un envío que no se revisa se borra a los 30 días. Un apodo nuevo pasa también por un filtro automático en Cloudflare.",
+ "site.privacy.e55401e586": "<strong>Lo que ven los demás:</strong> el elemento, su nombre, su frase y tu apodo.",
+ "site.privacy.f2c83605fe": "<strong>Tu perfil:</strong> el servidor guarda una huella de la clave de tu perfil, para reconocer tus envíos. La clave se queda en tu Mac.",
+ "site.privacy.d4d24cc07a": "<strong>Añadir o denunciar un elemento:</strong> el servidor suma 1 a un total. No guarda quién lo hizo.",
+ "site.privacy.768e0deead": "<strong>Retirar un elemento:</strong> su contenido, su frase y tu apodo se borran del servidor. Si estuvo en línea, su nombre, su símbolo y su huella se conservan, para poder bloquearlo en caso de peligro. Quienes ya lo añadieron conservan su copia."
 }
