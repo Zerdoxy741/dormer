@@ -54,6 +54,18 @@ for u, f in pages.items():
         p = ROOT / h.lstrip("/")
         if h != "/download" and not (p.exists() or (p / "index.html").exists()):
             errors.append(f"{u}: broken link {h}")
+# Boutons d'achat : chacun dit à Polar sa page, son endroit et sa langue. Sur /return/, aucun lien de paiement dans la
+# page (onze langues cachées, que les robots suivaient toutes) : le script pose celui du bouton affiché.
+BUY = "https://buy.polar.sh/"
+for f in ROOT.rglob("*.html"):
+    s, rel = f.read_text(), f.relative_to(ROOT).as_posix()
+    if rel == "return/index.html":
+        if re.search(r'="' + re.escape(BUY), s):
+            errors.append(f"/{rel}: lien de paiement écrit dans la page")
+        continue
+    for h in re.findall(r'<a [^>]*href="(' + re.escape(BUY) + r'[^"]*)"', s):
+        if not all(re.search(rf"[?;]{k}=[a-z-]+(&amp;|$)", h) for k in ("utm_source", "utm_medium", "utm_content")):
+            errors.append(f"/{rel}: bouton d'achat sans étiquette")
 print(f"{len(pages)} pages, {len(locs)} sitemap URLs")
 print("\n".join(sorted(set(errors))) or "OK")
 sys.exit(1 if errors else 0)

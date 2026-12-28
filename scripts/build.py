@@ -1065,6 +1065,19 @@ def fill_plans(rel, page):
     return page
 
 
+def tag_buy(rel: str, page: str) -> str:
+    """Says on each buy button which one it is (page, spot, language). Polar keeps these utm_* with the checkout and the
+    order. Fixed text only: nothing about the visitor or where they came from (privacy page: no tracking across pages)."""
+    lang = PATH_LANG.get(rel.split("/")[0], "en").lower()
+    place = "comparatif" if rel.split("/")[-2:-1] == ["compare"] else "accueil"
+
+    def tag(m):
+        spot = "tarif" if 'class="btn pri"' in m[0] else "pied"
+        return (f'{m[1]}{m[2]}{"&amp;" if "?" in m[2] else "?"}utm_source=site&amp;utm_medium={place}'
+                f'&amp;utm_content={spot}-{lang}"')
+    return re.sub(rf'(<a [^>]*href=")({re.escape(BUY)}[^"]*)"', tag, page)
+
+
 def write(rel: str, content: str, serve=None):
     """GENERATED keeps `content` (the translations are made from it); the file served is `serve(content)` when given."""
     if "<!--langmenu-->" in content and 'id="lm-css"' not in content:
@@ -1075,7 +1088,8 @@ def write(rel: str, content: str, serve=None):
         plain = serve
         serve = lambda c: with_launch_bar(rel, fill_offer(rel, fill_plans(rel, plain(c) if plain else c))).replace("</body>", PRICE_JS + "\n</body>", 1)
     path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text(fill_pro_amount(rel, fill_duels(rel, fill_toc(rel, serve(content) if serve else content))))  # GENERATED keeps the token
+    page = fill_pro_amount(rel, fill_duels(rel, fill_toc(rel, serve(content) if serve else content)))  # GENERATED keeps the token
+    path.write_text(tag_buy(rel, page) if rel.endswith(".html") else page)
     print("wrote", path.relative_to(ROOT.parent))
 
 
