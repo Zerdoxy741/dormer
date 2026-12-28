@@ -267,6 +267,7 @@ REDIRECT = i18n.redirect_script()  # only to the language the visitor chose earl
 def seo_block(page: str, lang: str) -> str:
     t = TEXT.get(lang) or i18n.small("jsonld.json")[lang]
     url = SITE + i18n.path("home", lang)
+    # Offers point to the page's prices, never to Polar: robots follow this data, and each visit there opens a checkout
     graph = [
         {"@type": "SoftwareApplication", "name": "Dormer", "url": url, "image": [f"{SITE}/icon-1024.png", f"{SITE}/icon.png"],
          "operatingSystem": "macOS 14.2+ (Apple silicon)", "applicationCategory": "UtilitiesApplication",
@@ -275,10 +276,10 @@ def seo_block(page: str, lang: str) -> str:
          "publisher": {"@id": SITE + "/#organization"}, "sameAs": pages.SAME_AS,
          "offers": [{"@type": "Offer", "price": "0", "priceCurrency": "EUR", "description": t["offer"]},
                     {"@type": "Offer", "name": "Dormer Pro", "price": f'{PRICES["Dormer"]["lifetime"]:.2f}',
-                     "priceCurrency": PRICES["Dormer"]["currency"], "url": BUY, "description": t["pro_offer"], **pro_price_spec()},
+                     "priceCurrency": PRICES["Dormer"]["currency"], "url": url + "#pricing", "description": t["pro_offer"], **pro_price_spec()},
                     # Polar sells it at the same figure in USD and CHF (see price_text)
                     *({"@type": "Offer", "name": "Dormer Pro", "price": f'{PRICES["Dormer"]["lifetime"]:.2f}',
-                       "priceCurrency": c, "url": BUY, "description": t["pro_offer"]} for c in ("USD", "CHF"))]},
+                       "priceCurrency": c, "url": url + "#pricing", "description": t["pro_offer"]} for c in ("USD", "CHF"))]},
         {**pages.ORG, "@id": SITE + "/#organization"},
         {"@type": "WebPage", "@id": url + "#webpage", "url": url, "inLanguage": lang, "isPartOf": {"@id": SITE + "/#website"},
          "primaryImageOfPage": {"@type": "ImageObject", "url": f"{SITE}/icon-1024.png", "width": 1024, "height": 1024},

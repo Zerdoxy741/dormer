@@ -66,6 +66,8 @@ for f in ROOT.rglob("*.html"):
     for h in re.findall(r'<a [^>]*href="(' + re.escape(BUY) + r'[^"]*)"', s):
         if not all(re.search(rf"[?;]{k}=[a-z-]+(&amp;|$)", h) for k in ("utm_source", "utm_medium", "utm_content")):
             errors.append(f"/{rel}: bouton d'achat sans étiquette")
+    if s.count(BUY) != len(re.findall(r'<a [^>]*href="' + re.escape(BUY), s)):  # données pour Google, scripts
+        errors.append(f"/{rel}: lien de paiement caché, hors d'un bouton")
 print(f"{len(pages)} pages, {len(locs)} sitemap URLs")
 print("\n".join(sorted(set(errors))) or "OK")
 sys.exit(1 if errors else 0)
