@@ -68,6 +68,25 @@ for f in ROOT.rglob("*.html"):
             errors.append(f"/{rel}: bouton d'achat sans étiquette")
     if s.count(BUY) != len(re.findall(r'<a [^>]*href="' + re.escape(BUY), s)):  # données pour Google, scripts
         errors.append(f"/{rel}: lien de paiement caché, hors d'un bouton")
+# Rien d'interne dans les fichiers servis, et les en-têtes de sécurité couvrent ce que les pages chargent
+from public_files import js, html  # noqa: E402
+for f in ROOT.rglob("*.html"):
+    if html(f.read_text()) != f.read_text():
+        errors.append(f"/{f.relative_to(ROOT)}: commentaire interne visible")
+for f in ROOT.rglob("*.js"):
+    if js(f.read_text()) != f.read_text():
+        errors.append(f"/{f.relative_to(ROOT)}: commentaire interne visible")
+headers = (ROOT / "_headers").read_text() if (ROOT / "_headers").exists() else ""
+csp = {d.split()[0]: d.split()[1:] for d in (re.search(r"Content-Security-Policy: (.+)", headers) or ["", "x"])[1].split(";") if d.strip()}
+for need in ("default-src", "script-src", "object-src", "base-uri", "frame-ancestors", "form-action"):
+    if need not in csp:
+        errors.append(f"_headers: {need} manque")
+for f in ROOT.rglob("*.html"):
+    s = f.read_text()
+    for kind, tag in (("script-src", r'<script[^>]*src="(https://[^/"]+)'), ("form-action", r'<form[^>]*action="(https://[^/"]+)'),
+                      ("frame-src", r'<iframe[^>]*src="(https://[^/"]+)')):
+        for host in set(re.findall(tag, s)) - set(csp.get(kind, [])):
+            errors.append(f"_headers: {kind} bloque {host} (/{f.relative_to(ROOT)})")
 print(f"{len(pages)} pages, {len(locs)} sitemap URLs")
 print("\n".join(sorted(set(errors))) or "OK")
 sys.exit(1 if errors else 0)

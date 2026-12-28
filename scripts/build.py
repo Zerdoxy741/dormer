@@ -106,7 +106,7 @@ OFFER_COPY = json.loads((ROOT.parent / "data" / "i18n" / "offer.json").read_text
 
 
 def offer_text(lang: str, key: str) -> str:
-    """One text of the current offer. Prices keep the "€14.99" / "14,99 €" forms that docs/price.js converts."""
+    """One text of the current offer. Prices keep the "€14.99" / "14,99 €" forms that data/js/price.js converts."""
     comma, after = lang in ("fr", "de", "es", "it", "pt-BR", "ru"), lang in ("fr", "de", "es", "it", "ru")
 
     def amount(v):
@@ -170,6 +170,7 @@ def set_pro_price(page: str) -> str:
 
 
 import i18n  # les 9 langues ajoutées
+import public_files
 import compare_duels
 import pages  # Confidentialité, Mentions légales, Versions
 import blog  # docs/blog/ (English only)
@@ -1085,7 +1086,7 @@ def write(rel: str, content: str, serve=None):
         content = content.replace("</head>", i18n.MENU_CSS + "\n</head>", 1)
     GENERATED[rel] = content
     path = ROOT / rel
-    if rel.endswith(".html"):  # prices follow the visitor's currency on every page (docs/price.js)
+    if rel.endswith(".html"):  # prices follow the visitor's currency on every page (data/js/price.js)
         plain = serve
         serve = lambda c: with_launch_bar(rel, fill_offer(rel, fill_plans(rel, plain(c) if plain else c))).replace("</body>", PRICE_JS + "\n</body>", 1)
     path.parent.mkdir(parents=True, exist_ok=True)
@@ -1163,6 +1164,7 @@ def main():
                   i18n.llms(ROOT / "llms.txt"))
     write("llms.txt", llms)
     write("sitemap.xml", sitemap())
+    public_files.publish(ROOT)  # last: takes our notes out of the finished files
     i18n.report()
 
 

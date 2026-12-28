@@ -1,5 +1,3 @@
-// The roof of the home page's Mac: pixel art drawn on a canvas, 1 unit = 1 px of a 336 × 83 image.
-// Snow and Christmas lights in December and on January 1st; the same chalet without them from January 2nd.
 (function(){
 const cv=document.getElementById('roof'),house=document.getElementById('house')
 if(!cv||!house)return
@@ -64,7 +62,6 @@ const roof=layer(()=>{
  r(120,49,96,28,night);r(122,50,92,27,'#633c47');r(124,51,88,26,'#000000');r(119,48,98,2,ink);r(121,48,94,1,'#db8053')
  for(const a of [123,213])r(a,51,1,26,'#c16b46')
 })
-// the attic lights up when the notch opens
 const attic=layer(()=>{
  const warm=['#7a3f1c','#b4632a','#e08d35','#ffb84d','#ffd98a'],B=[0,8,2,10,12,4,14,6,3,11,1,9,15,7,13,5]
  for(let y=51;y<77;y++)for(let x=124;x<212;x++){
@@ -98,7 +95,6 @@ function christmasLights(t){
  }
 }
 
-// Dormer's cat: it walks, hops, sits, sleeps… and sometimes has a little accident
 const atlas=new Image();atlas.onload=()=>{if(!raf)draw()};atlas.src='/roof-cat.png'
 const epoch=4.95
 function walkCat(f,squat){
@@ -145,7 +141,6 @@ function cat(){
 function draw(){
  ctx=screen;ctx.clearRect(0,0,W,H);ctx.drawImage(roof,0,0)
  if(light>0){ctx.globalAlpha=light;ctx.drawImage(attic,0,0);ctx.globalAlpha=1}
- // the icicles hang over the screen only when the whole house shows, never over the notch being demonstrated
  if(!house.dataset.k||house.dataset.k==='cat')for(const [x,h] of icicles)r(x,74,1,h,'#d5eaff')
  for(const z of puffs){
   const f=z.a/z.life,a=Math.round(1+f*4),x=z.x,y=z.y

@@ -1,6 +1,3 @@
-// The village under the demo: Dormer's own map, houses, paths and companions, played on a canvas.
-// 1 unit = 1 pixel of the art. Houses are assembled from the app's pieces (VillagePainter.swift), walks follow the app's
-// path network (Village.swift). Nothing is loaded before the visitor gets close, nothing runs while it is off screen.
 (function(){
 const sec=document.getElementById('village'),cv=document.getElementById('vgMap')
 if(!sec||!cv||!window.IntersectionObserver)return
@@ -11,7 +8,6 @@ const BASE='/village/',LAND={x:-930,y:-560,w:1860,h:1100}
 const BEACH=[-253,-135],PLAZA=[-129,73],SUMMIT=[-70,-319]
 const STOPS=[BEACH,PLAZA,SUMMIT,[180,58],[112,326],[529,132],[-536,122],[-415,355],[258,375],[-550,-16],[-118,281]]
 
-// ───── What each level unlocks (catalogue.json of the app)
 const LADDER={
  architecture:[[1,'cabin'],[5,'timber'],[10,'chalet'],[20,'two_floor'],[35,'villa'],[50,'manor'],[100,'castle']],
  door:[[1,'plank'],[2,'round'],[12,'glazed'],[26,'double_door'],[80,'royal']],
@@ -25,7 +21,6 @@ const LADDER={
 const at=(slot,level)=>LADDER[slot].reduce((a,[n,id])=>n<=level?id:a,null)
 const lookAt=(level,own={})=>({...Object.fromEntries(Object.keys(LADDER).map(s=>[s,at(s,level)])),roof:'coral',facade:'terracotta',garden:'flowers',...own})
 
-// lot, companion (row of pets.webp), level, own choices
 const NEIGHBOURS=[
  [1,1,22,{roof:'lagoon',facade:'cream',garden:'rose_garden',left:'kennel'}],
  [2,2,12,{roof:'rose',facade:'lilac',garden:'flowers',window:'planter'}],
@@ -44,10 +39,8 @@ const NEIGHBOURS=[
  [19,8,11,{roof:'night',facade:'lilac',garden:'zen'}],
  [21,9,38,{roof:'honey',facade:'brick',garden:'vegetable'}],
  [24,6,7,{roof:'rose',facade:'terracotta',garden:'pond',left:'easel'}]]
-// row of pets.webp → steps in a walk cycle
 const CYCLE=[12,16,16,8,12,20,12,16,16,8]
 
-// ───── Houses
 const M=24,HOLD={door:[10,27],window:[8,12],chimney:[10,38],garden:[24,54],side:[14,30],mailbox:[10,26],light:[14,46],furniture:[18,34],decor:[14,46],top:[12,30]}
 const FOOT={garden:[117,188],side:[46,172],mailbox:[76,196],light:[143,171],furniture:[157,196],left:[46,172],right:[164,158]}
 const canvas=(w,h)=>Object.assign(document.createElement('canvas'),{width:w,height:h})
@@ -77,7 +70,6 @@ function glow(g,x,y,r){
  const s=g.createRadialGradient(x,y,0,x,y,r);s.addColorStop(0,'rgba(255,146,65,.65)');s.addColorStop(1,'rgba(255,146,65,0)')
  g.fillStyle=s;g.fillRect(x-r,y-r,2*r,2*r)
 }
-/// Still picture plus the few parts that move, each cut out under whatever stands in front of it.
 function assemble(layers,ground){
  const base=canvas(180+2*M,208+2*M),g=base.getContext('2d'),moving=[]
  g.translate(M,M)
@@ -126,13 +118,11 @@ function house(look,lot){
  built.set(id,h);return h
 }
 const alone=(key,hold)=>assemble([{key,x:90-hold[0],y:160-hold[1],hold:'',tint:{}}])
-/// Drawn with the house's anchor (90, 160) at the origin.
 function paint(g,h){
  g.drawImage(h.base,-90-M,-160-M)
  for(const m of h.moving)g.drawImage(m.shots[RM.matches?0:Math.floor(time*m.fps)%m.shots.length],m.x-90,m.y-160)
 }
 
-// ───── Paths
 const node=i=>D.nodes[i],dist=(a,b)=>Math.hypot(a[0]-b[0],a[1]-b[1])
 function nearest(p){let k=0,best=1e9;D.nodes.forEach((n,i)=>{const d=dist(n,p);if(d<best){best=d;k=i}});return k}
 function route(a,b){
@@ -143,7 +133,6 @@ function route(a,b){
  return r.reverse()
 }
 
-// ───── Residents
 let time=0,walkers=[],me,task=null,marker=null,effects=[],bubble=null,water=null,civic=[]
 const own={roof:'coral',facade:'terracotta',garden:'flowers'}
 let level=1
@@ -211,11 +200,9 @@ function tick(dt){
  })
 }
 
-// ───── Camera: whole device pixels per art pixel, so the art stays sharp
 let k=2,scale=1,VW=0,VH=0,cam={x:0,y:0},goal=null,follow=false
 const side=()=>getComputedStyle(panel).position==='absolute'
 const rtl=getComputedStyle(sec).direction==='rtl'
-/// Middle of the part of the map that the panel leaves free.
 const offset=()=>side()?(panel.offsetWidth+40)/2/scale*(rtl?-1:1):0
 const clamp=c=>{
  const w=VW/scale/2,h=VH/scale/2
@@ -277,7 +264,6 @@ function draw(){
  for(const e of effects){const y=Math.round(e.p[1]-34-14*(time-e.t));e.kind==='star'?stamp(g,STAR,Math.round(e.p[0])-2,y,'#ffe08a'):stamp(g,HEART,Math.round(e.p[0])-2,y,'#ff8fb0')}
 }
 
-// ───── What floats over the map: a name or a few words, and a neighbor's card
 let hover=null,cardFor=null
 const place=(el,p,up)=>{
  const[x,y]=toScreen(p),w=el.offsetWidth/2,h=el.offsetHeight
@@ -298,7 +284,6 @@ function openCard(w){
 function closeCard(){if(cardFor){cardFor=null;card.hidden=true}}
 function go(p){goal=clamp({x:p[0],y:p[1]});if(RM.matches){cam.x=goal.x;cam.y=goal.y;goal=null}wake()}
 
-// ───── The loop stops when the village is off screen; with reduced motion, it only draws after an action
 let raf=0,last=0,seen=false,ready=false
 function wake(){if(ready&&!raf&&seen&&!document.hidden){last=0;raf=requestAnimationFrame(loop)}}
 function loop(now){
@@ -311,7 +296,6 @@ function loop(now){
  if(!RM.matches&&seen&&!document.hidden)raf=requestAnimationFrame(loop)
 }
 
-// ───── Pointer: a click acts, a drag moves the map. The page keeps its own scroll.
 let drag=null
 const at2=e=>{const r=stage.getBoundingClientRect();return[e.clientX-r.left,e.clientY-r.top]}
 const petAt=p=>walkers.filter(w=>Math.abs(w.pos[0]-p[0])<16&&w.pos[1]-p[1]>-6&&w.pos[1]-p[1]<30).sort((a,b)=>dist(a.pos,p)-dist(b.pos,p))[0]
@@ -360,7 +344,6 @@ card.addEventListener('click',e=>{
  wake()
 })
 
-// ───── My house
 const names=Object.fromEntries($$('[data-home]').map(e=>[e.dataset.home,e]))
 function dress(){
  $$('[data-slot] button').forEach(b=>{
@@ -382,7 +365,6 @@ function dress(){
  const grown=look.architecture!==me.look.architecture
  me.look=look
  if(grown)[-24,-4,16].forEach((x,i)=>effects.push({p:[x,-52-i%2*12],t:time+i*.1,kind:'star'}))
- // Show the house if the map is elsewhere
  const v=lotView(0);if(!follow&&Math.hypot(v[0]-cam.x,v[1]-cam.y)>40||follow&&!task){follow=false;closeCard();go(v)}
  if(RM.matches)setTimeout(()=>{effects=[];wake()},900)
  wake()
@@ -391,15 +373,12 @@ range.addEventListener('input',()=>{level=+range.value;dress()})
 $$('[data-slot]').forEach(s=>s.addEventListener('click',e=>{const b=e.target.closest('button');if(b){own[s.dataset.slot]=b.dataset.id;dress()}}))
 level=+range.value;dress()
 
-// ───── Loading, when the visitor gets close
 const image=f=>{const i=new Image();i.src=BASE+f;return i.decode().then(()=>i)}
 async function load(){
  [D,sheet,pets,land,drops]=await Promise.all([fetch(BASE+'data.json').then(r=>{if(!r.ok)throw r.status;return r.json()}),image('pieces.webp'),image('pets.webp'),image('land.webp'),image('drops.webp')])
  stops=STOPS.map(nearest);populate()
- // One house at a time, so that the page never freezes
  for(const w of walkers){house(w.look,w.lot);await new Promise(r=>setTimeout(r))}
  ready=true;fit();const v=lotView(0);cam.x=v[0];cam.y=v[1];clamp(cam)
- // A few minutes into the evening: the neighbors are already out
  if(!RM.matches)for(let i=0;i<160;i++)tick(.1)
  new ResizeObserver(fit).observe(stage)
  stage.classList.add('ready');wake()

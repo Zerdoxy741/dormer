@@ -24,10 +24,10 @@ export async function onRequestGet({ request, env, waitUntil }) {
         "polar-version": "2026-10", // figée, comme dans pro-price.js
       },
     });
-    if (!r.ok) return reply({ error: `polar ${r.status}` }, 502, 30);
+    if (!r.ok) return reply({ error: "unavailable" }, 502, 30);
     d = await r.json();
   } catch {
-    return reply({ error: "polar unreachable" }, 502, 30);
+    return reply({ error: "unavailable" }, 502, 30);
   }
   const now = Date.now();
   const active = (!d.starts_at || Date.parse(d.starts_at) <= now) && (!d.ends_at || Date.parse(d.ends_at) > now);

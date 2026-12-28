@@ -101,7 +101,7 @@ const cases = {
   "Polar en erreur : 502, rien en cache": async () => {
     const { res, body, store } = await get("", { productStatus: 401 });
     assert.equal(res.status, 502);
-    assert.deepEqual(body, { error: "polar 401" });
+    assert.deepEqual(body, { error: "unavailable" });
     assert.equal(store.size, 0);
   },
   "Polar injoignable : 502": async () => {
@@ -110,7 +110,7 @@ const cases = {
     globalThis.caches = { default: { match: async () => undefined, put: async () => {} } };
     const r = await onRequestGet(ctx);
     assert.equal(r.status, 502);
-    assert.deepEqual(await r.json(), { error: "polar unreachable" });
+    assert.deepEqual(await r.json(), { error: "unavailable" });
   },
   "deuxième appel servi par le cache, une clé par monnaie": async () => {
     const { store, ctx } = await get("?currency=EUR");

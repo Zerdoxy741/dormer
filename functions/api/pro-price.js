@@ -67,7 +67,8 @@ export async function onRequestGet({ request, env, waitUntil }) {
       findDiscount(OFFER_CODE, env.POLAR_PRICE_TOKEN),
     ]);
   } catch (e) {
-    return reply({ error: e.message.startsWith("polar ") ? e.message : "polar unreachable" }, 502, 30);
+    console.error(e.message); // le détail reste dans les journaux de Cloudflare
+    return reply({ error: "unavailable" }, 502, 30);
   }
 
   const price = (product.prices ?? []).find(
