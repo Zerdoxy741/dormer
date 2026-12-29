@@ -4615,5 +4615,12 @@
  "site.blog-scrolling-screenshot-mac.6d431dc7c3": "来源",
  "site.blog-scrolling-screenshot-mac.c3c50213b5": "<strong>免费试用 Dormer。</strong>适用于搭载 Apple 芯片并带刘海的 MacBook，需要 macOS 14.2 或更高版本。14 天的 Dormer Pro 试用从你第一次打开 Dormer 时开始。无需账户，无需银行卡。",
  "site.blog-scrolling-screenshot-mac.d75ac97287": "<a class=\"btn\" href=\"/\">获取 Dormer</a>",
- "site.blog-scrolling-screenshot-mac.40a74e1a2f": "<span>© 2026 Dormer</span> <a href=\"/\">返回 Dormer</a> <a href=\"/blog/\">博客</a> <a href=\"/compare/\">对比刘海应用</a> <a href=\"/changelog/\">版本</a> <a href=\"/privacy/\">隐私</a> <a href=\"https://github.com/Zerdoxy741/dormer\">GitHub</a>"
+ "site.blog-scrolling-screenshot-mac.40a74e1a2f": "<span>© 2026 Dormer</span> <a href=\"/\">返回 Dormer</a> <a href=\"/blog/\">博客</a> <a href=\"/compare/\">对比刘海应用</a> <a href=\"/changelog/\">版本</a> <a href=\"/privacy/\">隐私</a> <a href=\"https://github.com/Zerdoxy741/dormer\">GitHub</a>",
+ "site.home.8278af2107": "实时村庄：邻居、好友和图书馆",
+ "site.home.d0fe44f2fb": "在命令面板中查找文件、浏览器标签页、联系人并添加日程",
+ "site.home.8a55925229": "与 Android、Windows、Linux 和 iPhone 互传的 LocalSend，以及机械键盘音效",
+ "site.home.1d0750a9f9": "悬浮播放器、锁定屏幕音乐，以及和村里的邻居一起听歌",
+ "site.home.ff169738e8": "刘海中的终端长命令提醒、小终端和 Xcode 构建",
+ "site.home.e36eead8ca": "命令面板中的自定义 AI 提示词、脚本和专注时段",
+ "site.home.5e6537ac3b": "小组件显示 Polar 和 Stripe 的今日销售额"
 }

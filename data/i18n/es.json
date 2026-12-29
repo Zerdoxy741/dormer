@@ -4615,5 +4615,12 @@
  "site.blog-scrolling-screenshot-mac.6d431dc7c3": "Fuentes",
  "site.blog-scrolling-screenshot-mac.c3c50213b5": "<strong>Prueba Dormer gratis.</strong> Para MacBook con chip de Apple y notch, con macOS 14.2 o posterior. La prueba de 14 días de Dormer Pro empieza al abrir Dormer por primera vez. Sin cuenta, sin tarjeta.",
  "site.blog-scrolling-screenshot-mac.d75ac97287": "<a class=\"btn\" href=\"/\">Consigue Dormer</a>",
- "site.blog-scrolling-screenshot-mac.40a74e1a2f": "<span>© 2026 Dormer</span> <a href=\"/\">Volver a Dormer</a> <a href=\"/blog/\">Blog</a> <a href=\"/compare/\">Comparar apps para el notch</a> <a href=\"/changelog/\">Versiones</a> <a href=\"/privacy/\">Privacidad</a> <a href=\"https://github.com/Zerdoxy741/dormer\">GitHub</a>"
+ "site.blog-scrolling-screenshot-mac.40a74e1a2f": "<span>© 2026 Dormer</span> <a href=\"/\">Volver a Dormer</a> <a href=\"/blog/\">Blog</a> <a href=\"/compare/\">Comparar apps para el notch</a> <a href=\"/changelog/\">Versiones</a> <a href=\"/privacy/\">Privacidad</a> <a href=\"https://github.com/Zerdoxy741/dormer\">GitHub</a>",
+ "site.home.8278af2107": "El pueblo en directo, con tus vecinos, tus amigos y la biblioteca",
+ "site.home.d0fe44f2fb": "Archivos, pestañas del navegador, contactos y citas en la paleta de comandos",
+ "site.home.8a55925229": "LocalSend con Android, Windows, Linux y iPhone, y sonidos de teclado mecánico",
+ "site.home.1d0750a9f9": "El reproductor flotante, la música en la pantalla de bloqueo y escuchar con un vecino del pueblo",
+ "site.home.ff169738e8": "Los comandos largos de Terminal, un pequeño terminal y las compilaciones de Xcode en el notch",
+ "site.home.e36eead8ca": "Tus instrucciones de IA, tus scripts y los bloques de concentración en la paleta de comandos",
+ "site.home.5e6537ac3b": "Las ventas del día de Polar y Stripe, en un widget"
 }
