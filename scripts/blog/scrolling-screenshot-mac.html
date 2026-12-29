@@ -1,0 +1,115 @@
+<p>macOS has no scrolling screenshot. Shift-Command-3, 4 and 5 capture only what's on the screen. For a web page, your browser can save the whole thing for free. For a chat, a PDF or any other app, you need a capture tool that scrolls and stitches the pictures together. This guide covers both, step by step.</p>
+
+<h2 id="tldr">TL;DR</h2>
+<ul>
+<li>Apple's Screenshot tool doesn't scroll. It captures the screen, a window or an area as you see it.</li>
+<li>Firefox: take a screenshot, then click "Save full page". This is the shortest way.</li>
+<li>Chrome: use "Capture full size screenshot" in the developer tools.</li>
+<li>Safari: File, Export as PDF, if a PDF is enough.</li>
+<li>Any app: Shottr or CleanShot X, or Scrolling capture in Dormer, our app, which is a Pro feature.</li>
+</ul>
+
+<h2 id="built-in">Can a Mac take a scrolling screenshot by itself?</h2>
+<p>No. Apple's <a href="https://support.apple.com/en-us/102646">guide to screenshots on Mac</a> lists three targets: the entire screen, a window or a portion of the screen. None of them goes past the edge of what you see. A long page needs either the browser's own full-page tool or an app that scrolls for you.</p>
+<p>So the right method depends on one question: is your long content a web page, or something else?</p>
+
+<figure><img src="/blog/scrolling-screenshot-mac/two-routes.jpg" alt="Two ways to capture a long page on a Mac: a browser saving a web page, and a capture tool scrolling a chat window" width="1600" height="900" loading="lazy" decoding="async"></figure>
+
+<h2 id="browsers">How do you capture a full web page in Firefox, Chrome or Safari?</h2>
+<p>If the page is open in a browser, you don't need to install anything.</p>
+
+<h3>Firefox</h3>
+<ol>
+<li>Right-click an empty part of the page and choose <strong>Take Screenshot</strong>.</li>
+<li>Click <strong>Save full page</strong> in the top right corner.</li>
+<li>Click <strong>Download</strong> or <strong>Copy</strong>.</li>
+</ol>
+<p>You get one tall picture of the page. Mozilla explains the other options in its <a href="https://support.mozilla.org/en-US/kb/take-screenshots-firefox">screenshot help page</a>.</p>
+
+<h3>Chrome</h3>
+<ol>
+<li>Press Option-Command-I to open the developer tools.</li>
+<li>Press Shift-Command-P, type "screenshot" and choose <strong>Capture full size screenshot</strong>.</li>
+<li>Look in your Downloads folder for the PNG.</li>
+</ol>
+<p>Close the developer tools when you're done. The same command sits in the device mode menu, which Google describes in its <a href="https://developer.chrome.com/docs/devtools/device-mode">DevTools documentation</a>.</p>
+
+<h3>Safari</h3>
+<p>The easy route is <strong>File, then Export as PDF</strong>. It saves the page as a PDF, so the text usually stays selectable. It isn't a picture, though, and the layout can differ a little from what you saw.</p>
+<p>If you need a picture, turn on "Show features for web developers" in Safari's Advanced settings. Open the Web Inspector with Option-Command-I, right-click the <code>&lt;html&gt;</code> line and choose <strong>Capture Screenshot</strong>.</p>
+
+<h2 id="any-app">How do you take a scrolling screenshot of any app?</h2>
+<p>Browser tools stop at the browser. A long conversation in a chat app, a note, a list of files or a document in a viewer needs a tool that works on the window itself. These apps take several pictures while the content scrolls, then join them.</p>
+<p>We checked the developers' pages on December 29, 2026. Prices are in US dollars unless noted. We make Dormer, and we didn't test the other two.</p>
+
+<div class="tbl"><table>
+<thead><tr><th>Tool</th><th>Works in</th><th>Price</th></tr></thead>
+<tbody>
+<tr><td>Firefox, Chrome, Safari</td><td>Web pages only</td><td>Free</td></tr>
+<tr><td><a href="https://shottr.cc/">Shottr</a></td><td>Any app</td><td>Free to use, $12 once; a license is required for work</td></tr>
+<tr><td><a href="https://cleanshot.com/pricing">CleanShot X</a></td><td>Any app</td><td>$35 once, with a year of updates</td></tr>
+<tr><td><a href="/">Dormer</a></td><td>A window or an area you draw</td><td>Scrolling capture is in Pro: €@PRO@ once</td></tr>
+</tbody></table></div>
+
+<p>If screenshots are all you want, Shottr or CleanShot X is the natural pick. Dormer makes sense if you also want your files, clipboard and timers in the MacBook's notch, and you'd rather not add one more app for long captures.</p>
+
+<h2 id="dormer">How does scrolling capture work in Dormer?</h2>
+<p>You pick a window or draw an area, and Dormer does the scrolling. It first asks for two macOS permissions: Screen Recording, to see the pixels, and Accessibility, to scroll. The picture is put together on your Mac.</p>
+
+<h3>Capture a long window</h3>
+<ol>
+<li>Scroll to where the picture should start. Dormer only goes down from there.</li>
+<li>Open the Tools tab in the notch and click <strong>Scrolling capture</strong>.</li>
+<li>Click the window you want, or drag to draw an area.</li>
+<li>Leave the mouse alone while the page moves. Press Escape to stop early.</li>
+</ol>
+<p>The PNG lands on Dormer's shelf and in the clipboard, so you can paste it straight into a message. A header or toolbar that stays in place appears only once. If you press Escape, what was already captured is kept.</p>
+
+<figure><img src="/blog/scrolling-screenshot-mac/stitched.jpg" alt="Three pieces of a page on a MacBook with a notch, joined into one tall picture" width="1600" height="900" loading="lazy" decoding="async"></figure>
+
+<h3>Where it stops</h3>
+<ul>
+<li>At the end of the page, when nothing moves anymore.</li>
+<li>After 30 screens or 20,000 pixels of height, whichever comes first.</li>
+<li>When the content changes so much that two pictures no longer overlap.</li>
+</ul>
+
+<h3>What it can't do</h3>
+<ul>
+<li>It doesn't scroll sideways or upward.</li>
+<li>It isn't free. There's a 14-day trial of Pro, and normal screenshots and annotation stay free.</li>
+<li>Dormer needs macOS 14.2 or later and a Mac with Apple silicon.</li>
+</ul>
+
+<h2 id="problems">Why does a scrolling screenshot come out wrong?</h2>
+<p>Most bad results come from the page, not from the Mac. Here is what to check, whatever tool you use.</p>
+<ul>
+<li><strong>Something is moving.</strong> A video or an animation changes between two pictures, so they no longer match. Pause it first.</li>
+<li><strong>Images load late.</strong> Scroll through the page once, go back to the top, then capture.</li>
+<li><strong>Only a panel scrolls.</strong> In a chat or a mail app, draw an area around that panel instead of picking the whole window.</li>
+<li><strong>The bottom is missing.</strong> An endless feed never ends. Stop it yourself, or capture it in two goes.</li>
+<li><strong>The picture is huge.</strong> A very tall PNG can be heavy to send. If you only need the text, export a PDF.</li>
+</ul>
+<p>Read the picture before you send it. A long capture can include a name, an address or a message further down that you never saw on screen. Crop or blur what shouldn't leave your Mac.</p>
+
+<h2 id="faq">FAQ</h2>
+<h3>What is the shortcut for a scrolling screenshot on Mac?</h3>
+<p>macOS has none. Shift-Command-4 and Shift-Command-5 capture only the visible screen. Third-party apps add their own shortcuts or menu commands.</p>
+<h3>Can I take a scrolling screenshot on a MacBook for free?</h3>
+<p>Yes for web pages: Firefox, Chrome and Safari can save the whole page. For other apps, Shottr can be downloaded and used for free for personal use.</p>
+<h3>How do I screenshot a whole chat conversation on Mac?</h3>
+<p>Scroll to the first message you want, then run a scrolling capture on an area around the conversation. Check the other person is fine with you sharing it.</p>
+<h3>Can I save a long web page as a PDF instead?</h3>
+<p>Yes. In Safari, choose File, then Export as PDF. In other browsers, open the print window and save as PDF.</p>
+<h3>Does an iPhone have scrolling screenshots?</h3>
+<p>Yes, for some content. Take a screenshot in Safari and choose Full Page in the editor. That doesn't carry over to the Mac.</p>
+
+<h2 id="sources">Sources</h2>
+<ul>
+<li><a href="https://support.apple.com/en-us/102646">Take a screenshot on Mac, Apple Support</a></li>
+<li><a href="https://support.apple.com/guide/mac-help/mchlp2271/mac">Create keyboard shortcuts for apps on Mac, Apple Support</a> (mentions Export as PDF)</li>
+<li><a href="https://support.mozilla.org/en-US/kb/take-screenshots-firefox">Take screenshots in Firefox, Mozilla Support</a></li>
+<li><a href="https://developer.chrome.com/docs/devtools/device-mode">Device mode, Chrome for Developers</a></li>
+<li><a href="https://shottr.cc/purchase.html">Shottr prices</a></li>
+<li><a href="https://cleanshot.com/pricing">CleanShot X prices</a></li>
+</ul>

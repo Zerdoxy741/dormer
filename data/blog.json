@@ -1,5 +1,18 @@
 [
  {
+  "slug": "scrolling-screenshot-mac",
+  "title": "How to Take a Scrolling Screenshot on Mac",
+  "desc": "Scrolling screenshot on Mac: macOS has none built in. Capture a full web page for free in your browser, or a chat or any app with a capture tool.",
+  "date": "2026-12-29",
+  "cover": "cover.jpg",
+  "cover_alt": "A MacBook whose screen shows a page that keeps going, unrolling into one tall picture",
+  "cover_size": [
+   1260,
+   720
+  ],
+  "seo_title": "Scrolling Screenshot on Mac: Full Page, Any App"
+ },
+ {
   "slug": "keep-mac-awake",
   "title": "How to Keep Your Mac Awake: Settings, Terminal and Apps",
   "desc": "Keep your Mac awake with a setting in System Settings, the caffeinate command or a free app. Steps for MacBook and desktop, and what the closed lid changes.",

@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Captura con desplazamiento en Mac: página entera, cualquier app · Dormer</title>
+<meta name="description" content="Captura con desplazamiento en Mac: macOS no la trae. Captura gratis una página web entera en el navegador, o un chat u otra app con una herramienta.">
+<meta name="theme-color" content="#1b2147">
+<link rel="icon" href="/favicon.ico?v=3" sizes="48x48">
+<link rel="icon" href="/favicon-96.png?v=3" type="image/png" sizes="96x96">
+<link rel="icon" href="/logo.svg?v=3" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3">
+<link rel="canonical" href="https://dormernotch.com/es/blog/scrolling-screenshot-mac/">
+<link rel="alternate" hreflang="en" href="https://dormernotch.com/blog/scrolling-screenshot-mac/">
+<link rel="alternate" hreflang="fr" href="https://dormernotch.com/fr/blog/scrolling-screenshot-mac/">
+<link rel="alternate" hreflang="de" href="https://dormernotch.com/de/blog/scrolling-screenshot-mac/">
+<link rel="alternate" hreflang="es" href="https://dormernotch.com/es/blog/scrolling-screenshot-mac/">
+<link rel="alternate" hreflang="it" href="https://dormernotch.com/it/blog/scrolling-screenshot-mac/">
+<link rel="alternate" hreflang="pt-BR" href="https://dormernotch.com/pt-br/blog/scrolling-screenshot-mac/">
+<link rel="alternate" hreflang="ru" href="https://dormernotch.com/ru/blog/scrolling-screenshot-mac/">
+<link rel="alternate" hreflang="ja" href="https://dormernotch.com/ja/blog/scrolling-screenshot-mac/">
+<link rel="alternate" hreflang="zh-Hans" href="https://dormernotch.com/zh/blog/scrolling-screenshot-mac/">
+<link rel="alternate" hreflang="hi" href="https://dormernotch.com/hi/blog/scrolling-screenshot-mac/">
+<link rel="alternate" hreflang="ar" href="https://dormernotch.com/ar/blog/scrolling-screenshot-mac/">
+<link rel="alternate" hreflang="x-default" href="https://dormernotch.com/blog/scrolling-screenshot-mac/">
+<link rel="alternate" type="application/rss+xml" title="Blog de Dormer" href="https://dormernotch.com/blog/feed.xml">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Cómo hacer una captura con desplazamiento en Mac">
+<meta property="og:description" content="Captura con desplazamiento en Mac: macOS no la trae. Captura gratis una página web entera en el navegador, o un chat u otra app con una herramienta.">
+<meta property="og:image" content="https://dormernotch.com/blog/scrolling-screenshot-mac/cover.jpg">
+<meta property="og:url" content="https://dormernotch.com/es/blog/scrolling-screenshot-mac/">
+<meta property="og:site_name" content="Dormer">
+<meta property="article:published_time" content="2026-12-29">
+<meta property="article:modified_time" content="2026-12-29">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Cómo hacer una captura con desplazamiento en Mac", "description": "Captura con desplazamiento en Mac: macOS no la trae. Captura gratis una página web entera en el navegador, o un chat u otra app con una herramienta.", "image": "https://dormernotch.com/blog/scrolling-screenshot-mac/cover.jpg", "datePublished": "2026-12-29", "dateModified": "2026-12-29", "inLanguage": "es", "mainEntityOfPage": "https://dormernotch.com/es/blog/scrolling-screenshot-mac/", "author": {"@type": "Organization", "name": "Dormer", "url": "https://dormernotch.com/es/"}, "publisher": {"@type": "Organization", "name": "Dormer", "logo": {"@type": "ImageObject", "url": "https://dormernotch.com/icon.png"}}}]</script>
+<link rel="preload" href="/fonts/young-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/figtree-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/figtree-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<style>@font-face {font-family: 'Young Serif';font-style: normal;font-weight: 400;font-display: swap;src: url(/fonts/young-serif-latin-400-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}@font-face {font-family: 'Young Serif';font-style: normal;font-weight: 400;font-display: swap;src: url(/fonts/young-serif-latin-ext-400-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 400;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-400-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 400;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-ext-400-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 500;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-500-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 500;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-ext-500-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 600;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-600-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 600;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-ext-600-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 700;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-700-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 700;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-ext-700-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}</style>
+<style>
+:root{--sky:#1b2147;--sky2:#141936;--deep:#0f1330;--lamp:#ffcf70;--lamp-ink:#241c33;--ink:#f3ead8;--mist:#b3b8da;--faint:#8a91bb;--line:rgba(243,234,216,.13);--line2:rgba(243,234,216,.24);--serif:"Young Serif",Georgia,serif;--sans:"Figtree",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{overflow-x:clip;background:var(--deep);scrollbar-color:#6b4a5a var(--deep)}
+body{background:linear-gradient(180deg,var(--sky) 0,var(--sky) 900px,var(--sky2) 2200px,var(--deep) 100%);color:var(--ink);font:17px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
+::selection{background:var(--lamp);color:var(--lamp-ink)}
+:focus-visible{outline:2px solid var(--lamp);outline-offset:3px;border-radius:6px}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+.narrow{max-width:820px}
+nav{position:sticky;top:0;z-index:5;background:rgba(27,33,71,.94);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:16px;height:64px}
+.brand{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-size:21px}
+.brand img{width:30px;height:30px;border-radius:8px}
+.sp{margin-left:auto}
+.lang{display:inline-block;border:1px solid var(--line2);border-radius:8px;padding:4px 9px;font-size:13px;font-weight:600;color:var(--mist)}
+.lang:hover{color:var(--ink);border-color:var(--ink)}
+.navlink{font-size:15px;font-weight:600;color:var(--mist)}
+.navlink:hover,.navlink[aria-current]{color:var(--lamp)}
+.btn{display:inline-flex;align-items:center;gap:9px;border-radius:12px;padding:14px 22px;font-weight:600;font-size:16px;background:var(--lamp);color:var(--lamp-ink);transition:background .2s,box-shadow .2s}
+.btn:hover{background:#ffdb8f;box-shadow:0 10px 28px -8px rgba(255,207,112,.55)}
+.btn.sm{padding:9px 15px;font-size:14.5px;border-radius:10px}
+header{padding:84px 0 20px}
+h1,h2{font-family:var(--serif);font-weight:400;letter-spacing:-.012em;text-wrap:balance}
+h1{font-size:clamp(38px,5.8vw,68px);line-height:1.02;max-width:16ch}
+.lead{color:var(--mist);font-size:19px;margin-top:20px;max-width:62ch}
+section{padding:56px 0}
+h2{font-size:clamp(28px,3.4vw,38px);line-height:1.12;margin-bottom:22px}
+footer{border-top:1px solid var(--line);padding:30px 0 44px;font-size:14.5px;color:var(--faint)}
+footer .wrap{display:flex;gap:20px;flex-wrap:wrap}
+footer a:hover{color:var(--ink)}
+.doc h2{margin-top:44px}.doc h2:first-child{margin-top:0}.doc h3{font-size:18px;font-weight:600;margin-top:22px}
+.doc p,.doc li{color:var(--mist);max-width:68ch}.doc p+p{margin-top:12px}.doc ul{margin:10px 0 0 22px}.doc li{margin-top:6px}
+.doc strong{color:var(--ink);font-weight:600}.doc a{text-decoration:underline;text-underline-offset:3px}.doc a:hover{color:var(--ink)}
+.doc code{font-size:14px;background:rgba(243,234,216,.08);border-radius:6px;padding:2px 6px;word-break:break-all}
+.doc pre{background:rgba(243,234,216,.06);border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-top:10px;overflow-x:auto;font-size:14px;color:var(--ink)}
+.updated{color:var(--faint);font-size:14px;margin-top:14px}
+.rel{border-top:1px solid var(--line);padding-top:22px;margin-top:26px}.rel:first-of-type{border-top:0;margin-top:0;padding-top:0}
+.rel h3{margin-top:0;font-family:var(--serif);font-weight:400;font-size:24px}.rel .when{color:var(--faint);font-size:14px;margin-top:2px}
+.rel h4{margin:18px 0 6px;font-size:16px;font-weight:600;color:var(--lamp)}
+.rel .sum{color:var(--faint);font-size:13.5px;margin-top:10px}
+@media (max-width:640px){header{padding-top:56px}.wrap{padding:0 18px}.brand span{display:none}nav .wrap{gap:12px}}
+.doc h2{scroll-margin-top:80px}.doc ol{margin:10px 0 0 22px}.doc ol li{padding-left:4px}
+.doc figure{margin:28px 0 0}.doc figure img,.cover img{display:block;width:100%;height:auto;border-radius:14px;border:1px solid var(--line)}
+.cover{margin:26px 0 8px}.byline{color:var(--faint);font-size:14px;margin-top:14px}
+.cta{margin-top:44px;padding:22px 24px;border:1px solid var(--line);border-radius:14px;background:rgba(243,234,216,.04)}
+.cta p{margin:0}.cta a.btn{display:inline-block;margin-top:14px;background:var(--lamp,#ffcf70);color:#1b2147;font-weight:600;
+text-decoration:none;padding:10px 18px;border-radius:10px}.cta a.btn:hover{color:#1b2147;filter:brightness(1.05)}
+.posts{list-style:none;margin:0!important;padding:0}.posts li{border-top:1px solid var(--line);padding:22px 0;margin:0!important;max-width:none}
+.posts li:first-child{border-top:0;padding-top:0}.posts a{text-decoration:none!important;color:var(--ink);font-family:var(--serif);font-size:24px;line-height:1.25}
+.doc table{width:100%;border-collapse:collapse;margin-top:18px;font-size:15px}.doc th,.doc td{text-align:left;vertical-align:top;padding:10px 12px;border-bottom:1px solid var(--line)}
+.doc th{color:var(--ink);font-weight:600;border-bottom-color:var(--line2)}.doc .tbl{overflow-x:auto}
+.posts a:hover{text-decoration:underline!important}.posts p{margin-top:6px}.posts .when{color:var(--faint);font-size:14px;margin-top:6px}
+</style>
+<style id="lm-css">
+.lm{position:relative;font-size:13px;font-family:inherit}
+.lm summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:7px;border:1px solid var(--line2,rgba(243,234,216,.24));border-radius:8px;padding:4px 9px;font-weight:600;color:var(--mist,#b3b8da);user-select:none}
+.lm summary::-webkit-details-marker{display:none}
+.lm summary::after{content:"";width:5px;height:5px;border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(45deg) translateY(-2px)}
+.lm summary:hover,.lm[open] summary{color:var(--ink,#f3ead8);border-color:var(--ink,#f3ead8)}
+.lm ul{position:absolute;inset-inline-end:0;top:calc(100% + 8px);z-index:80;list-style:none;margin:0;padding:6px;min-width:200px;max-height:75vh;overflow:auto;background:#141936;border:1px solid var(--line2,rgba(243,234,216,.24));border-radius:12px;box-shadow:0 14px 34px rgba(0,0,0,.45)}
+.lm li{margin:0;padding:0}
+.lm li a{display:block;padding:9px 12px;border-radius:8px;color:var(--ink,#f3ead8);white-space:nowrap;text-decoration:none;font-size:15px}
+.lm li a:hover,.lm li a:focus-visible{background:rgba(243,234,216,.12)}
+.lm li a[aria-current]{color:var(--lamp,#ffcf70);font-weight:600}
+.mt{max-width:1120px;margin:0 auto;padding:12px 24px}
+.mt p{margin:0;padding:10px 14px;border:1px solid var(--line2,rgba(243,234,216,.24));border-inline-start:4px solid var(--lamp,#ffcf70);border-radius:10px;background:rgba(255,207,112,.1);color:var(--ink,#f3ead8);font-size:15px;line-height:1.5}
+.mt a{text-decoration:underline;text-underline-offset:3px}
+</style>
+<script>document.addEventListener('keydown',function(e){if(e.key==='Escape'){var m=document.querySelector('.lm[open]');if(m){m.open=false;m.querySelector('summary').focus()}}});
+document.addEventListener('click',function(e){var m=document.querySelector('.lm[open]');if(m&&!m.contains(e.target))m.open=false});</script>
+<style id="lx">html:lang(de) body,html:lang(ru) body,html:lang(hi) body{overflow-wrap:break-word;hyphens:auto}html:lang(de) :is(h1,h2,h3,h4,.btn,.card,li,td,th),html:lang(ru) :is(h1,h2,h3,h4,.btn,.card,li,td,th),html:lang(hi) :is(h1,h2,h3,h4,.btn,.card,li,td,th){overflow-wrap:break-word;hyphens:auto;min-width:0}html:lang(de) h1,html:lang(ru) h1,html:lang(de) h2,html:lang(ru) h2{font-size-adjust:none}</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "es", "mainEntity": [{"@type": "Question", "name": "¿Cuál es el atajo para una captura con desplazamiento en Mac?", "acceptedAnswer": {"@type": "Answer", "text": "macOS no tiene ninguno. Mayús-Comando-4 y Mayús-Comando-5 solo capturan la pantalla visible. Las apps de terceros añaden sus propios atajos o comandos de menú."}}, {"@type": "Question", "name": "¿Puedo hacer gratis una captura con desplazamiento en un MacBook?", "acceptedAnswer": {"@type": "Answer", "text": "Sí, para páginas web: Firefox, Chrome y Safari pueden guardar la página entera. Para otras apps, Shottr se puede descargar y usar gratis para uso personal."}}, {"@type": "Question", "name": "¿Cómo capturo una conversación de chat entera en Mac?", "acceptedAnswer": {"@type": "Answer", "text": "Ve al primer mensaje que quieras y haz una captura con desplazamiento de una zona alrededor de la conversación. Comprueba que a la otra persona le parece bien que la compartas."}}, {"@type": "Question", "name": "¿Puedo guardar una página web larga como PDF?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. En Safari, elige Archivo y luego Exportar como PDF. En otros navegadores, abre la ventana de impresión y guarda como PDF."}}, {"@type": "Question", "name": "¿El iPhone hace capturas con desplazamiento?", "acceptedAnswer": {"@type": "Answer", "text": "Sí, para algunos contenidos. Haz una captura en Safari y elige Página completa en el editor. Eso no existe en el Mac."}}]}</script>
+</head>
+<body>
+<style>#launchbar a{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:6px 14px;background:#ffcf70;color:#241c33;text-align:center;padding:14px 18px;font:500 17px/1.45 "Figtree",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;text-decoration:none}#launchbar strong{white-space:nowrap;text-decoration:underline;text-underline-offset:4px}.opct{display:inline-block;background:#241c33;color:#ffcf70;border-radius:8px;padding:3px 10px;font-weight:700;white-space:nowrap}.ocode{display:inline-block;border:1.5px dashed currentColor;border-radius:7px;padding:0 8px;letter-spacing:.04em}@media(max-width:640px){#launchbar a{display:block;font-size:15.5px;line-height:30px;padding:8px 12px}#launchbar .opct,#launchbar .ocode{line-height:22px}#launchbar .opct{padding:0 8px;margin-inline-end:6px}#launchbar strong{display:none}}</style><div id="launchbar" data-offer><a href="/es/#pricing"><span class="opct">-25 %</span><span class="otext">Dormer Pro por <b class="op">14,99 €</b> con el código <b class="ocode">NEWYEAR</b> hasta el 2 de enero de 2027</span> <strong>Ver la oferta →</strong></a></div><script data-bar>(function(){var n=Date.now();if(n>=Date.parse('2026-12-27T00:00:00')&&n<=Date.parse('2027-01-02T23:59:59'))return;document.querySelectorAll('[data-offer]').forEach(function(e){e.remove()});document.querySelectorAll('[data-regular]').forEach(function(e){e.hidden=false})})()</script>
+<nav><div class="wrap">
+  <a class="brand" href="/es/" aria-label="Dormer"><img src="/icon-64.png?v=2" alt="Dormer logo" width="32" height="32"><span>Dormer</span></a> <span class="sp"></span> <details class="lm"><summary aria-label="Idioma: Español">ES</summary><ul><li><a href="/es/blog/scrolling-screenshot-mac/" lang="en" hreflang="en" onclick="try{localStorage.setItem('lang','en')}catch(e){}">English</a></li><li><a href="/fr/blog/scrolling-screenshot-mac/" lang="fr" hreflang="fr" onclick="try{localStorage.setItem('lang','fr')}catch(e){}">Français</a></li><li><a href="/de/blog/scrolling-screenshot-mac/" lang="de" hreflang="de" onclick="try{localStorage.setItem('lang','de')}catch(e){}">Deutsch</a></li><li><a href="/es/blog/scrolling-screenshot-mac/" lang="es" hreflang="es" aria-current="true" onclick="try{localStorage.setItem('lang','es')}catch(e){}">Español</a></li><li><a href="/it/blog/scrolling-screenshot-mac/" lang="it" hreflang="it" onclick="try{localStorage.setItem('lang','it')}catch(e){}">Italiano</a></li><li><a href="/pt-br/blog/scrolling-screenshot-mac/" lang="pt-BR" hreflang="pt-BR" onclick="try{localStorage.setItem('lang','pt-BR')}catch(e){}">Português (Brasil)</a></li><li><a href="/ru/blog/scrolling-screenshot-mac/" lang="ru" hreflang="ru" onclick="try{localStorage.setItem('lang','ru')}catch(e){}">Русский</a></li><li><a href="/ja/blog/scrolling-screenshot-mac/" lang="ja" hreflang="ja" onclick="try{localStorage.setItem('lang','ja')}catch(e){}">日本語</a></li><li><a href="/zh/blog/scrolling-screenshot-mac/" lang="zh-Hans" hreflang="zh-Hans" onclick="try{localStorage.setItem('lang','zh-Hans')}catch(e){}">简体中文</a></li><li><a href="/hi/blog/scrolling-screenshot-mac/" lang="hi" hreflang="hi" onclick="try{localStorage.setItem('lang','hi')}catch(e){}">हिन्दी</a></li><li><a href="/ar/blog/scrolling-screenshot-mac/" lang="ar" hreflang="ar" onclick="try{localStorage.setItem('lang','ar')}catch(e){}">العربية</a></li></ul></details> <a class="navlink" href="/es/blog/">Blog</a> <a class="navlink" href="/es/">Inicio</a>
+</div></nav>
+<header><div class="wrap narrow">
+  <h1>Cómo hacer una captura con desplazamiento en Mac</h1>
+  <p class="byline">Por el equipo de Dormer · <time datetime="2026-12-29">29 de diciembre de 2026</time></p>
+  <figure class="cover"><img src="/blog/scrolling-screenshot-mac/cover.jpg" alt="Un MacBook cuya pantalla muestra una página que sigue y se desenrolla en una sola imagen alta" width="1260" height="720" fetchpriority="high"></figure>
+</div></header>
+<main class="wrap narrow doc">
+<section>
+<p>macOS no tiene captura con desplazamiento. Mayús-Comando-3, 4 y 5 solo capturan lo que se ve en pantalla. Si es una página web, tu navegador puede guardarla entera gratis. Para un chat, un PDF o cualquier otra app, necesitas una herramienta de captura que desplace y una las imágenes. Esta guía explica las dos opciones, paso a paso.</p>
+
+<h2 id="tldr">En resumen</h2>
+<ul>
+<li>La herramienta Captura de Pantalla de Apple no desplaza nada. Captura la pantalla, una ventana o una zona tal como la ves.</li>
+<li>Firefox: haz una captura y pulsa «Guardar página completa». Es el camino más corto.</li>
+<li>Chrome: usa «Capture full size screenshot» en las herramientas para desarrolladores.</li>
+<li>Safari: Archivo, Exportar como PDF, si te basta un PDF.</li>
+<li>Cualquier app: Shottr o CleanShot X, o Captura con desplazamiento en Dormer, nuestra app, que es una función Pro.</li>
+</ul>
+<h2 id="table-of-contents">Índice</h2>
+<ul>
+<li><a href="#built-in">¿Puede un Mac hacer una captura con desplazamiento por sí solo?</a></li>
+<li><a href="#browsers">¿Cómo capturar una página web completa en Firefox, Chrome o Safari?</a></li>
+<li><a href="#any-app">¿Cómo hacer una captura con desplazamiento de cualquier app?</a></li>
+<li><a href="#dormer">¿Cómo funciona la captura con desplazamiento en Dormer?</a></li>
+<li><a href="#problems">¿Por qué sale mal una captura con desplazamiento?</a></li>
+<li><a href="#faq">Preguntas frecuentes</a></li>
+<li><a href="#sources">Fuentes</a></li>
+</ul>
+
+<h2 id="built-in">¿Puede un Mac hacer una captura con desplazamiento por sí solo?</h2>
+<p>No. La <a href="https://support.apple.com/en-us/102646">guía de Apple sobre capturas de pantalla en Mac</a> enumera tres opciones: la pantalla entera, una ventana o una parte de la pantalla. Ninguna va más allá de lo que ves. Para una página larga necesitas la función de página completa del navegador o una app que desplace por ti.</p>
+<p>Así que el método correcto depende de una pregunta: ¿tu contenido largo es una página web u otra cosa?</p>
+
+<figure><img src="/blog/scrolling-screenshot-mac/two-routes.jpg" alt="Dos formas de capturar una página larga en un Mac: un navegador que guarda una página web y una herramienta de captura que desplaza una ventana de chat" width="1600" height="900" loading="lazy" decoding="async"></figure>
+
+<h2 id="browsers">¿Cómo capturar una página web completa en Firefox, Chrome o Safari?</h2>
+<p>Si la página está abierta en un navegador, no necesitas instalar nada.</p>
+
+<h3>Firefox</h3>
+<ol>
+<li>Haz clic derecho en una zona vacía de la página y elige <strong>Hacer captura de pantalla</strong>.</li>
+<li>Pulsa <strong>Guardar página completa</strong> arriba a la derecha.</li>
+<li>Pulsa <strong>Descargar</strong> o <strong>Copiar</strong>.</li>
+</ol>
+<p>Obtienes una sola imagen alta de la página. Mozilla explica las demás opciones en su <a href="https://support.mozilla.org/en-US/kb/take-screenshots-firefox">página de ayuda sobre capturas</a>.</p>
+
+<h3>Chrome</h3>
+<ol>
+<li>Pulsa Opción-Comando-I para abrir las herramientas para desarrolladores.</li>
+<li>Pulsa Mayús-Comando-P, escribe «screenshot» y elige <strong>Capture full size screenshot</strong>.</li>
+<li>Busca el PNG en tu carpeta Descargas.</li>
+</ol>
+<p>Cierra las herramientas para desarrolladores al terminar. El mismo comando está en el menú del modo de dispositivo, que Google describe en su <a href="https://developer.chrome.com/docs/devtools/device-mode">documentación de DevTools</a>.</p>
+
+<h3>Safari</h3>
+<p>Lo fácil es <strong>Archivo y luego Exportar como PDF</strong>. Guarda la página como PDF, así que el texto suele poder seleccionarse. Pero no es una imagen, y el diseño puede variar un poco respecto a lo que veías.</p>
+<p>Si necesitas una imagen, activa «Mostrar funciones para desarrolladores web» en los ajustes avanzados de Safari. Abre el inspector web con Opción-Comando-I, haz clic derecho en la línea <code>&lt;html&gt;</code> y elige <strong>Capturar pantalla</strong>.</p>
+
+<h2 id="any-app">¿Cómo hacer una captura con desplazamiento de cualquier app?</h2>
+<p>Las herramientas del navegador se quedan en el navegador. Una conversación larga en una app de chat, una nota, una lista de archivos o un documento en un visor necesitan una herramienta que trabaje sobre la propia ventana. Estas apps hacen varias capturas mientras el contenido se desplaza y luego las unen.</p>
+<p>Consultamos las páginas de los desarrolladores el 29 de diciembre de 2026. Los precios están en dólares estadounidenses salvo que se indique otra cosa. Dormer es nuestra, y no hemos probado las otras dos.</p>
+
+<div class="tbl"><table>
+<thead><tr><th>Herramienta</th><th>Funciona en</th><th>Precio</th></tr></thead>
+<tbody>
+<tr><td>Firefox, Chrome, Safari</td><td>Solo páginas web</td><td>Gratis</td></tr>
+<tr><td><a href="https://shottr.cc/">Shottr</a></td><td>Cualquier app</td><td>Gratis, 12 $ un solo pago; se necesita licencia para trabajar</td></tr>
+<tr><td><a href="https://cleanshot.com/pricing">CleanShot X</a></td><td>Cualquier app</td><td>35 $ un solo pago, con un año de actualizaciones</td></tr>
+<tr><td><a href="/es/">Dormer</a></td><td>Una ventana o una zona que dibujas</td><td>La captura con desplazamiento está en Pro: 19,99 € una sola vez</td></tr>
+</tbody></table></div>
+
+<p>Si solo quieres capturas, Shottr o CleanShot X son la elección natural. Dormer tiene sentido si además quieres tus archivos, el portapapeles y los temporizadores en el notch del MacBook, y prefieres no sumar otra app para las capturas largas.</p>
+
+<h2 id="dormer">¿Cómo funciona la captura con desplazamiento en Dormer?</h2>
+<p>Eliges una ventana o dibujas una zona, y Dormer se encarga de desplazar. Primero pide dos permisos de macOS: Grabación de pantalla, para ver los píxeles, y Accesibilidad, para desplazar. La imagen se monta en tu Mac.</p>
+
+<h3>Capturar una ventana larga</h3>
+<ol>
+<li>Ve hasta donde debe empezar la imagen. Dormer solo baja desde ahí.</li>
+<li>Abre la pestaña Herramientas del notch y pulsa <strong>Captura con desplazamiento</strong>.</li>
+<li>Haz clic en la ventana que quieras o arrastra para dibujar una zona.</li>
+<li>No toques el ratón mientras la página se mueve. Pulsa Esc para parar antes.</li>
+</ol>
+<p>El PNG llega al estante de Dormer y al portapapeles, así que puedes pegarlo directamente en un mensaje. Una cabecera o barra de herramientas fija aparece solo una vez. Si pulsas Esc, se conserva lo ya capturado.</p>
+
+<figure><img src="/blog/scrolling-screenshot-mac/stitched.jpg" alt="Tres trozos de una página en un MacBook con notch, unidos en una sola imagen alta" width="1600" height="900" loading="lazy" decoding="async"></figure>
+
+<h3>Dónde se detiene</h3>
+<ul>
+<li>Al final de la página, cuando ya no se mueve nada.</li>
+<li>Tras 30 pantallas o 20 000 píxeles de alto, lo que llegue primero.</li>
+<li>Cuando el contenido cambia tanto que dos imágenes ya no se solapan.</li>
+</ul>
+
+<h3>Lo que no puede hacer</h3>
+<ul>
+<li>No desplaza hacia los lados ni hacia arriba.</li>
+<li>No es gratis. Hay una prueba de Pro de 14 días, y las capturas normales y las anotaciones siguen siendo gratis.</li>
+<li>Dormer necesita macOS 14.2 o posterior y un Mac con chip de Apple.</li>
+</ul>
+
+<h2 id="problems">¿Por qué sale mal una captura con desplazamiento?</h2>
+<p>La mayoría de los malos resultados vienen de la página, no del Mac. Esto es lo que conviene revisar, uses la herramienta que uses.</p>
+<ul>
+<li><strong>Algo se mueve.</strong> Un vídeo o una animación cambia entre dos imágenes, así que ya no coinciden. Ponlo en pausa antes.</li>
+<li><strong>Las imágenes cargan tarde.</strong> Recorre la página una vez, vuelve arriba y entonces captura.</li>
+<li><strong>Solo se desplaza un panel.</strong> En una app de chat o de correo, dibuja una zona alrededor de ese panel en vez de elegir toda la ventana.</li>
+<li><strong>Falta la parte de abajo.</strong> Un feed infinito no termina nunca. Páralo tú o captúralo en dos veces.</li>
+<li><strong>La imagen es enorme.</strong> Un PNG muy alto puede pesar mucho al enviarlo. Si solo necesitas el texto, exporta un PDF.</li>
+</ul>
+<p>Revisa la imagen antes de enviarla. Una captura larga puede incluir un nombre, una dirección o un mensaje más abajo que nunca viste en pantalla. Recorta o difumina lo que no deba salir de tu Mac.</p>
+
+<h2 id="faq">Preguntas frecuentes</h2>
+<h3>¿Cuál es el atajo para una captura con desplazamiento en Mac?</h3>
+<p>macOS no tiene ninguno. Mayús-Comando-4 y Mayús-Comando-5 solo capturan la pantalla visible. Las apps de terceros añaden sus propios atajos o comandos de menú.</p>
+<h3>¿Puedo hacer gratis una captura con desplazamiento en un MacBook?</h3>
+<p>Sí, para páginas web: Firefox, Chrome y Safari pueden guardar la página entera. Para otras apps, Shottr se puede descargar y usar gratis para uso personal.</p>
+<h3>¿Cómo capturo una conversación de chat entera en Mac?</h3>
+<p>Ve al primer mensaje que quieras y haz una captura con desplazamiento de una zona alrededor de la conversación. Comprueba que a la otra persona le parece bien que la compartas.</p>
+<h3>¿Puedo guardar una página web larga como PDF?</h3>
+<p>Sí. En Safari, elige Archivo y luego Exportar como PDF. En otros navegadores, abre la ventana de impresión y guarda como PDF.</p>
+<h3>¿El iPhone hace capturas con desplazamiento?</h3>
+<p>Sí, para algunos contenidos. Haz una captura en Safari y elige Página completa en el editor. Eso no existe en el Mac.</p>
+
+<h2 id="sources">Fuentes</h2>
+<ul>
+<li><a href="https://support.apple.com/en-us/102646">Hacer una captura de pantalla en el Mac, Soporte técnico de Apple</a></li>
+<li><a href="https://support.apple.com/guide/mac-help/mchlp2271/mac">Crear funciones rápidas de teclado para apps en el Mac, Soporte técnico de Apple</a> (menciona Exportar como PDF)</li>
+<li><a href="https://support.mozilla.org/en-US/kb/take-screenshots-firefox">Hacer capturas de pantalla en Firefox, Ayuda de Mozilla</a></li>
+<li><a href="https://developer.chrome.com/docs/devtools/device-mode">Modo de dispositivo, Chrome for Developers</a></li>
+<li><a href="https://shottr.cc/purchase.html">Precios de Shottr</a></li>
+<li><a href="https://cleanshot.com/pricing">Precios de CleanShot X</a></li>
+</ul>
+<h2 id="related">Guías relacionadas</h2>
+<ul>
+<li><a href="/es/blog/keep-mac-awake/">Cómo evitar que tu Mac entre en reposo: Ajustes, Terminal y apps</a></li>
+<li><a href="/es/blog/clean-mac-keyboard/">Cómo limpiar el teclado del Mac sin escribir disparates</a></li>
+<li><a href="/es/blog/calls-mac-notch/">Llamadas en Mac: cómo contestar tu iPhone desde el notch</a></li>
+<li><a href="/es/blog/copy-multiple-items-mac/">Cómo copiar varios elementos en el Mac y pegarlos en orden</a></li>
+<li><a href="/es/blog/mac-menu-bar-productivity-apps/">Apps de productividad para la barra de menús del Mac: 8 opciones según su uso</a></li>
+<li><a href="/es/blog/mac-notch-music-player/">Reproductor de música en el notch del Mac: 5 apps comparadas y cómo configurarlo</a></li>
+<li><a href="/es/blog/verification-codes-mac/">Códigos de verificación en Mac: rellenarlos, copiarlos y arreglarlos</a></li>
+<li><a href="/es/blog/ai-assistant-sees-screen-mac/">Un asistente de IA que ve tu pantalla en Mac: 5 opciones</a></li>
+<li><a href="/es/blog/reply-to-messages-mac/">Cómo responder a mensajes en el Mac: 4 formas</a></li>
+<li><a href="/es/blog/hide-the-notch-mac/">Cómo ocultar el notch en un Mac: 5 formas que funcionan</a></li>
+<li><a href="/es/blog/listen-together-mac/">Escuchar música juntos en Mac: SharePlay, Spotify Jam y más</a></li>
+<li><a href="/es/blog/mac-weather-widget/">Widget del tiempo para Mac: escritorio, barra de menús y notch</a></li>
+<li><a href="/es/blog/mac-menu-bar-calendar/">Calendario en la barra de menús del Mac: ve tu día de un vistazo</a></li>
+<li><a href="/es/blog/mac-desktop-pets/">Mascotas de escritorio para Mac: apps gratis y una mascota en tu notch</a></li>
+<li><a href="/es/blog/mac-desktop-widgets/">Widgets en el escritorio del Mac: añádelos y tenlos a la vista</a></li>
+<li><a href="/es/blog/macbook-notch-customization/">Personalizar el notch del MacBook: disposiciones, widgets y colores</a></li>
+<li><a href="/es/blog/mac-timer-widget/">Widget de temporizador para Mac: la cuenta atrás a la vista</a></li>
+<li><a href="/es/blog/mac-file-shelf-airdrop/">Estante de archivos para Mac: AirDrop desde el notch</a></li>
+<li><a href="/es/blog/mac-alt-tab/">Alt Tab en Mac: cambia de ventana como en Windows</a></li>
+<li><a href="/es/blog/mac-volume-mixer/">Mezclador de volumen para Mac: ajusta el volumen de cada app</a></li>
+<li><a href="/es/blog/copy-paste-history-mac/">Historial del portapapeles en Mac: cómo ver lo que copiaste</a></li>
+</ul>
+
+<div class="cta"><p><strong>Prueba Dormer gratis.</strong> Para MacBook con chip de Apple y notch, con macOS 14.2 o posterior. La prueba de 14 días de Dormer Pro empieza al abrir Dormer por primera vez. Sin cuenta, sin tarjeta.</p><a class="btn" href="/es/">Consigue Dormer</a></div>
+</section>
+</main>
+<footer><div class="wrap">
+  <span>© 2026 Dormer</span> <a href="/es/">Volver a Dormer</a> <a href="/es/blog/">Blog</a> <a href="/es/compare/">Comparar apps para el notch</a> <a href="/es/changelog/">Versiones</a> <a href="/es/privacy/">Privacidad</a> <a href="https://github.com/Zerdoxy741/dormer">GitHub</a>
+</div></footer>
+<script src="/price.js" defer></script>
+</body>
+</html>
