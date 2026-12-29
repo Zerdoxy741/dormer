@@ -12,7 +12,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent / "docs"
 SITE = "https://dormernotch.com"
 UPDATED = {"en": "Updated November 26, 2026", "fr": "Mis à jour le 26 novembre 2026"}
-UPDATED_PRIVACY = {"en": "Updated December 28, 2026", "fr": "Mis à jour le 28 décembre 2026"}
+UPDATED_PRIVACY = {"en": "Updated December 29, 2026", "fr": "Mis à jour le 29 décembre 2026"}
 UPDATED_TERMS = {"en": "Updated December 23, 2026", "fr": "Mis à jour le 23 décembre 2026"}
 CHANGELOG_CSS = ".rel .sum code{color:var(--ink);display:block;width:fit-content;max-width:100%;box-sizing:border-box;margin-top:4px;user-select:all}"
 PRESS_CSS = """.shots{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px;margin-top:16px}
@@ -161,20 +161,20 @@ PRIVACY = {
 <h2>Les autorisations demandées</h2>
 <p>macOS te demande chaque autorisation au moment où une fonction en a besoin. Tu peux en refuser : seules les fonctions concernées ne marcheront pas.</p>
 <ul>
-<li><strong>Accessibilité :</strong> pour afficher le volume et la luminosité dans la notch à la place des fenêtres de macOS, montrer tes notifications, suivre les appels et ChatGPT, ranger tes fenêtres, faire marcher le sélecteur de fenêtres et proposer des actions sur le texte que tu sélectionnes. Dormer n'enregistre pas ce que tu tapes ; le sélecteur ne lit les touches que lorsqu'il est affiché. Elle sert aussi à voir quand Gemini ou Perplexity répond dans ton navigateur : Dormer ne lit que l'adresse de l'onglet (ou le titre de la fenêtre) et les libellés des boutons, pas la page.</li>
+<li><strong>Accessibilité :</strong> pour afficher le volume et la luminosité dans la notch à la place des fenêtres de macOS, montrer tes notifications, suivre les appels et ChatGPT, ranger tes fenêtres, faire marcher le sélecteur de fenêtres et proposer des actions sur le texte que tu sélectionnes. Dormer n'enregistre pas ce que tu tapes ; le sélecteur ne lit les touches que lorsqu'il est affiché. Elle sert aussi à voir quand Gemini ou Perplexity répond dans ton navigateur : Dormer ne lit que l'adresse de l'onglet (ou le titre de la fenêtre) et les libellés des boutons, pas la page. À partir de la version 1.3, si tu allumes les sons de clavier, Dormer remarque chaque appui pour jouer un son. Il n'en garde rien et n'envoie rien.</li>
 <li><strong>Son du Mac :</strong> pour animer l'égaliseur au rythme de la musique. Le son est analysé en direct, rien n'est enregistré, sauf pendant les notes de réunion que tu lances toi-même (Dormer Pro).</li>
 <li><strong>Musique et Spotify :</strong> pour afficher et contrôler le morceau en cours.</li>
 <li><strong>Calendrier et Rappels :</strong> pour tes prochains événements et pour reporter un rappel depuis la notch. Rien ne quitte ton Mac.</li>
 <li><strong>Micro (facultatif) :</strong> pour Shazam, quelques secondes quand tu le demandes, et pour la dictée et les notes de réunion (Dormer Pro) pendant que tu enregistres. La parole est transcrite sur ton Mac, rien n'est envoyé.</li>
 <li><strong>Reconnaissance vocale (facultatif) :</strong> pour la dictée et les notes de réunion, faites sur ton Mac.</li>
-<li><strong>Automatisation (facultatif) :</strong> pour envoyer une réponse dans Messages et pour lire et contrôler la musique d'un navigateur.</li>
+<li><strong>Automatisation (facultatif) :</strong> pour envoyer une réponse dans Messages et pour lire et contrôler la musique d'un navigateur. À partir de la version 1.3, aussi pour chercher dans tes onglets ouverts depuis la palette de commandes. Leur liste reste sur ton Mac.</li>
 <li><strong>Position (facultatif) :</strong> pour la météo et les horaires de prière, arrondie à environ 1 km. Les horaires sont calculés sur ton Mac.</li>
 <li><strong>Caméra (facultatif) :</strong> pour le miroir, allumée seulement tant qu'il est ouvert.</li>
-<li><strong>Contacts (facultatif) :</strong> pour la photo de la personne qui t'appelle, seulement pendant l'appel, et pour les noms dans tes discussions iMessage.</li>
+<li><strong>Contacts (facultatif) :</strong> pour la photo de la personne qui t'appelle, seulement pendant l'appel, et pour les noms dans tes discussions iMessage. À partir de la version 1.3, la palette de commandes les cherche aussi quand tu tapes un nom, pour appeler cette personne ou lui écrire. Ils restent sur ton Mac.</li>
 <li><strong>Photos (facultatif) :</strong> pour montrer l'album que tu choisis dans le widget Photo. Rien ne quitte ton Mac.</li>
 <li><strong>Dossiers Bureau et Documents (facultatif) :</strong> pour repérer tes nouvelles captures d'écran, seulement si tu actives l'option.</li>
 <li><strong>Accès complet au disque (facultatif) :</strong> pour que le Ménage (Dormer Pro) voie plus de dossiers : il y lit seulement les noms et les tailles. Et pour montrer tous tes messages iMessage et WhatsApp, si tu allumes cette option.</li>
-<li><strong>Bluetooth et réseau local :</strong> pour l'animation de tes AirPods et pour trouver les Mac proches qui ont Dormer (Écouter ensemble).</li>
+<li><strong>Bluetooth et réseau local :</strong> pour l'animation de tes AirPods et pour trouver les Mac proches qui ont Dormer (Écouter ensemble). À partir de la version 1.3, aussi pour trouver les appareils de ton réseau, si tu allumes LocalSend.</li>
 <li><strong>Enregistrement de l'écran (facultatif) :</strong> seulement pour joindre une capture à une question, pour les aperçus des fenêtres dans le sélecteur et le Dock (gardés en mémoire), pour enregistrer ton écran (la vidéo est enregistrée sur ton Mac), ou avec « Il regarde ton écran » pour le compagnon. Dans ce dernier cas, l'image est décrite par l'IA d'Apple directement sur ton Mac, puis oubliée : rien n'est envoyé. Les aperçus et le regard du compagnon sont désactivés par défaut.</li>
 </ul>
 
@@ -195,7 +195,7 @@ PRIVACY = {
 <h2>Codes, clés et enregistrements</h2>
 <ul>
 <li><strong>Codes 2FA (Dormer Pro) :</strong> ils sont gardés sur ton Mac, chiffrés avec une clé créée dans sa Secure Enclave et qui ne peut pas en sortir : un fichier copié ou une sauvegarde ne s'ouvre pas sur un autre Mac. Ils ne sont jamais envoyés et n'entrent pas dans la sauvegarde des réglages. Pendant un partage d'écran, ils sont masqués ; quand ils s'affichent, Dormer demande à macOS de garder la notch hors des captures et des enregistrements (certains outils de capture passent outre). Un code copié s'efface du presse-papiers après 30 secondes.</li>
-<li><strong>Clés de services :</strong> tes clés GitLab, Vercel, Todoist, Twelve Data et Finnhub sont gardées dans le Trousseau de ce Mac. Dormer ne les synchronise jamais, ne les met jamais dans la sauvegarde des réglages, ne les écrit jamais dans une adresse web ni dans un journal, et ne les envoie qu'à leur propre service.</li>
+<li><strong>Clés de services :</strong> tes clés GitLab, Vercel, Todoist, Twelve Data et Finnhub sont gardées dans le Trousseau de ce Mac. Dormer ne les synchronise jamais, ne les met jamais dans la sauvegarde des réglages, ne les écrit jamais dans une adresse web ni dans un journal, et ne les envoie qu'à leur propre service. C'est pareil pour les clés Polar et Stripe du widget Ventes du jour, à partir de la version 1.3.</li>
 <li><strong>Notes de réunion et dictée (Dormer Pro) :</strong> elles sont transcrites sur ton Mac, et une réunion est résumée par le modèle d'Apple sur l'appareil quand il est disponible. Rien n'est envoyé. L'audio d'une réunion est effacé après la transcription, sauf si tu choisis de le garder. Les enregistrements d'écran sont enregistrés sur ton Mac.</li>
 <li><strong>Sauvegarde des réglages et profils de disposition :</strong> ce sont des fichiers que tu ranges où tu veux. Un profil ne contient que la disposition de la notch. La sauvegarde ne contient jamais tes comptes 2FA, tes clés, ton portefeuille Bourse ni tes enregistrements de réunion.</li>
 </ul>
@@ -248,7 +248,7 @@ PRIVACY = {
 <p>Rien ne part tant que tu ne rejoins pas le village. Ta progression se calcule sur ton Mac, et tu peux en profiter sans t'inscrire.</p>
 <ul>
 <li><strong>Ce que tes voisins voient :</strong> ta maison, ses décorations et ton compagnon. Ton niveau aussi, sauf si tu le masques. Ton pseudo, ta collection et tes succès mis en avant n'apparaissent que si tu le choisis.</li>
-<li><strong>Ce qui n'est jamais envoyé en clair :</strong> tes heures, tes séances, tes fichiers, tes apps, tes titres de musique et ton presse-papiers. Pour le projet du village, ton Mac envoie seulement 0, 1 ou 2 étoiles par jour.</li>
+<li><strong>Ce qui n'est jamais envoyé en clair :</strong> tes heures, tes séances, tes fichiers, tes apps, tes titres de musique et ton presse-papiers. Pour le projet du village, ton Mac envoie seulement 0, 1 ou 2 étoiles par jour. Une seule exception, à partir de la version 1.3 : le <a href="#village-direct">village en direct</a> montre le morceau en cours ou ton focus, seulement si tu l'allumes.</li>
 <li><strong>Les gestes :</strong> le serveur garde qui a aimé, arrosé ou écrit à qui. Le détail par jour s'efface après une dizaine de jours, les cartes postales après 60 jours. Un voisin que tu bloques n'en est pas averti.</li>
 <li><strong>Tes visites :</strong> le serveur garde la date de ta dernière visite, pour libérer ta place après 7 jours. Personne d'autre ne la voit.</li>
 <li><strong>Les favoris :</strong> ils restent sur ton Mac. Quand Dormer demande de leurs nouvelles, il ne dit pas qui les demande.</li>
@@ -256,6 +256,22 @@ PRIVACY = {
 <li><strong>iCloud (facultatif) :</strong> seule la clé de ton profil passe par ton iCloud, pour retrouver ta maison sur tes autres Mac. Garde ton code de récupération pour toi : il ouvre ton profil.</li>
 <li><strong>Quitter le village :</strong> ta maison, ta fiche et ton courrier sont effacés aussitôt. La sauvegarde reste jusqu'à ce que tu la supprimes.</li>
 <li><strong>Où :</strong> un service hébergé par Cloudflare. Ton adresse IP sert seulement à limiter le nombre de demandes par minute. Elle n'est pas enregistrée.</li>
+</ul>
+
+<h2 id="village-direct">Le village en direct (facultatif, à partir de la version 1.3)</h2>
+<p>Tout est éteint au départ. Tu allumes chaque partage toi-même dans Ma maison › Visibilité, et tu peux l'éteindre quand tu veux.</p>
+<ul>
+<li><strong>Te montrer en direct :</strong> tes voisins voient ton compagnon là où il se promène. Tes déplacements ne sont pas gardés dans un historique. En « Discret », tu n'apparais pas dans le village.</li>
+<li><strong>Ce que tu fais :</strong> si tu l'allumes, tes voisins voient le morceau que tu écoutes, que tu es concentré ou que tu suis un match. Le morceau disparaît quand la lecture s'arrête. Si des voisins écoutent avec toi, Dormer te dit combien ils sont, pas qui.</li>
+<li><strong>La bibliothèque :</strong> pendant un focus, ton village voit ton pseudo, ton compagnon et le temps qu'il te reste. Jamais le nom de ta tâche. Si tu te promènes dans la salle, tes voisins voient où va ton compagnon tant que tu es assis à la bibliothèque ou que tu te montres en direct. Cet endroit n'est pas gardé.</li>
+<li><strong>Tes phrases :</strong> une IA les vérifie avant qu'elles s'affichent. Elles sont ensuite gardées 24 heures, au cas où quelqu'un les signale. Une phrase signalée reste jusqu'à la décision du créateur de Dormer.</li>
+<li><strong>Le livre d'or :</strong> ton mot est vérifié par l'IA, traduit, puis visible par le village jusqu'à ce que toi ou ton hôte l'effaciez.</li>
+<li><strong>Les saluts :</strong> ceux que tu laisses à un voisin absent s'effacent quand il les a vus, sinon après 60 jours environ.</li>
+<li><strong>Les amis et « J'ai fini » :</strong> le serveur garde la liste de tes amis. « J'ai fini » leur dit seulement qu'un minuteur ou un téléchargement est terminé. Jamais le nom de la tâche ni du fichier. Le message s'efface après une heure environ.</li>
+<li><strong>Les dates communes :</strong> ton ami voit le nom, l'emoji et la date que tu partages. Rien d'autre de ton calendrier.</li>
+<li><strong>Bloquer et signaler :</strong> un voisin bloqué ne te voit plus et n'en est pas averti. Le motif d'un signalement est transmis au créateur de Dormer. L'autre personne ne sait pas qui a signalé.</li>
+<li><strong>Quitter le village :</strong> tes mots, tes amis, tes saluts et tes dates partagées sont effacés du serveur eux aussi. Seule une interdiction d'écrire encore en cours est gardée jusqu'à sa fin.</li>
+<li><strong>Où :</strong> chez Cloudflare, comme le reste du village. L'IA qui vérifie et traduit tourne aussi chez Cloudflare.</li>
 </ul>
 
 <h2 id="sondages">Les sondages des Actualités</h2>
@@ -298,6 +314,9 @@ PRIVACY = {
 <li><strong>Shazam :</strong> une empreinte du son, et non l'enregistrement, est envoyée à Shazam (Apple) pour reconnaître le morceau. La pochette du morceau trouvé est ensuite chargée depuis les serveurs d'Apple.</li>
 <li><strong>Poser une question à Claude ou ChatGPT :</strong> la question part par l'outil Claude Code ou ChatGPT installé sur ton Mac, avec ton propre compte. Dormer n'a pas de serveur entre les deux. Une capture ou un fichier n'est joint que si tu l'ajoutes ou si tu as activé « voir l'écran ».</li>
 <li><strong>Écouter ensemble et partager à proximité :</strong> les Mac se parlent directement, chiffrés, sur le réseau local ou en Bluetooth. Aucun serveur n'est utilisé. Les Mac proches voient le nom de ton Mac, pour savoir qui partage.</li>
+<li><strong>Lecteur flottant (Dormer Pro, à partir de la version 1.3) :</strong> si tu ouvres le volet Artiste, le nom de l'artiste est envoyé à Wikidata, et sa photo est chargée depuis Wikimedia Commons.</li>
+<li><strong>Ventes du jour (Dormer Pro, à partir de la version 1.3) :</strong> Dormer lit tes ventes directement chez Polar et Stripe, avec la clé que tu ajoutes. Le créateur de Dormer ne les voit pas.</li>
+<li><strong>LocalSend (éteint au départ, à partir de la version 1.3) :</strong> tes fichiers vont directement à l'autre appareil, sur ton réseau local. Aucun serveur n'est utilisé. Les appareils proches voient le nom choisi dans les réglages, « Mac avec Dormer » au départ. Si l'autre appareil n'utilise pas le chiffrement, Dormer te le dit avant l'envoi.</li>
 </ul>
 
 <h2 id="nouvelles">Les nouvelles de Dormer</h2>
@@ -319,20 +338,20 @@ PRIVACY = {
 <h2>Permissions</h2>
 <p>macOS asks for each permission when a feature needs it. You can say no: only the features that need it won't work.</p>
 <ul>
-<li><strong>Accessibility:</strong> to show volume and brightness in the notch instead of macOS's own overlays, show your notifications, follow calls and ChatGPT, arrange your windows, run the window switcher and offer actions on the text you select. Dormer doesn't record what you type; the switcher only reads keys while it is on screen. It also lets Dormer see when Gemini or Perplexity is answering in your browser: it reads only the tab's address (or the window title) and the button labels, not the page.</li>
+<li><strong>Accessibility:</strong> to show volume and brightness in the notch instead of macOS's own overlays, show your notifications, follow calls and ChatGPT, arrange your windows, run the window switcher and offer actions on the text you select. Dormer doesn't record what you type; the switcher only reads keys while it is on screen. It also lets Dormer see when Gemini or Perplexity is answering in your browser: it reads only the tab's address (or the window title) and the button labels, not the page. From version 1.3, if you turn on keyboard sounds, Dormer notices each key press to play a sound. It keeps nothing and sends nothing.</li>
 <li><strong>Mac's sound:</strong> to move the equalizer with the music. The sound is analyzed live; nothing is recorded, except during meeting notes you start yourself (Dormer Pro).</li>
 <li><strong>Music and Spotify:</strong> to show and control the current song.</li>
 <li><strong>Calendar and Reminders:</strong> for your next events and to snooze a reminder from the notch. Nothing leaves your Mac.</li>
 <li><strong>Microphone (optional):</strong> for Shazam, a few seconds when you ask, and for dictation and meeting notes (Dormer Pro) while you record. Speech is transcribed on your Mac; nothing is sent.</li>
 <li><strong>Speech recognition (optional):</strong> for dictation and meeting notes, done on your Mac.</li>
-<li><strong>Automation (optional):</strong> to send a reply in Messages and to read and control music playing in a browser.</li>
+<li><strong>Automation (optional):</strong> to send a reply in Messages and to read and control music playing in a browser. From version 1.3, also to search your open browser tabs from the command palette. The list stays on your Mac.</li>
 <li><strong>Location (optional):</strong> for the weather and prayer times, rounded to about 1 km. Your Mac calculates the times.</li>
 <li><strong>Camera (optional):</strong> for the mirror, on only while it is open.</li>
-<li><strong>Contacts (optional):</strong> for the photo of the person calling you, only during the call, and for the names in your iMessage chats.</li>
+<li><strong>Contacts (optional):</strong> for the photo of the person calling you, only during the call, and for the names in your iMessage chats. From version 1.3, the command palette also looks them up when you type a name, to call or message that person. They stay on your Mac.</li>
 <li><strong>Photos (optional):</strong> to show the album you pick in the Photo widget. Nothing leaves your Mac.</li>
 <li><strong>Desktop and Documents folders (optional):</strong> to spot your new screenshots, only if you turn the option on.</li>
 <li><strong>Full Disk Access (optional):</strong> so Cleanup (Dormer Pro) can see more folders: there, it reads only names and sizes. Also to show all your iMessage and WhatsApp messages, if you turn that option on.</li>
-<li><strong>Bluetooth and local network:</strong> for the AirPods animation and to find nearby Macs running Dormer (Listen together).</li>
+<li><strong>Bluetooth and local network:</strong> for the AirPods animation and to find nearby Macs running Dormer (Listen together). From version 1.3, also to find the devices on your network, if you turn LocalSend on.</li>
 <li><strong>Screen recording (optional):</strong> only to attach a screenshot to a question, for window previews in the switcher and the Dock (kept in memory), to record your screen (the video is saved on your Mac), or with "It looks at your screen" for the companion. In that last case, Apple's on-device AI describes the image on your Mac, then forgets it: nothing is sent. Previews and the companion's screen view are off by default.</li>
 </ul>
 
@@ -353,7 +372,7 @@ PRIVACY = {
 <h2>Codes, keys and recordings</h2>
 <ul>
 <li><strong>Two-factor codes (Dormer Pro):</strong> they're stored on your Mac, encrypted with a key created in its Secure Enclave that can't leave it, so a copied file or a backup won't open on another Mac. They're never sent and aren't part of the settings backup. While you share your screen they're hidden; when they're shown, Dormer asks macOS to keep the notch out of screenshots and recordings (some capture tools ignore that request). A copied code is cleared from the clipboard after 30 seconds.</li>
-<li><strong>Service keys:</strong> your GitLab, Vercel, Todoist, Twelve Data and Finnhub keys are kept in this Mac's Keychain. Dormer never syncs them, never puts them in the settings backup, never writes them in a web address or a log, and only sends them to their own service.</li>
+<li><strong>Service keys:</strong> your GitLab, Vercel, Todoist, Twelve Data and Finnhub keys are kept in this Mac's Keychain. Dormer never syncs them, never puts them in the settings backup, never writes them in a web address or a log, and only sends them to their own service. The same goes for the Polar and Stripe keys of the Today's sales widget, from version 1.3.</li>
 <li><strong>Meeting notes and dictation (Dormer Pro):</strong> they're transcribed on your Mac, and a meeting is summarized by Apple's on-device model when it's available. Nothing is sent. Meeting audio is deleted after transcription unless you choose to keep it. Screen recordings are saved on your Mac.</li>
 <li><strong>Settings backup and layout profiles:</strong> they're files you save where you choose. A profile only holds the notch's layout. The backup never contains your two-factor accounts, your keys, your Markets portfolio or your meeting recordings.</li>
 </ul>
@@ -406,7 +425,7 @@ PRIVACY = {
 <p>Nothing is sent until you join the village. Your progress is worked out on your Mac, and you can enjoy it without joining.</p>
 <ul>
 <li><strong>What your neighbors see:</strong> your house, its decorations and your companion. Your level too, unless you hide it. Your nickname, your collection and your highlighted achievements only show if you choose to.</li>
-<li><strong>What is never sent in the clear:</strong> your hours, your sessions, your files, your apps, your song titles and your clipboard. For the village project, your Mac only sends 0, 1 or 2 stars per day.</li>
+<li><strong>What is never sent in the clear:</strong> your hours, your sessions, your files, your apps, your song titles and your clipboard. For the village project, your Mac only sends 0, 1 or 2 stars per day. One exception, from version 1.3: the <a href="#live-village">live village</a> shows the current song or your focus, only if you turn that on.</li>
 <li><strong>Gestures:</strong> the server keeps who liked, watered or wrote to whom. The daily detail is erased after about ten days, postcards after 60 days. A neighbor you block isn't told.</li>
 <li><strong>Your visits:</strong> the server keeps the date of your last visit, to free your spot after 7 days. No one else sees it.</li>
 <li><strong>Favorites:</strong> they stay on your Mac. When Dormer asks for news about them, it doesn't say who is asking.</li>
@@ -414,6 +433,22 @@ PRIVACY = {
 <li><strong>iCloud (optional):</strong> only your profile key goes through your iCloud, so your other Macs can find your house. Keep your recovery code to yourself: it opens your profile.</li>
 <li><strong>Leaving the village:</strong> your house, your card and your mail are erased right away. The backup stays until you delete it.</li>
 <li><strong>Where:</strong> a service hosted by Cloudflare. Your IP address is only used to limit the number of requests per minute. It isn't stored.</li>
+</ul>
+
+<h2 id="live-village">The live village (optional, from version 1.3)</h2>
+<p>Everything is off at first. You turn on each kind of sharing yourself in My house › Visibility, and you can turn it off whenever you like.</p>
+<ul>
+<li><strong>Showing yourself live:</strong> your neighbors see your companion where it walks. Your movements aren't kept in a history. In "Discreet" mode, you don't appear in the village.</li>
+<li><strong>What you're doing:</strong> if you turn it on, your neighbors see the song you're playing, that you're focusing or that you're following a match. The song goes away when playback stops. If neighbors listen along, Dormer tells you how many, not who.</li>
+<li><strong>The library:</strong> during a focus, your village sees your nickname, your companion and your time left. Never your task's name. If you walk around the room, your neighbors see where your companion goes while you're seated at the library or showing yourself live. That spot isn't kept.</li>
+<li><strong>Your messages:</strong> an AI checks them before they show. They're then kept for 24 hours, in case someone reports them. A reported message stays until Dormer's creator decides.</li>
+<li><strong>The guestbook:</strong> your note is checked by the AI, translated, then visible to the village until you or your host erase it.</li>
+<li><strong>Greetings:</strong> the ones you leave for a neighbor who's away are erased once seen, or after about 60 days.</li>
+<li><strong>Friends and "I'm done":</strong> the server keeps your list of friends. "I'm done" only tells them that a timer or a download has finished. Never the name of the task or the file. The message is erased after about an hour.</li>
+<li><strong>Shared dates:</strong> your friend sees the name, the emoji and the date you share. Nothing else from your calendar.</li>
+<li><strong>Blocking and reporting:</strong> a blocked neighbor no longer sees you and isn't told. The reason for a report goes to Dormer's creator. The other person doesn't know who reported them.</li>
+<li><strong>Leaving the village:</strong> your notes, friends, greetings and shared dates are erased from the server too. Only a writing ban still in force is kept until it ends.</li>
+<li><strong>Where:</strong> at Cloudflare, like the rest of the village. The AI that checks and translates also runs at Cloudflare.</li>
 </ul>
 
 <h2 id="polls">Polls in News</h2>
@@ -456,6 +491,9 @@ PRIVACY = {
 <li><strong>Shazam:</strong> a sound fingerprint, not the recording, is sent to Shazam (Apple) to recognize the song. The cover of the song found is then loaded from Apple's servers.</li>
 <li><strong>Asking Claude or ChatGPT:</strong> the question goes through the Claude Code or ChatGPT tool installed on your Mac, with your own account. Dormer has no server in between. A screenshot or a file is attached only if you add it or turned on "see the screen".</li>
 <li><strong>Listen together and Share nearby:</strong> Macs talk directly, encrypted, over the local network or Bluetooth. No server is used. Nearby Macs see your Mac's name, so they know who is sharing.</li>
+<li><strong>Floating player (Dormer Pro, from version 1.3):</strong> if you open the Artist panel, the artist's name is sent to Wikidata, and the photo is loaded from Wikimedia Commons.</li>
+<li><strong>Today's sales (Dormer Pro, from version 1.3):</strong> Dormer reads your sales directly from Polar and Stripe, with the key you add. Dormer's creator doesn't see them.</li>
+<li><strong>LocalSend (off at first, from version 1.3):</strong> your files go straight to the other device, over your local network. No server is used. Nearby devices see the name set in settings, "Mac with Dormer" at first. If the other device doesn't use encryption, Dormer tells you before sending.</li>
 </ul>
 
 <h2 id="news">News from Dormer</h2>

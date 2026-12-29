@@ -29,7 +29,7 @@
 <meta property="og:site_name" content="Dormer">
 <meta property="og:locale" content="es_ES">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Privacidad: lo que se queda en tu Mac · Dormer", "description": "Qué guarda Dormer, la app para la muesca del Mac, en tu equipo, qué envía por Internet, qué permisos pide y cómo funciona el diagnóstico.", "url": "https://dormernotch.com/es/privacy/", "inLanguage": "es", "isPartOf": {"@type": "WebSite", "name": "Dormer", "url": "https://dormernotch.com/es/"}, "publisher": {"@type": "Organization", "name": "Dormer", "url": "https://dormernotch.com/es/", "logo": "https://dormernotch.com/icon.png", "sameAs": ["https://github.com/Zerdoxy741/dormer", "https://github.com/Zerdoxy741/homebrew-dormer"], "email": "info@dormernotch.com"}, "dateModified": "2026-12-28"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Privacidad: lo que se queda en tu Mac · Dormer", "description": "Qué guarda Dormer, la app para la muesca del Mac, en tu equipo, qué envía por Internet, qué permisos pide y cómo funciona el diagnóstico.", "url": "https://dormernotch.com/es/privacy/", "inLanguage": "es", "isPartOf": {"@type": "WebSite", "name": "Dormer", "url": "https://dormernotch.com/es/"}, "publisher": {"@type": "Organization", "name": "Dormer", "url": "https://dormernotch.com/es/", "logo": "https://dormernotch.com/icon.png", "sameAs": ["https://github.com/Zerdoxy741/dormer", "https://github.com/Zerdoxy741/homebrew-dormer"], "email": "info@dormernotch.com"}, "dateModified": "2026-12-29"}</script>
 <link rel="preload" href="/fonts/young-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/figtree-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/figtree-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
@@ -104,7 +104,7 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
 <header><div class="wrap narrow">
   <h1>Privacidad</h1>
   <p class="lead">Dormer guarda casi todo en tu Mac. Aquí tienes exactamente qué sale de él y cuándo.</p>
-  <p class="updated">Actualizado el 28 de diciembre de 2026</p>
+  <p class="updated">Actualizado el 29 de diciembre de 2026</p>
 </div></header>
 <main class="wrap narrow doc">
 <section>
@@ -115,20 +115,20 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
 <h2>Permisos</h2>
 <p>macOS pide cada permiso cuando una función lo necesita. Puedes decir que no: solo dejarán de funcionar las funciones que lo necesitan.</p>
 <ul>
-<li><strong>Accesibilidad:</strong> para mostrar el volumen y el brillo en el notch en lugar de los indicadores de macOS, mostrar tus notificaciones, seguir las llamadas y ChatGPT, ordenar tus ventanas, hacer funcionar el selector de ventanas y ofrecer acciones sobre el texto que selecciones. Dormer no registra lo que escribes; el selector solo lee las teclas mientras está en pantalla. También le permite ver cuándo Gemini o Perplexity están respondiendo en tu navegador: lee solo la dirección de la pestaña (o el título de la ventana) y las etiquetas de los botones, no la página.</li>
+<li><strong>Accesibilidad:</strong> para mostrar el volumen y el brillo en el notch en lugar de los indicadores de macOS, mostrar tus notificaciones, seguir las llamadas y ChatGPT, ordenar tus ventanas, hacer funcionar el selector de ventanas y ofrecer acciones sobre el texto que selecciones. Dormer no registra lo que escribes; el selector solo lee las teclas mientras está en pantalla. También le permite ver cuándo Gemini o Perplexity están respondiendo en tu navegador: lee solo la dirección de la pestaña (o el título de la ventana) y las etiquetas de los botones, no la página. Desde la versión 1.3, si activas los sonidos de teclado, Dormer detecta cada pulsación para reproducir un sonido. No guarda ni envía nada.</li>
 <li><strong>Sonido del Mac:</strong> para mover el ecualizador con la música. El sonido se analiza en directo; no se graba nada. Excepto durante las notas de reunión que tú mismo inicias (Dormer Pro).</li>
 <li><strong>Música y Spotify:</strong> para mostrar y controlar la canción actual.</li>
 <li><strong>Calendario y Recordatorios:</strong> para tus próximos eventos y para posponer un recordatorio desde el notch. Nada sale de tu Mac.</li>
 <li><strong>Micrófono (opcional):</strong> para Shazam, unos segundos cuando lo pides, y para el dictado y las notas de reunión (Dormer Pro) mientras grabas. La voz se transcribe en tu Mac; no se envía nada.</li>
 <li><strong>Reconocimiento de voz (opcional):</strong> para el dictado y las notas de reunión, en tu Mac.</li>
-<li><strong>Automatización (opcional):</strong> para enviar una respuesta en Mensajes y para leer y controlar la música de un navegador.</li>
+<li><strong>Automatización (opcional):</strong> para enviar una respuesta en Mensajes y para leer y controlar la música de un navegador. Desde la versión 1.3, también para buscar en tus pestañas abiertas desde la paleta de comandos. La lista se queda en tu Mac.</li>
 <li><strong>Ubicación (opcional):</strong> para el tiempo y los horarios de oración, redondeada a 1 km aproximadamente. Tu Mac calcula los horarios.</li>
 <li><strong>Cámara (opcional):</strong> para el espejo, encendida solo mientras está abierto.</li>
-<li><strong>Contactos (opcional):</strong> para la foto de la persona que te llama, solo durante la llamada, y para los nombres en tus chats de iMessage.</li>
+<li><strong>Contactos (opcional):</strong> para la foto de la persona que te llama, solo durante la llamada, y para los nombres en tus chats de iMessage. Desde la versión 1.3, la paleta de comandos también los busca cuando escribes un nombre, para llamar o escribir a esa persona. Se quedan en tu Mac.</li>
 <li><strong>Fotos (opcional):</strong> para mostrar el álbum que elijas en el widget Foto. Nada sale de tu Mac.</li>
 <li><strong>Carpetas Escritorio y Documentos (opcional):</strong> para detectar tus nuevas capturas de pantalla, solo si activas la opción.</li>
 <li><strong>Acceso total al disco (opcional):</strong> para que Limpieza (Dormer Pro) vea más carpetas: ahí solo lee nombres y tamaños. También para mostrar todos tus mensajes de iMessage y WhatsApp, si activas esa opción.</li>
-<li><strong>Bluetooth y red local:</strong> para la animación de los AirPods y para encontrar Mac cercanos que ejecuten Dormer (Escuchar juntos).</li>
+<li><strong>Bluetooth y red local:</strong> para la animación de los AirPods y para encontrar Mac cercanos que ejecuten Dormer (Escuchar juntos). Desde la versión 1.3, también para encontrar los dispositivos de tu red, si activas LocalSend.</li>
 <li><strong>Grabación de pantalla (opcional):</strong> solo para adjuntar una captura a una pregunta, para las vistas previas de ventanas en el selector y en el Dock (en memoria), para grabar tu pantalla (el video se guarda en tu Mac) o, con «Mira tu pantalla», para la mascota. En este último caso, la IA de Apple en el dispositivo describe la imagen en tu Mac y luego la olvida: no se envía nada. Las vistas previas y la mirada de la mascota a la pantalla están desactivadas por defecto.</li>
 </ul>
 
@@ -149,7 +149,7 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
 <h2>Códigos, claves y grabaciones</h2>
 <ul>
 <li><strong>Códigos 2FA (Dormer Pro):</strong> se guardan en tu Mac, cifrados con una clave creada en su Secure Enclave que no puede salir de ella: un archivo copiado o una copia de seguridad no se abre en otro Mac. Nunca se envían y no forman parte de la copia de seguridad de los ajustes. Mientras compartes tu pantalla están ocultos; cuando se muestran, Dormer pide a macOS que deje el notch fuera de las capturas y las grabaciones (algunas herramientas de captura ignoran esa petición). Un código copiado se borra del portapapeles a los 30 segundos.</li>
-<li><strong>Claves de servicios:</strong> tus claves de GitLab, Vercel, Todoist, Twelve Data y Finnhub se guardan en el Llavero de este Mac. Dormer nunca las sincroniza, nunca las incluye en la copia de seguridad de los ajustes, nunca las escribe en una dirección web ni en un registro, y solo las envía a su propio servicio.</li>
+<li><strong>Claves de servicios:</strong> tus claves de GitLab, Vercel, Todoist, Twelve Data y Finnhub se guardan en el Llavero de este Mac. Dormer nunca las sincroniza, nunca las incluye en la copia de seguridad de los ajustes, nunca las escribe en una dirección web ni en un registro, y solo las envía a su propio servicio. Lo mismo vale para las claves de Polar y Stripe del widget Ventas de hoy, desde la versión 1.3.</li>
 <li><strong>Notas de reunión y dictado (Dormer Pro):</strong> se transcriben en tu Mac, y el modelo de Apple en el dispositivo resume la reunión cuando está disponible. No se envía nada. El audio de una reunión se borra tras la transcripción, salvo que elijas conservarlo. Las grabaciones de pantalla se guardan en tu Mac.</li>
 <li><strong>Copia de seguridad de los ajustes y perfiles de disposición:</strong> son archivos que guardas donde quieras. Un perfil solo contiene la disposición del notch. La copia de seguridad nunca contiene tus cuentas 2FA, tus claves, tu cartera de Bolsa ni tus grabaciones de reuniones.</li>
 </ul>
@@ -202,7 +202,7 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
 <p>No se envía nada mientras no te unas al pueblo. Tu progreso se calcula en tu Mac y puedes disfrutarlo sin unirte.</p>
 <ul>
 <li><strong>Lo que ven tus vecinos:</strong> tu casa, sus decoraciones y tu compañero. También tu nivel, salvo que lo ocultes. Tu apodo, tu colección y tus logros destacados solo aparecen si tú lo decides.</li>
-<li><strong>Lo que nunca se envía sin cifrar:</strong> tus horas, tus sesiones, tus archivos, tus apps, los títulos de tu música y tu portapapeles. Para el proyecto del pueblo, tu Mac solo envía 0, 1 o 2 estrellas al día.</li>
+<li><strong>Lo que nunca se envía sin cifrar:</strong> tus horas, tus sesiones, tus archivos, tus apps, los títulos de tu música y tu portapapeles. Para el proyecto del pueblo, tu Mac solo envía 0, 1 o 2 estrellas al día. Una sola excepción, desde la versión 1.3: el <a href="#live-village">pueblo en directo</a> muestra la canción actual o tu sesión de concentración, solo si lo activas.</li>
 <li><strong>Los gestos:</strong> el servidor guarda quién ha dado me gusta, regado o escrito a quién. El detalle por día se borra al cabo de unos diez días, y las postales a los 60 días. Un vecino al que bloqueas no recibe ningún aviso.</li>
 <li><strong>Tus visitas:</strong> el servidor guarda la fecha de tu última visita, para liberar tu sitio a los 7 días. Nadie más la ve.</li>
 <li><strong>Los favoritos:</strong> se quedan en tu Mac. Cuando Dormer pide noticias suyas, no dice quién las pide.</li>
@@ -210,6 +210,22 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
 <li><strong>iCloud (opcional):</strong> solo la clave de tu perfil pasa por tu iCloud, para que tus otros Mac encuentren tu casa. Guarda tu código de recuperación para ti: abre tu perfil.</li>
 <li><strong>Dejar el pueblo:</strong> tu casa, tu ficha y tu correo se borran al momento. La copia de seguridad permanece hasta que la elimines.</li>
 <li><strong>Dónde:</strong> un servicio alojado en Cloudflare. Tu dirección IP solo sirve para limitar el número de peticiones por minuto. No se guarda.</li>
+</ul>
+
+<h2 id="live-village">El pueblo en directo (opcional, desde la versión 1.3)</h2>
+<p>Al principio todo está desactivado. Tú activas cada opción en Mi casa › Visibilidad y puedes desactivarla cuando quieras.</p>
+<ul>
+<li><strong>Mostrarte en directo:</strong> tus vecinos ven a tu compañero por donde pasea. Tus movimientos no se guardan en ningún historial. En modo «Discreto», no apareces en el pueblo.</li>
+<li><strong>Lo que haces:</strong> si lo activas, tus vecinos ven la canción que escuchas, que estás concentrado o que sigues un partido. La canción desaparece cuando se detiene la reproducción. Si hay vecinos escuchando contigo, Dormer te dice cuántos son, no quiénes.</li>
+<li><strong>La biblioteca:</strong> durante una sesión de concentración, tu pueblo ve tu apodo, tu compañero y el tiempo que te queda. Nunca el nombre de tu tarea. Si paseas por la sala, tus vecinos ven adónde va tu compañero mientras estés sentado en la biblioteca o te muestres en directo. Ese lugar no se guarda.</li>
+<li><strong>Tus frases:</strong> una IA las revisa antes de mostrarlas. Después se guardan 24 horas, por si alguien las denuncia. Una frase denunciada permanece hasta que decida el creador de Dormer.</li>
+<li><strong>El libro de visitas:</strong> la IA revisa tu nota, la traduce y el pueblo puede verla hasta que tú o tu anfitrión la borréis.</li>
+<li><strong>Los saludos:</strong> los que dejas a un vecino ausente se borran cuando los ha visto o, si no, tras unos 60 días.</li>
+<li><strong>Los amigos y «He terminado»:</strong> el servidor guarda tu lista de amigos. «He terminado» solo les dice que un temporizador o una descarga ha acabado. Nunca el nombre de la tarea ni del archivo. El mensaje se borra tras una hora aproximadamente.</li>
+<li><strong>Las fechas compartidas:</strong> tu amigo ve el nombre, el emoji y la fecha que compartes. Nada más de tu calendario.</li>
+<li><strong>Bloquear y denunciar:</strong> un vecino bloqueado deja de verte y no recibe ningún aviso. El motivo de una denuncia llega al creador de Dormer. La otra persona no sabe quién la denunció.</li>
+<li><strong>Dejar el pueblo:</strong> tus notas, amigos, saludos y fechas compartidas también se borran del servidor. Solo se conserva una prohibición de escribir que siga activa, hasta que termine.</li>
+<li><strong>Dónde:</strong> en Cloudflare, como el resto del pueblo. La IA que revisa y traduce también funciona en Cloudflare.</li>
 </ul>
 
 <h2 id="polls">Las encuestas de Novedades</h2>
@@ -252,6 +268,9 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
 <li><strong>Shazam:</strong> se envía a Shazam (Apple) una huella del sonido, no la grabación, para reconocer la canción. Después, la carátula de la canción encontrada se carga desde los servidores de Apple.</li>
 <li><strong>Preguntar a Claude o ChatGPT:</strong> la pregunta pasa por la herramienta de Claude Code o ChatGPT instalada en tu Mac, con tu propia cuenta. Dormer no tiene servidor en medio. Una captura o un archivo solo se adjunta si lo añades o activaste «ver la pantalla».</li>
 <li><strong>Escuchar juntos y Compartir cerca:</strong> los Mac hablan directamente, cifrados, por la red local o Bluetooth. No se usa ningún servidor. Los Mac cercanos ven el nombre de tu Mac, para saber quién comparte.</li>
+<li><strong>Reproductor flotante (Dormer Pro, desde la versión 1.3):</strong> si abres el panel del artista, su nombre se envía a Wikidata y su foto se carga desde Wikimedia Commons.</li>
+<li><strong>Ventas de hoy (Dormer Pro, desde la versión 1.3):</strong> Dormer lee tus ventas directamente en Polar y Stripe, con la clave que añades. El creador de Dormer no las ve.</li>
+<li><strong>LocalSend (desactivado al principio, desde la versión 1.3):</strong> tus archivos van directamente al otro dispositivo por tu red local. No se usa ningún servidor. Los dispositivos cercanos ven el nombre elegido en los ajustes, «Mac con Dormer» al principio. Si el otro dispositivo no usa cifrado, Dormer te avisa antes de enviar.</li>
 </ul>
 
 <h2 id="news">Las novedades de Dormer</h2>
