@@ -4622,5 +4622,9 @@
  "site.home.1d0750a9f9": "El reproductor flotante, la música en la pantalla de bloqueo y escuchar con un vecino del pueblo",
  "site.home.ff169738e8": "Los comandos largos de Terminal, un pequeño terminal y las compilaciones de Xcode en el notch",
  "site.home.e36eead8ca": "Tus instrucciones de IA, tus scripts y los bloques de concentración en la paleta de comandos",
- "site.home.5e6537ac3b": "Las ventas del día de Polar y Stripe, en un widget"
+ "site.home.5e6537ac3b": "Las ventas del día de Polar y Stripe, en un widget",
+ "site.press.5881843d99": "Novedades de la 1.3",
+ "site.press.60499c8ec5": "Gratis: el pueblo en directo con sus vecinos y su biblioteca, los archivos y las citas en la paleta de comandos, el envío de archivos con LocalSend, los sonidos de teclado mecánico.",
+ "site.press.d06cd653a2": "Con Pro: el reproductor flotante, la música en la pantalla bloqueada, escuchar junto a un vecino del pueblo, una pequeña terminal, el seguimiento de las compilaciones de Xcode, las ventas del día de Polar y Stripe.",
+ "site.press.f408d9cc61": "<strong>Versión actual:</strong> 1.3 (<a href=\"/changelog/\">notas de la versión</a>)."
 }

@@ -4622,5 +4622,9 @@
  "site.home.1d0750a9f9": "Der schwebende Player, Musik auf dem Sperrbildschirm und Mithören bei einem Nachbarn im Dorf",
  "site.home.ff169738e8": "Lange Terminal-Befehle, ein kleines Terminal und Xcode-Builds in der Notch",
  "site.home.e36eead8ca": "Deine KI-Prompts, deine Skripte und Fokusblöcke in der Befehlspalette",
- "site.home.5e6537ac3b": "Tagesverkäufe von Polar und Stripe in einem Widget"
+ "site.home.5e6537ac3b": "Tagesverkäufe von Polar und Stripe in einem Widget",
+ "site.press.5881843d99": "Neu in 1.3",
+ "site.press.60499c8ec5": "Kostenlos: das Live-Dorf mit Nachbarn und Bibliothek, Dateien und Termine in der Befehlspalette, Dateiaustausch mit LocalSend, mechanische Tastaturklänge.",
+ "site.press.d06cd653a2": "Mit Pro: der schwebende Player, Musik auf dem Sperrbildschirm, Mithören bei einem Nachbarn im Dorf, ein kleines Terminal, Verfolgung der Xcode-Builds, Tagesverkäufe von Polar und Stripe.",
+ "site.press.f408d9cc61": "<strong>Aktuelle Version:</strong> 1.3 (<a href=\"/changelog/\">Versionshinweise</a>)."
 }
