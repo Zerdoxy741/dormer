@@ -4615,5 +4615,16 @@
  "site.blog-scrolling-screenshot-mac.6d431dc7c3": "Fonti",
  "site.blog-scrolling-screenshot-mac.c3c50213b5": "<strong>Prova Dormer gratis.</strong> Per MacBook con chip Apple e notch, con macOS 14.2 o successivo. La prova di 14 giorni di Dormer Pro inizia alla prima apertura di Dormer. Nessun account, nessuna carta.",
  "site.blog-scrolling-screenshot-mac.d75ac97287": "<a class=\"btn\" href=\"/\">Scarica Dormer</a>",
- "site.blog-scrolling-screenshot-mac.40a74e1a2f": "<span>© 2026 Dormer</span> <a href=\"/\">Torna a Dormer</a> <a href=\"/blog/\">Blog</a> <a href=\"/compare/\">Confronta le app per il notch</a> <a href=\"/changelog/\">Versioni</a> <a href=\"/privacy/\">Privacy</a> <a href=\"https://github.com/Zerdoxy741/dormer\">GitHub</a>"
+ "site.blog-scrolling-screenshot-mac.40a74e1a2f": "<span>© 2026 Dormer</span> <a href=\"/\">Torna a Dormer</a> <a href=\"/blog/\">Blog</a> <a href=\"/compare/\">Confronta le app per il notch</a> <a href=\"/changelog/\">Versioni</a> <a href=\"/privacy/\">Privacy</a> <a href=\"https://github.com/Zerdoxy741/dormer\">GitHub</a>",
+ "site.home.8278af2107": "Il villaggio dal vivo, con i vicini, gli amici e la biblioteca",
+ "site.home.d0fe44f2fb": "File, schede del browser, contatti e appuntamenti nella palette dei comandi",
+ "site.home.8a55925229": "LocalSend con Android, Windows, Linux e iPhone, e i suoni da tastiera meccanica",
+ "site.home.1d0750a9f9": "Il lettore flottante, la musica sulla schermata di blocco e l'ascolto con un vicino del villaggio",
+ "site.home.ff169738e8": "I comandi lunghi del Terminale, un piccolo terminale e le build di Xcode nel notch",
+ "site.home.e36eead8ca": "I tuoi prompt IA, i tuoi script e i blocchi di concentrazione nella palette dei comandi",
+ "site.home.5e6537ac3b": "Le vendite del giorno di Polar e Stripe, in un widget",
+ "site.press.5881843d99": "Novità della 1.3",
+ "site.press.60499c8ec5": "Gratis: il villaggio dal vivo con i vicini e la biblioteca, i file e gli appuntamenti nella palette dei comandi, lo scambio di file con LocalSend, i suoni della tastiera meccanica.",
+ "site.press.d06cd653a2": "Con Pro: il lettore fluttuante, la musica sulla schermata di blocco, l'ascolto insieme a un vicino del villaggio, un piccolo terminale, il monitoraggio delle build di Xcode, le vendite del giorno di Polar e Stripe.",
+ "site.press.f408d9cc61": "<strong>Versione attuale:</strong> 1.3 (<a href=\"/changelog/\">note di versione</a>)."
 }

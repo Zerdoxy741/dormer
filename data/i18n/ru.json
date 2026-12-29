@@ -4615,5 +4615,16 @@
  "site.blog-scrolling-screenshot-mac.6d431dc7c3": "Источники",
  "site.blog-scrolling-screenshot-mac.c3c50213b5": "<strong>Попробуй Dormer бесплатно.</strong> Для MacBook с чипом Apple и вырезом, на macOS 14.2 или новее. 14-дневный пробный период Dormer Pro начинается при первом открытии Dormer. Без учётной записи и без карты.",
  "site.blog-scrolling-screenshot-mac.d75ac97287": "<a class=\"btn\" href=\"/\">Получить Dormer</a>",
- "site.blog-scrolling-screenshot-mac.40a74e1a2f": "<span>© 2026 Dormer</span> <a href=\"/\">Назад к Dormer</a> <a href=\"/blog/\">Блог</a> <a href=\"/compare/\">Сравнить приложения для выреза</a> <a href=\"/changelog/\">Версии</a> <a href=\"/privacy/\">Конфиденциальность</a> <a href=\"https://github.com/Zerdoxy741/dormer\">GitHub</a>"
+ "site.blog-scrolling-screenshot-mac.40a74e1a2f": "<span>© 2026 Dormer</span> <a href=\"/\">Назад к Dormer</a> <a href=\"/blog/\">Блог</a> <a href=\"/compare/\">Сравнить приложения для выреза</a> <a href=\"/changelog/\">Версии</a> <a href=\"/privacy/\">Конфиденциальность</a> <a href=\"https://github.com/Zerdoxy741/dormer\">GitHub</a>",
+ "site.home.8278af2107": "Живая деревня с соседями, друзьями и библиотекой",
+ "site.home.d0fe44f2fb": "Файлы, вкладки браузера, контакты и встречи в палитре команд",
+ "site.home.8a55925229": "LocalSend с Android, Windows, Linux и iPhone, а также звуки механической клавиатуры",
+ "site.home.1d0750a9f9": "Плавающий плеер, музыка на экране блокировки и прослушивание вместе с соседом по деревне",
+ "site.home.ff169738e8": "Долгие команды Терминала, небольшой терминал и сборки Xcode в чёлке",
+ "site.home.e36eead8ca": "Твои промпты для ИИ, скрипты и блоки фокуса в палитре команд",
+ "site.home.5e6537ac3b": "Продажи за день в Polar и Stripe в виджете",
+ "site.press.5881843d99": "Новое в 1.3",
+ "site.press.60499c8ec5": "Бесплатно: живая деревня с соседями и библиотекой, файлы и встречи в палитре команд, обмен файлами через LocalSend, звуки механической клавиатуры.",
+ "site.press.d06cd653a2": "С Pro: плавающий плеер, музыка на экране блокировки, совместное прослушивание с соседом по деревне, небольшой терминал, отслеживание сборок Xcode, продажи за день из Polar и Stripe.",
+ "site.press.f408d9cc61": "<strong>Текущая версия:</strong> 1.3 (<a href=\"/changelog/\">примечания к выпуску</a>)."
 }

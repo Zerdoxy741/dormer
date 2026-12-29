@@ -4615,5 +4615,16 @@
  "site.blog-scrolling-screenshot-mac.6d431dc7c3": "المصادر",
  "site.blog-scrolling-screenshot-mac.c3c50213b5": "<strong>جرّب Dormer مجانًا.</strong> لأجهزة MacBook بمعالج Apple silicon ونوتش، على macOS 14.2 أو أحدث. تبدأ الفترة التجريبية لـ Dormer Pro مدة 14 يومًا عند فتح Dormer أول مرة. بلا حساب وبلا بطاقة.",
  "site.blog-scrolling-screenshot-mac.d75ac97287": "<a class=\"btn\" href=\"/\">احصل على Dormer</a>",
- "site.blog-scrolling-screenshot-mac.40a74e1a2f": "<span>© 2026 Dormer</span> <a href=\"/\">العودة إلى Dormer</a> <a href=\"/blog/\">المدونة</a> <a href=\"/compare/\">قارن تطبيقات النوتش</a> <a href=\"/changelog/\">الإصدارات</a> <a href=\"/privacy/\">الخصوصية</a> <a href=\"https://github.com/Zerdoxy741/dormer\">GitHub</a>"
+ "site.blog-scrolling-screenshot-mac.40a74e1a2f": "<span>© 2026 Dormer</span> <a href=\"/\">العودة إلى Dormer</a> <a href=\"/blog/\">المدونة</a> <a href=\"/compare/\">قارن تطبيقات النوتش</a> <a href=\"/changelog/\">الإصدارات</a> <a href=\"/privacy/\">الخصوصية</a> <a href=\"https://github.com/Zerdoxy741/dormer\">GitHub</a>",
+ "site.home.8278af2107": "القرية المباشرة مع جيرانك وأصدقائك والمكتبة",
+ "site.home.d0fe44f2fb": "الملفات وعلامات تبويب المتصفح وجهات الاتصال والمواعيد في لوحة الأوامر",
+ "site.home.8a55925229": "LocalSend مع Android وWindows وLinux وiPhone، وأصوات لوحة المفاتيح الميكانيكية",
+ "site.home.1d0750a9f9": "المشغّل العائم والموسيقى على شاشة القفل والاستماع مع جار من القرية",
+ "site.home.ff169738e8": "أوامر الطرفية الطويلة وطرفية صغيرة وعمليات بناء Xcode في النوتش",
+ "site.home.e36eead8ca": "تعليمات الذكاء الاصطناعي ونصوصك البرمجية وفترات التركيز في لوحة الأوامر",
+ "site.home.5e6537ac3b": "مبيعات اليوم من Polar وStripe في أداة",
+ "site.press.5881843d99": "الجديد في 1.3",
+ "site.press.60499c8ec5": "مجانًا: القرية المباشرة مع الجيران والمكتبة، والملفات والمواعيد في لوحة الأوامر، وتبادل الملفات عبر LocalSend، وأصوات لوحة المفاتيح الميكانيكية.",
+ "site.press.d06cd653a2": "مع Pro: المشغّل العائم، والموسيقى على شاشة القفل، والاستماع مع جار من القرية، وطرفية صغيرة، ومتابعة عمليات بناء Xcode، ومبيعات اليوم من Polar وStripe.",
+ "site.press.f408d9cc61": "<strong>الإصدار الحالي:</strong> 1.3 (<a href=\"/changelog/\">ملاحظات الإصدار</a>)."
 }

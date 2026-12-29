@@ -4615,5 +4615,16 @@
  "site.blog-scrolling-screenshot-mac.6d431dc7c3": "स्रोत",
  "site.blog-scrolling-screenshot-mac.c3c50213b5": "<strong>Dormer मुफ़्त में आज़माओ।</strong> Apple silicon और नॉच वाले MacBook के लिए, macOS 14.2 या उसके बाद के वर्ज़न पर। 14 दिन का Dormer Pro ट्रायल Dormer पहली बार खोलते ही शुरू होता है। न खाता, न कार्ड।",
  "site.blog-scrolling-screenshot-mac.d75ac97287": "<a class=\"btn\" href=\"/\">Dormer पाओ</a>",
- "site.blog-scrolling-screenshot-mac.40a74e1a2f": "<span>© 2026 Dormer</span> <a href=\"/\">Dormer पर वापस</a> <a href=\"/blog/\">ब्लॉग</a> <a href=\"/compare/\">नॉच ऐप्स की तुलना</a> <a href=\"/changelog/\">संस्करण</a> <a href=\"/privacy/\">गोपनीयता</a> <a href=\"https://github.com/Zerdoxy741/dormer\">GitHub</a>"
+ "site.blog-scrolling-screenshot-mac.40a74e1a2f": "<span>© 2026 Dormer</span> <a href=\"/\">Dormer पर वापस</a> <a href=\"/blog/\">ब्लॉग</a> <a href=\"/compare/\">नॉच ऐप्स की तुलना</a> <a href=\"/changelog/\">संस्करण</a> <a href=\"/privacy/\">गोपनीयता</a> <a href=\"https://github.com/Zerdoxy741/dormer\">GitHub</a>",
+ "site.home.8278af2107": "लाइव गाँव, आपके पड़ोसियों, दोस्तों और लाइब्रेरी के साथ",
+ "site.home.d0fe44f2fb": "कमांड पैलेट में फ़ाइलें, ब्राउज़र टैब, संपर्क और अपॉइंटमेंट",
+ "site.home.8a55925229": "Android, Windows, Linux और iPhone के साथ LocalSend, और मैकेनिकल कीबोर्ड की आवाज़ें",
+ "site.home.1d0750a9f9": "फ़्लोटिंग प्लेयर, लॉक स्क्रीन पर संगीत और गाँव के पड़ोसी के साथ सुनना",
+ "site.home.ff169738e8": "नॉच में टर्मिनल की लंबी कमांड, छोटा टर्मिनल और Xcode बिल्ड",
+ "site.home.e36eead8ca": "कमांड पैलेट में आपके AI प्रॉम्प्ट, स्क्रिप्ट और फ़ोकस ब्लॉक",
+ "site.home.5e6537ac3b": "विजेट में Polar और Stripe की आज की बिक्री",
+ "site.press.5881843d99": "1.3 में नया",
+ "site.press.60499c8ec5": "मुफ़्त: पड़ोसियों और लाइब्रेरी वाला लाइव गाँव, कमांड पैलेट में फ़ाइलें और अपॉइंटमेंट, LocalSend से फ़ाइल साझा करना, मैकेनिकल कीबोर्ड की आवाज़ें।",
+ "site.press.d06cd653a2": "Pro के साथ: फ़्लोटिंग प्लेयर, लॉक स्क्रीन पर संगीत, गाँव के पड़ोसी के साथ सुनना, एक छोटा टर्मिनल, Xcode बिल्ड पर नज़र, Polar और Stripe की आज की बिक्री।",
+ "site.press.f408d9cc61": "<strong>वर्तमान संस्करण:</strong> 1.3 (<a href=\"/changelog/\">रिलीज़ नोट्स</a>)।"
 }
