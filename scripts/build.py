@@ -289,6 +289,8 @@ def seo_block(page: str, lang: str) -> str:
          "image": [f"{SITE}/icon-1024.png", TEXT["en"]["og_image"] if lang == "en" else f"{SITE}/banner.png?v=3"]},
         {"@type": "WebSite", "@id": SITE + "/#website", "name": "Dormer", "url": SITE + "/", "inLanguage": lang,
          "publisher": {"@id": SITE + "/#organization"}},
+        {"@type": "VideoObject", "name": "Dormer, the film", "description": t["app_desc"], "inLanguage": "en", "duration": "PT2M",
+         "thumbnailUrl": f"{SITE}/film/film-poster.jpg", "uploadDate": "2026-12-30T09:00:00+01:00", "contentUrl": f"{SITE}/film/dormer-film.mp4"},
         {"@type": "FAQPage", "inLanguage": lang, "mainEntity": faq_items(page, lang)},
     ]
     ld = json.dumps({"@context": "https://schema.org", "@graph": graph}, ensure_ascii=False)

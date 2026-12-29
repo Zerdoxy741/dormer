@@ -1748,6 +1748,23 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
 .hero h1 em{color:var(--lamp);font-style:normal}
 .intro .side p{max-width:640px;margin:20px auto 0;font-size:19px;line-height:1.55}
 .hero .ctas{gap:18px;justify-content:center}
+/* le film : une vignette sur la ligne des boutons, la page ne bouge pas ; il s'ouvre par-dessus */
+.hfilm{display:inline-flex;align-items:center;gap:13px;height:64px;padding:4px 18px 4px 4px;border-radius:14px;border:1px solid rgba(255,207,112,.38);background:rgba(243,234,216,.06);color:var(--ink);text-align:start;transition:background .2s,border-color .2s}
+@media(min-width:700px){.hero .hfilm{margin-block:-5px}}
+.hfilm:hover{background:rgba(255,207,112,.13);border-color:var(--lamp)}
+.hf-img{position:relative;display:block;height:100%;aspect-ratio:16/9;border-radius:10px;overflow:hidden;flex:none}
+.hf-img img{display:block;width:100%;height:100%;object-fit:cover}
+.hf-img svg{position:absolute;inset:0;margin:auto;width:28px;height:28px}
+.hf-t{display:grid;gap:2px;line-height:1.2;white-space:nowrap}
+.hf-t b{font-weight:600;font-size:16px}
+.hf-t small{color:var(--mist);font-size:13px;font-variant-numeric:tabular-nums}
+#film{margin:auto;padding:0;border:0;background:none;width:min(1200px,94vw,calc((100dvh - 110px)*16/9));max-width:none;max-height:none;overflow:visible}
+#film::backdrop{background:rgba(6,8,33,.88)}
+#film video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#000;border-radius:16px;box-shadow:0 0 0 1px rgba(255,207,112,.28),0 40px 90px -30px rgba(4,6,20,.9)}
+#film form{display:flex;justify-content:flex-end;margin-bottom:10px}
+#film button{width:40px;height:40px;border-radius:50%;border:1px solid var(--line2);background:#171d40;color:var(--ink);font-size:24px;line-height:1;cursor:pointer}
+#film button:hover{border-color:var(--lamp)}
+body:has(#film[open]){overflow:hidden}
 .mac-spec{display:block;color:var(--mist);margin-top:14px;font-size:14px}
 .press-pair{display:flex;align-items:center;justify-content:center;gap:14px;margin-top:26px;flex-wrap:wrap}
 .press-pair>a{margin:0;width:210px;height:46px}
@@ -1896,6 +1913,9 @@ body:has(#plan-info[open]){overflow:hidden}
           <a class="btn pri" href="/download">
             <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3a1 1 0 0 1 1 1v9.6l3.3-3.3a1 1 0 1 1 1.4 1.4l-5 5a1 1 0 0 1-1.4 0l-5-5a1 1 0 1 1 1.4-1.4L11 13.6V4a1 1 0 0 1 1-1zM5 19h14a1 1 0 1 1 0 2H5a1 1 0 1 1 0-2z"/></svg>
             <span lang="en">Download for Mac</span><span lang="fr">Télécharger pour Mac</span></a>
+          <a class="hfilm" id="hfilm" href="/film/dormer-film.mp4" aria-haspopup="dialog">
+            <span class="hf-img"><img src="/film/film-thumb.jpg" alt="" width="288" height="162" fetchpriority="high"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#0e122d" fill-opacity=".82"/><path d="M9.6 7.4v9.2l7.4-4.6z" fill="#ffcf70"/></svg></span>
+            <span class="hf-t"><b><span lang="en">Watch the film</span><span lang="fr">Voir le film</span></b><small>2:00</small></span></a>
           <a class="tlink" href="#pricing"><span lang="en">14 days of Pro, free</span><span lang="fr">14 jours de Pro offerts</span></a>
         </div>
         <!--offer-hero-->
@@ -1909,6 +1929,35 @@ body:has(#plan-info[open]){overflow:hidden}
 
   </div>
 </header>
+<dialog id="film" aria-label="Dormer">
+  <form method="dialog"><button aria-label="Close">×</button></form>
+  <video controls playsinline preload="none" poster="/film/film-poster.jpg"></video>
+</dialog>
+<script>
+/* le film ne se charge qu'au clic ; sous-titres dans la langue de la page (allumés d'office si ce n'est pas l'anglais) */
+(() => {
+  const link = document.getElementById('hfilm'), box = document.getElementById('film'), v = box.querySelector('video');
+  if (!box.showModal) return;
+  link.addEventListener('click', e => {
+    if (e.metaKey || e.ctrlKey || e.shiftKey) return;
+    e.preventDefault();
+    if (!v.src) {
+      const page = document.documentElement.lang || 'en', names = {en: 'English', fr: 'Français', de: 'Deutsch', es: 'Español', it: 'Italiano', 'pt-BR': 'Português', ru: 'Русский', ja: '日本語', 'zh-Hans': '简体中文', hi: 'हिन्दी', ar: 'العربية'};
+      for (const l of page in names && page !== 'en' ? [page, 'en'] : ['en']) {
+        const t = document.createElement('track');
+        t.kind = 'captions'; t.srclang = l; t.label = names[l]; t.src = '/film/subs/' + l + '.vtt'; t.default = l !== 'en';
+        v.append(t);
+      }
+      v.src = matchMedia('(max-width:700px)').matches ? '/film/dormer-film-720.mp4' : '/film/dormer-film.mp4';
+    }
+    box.showModal();
+    v.focus();
+    v.play().catch(() => {});
+  });
+  box.addEventListener('close', () => v.pause());
+  box.addEventListener('click', e => { if (e.target === box) box.close(); });
+})();
+</script>
 
 <main>
 <section id="story" class="story" aria-labelledby="story-title">

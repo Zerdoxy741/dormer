@@ -4761,5 +4761,7 @@
  "site.home.d0c7b6d7ef": "コンパニオン<span class=\"pro\">Pro</span>",
  "site.home.ed1dd667a3": "文字盤とウィジェット<span class=\"pro\">Pro</span>",
  "site.home.192446aff5": "隣人とリアルタイムで<span class=\"tag new\">新機能</span>",
- "site.home.ed19d4ca53": "散歩する姿を眺めたり、あいさつしたり、話しかけたり。Proなら、ミュージックやSpotifyで隣人と同じ曲を聴けます。"
+ "site.home.ed19d4ca53": "散歩する姿を眺めたり、あいさつしたり、話しかけたり。Proなら、ミュージックやSpotifyで隣人と同じ曲を聴けます。",
+ "site.home.d799eaa046": "<a class=\"btn pri\" href=\"/download\"> <svg/> Mac版をダウンロード</a> <a class=\"hfilm\" id=\"hfilm\" href=\"/film/dormer-film.mp4\" aria-haspopup=\"dialog\"> <span class=\"hf-img\"><img src=\"/film/film-thumb.jpg\" alt=\"\" width=\"288\" height=\"162\" fetchpriority=\"high\"><svg/></span> <span class=\"hf-t\"><b>動画を見る</b><small>2:00</small></span></a> <a class=\"tlink\" href=\"#pricing\">Proを14日間無料で</a>",
+ "site.home.df3282d935": "Dormer"
 }

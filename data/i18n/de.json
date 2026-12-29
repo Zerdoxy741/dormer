@@ -4761,5 +4761,7 @@
  "site.home.d0c7b6d7ef": "Begleiter<span class=\"pro\">Pro</span>",
  "site.home.ed1dd667a3": "Uhren &amp; Widgets<span class=\"pro\">Pro</span>",
  "site.home.192446aff5": "Deine Nachbarn, live<span class=\"tag new\">Neu</span>",
- "site.home.ed19d4ca53": "Sieh sie herumspazieren, grüß sie, sprich mit ihnen. Mit Pro hörst du dieselbe Musik wie sie, in Musik oder Spotify."
+ "site.home.ed19d4ca53": "Sieh sie herumspazieren, grüß sie, sprich mit ihnen. Mit Pro hörst du dieselbe Musik wie sie, in Musik oder Spotify.",
+ "site.home.d799eaa046": "<a class=\"btn pri\" href=\"/download\"> <svg/> Für Mac laden</a> <a class=\"hfilm\" id=\"hfilm\" href=\"/film/dormer-film.mp4\" aria-haspopup=\"dialog\"> <span class=\"hf-img\"><img src=\"/film/film-thumb.jpg\" alt=\"\" width=\"288\" height=\"162\" fetchpriority=\"high\"><svg/></span> <span class=\"hf-t\"><b>Film ansehen</b><small>2:00</small></span></a> <a class=\"tlink\" href=\"#pricing\">14 Tage Pro gratis</a>",
+ "site.home.df3282d935": "Dormer"
 }

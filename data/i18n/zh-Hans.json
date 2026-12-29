@@ -4761,5 +4761,7 @@
  "site.home.d0c7b6d7ef": "桌宠<span class=\"pro\">Pro</span>",
  "site.home.ed1dd667a3": "表盘与小组件<span class=\"pro\">Pro</span>",
  "site.home.192446aff5": "邻居实时在线<span class=\"tag new\">新</span>",
- "site.home.ed19d4ca53": "看他们散步，打个招呼，聊聊天。有了 Pro，还能在“音乐”或 Spotify 中和他们听同一首歌。"
+ "site.home.ed19d4ca53": "看他们散步，打个招呼，聊聊天。有了 Pro，还能在“音乐”或 Spotify 中和他们听同一首歌。",
+ "site.home.d799eaa046": "<a class=\"btn pri\" href=\"/download\"> <svg/> 下载 Mac 版</a> <a class=\"hfilm\" id=\"hfilm\" href=\"/film/dormer-film.mp4\" aria-haspopup=\"dialog\"> <span class=\"hf-img\"><img src=\"/film/film-thumb.jpg\" alt=\"\" width=\"288\" height=\"162\" fetchpriority=\"high\"><svg/></span> <span class=\"hf-t\"><b>观看影片</b><small>2:00</small></span></a> <a class=\"tlink\" href=\"#pricing\">免费试用 14 天 Pro</a>",
+ "site.home.df3282d935": "Dormer"
 }

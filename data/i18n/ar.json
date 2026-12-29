@@ -4761,5 +4761,7 @@
  "site.home.d0c7b6d7ef": "الرفاق<span class=\"pro\">Pro</span>",
  "site.home.ed1dd667a3": "الساعات والأدوات<span class=\"pro\">Pro</span>",
  "site.home.192446aff5": "جيرانك مباشرةً<span class=\"tag new\">جديد</span>",
- "site.home.ed19d4ca53": "شاهدهم يتجولون، وألقِ التحية، وتحدث معهم. مع Pro، استمع إلى الموسيقى نفسها معهم في Apple Music أو Spotify."
+ "site.home.ed19d4ca53": "شاهدهم يتجولون، وألقِ التحية، وتحدث معهم. مع Pro، استمع إلى الموسيقى نفسها معهم في Apple Music أو Spotify.",
+ "site.home.d799eaa046": "<a class=\"btn pri\" href=\"/download\"> <svg/> نزّل لـ Mac</a> <a class=\"hfilm\" id=\"hfilm\" href=\"/film/dormer-film.mp4\" aria-haspopup=\"dialog\"> <span class=\"hf-img\"><img src=\"/film/film-thumb.jpg\" alt=\"\" width=\"288\" height=\"162\" fetchpriority=\"high\"><svg/></span> <span class=\"hf-t\"><b>شاهد الفيلم</b><small>2:00</small></span></a> <a class=\"tlink\" href=\"#pricing\">14 يومًا من Pro مجانًا</a>",
+ "site.home.df3282d935": "Dormer"
 }
