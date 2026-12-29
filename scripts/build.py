@@ -187,8 +187,10 @@ TEXT = {
         "desc": ("Free Mac notch app: music and lyrics, clipboard history, per-app volume mixer, AirDrop file shelf, focus timer, teleprompter, AI agents and a pixel cat."),
         "keywords": ("MacBook notch app, Dynamic Island Mac, notch music player, macOS notch, AirDrop shelf, "
                      "clipboard history Mac, per-app volume, NotchNook alternative"),
-        "og_title": "Dormer: your notch, wide awake",
-        "og_desc": "A Dynamic Island for your MacBook notch, with a pixel cat that lives in it.",
+        "og_title": "Dormer for Mac",
+        "og_desc": "Control your music, check the weather and see your next meeting right in your MacBook notch.",
+        "og_image": f"{SITE}/share/dormer-night-en.jpg",
+        "og_alt": "Dormer on a MacBook with music, calendar, stocks, batteries and weather in the notch. A pixel cat sits above the screen. Your day, up top. Replace 35+ apps with your MacBook notch.",
         "locale": "en_US",
         "app_desc": "A Dynamic Island for your MacBook notch with a free music player, file shelf and clipboard history, plus optional Pro features.",
         "offer": "Free version, plus a 14-day free trial of Dormer Pro",
@@ -284,7 +286,7 @@ def seo_block(page: str, lang: str) -> str:
         {**pages.ORG, "@id": SITE + "/#organization"},
         {"@type": "WebPage", "@id": url + "#webpage", "url": url, "inLanguage": lang, "isPartOf": {"@id": SITE + "/#website"},
          "primaryImageOfPage": {"@type": "ImageObject", "url": f"{SITE}/icon-1024.png", "width": 1024, "height": 1024},
-         "image": [f"{SITE}/icon-1024.png", f"{SITE}/banner.png?v=3"]},
+         "image": [f"{SITE}/icon-1024.png", TEXT["en"]["og_image"] if lang == "en" else f"{SITE}/banner.png?v=3"]},
         {"@type": "WebSite", "@id": SITE + "/#website", "name": "Dormer", "url": SITE + "/", "inLanguage": lang,
          "publisher": {"@id": SITE + "/#organization"}},
         {"@type": "FAQPage", "inLanguage": lang, "mainEntity": faq_items(page, lang)},
@@ -305,6 +307,25 @@ def meta(page: str, attr: str, name: str, value: str) -> str:
     pat = rf'(<meta {attr}="{re.escape(name)}" content=")[^"]*(">)'
     assert re.search(pat, page), name
     return re.sub(pat, lambda m: m.group(1) + html.escape(value, quote=True) + m.group(2), page, count=1)
+
+
+def english_home(page: str) -> str:
+    """Apply the English share card only to the served page, leaving the translation source intact."""
+    t = TEXT["en"]
+    page = only_lang(page, "en")
+    page = meta(page, "property", "og:title", t["og_title"])
+    page = meta(page, "property", "og:description", t["og_desc"])
+    page = meta(page, "property", "og:image", t["og_image"])
+    extra = [
+        '<meta property="og:image:width" content="1200">',
+        '<meta property="og:image:height" content="630">',
+        '<meta property="og:image:type" content="image/jpeg">',
+        f'<meta property="og:image:alt" content="{html.escape(t["og_alt"])}">',
+    ]
+    for name, key in (("title", "og_title"), ("description", "og_desc"), ("image", "og_image"), ("image:alt", "og_alt")):
+        extra.append(f'<meta name="twitter:{name}" content="{html.escape(t[key])}">')
+    card = '<meta name="twitter:card" content="summary_large_image">'
+    return page.replace(card, "\n".join([card, *extra]), 1)
 
 
 def french(page: str) -> str:
@@ -1152,7 +1173,7 @@ def main():
     src = set_fonts(set_launch_bar(set_pro_price(src)))
     HOME_SRC.write_text(src)  # keep the source in sync with the price
     en = set_menu(set_seo(src, "en"), "home", "en")
-    write("index.html", en, lambda c: only_lang(c, "en"))
+    write("index.html", en, english_home)
     write("fr/index.html", french(en), lambda c: only_lang(c, "fr"))
     write("compare/index.html", alt_page("en"))
     write("fr/compare/index.html", alt_page("fr"))
