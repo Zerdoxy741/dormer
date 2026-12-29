@@ -69,6 +69,8 @@ for f in ROOT.rglob("*.html"):
     if s.count(BUY) != len(re.findall(r'<a [^>]*href="' + re.escape(BUY), s)):  # données pour Google, scripts
         errors.append(f"/{rel}: lien de paiement caché, hors d'un bouton")
 # Rien d'interne dans les fichiers servis, et les en-têtes de sécurité couvrent ce que les pages chargent
+import sys  # noqa: E402
+sys.path.insert(0, str(Path(__file__).resolve().parent))  # « python3 -I » n'ajoute pas ce dossier
 from public_files import js, html  # noqa: E402
 for f in ROOT.rglob("*.html"):
     if html(f.read_text()) != f.read_text():
