@@ -1,0 +1,112 @@
+<p>To snap windows on a Mac, drag a window to the left or right edge of the screen and release it when the highlighted area appears. macOS Sequoia and later also tile windows with keyboard shortcuts and from the green button. For thirds, custom shortcuts or older versions of macOS, you need a window manager. This guide covers both.</p>
+
+<h2 id="tldr">TL;DR</h2>
+<ul>
+<li>Drag a window to a side for half the screen, to a corner for a quarter, or to the menu bar to fill it.</li>
+<li>Press Fn-Control and an arrow key to move the active window to a half. Fn-Control-F fills the desktop.</li>
+<li>The switches are in System Settings, Desktop &amp; Dock, under Windows.</li>
+<li>Built-in tiling has halves and quarters, but no thirds.</li>
+<li>Rectangle is free and open source. Dormer, our app, has free window layouts with thirds.</li>
+</ul>
+
+<h2 id="built-in">How do you snap windows with the mouse on a Mac?</h2>
+<p>Apple calls this window tiling, and it's built into macOS Sequoia (version 15) and later. Apple lists every method in its <a href="https://support.apple.com/guide/mac-help/mchlef287e5d/mac">guide to tiling windows</a>.</p>
+
+<h3>Drag to an edge or a corner</h3>
+<ol>
+<li>Grab a window by its title bar.</li>
+<li>Drag it until the pointer reaches the left edge, the right edge or a corner of the screen.</li>
+<li>Release it when the highlighted area appears.</li>
+</ol>
+<p>A side gives you half the screen and a corner gives you a quarter. Dragging to the menu bar fills the desktop. Don't push all the way through the top edge, or Mission Control opens. To get the highlighted area sooner, hold the Option key while you drag.</p>
+
+<h3>Use the green button or the Window menu</h3>
+<p>Hold the pointer over the green button in the top-left corner of a window. A menu offers halves, quarters and arrangements for several windows at once. The same choices are in the menu bar, under Window, then Move &amp; Resize. This is a handy way to place two apps side by side without dragging twice.</p>
+
+<h2 id="shortcuts">What are the Mac window snapping shortcuts?</h2>
+<p>The built-in shortcuts use the Fn key (the globe key on many keyboards) with Control. They're listed on Apple's <a href="https://support.apple.com/guide/mac-help/mchl9674d0b0/mac">page of tiling shortcuts</a>.</p>
+
+<div class="tbl"><table>
+<thead><tr><th>Action</th><th>Shortcut</th></tr></thead>
+<tbody>
+<tr><td>Left or right half</td><td>Fn-Control-Left or Right Arrow</td></tr>
+<tr><td>Top or bottom half</td><td>Fn-Control-Up or Down Arrow</td></tr>
+<tr><td>Fill the desktop</td><td>Fn-Control-F</td></tr>
+<tr><td>Center the window</td><td>Fn-Control-C</td></tr>
+<tr><td>Two windows side by side</td><td>Fn-Control-Shift-Left or Right Arrow</td></tr>
+<tr><td>Back to the previous size</td><td>Fn-Control-R</td></tr>
+</tbody></table></div>
+
+<p>Quarters are in the Move &amp; Resize menu, but Apple gives them no default shortcut.</p>
+
+<figure><img src="/blog/snap-windows-mac/layouts.jpg" alt="Six screens showing window positions on a Mac: two halves, a quarter, filled, centered and three thirds" width="1600" height="900" loading="lazy" decoding="async"></figure>
+
+<h2 id="settings">Why is window snapping not working on your Mac?</h2>
+<p>Check these first:</p>
+<ul>
+<li><strong>Your macOS version.</strong> Tiling arrived with macOS Sequoia. Choose Apple menu, then About This Mac.</li>
+<li><strong>The switches.</strong> Open System Settings, click Desktop &amp; Dock and go to Windows. Turn on "Drag windows to left or right edge of screen to tile" and "Drag windows to menu bar to fill screen".</li>
+<li><strong>The window itself.</strong> A window in full screen has to leave full screen first, and some windows can't be resized below a certain size.</li>
+</ul>
+<p>The same section has "Tiled windows have margins". Turn it off if you don't want a gap around snapped windows. Apple describes each option in <a href="https://support.apple.com/en-gb/guide/mac-help/mchl118087b0/mac">change window tiling settings</a>.</p>
+
+<h2 id="apps">Which free app snaps windows better than macOS?</h2>
+<p>A window manager helps if you use thirds on a wide screen, want your own shortcuts or run an older macOS. We read the developers' pages on December 30, 2026. We make Dormer, and we didn't test the other two.</p>
+
+<div class="tbl"><table>
+<thead><tr><th>App</th><th>Thirds</th><th>How you snap</th><th>Price</th></tr></thead>
+<tbody>
+<tr><td>macOS Sequoia and later</td><td>No</td><td>Edges, shortcuts, green button</td><td>Included</td></tr>
+<tr><td><a href="https://github.com/rxhanson/Rectangle">Rectangle</a></td><td>Yes</td><td>Shortcuts and snap areas at the edges</td><td>Free, open source, macOS 14 or later</td></tr>
+<tr><td><a href="https://magnet.crowdcafe.com/">Magnet</a></td><td>Yes</td><td>Shortcuts, dragging, menu bar</td><td>Paid, Mac App Store</td></tr>
+<tr><td><a href="/">Dormer</a></td><td>Yes</td><td>Shortcuts, or drag to the notch</td><td>Window layouts free</td></tr>
+</tbody></table></div>
+
+<p>If window placement is all you need, Rectangle is a good place to start. Magnet suits you if you prefer an app from the App Store. Dormer makes sense if you also want your notch to handle music, files and timers.</p>
+
+<h2 id="dormer">How do window layouts work in Dormer?</h2>
+<p>Dormer can place the active window in a half, a third, two thirds, a quarter, the center or the whole usable screen, or send it to another display. The feature is off until you turn it on in Settings, under Windows. To move windows of other apps, macOS asks you to allow Accessibility.</p>
+
+<h3>With the keyboard</h3>
+<ul>
+<li>Control-Option-Command and an arrow key gives a half.</li>
+<li>Press the same left or right shortcut again to switch from a half to two thirds, then to one third.</li>
+<li>Control-Option-Command-Return fills the screen, and Control-Option-Command-C centers the window.</li>
+<li>Control-Option-Command-Z undoes the last layout.</li>
+</ul>
+<p>You can change every shortcut, and give one to thirds and quarters, which have none by default.</p>
+
+<h3>By dragging to the notch</h3>
+<p>Turn on "Suggest zones when I drag a window to the notch". Then drag a window by its title bar up to the notch. A small map of your screens opens underneath, cut into zones. Release the window on the one you want. Press Escape to leave it where it was.</p>
+
+<figure><img src="/blog/snap-windows-mac/drag-to-notch.jpg" alt="A window dragged up to the MacBook notch, where a map of screen zones opens to receive it" width="1600" height="900" loading="lazy" decoding="async"></figure>
+
+<h3>What Dormer Pro adds, and the limits</h3>
+<p>Dormer Pro (€@PRO@, once) adds window profiles, which save the place of several apps and restore them in one go. It isn't needed for the layouts above. Some things to know:</p>
+<ul>
+<li>A window in full screen doesn't move.</li>
+<li>You can list apps whose windows should never move.</li>
+<li>Dormer needs macOS 14.2 or later and a Mac with Apple silicon.</li>
+</ul>
+<p>If you'd rather switch between windows than arrange them, read our guide to <a href="/blog/mac-alt-tab/">Alt Tab on Mac</a>.</p>
+
+<h2 id="faq">FAQ</h2>
+<h3>How do you split the screen on a Mac?</h3>
+<p>Drag one window to the left edge and another to the right edge. Or select a window and press Fn-Control-Shift-Left Arrow, which also places a second window on the right.</p>
+<h3>What's the difference between tiling and Split View?</h3>
+<p>Tiling places windows on your desktop, with the menu bar and Dock still available. Split View puts two apps in a full screen space of their own.</p>
+<h3>Can you snap windows on macOS Sonoma or older?</h3>
+<p>Not by dragging to an edge with macOS alone, since that came with Sequoia. A window manager such as Rectangle adds it on older versions.</p>
+<h3>How do you snap a window into thirds on a Mac?</h3>
+<p>Built-in tiling has no thirds. Use Rectangle, Magnet or Dormer, then drag to a third or press the shortcut you chose.</p>
+<h3>Why does a gap appear around my snapped windows?</h3>
+<p>That's the margin macOS adds. Turn off "Tiled windows have margins" in Desktop &amp; Dock settings.</p>
+
+<h2 id="sources">Sources</h2>
+<ul>
+<li><a href="https://support.apple.com/guide/mac-help/mchlef287e5d/mac">Tile windows on Mac, Apple Support</a></li>
+<li><a href="https://support.apple.com/guide/mac-help/mchl9674d0b0/mac">Mac window tiling icons and keyboard shortcuts, Apple Support</a></li>
+<li><a href="https://support.apple.com/en-gb/guide/mac-help/mchl118087b0/mac">Change window tiling settings on Mac, Apple Support</a></li>
+<li><a href="https://github.com/rxhanson/Rectangle">Rectangle, GitHub</a></li>
+<li><a href="https://magnet.crowdcafe.com/">Magnet, CrowdCafé</a></li>
+</ul>

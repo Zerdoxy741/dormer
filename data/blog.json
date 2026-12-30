@@ -1,5 +1,18 @@
 [
  {
+  "slug": "snap-windows-mac",
+  "title": "How to Snap Windows on Mac",
+  "desc": "Snap windows on Mac by dragging them to an edge or with Fn-Control shortcuts. Fix tiling that won't work, and add thirds with a free app.",
+  "date": "2026-12-30",
+  "cover": "cover.jpg",
+  "cover_alt": "A screen split into windows, with another window flying toward the last empty zone",
+  "cover_size": [
+   1260,
+   720
+  ],
+  "seo_title": "Snap Windows on Mac: Built-In Tiling and Free Apps"
+ },
+ {
   "slug": "scrolling-screenshot-mac",
   "title": "How to Take a Scrolling Screenshot on Mac",
   "desc": "Scrolling screenshot on Mac: macOS has none built in. Capture a full web page for free in your browser, or a chat or any app with a capture tool.",

@@ -1,0 +1,296 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Snap Windows on Mac: Built-In Tiling and Free Apps · Dormer</title>
+<meta name="description" content="Snap windows on Mac by dragging them to an edge or with Fn-Control shortcuts. Fix tiling that won&#x27;t work, and add thirds with a free app.">
+<meta name="theme-color" content="#1b2147">
+<link rel="icon" href="/favicon.ico?v=3" sizes="48x48">
+<link rel="icon" href="/favicon-96.png?v=3" type="image/png" sizes="96x96">
+<link rel="icon" href="/logo.svg?v=3" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3">
+<link rel="canonical" href="https://dormernotch.com/blog/snap-windows-mac/">
+<link rel="alternate" hreflang="en" href="https://dormernotch.com/blog/snap-windows-mac/">
+<link rel="alternate" hreflang="fr" href="https://dormernotch.com/fr/blog/snap-windows-mac/">
+<link rel="alternate" hreflang="de" href="https://dormernotch.com/de/blog/snap-windows-mac/">
+<link rel="alternate" hreflang="es" href="https://dormernotch.com/es/blog/snap-windows-mac/">
+<link rel="alternate" hreflang="it" href="https://dormernotch.com/it/blog/snap-windows-mac/">
+<link rel="alternate" hreflang="pt-BR" href="https://dormernotch.com/pt-br/blog/snap-windows-mac/">
+<link rel="alternate" hreflang="ru" href="https://dormernotch.com/ru/blog/snap-windows-mac/">
+<link rel="alternate" hreflang="ja" href="https://dormernotch.com/ja/blog/snap-windows-mac/">
+<link rel="alternate" hreflang="zh-Hans" href="https://dormernotch.com/zh/blog/snap-windows-mac/">
+<link rel="alternate" hreflang="hi" href="https://dormernotch.com/hi/blog/snap-windows-mac/">
+<link rel="alternate" hreflang="ar" href="https://dormernotch.com/ar/blog/snap-windows-mac/">
+<link rel="alternate" hreflang="x-default" href="https://dormernotch.com/blog/snap-windows-mac/">
+<link rel="alternate" type="application/rss+xml" title="Dormer blog" href="https://dormernotch.com/blog/feed.xml">
+<meta property="og:type" content="article">
+<meta property="og:title" content="How to Snap Windows on Mac">
+<meta property="og:description" content="Snap windows on Mac by dragging them to an edge or with Fn-Control shortcuts. Fix tiling that won&#x27;t work, and add thirds with a free app.">
+<meta property="og:image" content="https://dormernotch.com/blog/snap-windows-mac/cover.jpg">
+<meta property="og:url" content="https://dormernotch.com/blog/snap-windows-mac/">
+<meta property="og:site_name" content="Dormer">
+<meta property="article:published_time" content="2026-12-30">
+<meta property="article:modified_time" content="2026-12-30">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "How to Snap Windows on Mac", "description": "Snap windows on Mac by dragging them to an edge or with Fn-Control shortcuts. Fix tiling that won't work, and add thirds with a free app.", "image": "https://dormernotch.com/blog/snap-windows-mac/cover.jpg", "datePublished": "2026-12-30", "dateModified": "2026-12-30", "inLanguage": "en", "mainEntityOfPage": "https://dormernotch.com/blog/snap-windows-mac/", "author": {"@type": "Organization", "name": "Dormer", "url": "https://dormernotch.com/"}, "publisher": {"@type": "Organization", "name": "Dormer", "logo": {"@type": "ImageObject", "url": "https://dormernotch.com/icon.png"}}}]</script>
+<link rel="preload" href="/fonts/young-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/figtree-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/figtree-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<style>@font-face {font-family: 'Young Serif';font-style: normal;font-weight: 400;font-display: swap;src: url(/fonts/young-serif-latin-400-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}@font-face {font-family: 'Young Serif';font-style: normal;font-weight: 400;font-display: swap;src: url(/fonts/young-serif-latin-ext-400-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 400;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-400-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 400;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-ext-400-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 500;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-500-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 500;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-ext-500-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 600;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-600-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 600;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-ext-600-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 700;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-700-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 700;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-ext-700-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}</style>
+<style>
+:root{--sky:#1b2147;--sky2:#141936;--deep:#0f1330;--lamp:#ffcf70;--lamp-ink:#241c33;--ink:#f3ead8;--mist:#b3b8da;--faint:#8a91bb;--line:rgba(243,234,216,.13);--line2:rgba(243,234,216,.24);--serif:"Young Serif",Georgia,serif;--sans:"Figtree",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{overflow-x:clip;background:var(--deep);scrollbar-color:#6b4a5a var(--deep)}
+body{background:linear-gradient(180deg,var(--sky) 0,var(--sky) 900px,var(--sky2) 2200px,var(--deep) 100%);color:var(--ink);font:17px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
+::selection{background:var(--lamp);color:var(--lamp-ink)}
+:focus-visible{outline:2px solid var(--lamp);outline-offset:3px;border-radius:6px}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+.narrow{max-width:820px}
+nav{position:sticky;top:0;z-index:5;background:rgba(27,33,71,.94);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:16px;height:64px}
+.brand{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-size:21px}
+.brand img{width:30px;height:30px;border-radius:8px}
+.sp{margin-left:auto}
+.lang{display:inline-block;border:1px solid var(--line2);border-radius:8px;padding:4px 9px;font-size:13px;font-weight:600;color:var(--mist)}
+.lang:hover{color:var(--ink);border-color:var(--ink)}
+.navlink{font-size:15px;font-weight:600;color:var(--mist)}
+.navlink:hover,.navlink[aria-current]{color:var(--lamp)}
+.btn{display:inline-flex;align-items:center;gap:9px;border-radius:12px;padding:14px 22px;font-weight:600;font-size:16px;background:var(--lamp);color:var(--lamp-ink);transition:background .2s,box-shadow .2s}
+.btn:hover{background:#ffdb8f;box-shadow:0 10px 28px -8px rgba(255,207,112,.55)}
+.btn.sm{padding:9px 15px;font-size:14.5px;border-radius:10px}
+header{padding:84px 0 20px}
+h1,h2{font-family:var(--serif);font-weight:400;letter-spacing:-.012em;text-wrap:balance}
+h1{font-size:clamp(38px,5.8vw,68px);line-height:1.02;max-width:16ch}
+.lead{color:var(--mist);font-size:19px;margin-top:20px;max-width:62ch}
+section{padding:56px 0}
+h2{font-size:clamp(28px,3.4vw,38px);line-height:1.12;margin-bottom:22px}
+footer{border-top:1px solid var(--line);padding:30px 0 44px;font-size:14.5px;color:var(--faint)}
+footer .wrap{display:flex;gap:20px;flex-wrap:wrap}
+footer a:hover{color:var(--ink)}
+.doc h2{margin-top:44px}.doc h2:first-child{margin-top:0}.doc h3{font-size:18px;font-weight:600;margin-top:22px}
+.doc p,.doc li{color:var(--mist);max-width:68ch}.doc p+p{margin-top:12px}.doc ul{margin:10px 0 0 22px}.doc li{margin-top:6px}
+.doc strong{color:var(--ink);font-weight:600}.doc a{text-decoration:underline;text-underline-offset:3px}.doc a:hover{color:var(--ink)}
+.doc code{font-size:14px;background:rgba(243,234,216,.08);border-radius:6px;padding:2px 6px;word-break:break-all}
+.doc pre{background:rgba(243,234,216,.06);border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-top:10px;overflow-x:auto;font-size:14px;color:var(--ink)}
+.updated{color:var(--faint);font-size:14px;margin-top:14px}
+.rel{border-top:1px solid var(--line);padding-top:22px;margin-top:26px}.rel:first-of-type{border-top:0;margin-top:0;padding-top:0}
+.rel h3{margin-top:0;font-family:var(--serif);font-weight:400;font-size:24px}.rel .when{color:var(--faint);font-size:14px;margin-top:2px}
+.rel h4{margin:18px 0 6px;font-size:16px;font-weight:600;color:var(--lamp)}
+.rel .sum{color:var(--faint);font-size:13.5px;margin-top:10px}
+@media (max-width:640px){header{padding-top:56px}.wrap{padding:0 18px}.brand span{display:none}nav .wrap{gap:12px}}
+.doc h2{scroll-margin-top:80px}.doc ol{margin:10px 0 0 22px}.doc ol li{padding-left:4px}
+.doc figure{margin:28px 0 0}.doc figure img,.cover img{display:block;width:100%;height:auto;border-radius:14px;border:1px solid var(--line)}
+.cover{margin:26px 0 8px}.byline{color:var(--faint);font-size:14px;margin-top:14px}
+.cta{margin-top:44px;padding:22px 24px;border:1px solid var(--line);border-radius:14px;background:rgba(243,234,216,.04)}
+.cta p{margin:0}.cta a.btn{display:inline-block;margin-top:14px;background:var(--lamp,#ffcf70);color:#1b2147;font-weight:600;
+text-decoration:none;padding:10px 18px;border-radius:10px}.cta a.btn:hover{color:#1b2147;filter:brightness(1.05)}
+.posts{list-style:none;margin:0!important;padding:0}.posts li{border-top:1px solid var(--line);padding:22px 0;margin:0!important;max-width:none}
+.posts li:first-child{border-top:0;padding-top:0}.posts a{text-decoration:none!important;color:var(--ink);font-family:var(--serif);font-size:24px;line-height:1.25}
+.doc table{width:100%;border-collapse:collapse;margin-top:18px;font-size:15px}.doc th,.doc td{text-align:left;vertical-align:top;padding:10px 12px;border-bottom:1px solid var(--line)}
+.doc th{color:var(--ink);font-weight:600;border-bottom-color:var(--line2)}.doc .tbl{overflow-x:auto}
+.posts a:hover{text-decoration:underline!important}.posts p{margin-top:6px}.posts .when{color:var(--faint);font-size:14px;margin-top:6px}
+</style>
+<style id="lm-css">
+.lm{position:relative;font-size:13px;font-family:inherit}
+.lm summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:7px;border:1px solid var(--line2,rgba(243,234,216,.24));border-radius:8px;padding:4px 9px;font-weight:600;color:var(--mist,#b3b8da);user-select:none}
+.lm summary::-webkit-details-marker{display:none}
+.lm summary::after{content:"";width:5px;height:5px;border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(45deg) translateY(-2px)}
+.lm summary:hover,.lm[open] summary{color:var(--ink,#f3ead8);border-color:var(--ink,#f3ead8)}
+.lm ul{position:absolute;inset-inline-end:0;top:calc(100% + 8px);z-index:80;list-style:none;margin:0;padding:6px;min-width:200px;max-height:75vh;overflow:auto;background:#141936;border:1px solid var(--line2,rgba(243,234,216,.24));border-radius:12px;box-shadow:0 14px 34px rgba(0,0,0,.45)}
+.lm li{margin:0;padding:0}
+.lm li a{display:block;padding:9px 12px;border-radius:8px;color:var(--ink,#f3ead8);white-space:nowrap;text-decoration:none;font-size:15px}
+.lm li a:hover,.lm li a:focus-visible{background:rgba(243,234,216,.12)}
+.lm li a[aria-current]{color:var(--lamp,#ffcf70);font-weight:600}
+.mt{max-width:1120px;margin:0 auto;padding:12px 24px}
+.mt p{margin:0;padding:10px 14px;border:1px solid var(--line2,rgba(243,234,216,.24));border-inline-start:4px solid var(--lamp,#ffcf70);border-radius:10px;background:rgba(255,207,112,.1);color:var(--ink,#f3ead8);font-size:15px;line-height:1.5}
+.mt a{text-decoration:underline;text-underline-offset:3px}
+</style>
+<script>document.addEventListener('keydown',function(e){if(e.key==='Escape'){var m=document.querySelector('.lm[open]');if(m){m.open=false;m.querySelector('summary').focus()}}});
+document.addEventListener('click',function(e){var m=document.querySelector('.lm[open]');if(m&&!m.contains(e.target))m.open=false});</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "en", "mainEntity": [{"@type": "Question", "name": "How do you split the screen on a Mac?", "acceptedAnswer": {"@type": "Answer", "text": "Drag one window to the left edge and another to the right edge. Or select a window and press Fn-Control-Shift-Left Arrow, which also places a second window on the right."}}, {"@type": "Question", "name": "What's the difference between tiling and Split View?", "acceptedAnswer": {"@type": "Answer", "text": "Tiling places windows on your desktop, with the menu bar and Dock still available. Split View puts two apps in a full screen space of their own."}}, {"@type": "Question", "name": "Can you snap windows on macOS Sonoma or older?", "acceptedAnswer": {"@type": "Answer", "text": "Not by dragging to an edge with macOS alone, since that came with Sequoia. A window manager such as Rectangle adds it on older versions."}}, {"@type": "Question", "name": "How do you snap a window into thirds on a Mac?", "acceptedAnswer": {"@type": "Answer", "text": "Built-in tiling has no thirds. Use Rectangle, Magnet or Dormer, then drag to a third or press the shortcut you chose."}}, {"@type": "Question", "name": "Why does a gap appear around my snapped windows?", "acceptedAnswer": {"@type": "Answer", "text": "That's the margin macOS adds. Turn off \"Tiled windows have margins\" in Desktop & Dock settings."}}]}</script>
+</head>
+<body>
+<style>#launchbar a{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:6px 14px;background:#ffcf70;color:#241c33;text-align:center;padding:14px 18px;font:500 17px/1.45 "Figtree",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;text-decoration:none}#launchbar strong{white-space:nowrap;text-decoration:underline;text-underline-offset:4px}.opct{display:inline-block;background:#241c33;color:#ffcf70;border-radius:8px;padding:3px 10px;font-weight:700;white-space:nowrap}.ocode{display:inline-block;border:1.5px dashed currentColor;border-radius:7px;padding:0 8px;letter-spacing:.04em}@media(max-width:640px){#launchbar a{display:block;font-size:15.5px;line-height:30px;padding:8px 12px}#launchbar .opct,#launchbar .ocode{line-height:22px}#launchbar .opct{padding:0 8px;margin-inline-end:6px}#launchbar strong{display:none}}</style><div id="launchbar" data-offer><a href="/#pricing"><span class="opct">25% off</span><span class="otext">Dormer Pro for <b class="op">€14.99</b> with the code <b class="ocode">NEWYEAR</b> until January 2, 2027</span> <strong>See the offer →</strong></a></div><script data-bar>(function(){var n=Date.now();if(n>=Date.parse('2026-12-27T00:00:00')&&n<=Date.parse('2027-01-02T23:59:59'))return;document.querySelectorAll('[data-offer]').forEach(function(e){e.remove()});document.querySelectorAll('[data-regular]').forEach(function(e){e.hidden=false})})()</script>
+<nav><div class="wrap">
+  <a class="brand" href="/" aria-label="Dormer"><img src="/icon-64.png?v=2" alt="Dormer logo" width="32" height="32"><span>Dormer</span></a>
+  <span class="sp"></span>
+  <details class="lm"><summary aria-label="Language: English">EN</summary><ul><li><a href="/blog/snap-windows-mac/" lang="en" hreflang="en" aria-current="true" onclick="try{localStorage.setItem('lang','en')}catch(e){}">English</a></li><li><a href="/fr/blog/snap-windows-mac/" lang="fr" hreflang="fr" onclick="try{localStorage.setItem('lang','fr')}catch(e){}">Français</a></li><li><a href="/de/blog/snap-windows-mac/" lang="de" hreflang="de" onclick="try{localStorage.setItem('lang','de')}catch(e){}">Deutsch</a></li><li><a href="/es/blog/snap-windows-mac/" lang="es" hreflang="es" onclick="try{localStorage.setItem('lang','es')}catch(e){}">Español</a></li><li><a href="/it/blog/snap-windows-mac/" lang="it" hreflang="it" onclick="try{localStorage.setItem('lang','it')}catch(e){}">Italiano</a></li><li><a href="/pt-br/blog/snap-windows-mac/" lang="pt-BR" hreflang="pt-BR" onclick="try{localStorage.setItem('lang','pt-BR')}catch(e){}">Português (Brasil)</a></li><li><a href="/ru/blog/snap-windows-mac/" lang="ru" hreflang="ru" onclick="try{localStorage.setItem('lang','ru')}catch(e){}">Русский</a></li><li><a href="/ja/blog/snap-windows-mac/" lang="ja" hreflang="ja" onclick="try{localStorage.setItem('lang','ja')}catch(e){}">日本語</a></li><li><a href="/zh/blog/snap-windows-mac/" lang="zh-Hans" hreflang="zh-Hans" onclick="try{localStorage.setItem('lang','zh-Hans')}catch(e){}">简体中文</a></li><li><a href="/hi/blog/snap-windows-mac/" lang="hi" hreflang="hi" onclick="try{localStorage.setItem('lang','hi')}catch(e){}">हिन्दी</a></li><li><a href="/ar/blog/snap-windows-mac/" lang="ar" hreflang="ar" onclick="try{localStorage.setItem('lang','ar')}catch(e){}">العربية</a></li></ul></details>
+  <a class="navlink" href="/blog/">Blog</a>
+  <a class="navlink" href="/">Home</a>
+</div></nav>
+<header><div class="wrap narrow">
+  <h1>How to Snap Windows on Mac</h1>
+  <p class="byline">By the Dormer team · <time datetime="2026-12-30">December 30, 2026</time></p>
+  <figure class="cover"><img src="/blog/snap-windows-mac/cover.jpg" alt="A screen split into windows, with another window flying toward the last empty zone" width="1260" height="720" fetchpriority="high"></figure>
+</div></header>
+<main class="wrap narrow doc">
+<section>
+<p>To snap windows on a Mac, drag a window to the left or right edge of the screen and release it when the highlighted area appears. macOS Sequoia and later also tile windows with keyboard shortcuts and from the green button. For thirds, custom shortcuts or older versions of macOS, you need a window manager. This guide covers both.</p>
+
+<h2 id="tldr">TL;DR</h2>
+<ul>
+<li>Drag a window to a side for half the screen, to a corner for a quarter, or to the menu bar to fill it.</li>
+<li>Press Fn-Control and an arrow key to move the active window to a half. Fn-Control-F fills the desktop.</li>
+<li>The switches are in System Settings, Desktop &amp; Dock, under Windows.</li>
+<li>Built-in tiling has halves and quarters, but no thirds.</li>
+<li>Rectangle is free and open source. Dormer, our app, has free window layouts with thirds.</li>
+</ul>
+<h2 id="table-of-contents">Table of Contents</h2>
+<ul>
+<li><a href="#built-in">How do you snap windows with the mouse on a Mac?</a></li>
+<li><a href="#shortcuts">What are the Mac window snapping shortcuts?</a></li>
+<li><a href="#settings">Why is window snapping not working on your Mac?</a></li>
+<li><a href="#apps">Which free app snaps windows better than macOS?</a></li>
+<li><a href="#dormer">How do window layouts work in Dormer?</a></li>
+<li><a href="#faq">FAQ</a></li>
+<li><a href="#sources">Sources</a></li>
+</ul>
+
+<h2 id="built-in">How do you snap windows with the mouse on a Mac?</h2>
+<p>Apple calls this window tiling, and it's built into macOS Sequoia (version 15) and later. Apple lists every method in its <a href="https://support.apple.com/guide/mac-help/mchlef287e5d/mac">guide to tiling windows</a>.</p>
+
+<h3>Drag to an edge or a corner</h3>
+<ol>
+<li>Grab a window by its title bar.</li>
+<li>Drag it until the pointer reaches the left edge, the right edge or a corner of the screen.</li>
+<li>Release it when the highlighted area appears.</li>
+</ol>
+<p>A side gives you half the screen and a corner gives you a quarter. Dragging to the menu bar fills the desktop. Don't push all the way through the top edge, or Mission Control opens. To get the highlighted area sooner, hold the Option key while you drag.</p>
+
+<h3>Use the green button or the Window menu</h3>
+<p>Hold the pointer over the green button in the top-left corner of a window. A menu offers halves, quarters and arrangements for several windows at once. The same choices are in the menu bar, under Window, then Move &amp; Resize. This is a handy way to place two apps side by side without dragging twice.</p>
+
+<h2 id="shortcuts">What are the Mac window snapping shortcuts?</h2>
+<p>The built-in shortcuts use the Fn key (the globe key on many keyboards) with Control. They're listed on Apple's <a href="https://support.apple.com/guide/mac-help/mchl9674d0b0/mac">page of tiling shortcuts</a>.</p>
+
+<div class="tbl"><table>
+<thead><tr><th>Action</th><th>Shortcut</th></tr></thead>
+<tbody>
+<tr><td>Left or right half</td><td>Fn-Control-Left or Right Arrow</td></tr>
+<tr><td>Top or bottom half</td><td>Fn-Control-Up or Down Arrow</td></tr>
+<tr><td>Fill the desktop</td><td>Fn-Control-F</td></tr>
+<tr><td>Center the window</td><td>Fn-Control-C</td></tr>
+<tr><td>Two windows side by side</td><td>Fn-Control-Shift-Left or Right Arrow</td></tr>
+<tr><td>Back to the previous size</td><td>Fn-Control-R</td></tr>
+</tbody></table></div>
+
+<p>Quarters are in the Move &amp; Resize menu, but Apple gives them no default shortcut.</p>
+
+<figure><img src="/blog/snap-windows-mac/layouts.jpg" alt="Six screens showing window positions on a Mac: two halves, a quarter, filled, centered and three thirds" width="1600" height="900" loading="lazy" decoding="async"></figure>
+
+<h2 id="settings">Why is window snapping not working on your Mac?</h2>
+<p>Check these first:</p>
+<ul>
+<li><strong>Your macOS version.</strong> Tiling arrived with macOS Sequoia. Choose Apple menu, then About This Mac.</li>
+<li><strong>The switches.</strong> Open System Settings, click Desktop &amp; Dock and go to Windows. Turn on "Drag windows to left or right edge of screen to tile" and "Drag windows to menu bar to fill screen".</li>
+<li><strong>The window itself.</strong> A window in full screen has to leave full screen first, and some windows can't be resized below a certain size.</li>
+</ul>
+<p>The same section has "Tiled windows have margins". Turn it off if you don't want a gap around snapped windows. Apple describes each option in <a href="https://support.apple.com/en-gb/guide/mac-help/mchl118087b0/mac">change window tiling settings</a>.</p>
+
+<h2 id="apps">Which free app snaps windows better than macOS?</h2>
+<p>A window manager helps if you use thirds on a wide screen, want your own shortcuts or run an older macOS. We read the developers' pages on December 30, 2026. We make Dormer, and we didn't test the other two.</p>
+
+<div class="tbl"><table>
+<thead><tr><th>App</th><th>Thirds</th><th>How you snap</th><th>Price</th></tr></thead>
+<tbody>
+<tr><td>macOS Sequoia and later</td><td>No</td><td>Edges, shortcuts, green button</td><td>Included</td></tr>
+<tr><td><a href="https://github.com/rxhanson/Rectangle">Rectangle</a></td><td>Yes</td><td>Shortcuts and snap areas at the edges</td><td>Free, open source, macOS 14 or later</td></tr>
+<tr><td><a href="https://magnet.crowdcafe.com/">Magnet</a></td><td>Yes</td><td>Shortcuts, dragging, menu bar</td><td>Paid, Mac App Store</td></tr>
+<tr><td><a href="/">Dormer</a></td><td>Yes</td><td>Shortcuts, or drag to the notch</td><td>Window layouts free</td></tr>
+</tbody></table></div>
+
+<p>If window placement is all you need, Rectangle is a good place to start. Magnet suits you if you prefer an app from the App Store. Dormer makes sense if you also want your notch to handle music, files and timers.</p>
+
+<h2 id="dormer">How do window layouts work in Dormer?</h2>
+<p>Dormer can place the active window in a half, a third, two thirds, a quarter, the center or the whole usable screen, or send it to another display. The feature is off until you turn it on in Settings, under Windows. To move windows of other apps, macOS asks you to allow Accessibility.</p>
+
+<h3>With the keyboard</h3>
+<ul>
+<li>Control-Option-Command and an arrow key gives a half.</li>
+<li>Press the same left or right shortcut again to switch from a half to two thirds, then to one third.</li>
+<li>Control-Option-Command-Return fills the screen, and Control-Option-Command-C centers the window.</li>
+<li>Control-Option-Command-Z undoes the last layout.</li>
+</ul>
+<p>You can change every shortcut, and give one to thirds and quarters, which have none by default.</p>
+
+<h3>By dragging to the notch</h3>
+<p>Turn on "Suggest zones when I drag a window to the notch". Then drag a window by its title bar up to the notch. A small map of your screens opens underneath, cut into zones. Release the window on the one you want. Press Escape to leave it where it was.</p>
+
+<figure><img src="/blog/snap-windows-mac/drag-to-notch.jpg" alt="A window dragged up to the MacBook notch, where a map of screen zones opens to receive it" width="1600" height="900" loading="lazy" decoding="async"></figure>
+
+<h3>What Dormer Pro adds, and the limits</h3>
+<p>Dormer Pro (€19.99, once) adds window profiles, which save the place of several apps and restore them in one go. It isn't needed for the layouts above. Some things to know:</p>
+<ul>
+<li>A window in full screen doesn't move.</li>
+<li>You can list apps whose windows should never move.</li>
+<li>Dormer needs macOS 14.2 or later and a Mac with Apple silicon.</li>
+</ul>
+<p>If you'd rather switch between windows than arrange them, read our guide to <a href="/blog/mac-alt-tab/">Alt Tab on Mac</a>.</p>
+
+<h2 id="faq">FAQ</h2>
+<h3>How do you split the screen on a Mac?</h3>
+<p>Drag one window to the left edge and another to the right edge. Or select a window and press Fn-Control-Shift-Left Arrow, which also places a second window on the right.</p>
+<h3>What's the difference between tiling and Split View?</h3>
+<p>Tiling places windows on your desktop, with the menu bar and Dock still available. Split View puts two apps in a full screen space of their own.</p>
+<h3>Can you snap windows on macOS Sonoma or older?</h3>
+<p>Not by dragging to an edge with macOS alone, since that came with Sequoia. A window manager such as Rectangle adds it on older versions.</p>
+<h3>How do you snap a window into thirds on a Mac?</h3>
+<p>Built-in tiling has no thirds. Use Rectangle, Magnet or Dormer, then drag to a third or press the shortcut you chose.</p>
+<h3>Why does a gap appear around my snapped windows?</h3>
+<p>That's the margin macOS adds. Turn off "Tiled windows have margins" in Desktop &amp; Dock settings.</p>
+
+<h2 id="sources">Sources</h2>
+<ul>
+<li><a href="https://support.apple.com/guide/mac-help/mchlef287e5d/mac">Tile windows on Mac, Apple Support</a></li>
+<li><a href="https://support.apple.com/guide/mac-help/mchl9674d0b0/mac">Mac window tiling icons and keyboard shortcuts, Apple Support</a></li>
+<li><a href="https://support.apple.com/en-gb/guide/mac-help/mchl118087b0/mac">Change window tiling settings on Mac, Apple Support</a></li>
+<li><a href="https://github.com/rxhanson/Rectangle">Rectangle, GitHub</a></li>
+<li><a href="https://magnet.crowdcafe.com/">Magnet, CrowdCafé</a></li>
+</ul>
+<h2 id="related">Related guides</h2>
+<ul>
+<li><a href="/blog/scrolling-screenshot-mac/">How to Take a Scrolling Screenshot on Mac</a></li>
+<li><a href="/blog/keep-mac-awake/">How to Keep Your Mac Awake: Settings, Terminal and Apps</a></li>
+<li><a href="/blog/clean-mac-keyboard/">How to Clean a Mac Keyboard Without Typing Nonsense</a></li>
+<li><a href="/blog/calls-mac-notch/">Calls on Mac: How to Answer Your iPhone From the Notch</a></li>
+<li><a href="/blog/copy-multiple-items-mac/">How to Copy Multiple Items on Mac and Paste Them in Order</a></li>
+<li><a href="/blog/mac-menu-bar-productivity-apps/">Mac Menu Bar Productivity Apps: 8 Picks, Sorted by Job</a></li>
+<li><a href="/blog/mac-notch-music-player/">Mac Notch Music Player: 5 Apps Compared, and How to Set One Up</a></li>
+<li><a href="/blog/verification-codes-mac/">Verification Codes on Mac: Autofill, Copy and Fix Them</a></li>
+<li><a href="/blog/ai-assistant-sees-screen-mac/">AI Assistant That Sees Your Screen on Mac: 5 Options</a></li>
+<li><a href="/blog/reply-to-messages-mac/">How to Reply to Messages on Mac: 4 Ways</a></li>
+<li><a href="/blog/hide-the-notch-mac/">How to Hide the Notch on a Mac: 5 Ways That Work</a></li>
+<li><a href="/blog/listen-together-mac/">Listen Together on Mac: SharePlay, Spotify Jam and More</a></li>
+<li><a href="/blog/mac-weather-widget/">Mac Weather Widget: Desktop, Menu Bar and Notch</a></li>
+<li><a href="/blog/mac-menu-bar-calendar/">Mac Menu Bar Calendar: How to See Your Day at a Glance</a></li>
+<li><a href="/blog/mac-desktop-pets/">Desktop Pets for Mac: Free Apps and a Pet in Your Notch</a></li>
+<li><a href="/blog/best-mac-notch-apps/">Best Mac Notch Apps in 2026, Compared</a></li>
+<li><a href="/blog/notchnook-alternative/">NotchNook Alternative: Dormer vs NotchNook</a></li>
+<li><a href="/blog/alcove-alternative/">Alcove Alternative: Dormer vs Alcove</a></li>
+<li><a href="/blog/boring-notch-alternative/">Boring Notch Alternative: Dormer vs Boring Notch</a></li>
+<li><a href="/blog/mac-desktop-widgets/">Mac Desktop Widgets: Add Them and Keep Them in View</a></li>
+<li><a href="/blog/macbook-notch-customization/">MacBook Notch Customization: Layouts, Widgets and Colors</a></li>
+<li><a href="/blog/mac-timer-widget/">Mac Timer Widget: Keep the Countdown in Sight</a></li>
+<li><a href="/blog/mac-file-shelf-airdrop/">Mac File Shelf: AirDrop Files From the Notch</a></li>
+<li><a href="/blog/mac-alt-tab/">Mac Alt Tab: Switch Windows Like on Windows</a></li>
+<li><a href="/blog/mac-volume-mixer/">Mac Volume Mixer: Set the Volume of Each App</a></li>
+<li><a href="/blog/copy-paste-history-mac/">Copy and Paste History on Mac: How to See What You Copied</a></li>
+</ul>
+
+<div class="cta"><p><strong>Try Dormer free.</strong> For MacBooks with Apple silicon and a notch, on macOS 14.2 or later. The 14-day Dormer Pro trial starts when you first open Dormer. No account, no card.</p><a class="btn" href="/">Get Dormer</a></div>
+</section>
+</main>
+<footer><div class="wrap">
+  <span>© 2026 Dormer</span>
+  <a href="/">Back to Dormer</a>
+  <a href="/blog/">Blog</a>
+  <a href="/compare/">Compare notch apps</a>
+  <a href="/changelog/">Versions</a>
+  <a href="/privacy/">Privacy</a>
+  <a href="https://github.com/Zerdoxy741/dormer">GitHub</a>
+</div></footer>
+<script src="/price.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Macのウインドウ整列：標準機能と無料アプリ · Dormer</title>
+<meta name="description" content="Macのウインドウは端へのドラッグやFn-Controlのショートカットでスナップできます。効かない時の直し方と、無料アプリで3分割する方法も紹介。">
+<meta name="theme-color" content="#1b2147">
+<link rel="icon" href="/favicon.ico?v=3" sizes="48x48">
+<link rel="icon" href="/favicon-96.png?v=3" type="image/png" sizes="96x96">
+<link rel="icon" href="/logo.svg?v=3" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3">
+<link rel="canonical" href="https://dormernotch.com/ja/blog/snap-windows-mac/">
+<link rel="alternate" hreflang="en" href="https://dormernotch.com/blog/snap-windows-mac/">
+<link rel="alternate" hreflang="fr" href="https://dormernotch.com/fr/blog/snap-windows-mac/">
+<link rel="alternate" hreflang="de" href="https://dormernotch.com/de/blog/snap-windows-mac/">
+<link rel="alternate" hreflang="es" href="https://dormernotch.com/es/blog/snap-windows-mac/">
+<link rel="alternate" hreflang="it" href="https://dormernotch.com/it/blog/snap-windows-mac/">
+<link rel="alternate" hreflang="pt-BR" href="https://dormernotch.com/pt-br/blog/snap-windows-mac/">
+<link rel="alternate" hreflang="ru" href="https://dormernotch.com/ru/blog/snap-windows-mac/">
+<link rel="alternate" hreflang="ja" href="https://dormernotch.com/ja/blog/snap-windows-mac/">
+<link rel="alternate" hreflang="zh-Hans" href="https://dormernotch.com/zh/blog/snap-windows-mac/">
+<link rel="alternate" hreflang="hi" href="https://dormernotch.com/hi/blog/snap-windows-mac/">
+<link rel="alternate" hreflang="ar" href="https://dormernotch.com/ar/blog/snap-windows-mac/">
+<link rel="alternate" hreflang="x-default" href="https://dormernotch.com/blog/snap-windows-mac/">
+<link rel="alternate" type="application/rss+xml" title="Dormer ブログ" href="https://dormernotch.com/blog/feed.xml">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Macでウインドウをスナップする方法">
+<meta property="og:description" content="Macのウインドウは端へのドラッグやFn-Controlのショートカットでスナップできます。効かない時の直し方と、無料アプリで3分割する方法も紹介。">
+<meta property="og:image" content="https://dormernotch.com/blog/snap-windows-mac/cover.jpg">
+<meta property="og:url" content="https://dormernotch.com/ja/blog/snap-windows-mac/">
+<meta property="og:site_name" content="Dormer">
+<meta property="article:published_time" content="2026-12-30">
+<meta property="article:modified_time" content="2026-12-30">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Macでウインドウをスナップする方法", "description": "Macのウインドウは端へのドラッグやFn-Controlのショートカットでスナップできます。効かない時の直し方と、無料アプリで3分割する方法も紹介。", "image": "https://dormernotch.com/blog/snap-windows-mac/cover.jpg", "datePublished": "2026-12-30", "dateModified": "2026-12-30", "inLanguage": "ja", "mainEntityOfPage": "https://dormernotch.com/ja/blog/snap-windows-mac/", "author": {"@type": "Organization", "name": "Dormer", "url": "https://dormernotch.com/ja/"}, "publisher": {"@type": "Organization", "name": "Dormer", "logo": {"@type": "ImageObject", "url": "https://dormernotch.com/icon.png"}}}]</script>
+<link rel="preload" href="/fonts/young-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/figtree-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/figtree-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<style>@font-face {font-family: 'Young Serif';font-style: normal;font-weight: 400;font-display: swap;src: url(/fonts/young-serif-latin-400-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}@font-face {font-family: 'Young Serif';font-style: normal;font-weight: 400;font-display: swap;src: url(/fonts/young-serif-latin-ext-400-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 400;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-400-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 400;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-ext-400-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 500;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-500-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 500;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-ext-500-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 600;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-600-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 600;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-ext-600-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 700;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-700-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 700;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-ext-700-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}</style>
+<style>
+:root{--sky:#1b2147;--sky2:#141936;--deep:#0f1330;--lamp:#ffcf70;--lamp-ink:#241c33;--ink:#f3ead8;--mist:#b3b8da;--faint:#8a91bb;--line:rgba(243,234,216,.13);--line2:rgba(243,234,216,.24);--serif:"Young Serif",Georgia,serif;--sans:"Figtree",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{overflow-x:clip;background:var(--deep);scrollbar-color:#6b4a5a var(--deep)}
+body{background:linear-gradient(180deg,var(--sky) 0,var(--sky) 900px,var(--sky2) 2200px,var(--deep) 100%);color:var(--ink);font:17px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
+::selection{background:var(--lamp);color:var(--lamp-ink)}
+:focus-visible{outline:2px solid var(--lamp);outline-offset:3px;border-radius:6px}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+.narrow{max-width:820px}
+nav{position:sticky;top:0;z-index:5;background:rgba(27,33,71,.94);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:16px;height:64px}
+.brand{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-size:21px}
+.brand img{width:30px;height:30px;border-radius:8px}
+.sp{margin-left:auto}
+.lang{display:inline-block;border:1px solid var(--line2);border-radius:8px;padding:4px 9px;font-size:13px;font-weight:600;color:var(--mist)}
+.lang:hover{color:var(--ink);border-color:var(--ink)}
+.navlink{font-size:15px;font-weight:600;color:var(--mist)}
+.navlink:hover,.navlink[aria-current]{color:var(--lamp)}
+.btn{display:inline-flex;align-items:center;gap:9px;border-radius:12px;padding:14px 22px;font-weight:600;font-size:16px;background:var(--lamp);color:var(--lamp-ink);transition:background .2s,box-shadow .2s}
+.btn:hover{background:#ffdb8f;box-shadow:0 10px 28px -8px rgba(255,207,112,.55)}
+.btn.sm{padding:9px 15px;font-size:14.5px;border-radius:10px}
+header{padding:84px 0 20px}
+h1,h2{font-family:var(--serif);font-weight:400;letter-spacing:-.012em;text-wrap:balance}
+h1{font-size:clamp(38px,5.8vw,68px);line-height:1.02;max-width:16ch}
+.lead{color:var(--mist);font-size:19px;margin-top:20px;max-width:62ch}
+section{padding:56px 0}
+h2{font-size:clamp(28px,3.4vw,38px);line-height:1.12;margin-bottom:22px}
+footer{border-top:1px solid var(--line);padding:30px 0 44px;font-size:14.5px;color:var(--faint)}
+footer .wrap{display:flex;gap:20px;flex-wrap:wrap}
+footer a:hover{color:var(--ink)}
+.doc h2{margin-top:44px}.doc h2:first-child{margin-top:0}.doc h3{font-size:18px;font-weight:600;margin-top:22px}
+.doc p,.doc li{color:var(--mist);max-width:68ch}.doc p+p{margin-top:12px}.doc ul{margin:10px 0 0 22px}.doc li{margin-top:6px}
+.doc strong{color:var(--ink);font-weight:600}.doc a{text-decoration:underline;text-underline-offset:3px}.doc a:hover{color:var(--ink)}
+.doc code{font-size:14px;background:rgba(243,234,216,.08);border-radius:6px;padding:2px 6px;word-break:break-all}
+.doc pre{background:rgba(243,234,216,.06);border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-top:10px;overflow-x:auto;font-size:14px;color:var(--ink)}
+.updated{color:var(--faint);font-size:14px;margin-top:14px}
+.rel{border-top:1px solid var(--line);padding-top:22px;margin-top:26px}.rel:first-of-type{border-top:0;margin-top:0;padding-top:0}
+.rel h3{margin-top:0;font-family:var(--serif);font-weight:400;font-size:24px}.rel .when{color:var(--faint);font-size:14px;margin-top:2px}
+.rel h4{margin:18px 0 6px;font-size:16px;font-weight:600;color:var(--lamp)}
+.rel .sum{color:var(--faint);font-size:13.5px;margin-top:10px}
+@media (max-width:640px){header{padding-top:56px}.wrap{padding:0 18px}.brand span{display:none}nav .wrap{gap:12px}}
+.doc h2{scroll-margin-top:80px}.doc ol{margin:10px 0 0 22px}.doc ol li{padding-left:4px}
+.doc figure{margin:28px 0 0}.doc figure img,.cover img{display:block;width:100%;height:auto;border-radius:14px;border:1px solid var(--line)}
+.cover{margin:26px 0 8px}.byline{color:var(--faint);font-size:14px;margin-top:14px}
+.cta{margin-top:44px;padding:22px 24px;border:1px solid var(--line);border-radius:14px;background:rgba(243,234,216,.04)}
+.cta p{margin:0}.cta a.btn{display:inline-block;margin-top:14px;background:var(--lamp,#ffcf70);color:#1b2147;font-weight:600;
+text-decoration:none;padding:10px 18px;border-radius:10px}.cta a.btn:hover{color:#1b2147;filter:brightness(1.05)}
+.posts{list-style:none;margin:0!important;padding:0}.posts li{border-top:1px solid var(--line);padding:22px 0;margin:0!important;max-width:none}
+.posts li:first-child{border-top:0;padding-top:0}.posts a{text-decoration:none!important;color:var(--ink);font-family:var(--serif);font-size:24px;line-height:1.25}
+.doc table{width:100%;border-collapse:collapse;margin-top:18px;font-size:15px}.doc th,.doc td{text-align:left;vertical-align:top;padding:10px 12px;border-bottom:1px solid var(--line)}
+.doc th{color:var(--ink);font-weight:600;border-bottom-color:var(--line2)}.doc .tbl{overflow-x:auto}
+.posts a:hover{text-decoration:underline!important}.posts p{margin-top:6px}.posts .when{color:var(--faint);font-size:14px;margin-top:6px}
+</style>
+<style id="lm-css">
+.lm{position:relative;font-size:13px;font-family:inherit}
+.lm summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:7px;border:1px solid var(--line2,rgba(243,234,216,.24));border-radius:8px;padding:4px 9px;font-weight:600;color:var(--mist,#b3b8da);user-select:none}
+.lm summary::-webkit-details-marker{display:none}
+.lm summary::after{content:"";width:5px;height:5px;border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(45deg) translateY(-2px)}
+.lm summary:hover,.lm[open] summary{color:var(--ink,#f3ead8);border-color:var(--ink,#f3ead8)}
+.lm ul{position:absolute;inset-inline-end:0;top:calc(100% + 8px);z-index:80;list-style:none;margin:0;padding:6px;min-width:200px;max-height:75vh;overflow:auto;background:#141936;border:1px solid var(--line2,rgba(243,234,216,.24));border-radius:12px;box-shadow:0 14px 34px rgba(0,0,0,.45)}
+.lm li{margin:0;padding:0}
+.lm li a{display:block;padding:9px 12px;border-radius:8px;color:var(--ink,#f3ead8);white-space:nowrap;text-decoration:none;font-size:15px}
+.lm li a:hover,.lm li a:focus-visible{background:rgba(243,234,216,.12)}
+.lm li a[aria-current]{color:var(--lamp,#ffcf70);font-weight:600}
+.mt{max-width:1120px;margin:0 auto;padding:12px 24px}
+.mt p{margin:0;padding:10px 14px;border:1px solid var(--line2,rgba(243,234,216,.24));border-inline-start:4px solid var(--lamp,#ffcf70);border-radius:10px;background:rgba(255,207,112,.1);color:var(--ink,#f3ead8);font-size:15px;line-height:1.5}
+.mt a{text-decoration:underline;text-underline-offset:3px}
+</style>
+<script>document.addEventListener('keydown',function(e){if(e.key==='Escape'){var m=document.querySelector('.lm[open]');if(m){m.open=false;m.querySelector('summary').focus()}}});
+document.addEventListener('click',function(e){var m=document.querySelector('.lm[open]');if(m&&!m.contains(e.target))m.open=false});</script>
+<style id="lx">html:lang(ja){--serif:"Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif;--sans:-apple-system,"Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic",Meiryo,"Noto Sans JP",sans-serif}html:lang(ja) :is(h1,h2,h3,p,li){word-break:auto-phrase}html:lang(de) body,html:lang(ru) body,html:lang(hi) body{overflow-wrap:break-word;hyphens:auto}html:lang(de) :is(h1,h2,h3,h4,.btn,.card,li,td,th),html:lang(ru) :is(h1,h2,h3,h4,.btn,.card,li,td,th),html:lang(hi) :is(h1,h2,h3,h4,.btn,.card,li,td,th){overflow-wrap:break-word;hyphens:auto;min-width:0}html:lang(de) h1,html:lang(ru) h1,html:lang(de) h2,html:lang(ru) h2{font-size-adjust:none}</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "ja", "mainEntity": [{"@type": "Question", "name": "Macで画面を分割するには？", "acceptedAnswer": {"@type": "Answer", "text": "1つのウインドウを左端へ、もう1つを右端へドラッグします。または1つを選んでFn-Control-Shift-左矢印を押すと、2つ目が右側に配置されます。"}}, {"@type": "Question", "name": "タイル表示とSplit Viewの違いは？", "acceptedAnswer": {"@type": "Answer", "text": "タイル表示はデスクトップ上に配置し、メニューバーとDockも使えます。Split Viewは2つのアプリを専用のフルスクリーン空間に表示します。"}}, {"@type": "Question", "name": "macOS Sonoma以前でもウインドウをスナップできる？", "acceptedAnswer": {"@type": "Answer", "text": "端へのドラッグはSequoiaからの機能なので、macOSだけではできません。Rectangleなどの管理アプリを使えば古いバージョンでも可能です。"}}, {"@type": "Question", "name": "Macでウインドウを3分割するには？", "acceptedAnswer": {"@type": "Answer", "text": "標準のタイル表示に3分割はありません。Rectangle、Magnet、Dormerのいずれかで、3分の1の位置へドラッグするか設定したショートカットを押します。"}}, {"@type": "Question", "name": "スナップしたウインドウの周りに隙間があるのはなぜ？", "acceptedAnswer": {"@type": "Answer", "text": "macOSが追加する余白です。「デスクトップとDock」設定で「タイル表示されたウインドウを隙間を入れて配置」をオフにしてください。"}}]}</script>
+</head>
+<body>
+<style>#launchbar a{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:6px 14px;background:#ffcf70;color:#241c33;text-align:center;padding:14px 18px;font:500 17px/1.45 "Figtree",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;text-decoration:none}#launchbar strong{white-space:nowrap;text-decoration:underline;text-underline-offset:4px}.opct{display:inline-block;background:#241c33;color:#ffcf70;border-radius:8px;padding:3px 10px;font-weight:700;white-space:nowrap}.ocode{display:inline-block;border:1.5px dashed currentColor;border-radius:7px;padding:0 8px;letter-spacing:.04em}@media(max-width:640px){#launchbar a{display:block;font-size:15.5px;line-height:30px;padding:8px 12px}#launchbar .opct,#launchbar .ocode{line-height:22px}#launchbar .opct{padding:0 8px;margin-inline-end:6px}#launchbar strong{display:none}}</style><div id="launchbar" data-offer><a href="/ja/#pricing"><span class="opct">25%オフ</span><span class="otext">2027年1月2日まで、コード <b class="ocode">NEWYEAR</b> で Dormer Pro が <b class="op">€14.99</b></span> <strong>詳しく見る →</strong></a></div><script data-bar>(function(){var n=Date.now();if(n>=Date.parse('2026-12-27T00:00:00')&&n<=Date.parse('2027-01-02T23:59:59'))return;document.querySelectorAll('[data-offer]').forEach(function(e){e.remove()});document.querySelectorAll('[data-regular]').forEach(function(e){e.hidden=false})})()</script>
+<nav><div class="wrap">
+  <a class="brand" href="/ja/" aria-label="Dormer"><img src="/icon-64.png?v=2" alt="Dormer logo" width="32" height="32"><span>Dormer</span></a> <span class="sp"></span> <details class="lm"><summary aria-label="言語: 日本語">JA</summary><ul><li><a href="/ja/blog/snap-windows-mac/" lang="en" hreflang="en" onclick="try{localStorage.setItem('lang','en')}catch(e){}">English</a></li><li><a href="/fr/blog/snap-windows-mac/" lang="fr" hreflang="fr" onclick="try{localStorage.setItem('lang','fr')}catch(e){}">Français</a></li><li><a href="/de/blog/snap-windows-mac/" lang="de" hreflang="de" onclick="try{localStorage.setItem('lang','de')}catch(e){}">Deutsch</a></li><li><a href="/es/blog/snap-windows-mac/" lang="es" hreflang="es" onclick="try{localStorage.setItem('lang','es')}catch(e){}">Español</a></li><li><a href="/it/blog/snap-windows-mac/" lang="it" hreflang="it" onclick="try{localStorage.setItem('lang','it')}catch(e){}">Italiano</a></li><li><a href="/pt-br/blog/snap-windows-mac/" lang="pt-BR" hreflang="pt-BR" onclick="try{localStorage.setItem('lang','pt-BR')}catch(e){}">Português (Brasil)</a></li><li><a href="/ru/blog/snap-windows-mac/" lang="ru" hreflang="ru" onclick="try{localStorage.setItem('lang','ru')}catch(e){}">Русский</a></li><li><a href="/ja/blog/snap-windows-mac/" lang="ja" hreflang="ja" aria-current="true" onclick="try{localStorage.setItem('lang','ja')}catch(e){}">日本語</a></li><li><a href="/zh/blog/snap-windows-mac/" lang="zh-Hans" hreflang="zh-Hans" onclick="try{localStorage.setItem('lang','zh-Hans')}catch(e){}">简体中文</a></li><li><a href="/hi/blog/snap-windows-mac/" lang="hi" hreflang="hi" onclick="try{localStorage.setItem('lang','hi')}catch(e){}">हिन्दी</a></li><li><a href="/ar/blog/snap-windows-mac/" lang="ar" hreflang="ar" onclick="try{localStorage.setItem('lang','ar')}catch(e){}">العربية</a></li></ul></details> <a class="navlink" href="/ja/blog/">ブログ</a> <a class="navlink" href="/ja/">ホーム</a>
+</div></nav>
+<header><div class="wrap narrow">
+  <h1>Macでウインドウをスナップする方法</h1>
+  <p class="byline">Dormerチーム · <time datetime="2026-12-30">2026年12月30日</time></p>
+  <figure class="cover"><img src="/blog/snap-windows-mac/cover.jpg" alt="ウインドウに分割された画面と、最後の空きエリアへ飛んでいく別のウインドウ" width="1260" height="720" fetchpriority="high"></figure>
+</div></header>
+<main class="wrap narrow doc">
+<section>
+<p>Macでウインドウをスナップするには、画面の左端か右端へドラッグし、ハイライトが表示されたら離します。macOS Sequoia以降では、キーボードショートカットや緑色のボタンでもタイル表示できます。3分割や独自のショートカット、古いmacOSにはウインドウ管理アプリが必要です。このガイドでは両方を解説します。</p>
+
+<h2 id="tldr">要点</h2>
+<ul>
+<li>ウインドウを横の端へドラッグすると画面の半分、角へドラッグすると4分の1、メニューバーへドラッグすると全体に表示されます。</li>
+<li>Fn-Controlと矢印キーで、手前のウインドウを半分の位置に移動します。Fn-Control-Fはデスクトップいっぱいに広げます。</li>
+<li>設定は「システム設定」の「デスクトップとDock」にある「ウインドウ」です。</li>
+<li>標準のタイル表示は2分割と4分割に対応しますが、3分割はありません。</li>
+<li>Rectangleは無料のオープンソースです。私たちのアプリDormerには、3分割を含む無料のウインドウ配置があります。</li>
+</ul>
+<h2 id="table-of-contents">目次</h2>
+<ul>
+<li><a href="#built-in">Macでマウスを使ってウインドウをスナップするには？</a></li>
+<li><a href="#shortcuts">Macのウインドウをスナップするショートカットは？</a></li>
+<li><a href="#settings">Macでウインドウのスナップが効かないのはなぜ？</a></li>
+<li><a href="#apps">macOSより上手にスナップできる無料アプリは？</a></li>
+<li><a href="#dormer">Dormerのウインドウ配置はどう使う？</a></li>
+<li><a href="#faq">よくある質問</a></li>
+<li><a href="#sources">出典</a></li>
+</ul>
+
+<h2 id="built-in">Macでマウスを使ってウインドウをスナップするには？</h2>
+<p>Appleはこれをウインドウのタイル表示と呼び、macOS Sequoia（バージョン15）以降に搭載しています。すべての方法はAppleの<a href="https://support.apple.com/guide/mac-help/mchlef287e5d/mac">ウインドウのタイル表示ガイド</a>に載っています。</p>
+
+<h3>端や角へドラッグする</h3>
+<ol>
+<li>ウインドウのタイトルバーをつかみます。</li>
+<li>ポインタが画面の左端、右端、または角に届くまでドラッグします。</li>
+<li>ハイライトされたエリアが表示されたら離します。</li>
+</ol>
+<p>横の端なら画面の半分、角なら4分の1になります。メニューバーへドラッグするとデスクトップいっぱいになります。上端を突き抜けるとMission Controlが開くので注意してください。ハイライトを早く出すには、Optionキーを押しながらドラッグします。</p>
+
+<h3>緑色のボタンか「ウインドウ」メニューを使う</h3>
+<p>ウインドウ左上の緑色のボタンにポインタを重ねます。半分、4分の1、複数ウインドウの配置を選ぶメニューが出ます。同じ項目はメニューバーの「ウインドウ」から「移動とサイズ変更」にもあります。2回ドラッグせずに2つのアプリを並べられて便利です。</p>
+
+<h2 id="shortcuts">Macのウインドウをスナップするショートカットは？</h2>
+<p>標準のショートカットはFnキー（多くのキーボードでは地球儀キー）とControlを使います。一覧はAppleの<a href="https://support.apple.com/guide/mac-help/mchl9674d0b0/mac">タイル表示のショートカットのページ</a>にあります。</p>
+
+<div class="tbl"><table>
+<thead><tr><th>操作</th><th>ショートカット</th></tr></thead>
+<tbody>
+<tr><td>左半分または右半分</td><td>Fn-Control-左または右矢印</td></tr>
+<tr><td>上半分または下半分</td><td>Fn-Control-上または下矢印</td></tr>
+<tr><td>デスクトップいっぱいに広げる</td><td>Fn-Control-F</td></tr>
+<tr><td>ウインドウを中央に置く</td><td>Fn-Control-C</td></tr>
+<tr><td>2つのウインドウを左右に並べる</td><td>Fn-Control-Shift-左または右矢印</td></tr>
+<tr><td>前のサイズに戻す</td><td>Fn-Control-R</td></tr>
+</tbody></table></div>
+
+<p>4分の1は「移動とサイズ変更」メニューにありますが、Appleは標準のショートカットを割り当てていません。</p>
+
+<figure><img src="/blog/snap-windows-mac/layouts.jpg" alt="Macのウインドウ配置を示す6つの画面：左右の半分、4分の1、全体、中央、3分割" width="1600" height="900" loading="lazy" decoding="async"></figure>
+
+<h2 id="settings">Macでウインドウのスナップが効かないのはなぜ？</h2>
+<p>まず次の点を確認してください：</p>
+<ul>
+<li><strong>macOSのバージョン。</strong>タイル表示はmacOS Sequoiaで追加されました。Appleメニューから「このMacについて」を選びます。</li>
+<li><strong>設定のスイッチ。</strong>「システム設定」を開き、「デスクトップとDock」をクリックして「ウインドウ」へ進みます。「ウインドウを画面の左端または右端にドラッグしてタイル表示」と「ウインドウをメニューバーにドラッグしてフルスクリーン表示」をオンにします。</li>
+<li><strong>ウインドウ自体。</strong>フルスクリーンのウインドウは一度解除する必要があり、一定のサイズより小さくできないウインドウもあります。</li>
+</ul>
+<p>同じ場所に「タイル表示されたウインドウを隙間を入れて配置」があります。隙間が不要ならオフにします。各項目はAppleの<a href="https://support.apple.com/en-gb/guide/mac-help/mchl118087b0/mac">ウインドウのタイル表示設定の変更</a>で説明されています。</p>
+
+<h2 id="apps">macOSより上手にスナップできる無料アプリは？</h2>
+<p>横長の画面で3分割を使う、独自のショートカットが欲しい、古いmacOSを使っている場合はウインドウ管理アプリが役立ちます。開発元のページは2026年12月30日に確認しました。Dormerは私たちが作っており、ほかの2つは試していません。</p>
+
+<div class="tbl"><table>
+<thead><tr><th>アプリ</th><th>3分割</th><th>操作方法</th><th>価格</th></tr></thead>
+<tbody>
+<tr><td>macOS Sequoia以降</td><td>なし</td><td>画面の端、ショートカット、緑色のボタン</td><td>標準で付属</td></tr>
+<tr><td><a href="https://github.com/rxhanson/Rectangle">Rectangle</a></td><td>はい</td><td>ショートカットと画面端のスナップエリア</td><td>無料、オープンソース、macOS 14以降</td></tr>
+<tr><td><a href="https://magnet.crowdcafe.com/">Magnet</a></td><td>はい</td><td>ショートカット、ドラッグ、メニューバー</td><td>有料、Mac App Store</td></tr>
+<tr><td><a href="/ja/">Dormer</a></td><td>はい</td><td>ショートカット、またはノッチへドラッグ</td><td>ウインドウ配置は無料</td></tr>
+</tbody></table></div>
+
+<p>ウインドウを配置するだけならRectangleから始めるのがおすすめです。App Storeのアプリがよければ Magnetが合います。音楽、ファイル、タイマーもノッチで扱いたいならDormerが向いています。</p>
+
+<h2 id="dormer">Dormerのウインドウ配置はどう使う？</h2>
+<p>Dormerは手前のウインドウを半分、3分の1、3分の2、4分の1、中央、または画面全体に配置したり、別のディスプレイへ送ったりできます。この機能は設定の「ウインドウ」でオンにするまで無効です。ほかのアプリのウインドウを動かすには、macOSでアクセシビリティを許可する必要があります。</p>
+
+<h3>キーボードで</h3>
+<ul>
+<li>Control-Option-Commandと矢印キーで半分の配置になります。</li>
+<li>同じ左右のショートカットをもう一度押すと、半分から3分の2、さらに3分の1に切り替わります。</li>
+<li>Control-Option-Command-Returnで画面全体、Control-Option-Command-Cで中央に置きます。</li>
+<li>Control-Option-Command-Zで直前の配置を取り消します。</li>
+</ul>
+<p>すべてのショートカットは変更でき、標準では割り当てのない3分割と4分割にも設定できます。</p>
+
+<h3>ノッチへドラッグする</h3>
+<p>「ウインドウをノッチへドラッグしたらゾーンを提案」をオンにします。ウインドウのタイトルバーをつかんでノッチまでドラッグすると、下にゾーンで区切られた画面の小さな地図が開きます。置きたいゾーンで離してください。Escキーを押せば元の位置のままです。</p>
+
+<figure><img src="/blog/snap-windows-mac/drag-to-notch.jpg" alt="MacBookのノッチへドラッグされるウインドウと、受け入れる画面ゾーンの地図" width="1600" height="900" loading="lazy" decoding="async"></figure>
+
+<h3>Dormer Proで増える機能と制限</h3>
+<p>Dormer Pro（€19.99、買い切り）ではウインドウプロファイルが使えます。複数のアプリの位置を保存し、まとめて復元できます。上の配置には必要ありません。知っておきたい点：</p>
+<ul>
+<li>フルスクリーンのウインドウは動きません。</li>
+<li>ウインドウを動かしたくないアプリを指定できます。</li>
+<li>DormerにはmacOS 14.2以降と、Appleシリコン搭載のMacが必要です。</li>
+</ul>
+<p>並べるよりウインドウを切り替えたい場合は、<a href="/ja/blog/mac-alt-tab/">MacのAlt Tabガイド</a>をご覧ください。</p>
+
+<h2 id="faq">よくある質問</h2>
+<h3>Macで画面を分割するには？</h3>
+<p>1つのウインドウを左端へ、もう1つを右端へドラッグします。または1つを選んでFn-Control-Shift-左矢印を押すと、2つ目が右側に配置されます。</p>
+<h3>タイル表示とSplit Viewの違いは？</h3>
+<p>タイル表示はデスクトップ上に配置し、メニューバーとDockも使えます。Split Viewは2つのアプリを専用のフルスクリーン空間に表示します。</p>
+<h3>macOS Sonoma以前でもウインドウをスナップできる？</h3>
+<p>端へのドラッグはSequoiaからの機能なので、macOSだけではできません。Rectangleなどの管理アプリを使えば古いバージョンでも可能です。</p>
+<h3>Macでウインドウを3分割するには？</h3>
+<p>標準のタイル表示に3分割はありません。Rectangle、Magnet、Dormerのいずれかで、3分の1の位置へドラッグするか設定したショートカットを押します。</p>
+<h3>スナップしたウインドウの周りに隙間があるのはなぜ？</h3>
+<p>macOSが追加する余白です。「デスクトップとDock」設定で「タイル表示されたウインドウを隙間を入れて配置」をオフにしてください。</p>
+
+<h2 id="sources">出典</h2>
+<ul>
+<li><a href="https://support.apple.com/guide/mac-help/mchlef287e5d/mac">Macでウインドウをタイル表示する（Appleサポート）</a></li>
+<li><a href="https://support.apple.com/guide/mac-help/mchl9674d0b0/mac">Macのタイル表示のアイコンとショートカット（Appleサポート）</a></li>
+<li><a href="https://support.apple.com/en-gb/guide/mac-help/mchl118087b0/mac">Macでウインドウのタイル表示設定を変更する（Appleサポート）</a></li>
+<li><a href="https://github.com/rxhanson/Rectangle">Rectangle, GitHub</a></li>
+<li><a href="https://magnet.crowdcafe.com/">Magnet, CrowdCafé</a></li>
+</ul>
+<h2 id="related">関連ガイド</h2>
+<ul>
+<li><a href="/ja/blog/scrolling-screenshot-mac/">Macでスクロールスクリーンショットを撮る方法</a></li>
+<li><a href="/ja/blog/keep-mac-awake/">Macをスリープさせない方法：システム設定、ターミナル、アプリ</a></li>
+<li><a href="/ja/blog/clean-mac-keyboard/">Macのキーボードを誤入力なしで掃除する方法</a></li>
+<li><a href="/ja/blog/calls-mac-notch/">Macで通話：ノッチからiPhoneの着信に応答する方法</a></li>
+<li><a href="/ja/blog/copy-multiple-items-mac/">Macで複数の項目をコピーして順番にペーストする方法</a></li>
+<li><a href="/ja/blog/mac-menu-bar-productivity-apps/">Macのメニューバーで使える仕事効率化アプリ：用途別の8本</a></li>
+<li><a href="/ja/blog/mac-notch-music-player/">Macのノッチで使う音楽プレーヤー：5つのAppの比較と設定方法</a></li>
+<li><a href="/ja/blog/verification-codes-mac/">Macの確認コード：自動入力、コピー、困ったときの対処法</a></li>
+<li><a href="/ja/blog/ai-assistant-sees-screen-mac/">Mac の画面を見て答える AI アシスタント：5つの選択肢</a></li>
+<li><a href="/ja/blog/reply-to-messages-mac/">Macでメッセージに返信する方法4つ</a></li>
+<li><a href="/ja/blog/hide-the-notch-mac/">Macのノッチを隠す方法：使える5つのやり方</a></li>
+<li><a href="/ja/blog/listen-together-mac/">MacでSharePlay、Spotify Jamなどで一緒に聴く方法</a></li>
+<li><a href="/ja/blog/mac-weather-widget/">Mac 天気ウィジェット：デスクトップ、メニューバー、ノッチに天気を表示する</a></li>
+<li><a href="/ja/blog/mac-menu-bar-calendar/">Mac のメニューバーカレンダー：一日の予定をひと目で確認する方法</a></li>
+<li><a href="/ja/blog/mac-desktop-pets/">Macのデスクトップペット：無料アプリとノッチのペット</a></li>
+<li><a href="/ja/blog/mac-desktop-widgets/">Macのデスクトップウィジェット：追加して、いつも見えるようにする</a></li>
+<li><a href="/ja/blog/macbook-notch-customization/">MacBookのノッチをカスタマイズ：レイアウト、ウィジェット、色</a></li>
+<li><a href="/ja/blog/mac-timer-widget/">Macのタイマーウィジェット：残り時間をいつも見える場所に</a></li>
+<li><a href="/ja/blog/mac-file-shelf-airdrop/">Macのファイルシェルフ：ノッチからAirDropで送る</a></li>
+<li><a href="/ja/blog/mac-alt-tab/">Mac の Alt Tab：Windows のようにウインドウを切り替える</a></li>
+<li><a href="/ja/blog/mac-volume-mixer/">Mac音量ミキサー：アプリごとに音量を設定する</a></li>
+<li><a href="/ja/blog/copy-paste-history-mac/">Mac のクリップボード履歴: コピーした内容を確認する方法</a></li>
+</ul>
+
+<div class="cta"><p><strong>Dormerを無料で試す。</strong>Appleシリコン搭載でノッチのあるMacBook、macOS 14.2以降向けです。14日間のDormer Pro無料体験は、Dormerを初めて開いたときに始まります。アカウントもカードも不要です。</p><a class="btn" href="/ja/">Dormerを入手</a></div>
+</section>
+</main>
+<footer><div class="wrap">
+  <span>© 2026 Dormer</span> <a href="/ja/">Dormer に戻る</a> <a href="/ja/blog/">ブログ</a> <a href="/ja/compare/">ノッチ App を比較</a> <a href="/ja/changelog/">バージョン</a> <a href="/ja/privacy/">プライバシー</a> <a href="https://github.com/Zerdoxy741/dormer">GitHub</a>
+</div></footer>
+<script src="/price.js" defer></script>
+</body>
+</html>
