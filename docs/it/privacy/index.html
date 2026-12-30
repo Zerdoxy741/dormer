@@ -29,7 +29,7 @@
 <meta property="og:site_name" content="Dormer">
 <meta property="og:locale" content="it_IT">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Privacy: cosa resta sul tuo Mac · Dormer", "description": "Cosa Dormer, l'app per il notch del Mac, conserva sul computer, cosa invia online, quali permessi chiede e come funziona la diagnostica.", "url": "https://dormernotch.com/it/privacy/", "inLanguage": "it", "isPartOf": {"@type": "WebSite", "name": "Dormer", "url": "https://dormernotch.com/it/"}, "publisher": {"@type": "Organization", "name": "Dormer", "url": "https://dormernotch.com/it/", "logo": "https://dormernotch.com/icon.png", "sameAs": ["https://github.com/Zerdoxy741/dormer", "https://github.com/Zerdoxy741/homebrew-dormer"], "email": "info@dormernotch.com"}, "dateModified": "2026-12-29"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Privacy: cosa resta sul tuo Mac · Dormer", "description": "Cosa Dormer, l'app per il notch del Mac, conserva sul computer, cosa invia online, quali permessi chiede e come funziona la diagnostica.", "url": "https://dormernotch.com/it/privacy/", "inLanguage": "it", "isPartOf": {"@type": "WebSite", "name": "Dormer", "url": "https://dormernotch.com/it/"}, "publisher": {"@type": "Organization", "name": "Dormer", "url": "https://dormernotch.com/it/", "logo": "https://dormernotch.com/icon.png", "sameAs": ["https://github.com/Zerdoxy741/dormer", "https://github.com/Zerdoxy741/homebrew-dormer"], "email": "info@dormernotch.com"}, "dateModified": "2026-12-30"}</script>
 <link rel="preload" href="/fonts/young-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/figtree-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/figtree-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
@@ -104,7 +104,7 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
 <header><div class="wrap narrow">
   <h1>Privacy</h1>
   <p class="lead">Dormer tiene quasi tutto sul tuo Mac. Ecco esattamente cosa ne esce e quando.</p>
-  <p class="updated">Aggiornato il 29 dicembre 2026</p>
+  <p class="updated">Aggiornato il 30 dicembre 2026</p>
 </div></header>
 <main class="wrap narrow doc">
 <section>
@@ -239,7 +239,23 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
 <li><strong>Cosa vedono gli altri:</strong> l'elemento, il suo nome, la sua frase e il tuo nickname.</li>
 <li><strong>Il tuo profilo:</strong> il server conserva un'impronta della chiave del tuo profilo, per riconoscere i tuoi invii. La chiave resta sul tuo Mac.</li>
 <li><strong>Aggiungere o segnalare un elemento:</strong> il server aggiunge 1 a un totale. Non conserva chi l'ha fatto.</li>
+<li><strong>Le tue immagini:</strong> le immagini che scegli per un'estensione restano sul tuo Mac, a meno che tu non chieda di allegarle. In quel caso luogo e data vengono tolti prima dell'invio.</li>
+<li><strong>Un aiuto per la revisione:</strong> ChatGPT (OpenAI) può aiutare il creatore di Dormer a revisionare un elemento. Riceve il nome, la frase e il contenuto, mai il tuo nickname, il tuo profilo o le tue immagini. Se scrivi il tuo vero nome nel codice dell'elemento, viene inviato anche quello.</li>
+<li><strong>Remix:</strong> se lo permetti, gli altri possono fare la loro versione del tuo elemento. Mostra il tuo nickname. Se ritiri l'originale, il tuo nickname viene cancellato anche da quelle versioni.</li>
+<li><strong>Segnalare un problema all'autore:</strong> solo se fai clic, il server aggiunge 1 a un totale per quella versione e quel tipo di problema. Non conserva chi l'ha fatto.</li>
 <li><strong>Ritirare un elemento:</strong> il contenuto, la frase e il tuo nickname vengono cancellati dal server. Se è stato online, il nome, il simbolo e l'impronta restano, per poterlo bloccare in caso di pericolo. Chi l'ha già aggiunto conserva la sua copia.</li>
+<li><strong>Dove:</strong> un servizio ospitato da Cloudflare. Il tuo indirizzo IP serve solo a limitare il numero di richieste al minuto. Non viene conservato.</li>
+</ul>
+
+<h2 id="shared-lists">Le liste condivise (facoltative)</h2>
+<p>Non parte nulla finché non inviti qualcuno o non accetti un invito.</p>
+<ul>
+<li><strong>Cosa parte:</strong> le voci di questa lista, il titolo, i nomi che avete scritto e i vostri messaggini. Vengono cifrati sul tuo Mac prima dell'invio, e il server non ha la chiave. Nient'altro del tuo Mac viene condiviso.</li>
+<li><strong>Cosa vede il server:</strong> quante persone condividono la lista, quando i loro Mac sono collegati e quando cambia qualcosa. Non quello che c'è scritto.</li>
+<li><strong>Cosa vedono gli altri:</strong> la lista, il tuo nome, i tuoi messaggini e se il tuo Mac è collegato.</li>
+<li><strong>Per quanto tempo:</strong> un invito dura due giorni e vale una sola volta. Un messaggino viene cancellato dal server appena ricevuto, o dopo 30 giorni. Una lista che nessuno apre più viene cancellata dal server dopo 90 giorni.</li>
+<li><strong>Interrompere:</strong> se chi ha iniziato la condivisione la interrompe, tutto viene cancellato dal server. Se esci, il tuo posto viene cancellato. Ognuno conserva la sua copia sul proprio Mac.</li>
+<li><strong>Il link d'invito:</strong> contiene la chiave. Invialo solo alla persona che inviti.</li>
 <li><strong>Dove:</strong> un servizio ospitato da Cloudflare. Il tuo indirizzo IP serve solo a limitare il numero di richieste al minuto. Non viene conservato.</li>
 </ul>
 

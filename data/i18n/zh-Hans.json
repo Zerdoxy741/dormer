@@ -4875,5 +4875,18 @@
  "site.blog-snap-windows-mac.7e40b80c7c": "<a href=\"https://support.apple.com/guide/mac-help/mchl9674d0b0/mac\">Mac 窗口平铺图标与快捷键（Apple 支持）</a>",
  "site.blog-snap-windows-mac.1248bf901b": "<a href=\"https://support.apple.com/en-gb/guide/mac-help/mchl118087b0/mac\">在 Mac 上更改窗口平铺设置（Apple 支持）</a>",
  "site.blog-snap-windows-mac.c250e68cd7": "<a href=\"https://github.com/rxhanson/Rectangle\">Rectangle, GitHub</a>",
- "site.blog-snap-windows-mac.c965e0ef59": "<a href=\"https://magnet.crowdcafe.com/\">Magnet, CrowdCafé</a>"
+ "site.blog-snap-windows-mac.c965e0ef59": "<a href=\"https://magnet.crowdcafe.com/\">Magnet, CrowdCafé</a>",
+ "site.privacy.8eca1c0740": "更新于 2026年12月30日",
+ "site.privacy.5a87681839": "<strong>你的图片：</strong>你为扩展选择的图片会留在你的 Mac 上，除非你要求附上它们。附上时，地点和日期会在发送前移除。",
+ "site.privacy.8721c02b5b": "<strong>协助审核：</strong>ChatGPT（OpenAI）可以协助 Dormer 的开发者审核项目。它会收到名称、一句话介绍和内容，绝不会收到你的昵称、个人资料或图片。如果你在项目代码中写了真实姓名，它也会一并发送。",
+ "site.privacy.406e279f0f": "<strong>改编：</strong>如果你允许，其他人可以制作你的项目的改编版，其中会显示你的昵称。如果你撤回原作，这些版本中的昵称也会删除。",
+ "site.privacy.965b378594": "<strong>向作者反馈故障：</strong>只有在你点击时，服务器才会将该版本、该类故障的总数加 1，不会保存是谁操作的。",
+ "site.privacy.ec85ad05e8": "共享列表（可选）",
+ "site.privacy.26b3492429": "在你邀请他人或接受邀请之前，不会发送任何内容。",
+ "site.privacy.378950aec2": "<strong>会发送的内容：</strong>此列表的条目、标题、你们输入的名字和你们的小留言。它们在发送前会在你的 Mac 上加密，服务器没有密钥。你的 Mac 上的其他内容都不会共享。",
+ "site.privacy.a76afc8f33": "<strong>服务器能看到的内容：</strong>有多少人共享此列表、他们的 Mac 何时连接，以及何时有变动。看不到写了什么。",
+ "site.privacy.a449e0b881": "<strong>其他人能看到的内容：</strong>列表、你的名字、你的小留言，以及你的 Mac 是否已连接。",
+ "site.privacy.8e38950097": "<strong>保留多久：</strong>邀请有效期为两天，只能使用一次。小留言在送达后立即从服务器删除，或在 30 天后删除。无人再打开的列表会在 90 天后从服务器删除。",
+ "site.privacy.e017c4b843": "<strong>停止共享：</strong>如果发起共享的人停止共享，服务器上的所有内容都会删除。如果你退出，你的位置会删除。每个人都会在自己的 Mac 上保留副本。",
+ "site.privacy.0558ca1de2": "<strong>邀请链接：</strong>其中包含密钥。请只发送给你邀请的人。"
 }

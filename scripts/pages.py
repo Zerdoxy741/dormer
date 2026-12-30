@@ -12,7 +12,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent / "docs"
 SITE = "https://dormernotch.com"
 UPDATED = {"en": "Updated November 26, 2026", "fr": "Mis à jour le 26 novembre 2026"}
-UPDATED_PRIVACY = {"en": "Updated December 29, 2026", "fr": "Mis à jour le 29 décembre 2026"}
+UPDATED_PRIVACY = {"en": "Updated December 30, 2026", "fr": "Mis à jour le 30 décembre 2026"}
 UPDATED_TERMS = {"en": "Updated December 23, 2026", "fr": "Mis à jour le 23 décembre 2026"}
 CHANGELOG_CSS = ".rel .sum code{color:var(--ink);display:block;width:fit-content;max-width:100%;box-sizing:border-box;margin-top:4px;user-select:all}"
 PRESS_CSS = """.shots{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px;margin-top:16px}
@@ -285,7 +285,23 @@ PRIVACY = {
 <li><strong>Ce que les autres voient :</strong> l'élément, son nom, sa phrase et ton pseudo.</li>
 <li><strong>Ton profil :</strong> le serveur garde une empreinte de la clé de ton profil, pour reconnaître tes envois. La clé reste sur ton Mac.</li>
 <li><strong>Ajouter ou signaler un élément :</strong> le serveur ajoute 1 à un total. Il ne garde pas qui l'a fait.</li>
+<li><strong>Tes images :</strong> les images que tu choisis pour une extension restent sur ton Mac, sauf si tu demandes à les joindre. Leur lieu et leur date sont alors retirés avant l'envoi.</li>
+<li><strong>De l'aide pour relire :</strong> ChatGPT (OpenAI) peut aider le créateur de Dormer à relire un élément. Il reçoit son nom, sa phrase et son contenu, jamais ton pseudo, ton profil ni tes images. Si tu écris ton vrai nom dans le code de l'élément, il part avec.</li>
+<li><strong>Remixer :</strong> si tu l'autorises, les autres peuvent faire leur version de ton élément. Elle affiche ton pseudo. Si tu retires l'original, ton pseudo s'efface aussi de ces versions.</li>
+<li><strong>Prévenir l'auteur d'une panne :</strong> seulement si tu cliques, le serveur ajoute 1 à un total pour cette version et ce genre de panne. Il ne garde pas qui l'a fait.</li>
 <li><strong>Retirer un élément :</strong> son contenu, sa phrase et ton pseudo sont effacés du serveur. S'il a été en ligne, son nom, son symbole et son empreinte restent, pour pouvoir le bloquer en cas de danger. Ceux qui l'ont déjà ajouté gardent leur copie.</li>
+<li><strong>Où :</strong> un service hébergé par Cloudflare. Ton adresse IP sert seulement à limiter le nombre de demandes par minute. Elle n'est pas enregistrée.</li>
+</ul>
+
+<h2 id="listes">Les listes à plusieurs (facultatif)</h2>
+<p>Rien ne part tant que tu n'invites personne et que tu n'acceptes aucune invitation.</p>
+<ul>
+<li><strong>Ce qui part :</strong> les articles de cette liste, son titre, les prénoms que vous avez écrits et vos petits mots. Ils sont chiffrés sur ton Mac avant d'être envoyés, et le serveur n'en a pas la clé. Rien d'autre de ton Mac n'est partagé.</li>
+<li><strong>Ce que le serveur voit :</strong> combien de personnes partagent la liste, quand leurs Mac sont reliés, et quand quelque chose change. Pas ce qui est écrit.</li>
+<li><strong>Ce que les autres voient :</strong> la liste, ton prénom, tes petits mots, et si ton Mac est relié.</li>
+<li><strong>Combien de temps :</strong> une invitation dure deux jours et ne sert qu'une fois. Un petit mot est effacé du serveur dès qu'il est reçu, ou après 30 jours. Une liste que plus personne n'ouvre est effacée du serveur après 90 jours.</li>
+<li><strong>Arrêter :</strong> si la personne qui a créé le partage l'arrête, tout est effacé du serveur. Si tu quittes, ta place est effacée. Chacun garde sa copie sur son Mac.</li>
+<li><strong>Le lien d'invitation :</strong> il contient la clé. Envoie-le seulement à la personne que tu invites.</li>
 <li><strong>Où :</strong> un service hébergé par Cloudflare. Ton adresse IP sert seulement à limiter le nombre de demandes par minute. Elle n'est pas enregistrée.</li>
 </ul>
 
@@ -462,7 +478,23 @@ PRIVACY = {
 <li><strong>What others see:</strong> the item, its name, its sentence and your nickname.</li>
 <li><strong>Your profile:</strong> the server keeps a fingerprint of your profile key, to recognize your submissions. The key stays on your Mac.</li>
 <li><strong>Adding or reporting an item:</strong> the server adds 1 to a total. It doesn't keep who did it.</li>
+<li><strong>Your pictures:</strong> the pictures you choose for an extension stay on your Mac, unless you ask to attach them. Their place and date are then removed before sending.</li>
+<li><strong>Help with reviewing:</strong> ChatGPT (OpenAI) can help the maker of Dormer review an item. It receives its name, its sentence and its content, never your nickname, your profile or your pictures. If you write your real name in the code of the item, it is sent too.</li>
+<li><strong>Remixing:</strong> if you allow it, others can make their own version of your item. It shows your nickname. If you withdraw the original, your nickname is erased from those versions too.</li>
+<li><strong>Telling the author about a problem:</strong> only if you click, the server adds 1 to a total for that version and that kind of problem. It doesn't keep who did it.</li>
 <li><strong>Withdrawing an item:</strong> its content, its sentence and your nickname are erased from the server. If it was online, its name, symbol and fingerprint stay, so it can be blocked if it's dangerous. People who already added it keep their copy.</li>
+<li><strong>Where:</strong> a service hosted by Cloudflare. Your IP address is only used to limit the number of requests per minute. It isn't stored.</li>
+</ul>
+
+<h2 id="shared-lists">Shared lists (optional)</h2>
+<p>Nothing is sent until you invite someone or accept an invitation.</p>
+<ul>
+<li><strong>What is sent:</strong> the items on this list, its title, the first names you typed and your little notes. They are encrypted on your Mac before being sent, and the server doesn't have the key. Nothing else on your Mac is shared.</li>
+<li><strong>What the server sees:</strong> how many people share the list, when their Macs are connected, and when something changes. Not what is written.</li>
+<li><strong>What the others see:</strong> the list, your first name, your little notes, and whether your Mac is connected.</li>
+<li><strong>How long:</strong> an invitation lasts two days and works once. A little note is erased from the server as soon as it is received, or after 30 days. A list nobody opens anymore is erased from the server after 90 days.</li>
+<li><strong>Stopping:</strong> if the person who started sharing stops it, everything is erased from the server. If you leave, your place is erased. Everyone keeps a copy on their own Mac.</li>
+<li><strong>The invitation link:</strong> it contains the key. Send it only to the person you invite.</li>
 <li><strong>Where:</strong> a service hosted by Cloudflare. Your IP address is only used to limit the number of requests per minute. It isn't stored.</li>
 </ul>
 

@@ -4875,5 +4875,18 @@
  "site.blog-snap-windows-mac.7e40b80c7c": "<a href=\"https://support.apple.com/guide/mac-help/mchl9674d0b0/mac\">Macのタイル表示のアイコンとショートカット（Appleサポート）</a>",
  "site.blog-snap-windows-mac.1248bf901b": "<a href=\"https://support.apple.com/en-gb/guide/mac-help/mchl118087b0/mac\">Macでウインドウのタイル表示設定を変更する（Appleサポート）</a>",
  "site.blog-snap-windows-mac.c250e68cd7": "<a href=\"https://github.com/rxhanson/Rectangle\">Rectangle, GitHub</a>",
- "site.blog-snap-windows-mac.c965e0ef59": "<a href=\"https://magnet.crowdcafe.com/\">Magnet, CrowdCafé</a>"
+ "site.blog-snap-windows-mac.c965e0ef59": "<a href=\"https://magnet.crowdcafe.com/\">Magnet, CrowdCafé</a>",
+ "site.privacy.8eca1c0740": "2026年12月30日更新",
+ "site.privacy.5a87681839": "<strong>あなたの画像:</strong> 拡張機能のために選んだ画像は、添付を選ばないかぎり Mac の中に残ります。添付する場合は、送信前に場所と日付を取り除きます。",
+ "site.privacy.8721c02b5b": "<strong>審査の手助け:</strong> ChatGPT（OpenAI）が、Dormer の開発者によるアイテムの確認を手伝うことがあります。受け取るのは名前、ひとこと、内容だけで、ニックネーム、プロフィール、画像は受け取りません。アイテムのコードに本名を書くと、それも送信されます。",
+ "site.privacy.406e279f0f": "<strong>リミックス:</strong> 許可すると、ほかの人があなたのアイテムをもとに自分の版を作れます。そこにはあなたのニックネームが表示されます。元のアイテムを取り下げると、その版からもニックネームが削除されます。",
+ "site.privacy.965b378594": "<strong>作者に不具合を知らせる:</strong> クリックした場合だけ、サーバーはその版とその種類の不具合の合計に 1 を足します。誰が行ったかは保存しません。",
+ "site.privacy.ec85ad05e8": "共有リスト（任意）",
+ "site.privacy.26b3492429": "誰かを招待するか、招待を受け入れるまで、何も送信されません。",
+ "site.privacy.378950aec2": "<strong>送信されるもの:</strong> このリストの項目、タイトル、入力した名前、ひとことメッセージ。送信前に Mac で暗号化され、サーバーは鍵を持ちません。Mac のほかの情報は共有されません。",
+ "site.privacy.a76afc8f33": "<strong>サーバーに見えるもの:</strong> リストを共有している人数、それぞれの Mac が接続している時間、何かが変わった時刻。書かれた内容は見えません。",
+ "site.privacy.a449e0b881": "<strong>ほかの人に見えるもの:</strong> リスト、あなたの名前、ひとことメッセージ、Mac が接続しているかどうか。",
+ "site.privacy.8e38950097": "<strong>保存期間:</strong> 招待は 2 日間有効で、1 回だけ使えます。ひとことメッセージは届いた時点か、30 日後にサーバーから削除されます。誰も開かなくなったリストは 90 日後にサーバーから削除されます。",
+ "site.privacy.e017c4b843": "<strong>やめる:</strong> 共有を始めた人がやめると、サーバーからすべて削除されます。あなたが抜けると、あなたの席が削除されます。それぞれの Mac にはコピーが残ります。",
+ "site.privacy.0558ca1de2": "<strong>招待リンク:</strong> 鍵が含まれています。招待する相手だけに送ってください。"
 }
