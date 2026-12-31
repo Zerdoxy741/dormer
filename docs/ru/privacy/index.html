@@ -29,7 +29,7 @@
 <meta property="og:site_name" content="Dormer">
 <meta property="og:locale" content="ru_RU">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Конфиденциальность: что остается на Mac · Dormer", "description": "Что Dormer, приложение для челки Mac, хранит на компьютере, что отправляет в интернет, какие разрешения просит и как работает диагностика.", "url": "https://dormernotch.com/ru/privacy/", "inLanguage": "ru", "isPartOf": {"@type": "WebSite", "name": "Dormer", "url": "https://dormernotch.com/ru/"}, "publisher": {"@type": "Organization", "name": "Dormer", "url": "https://dormernotch.com/ru/", "logo": "https://dormernotch.com/icon.png", "sameAs": ["https://github.com/Zerdoxy741/dormer", "https://github.com/Zerdoxy741/homebrew-dormer"], "email": "info@dormernotch.com"}, "dateModified": "2026-12-30"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Конфиденциальность: что остается на Mac · Dormer", "description": "Что Dormer, приложение для челки Mac, хранит на компьютере, что отправляет в интернет, какие разрешения просит и как работает диагностика.", "url": "https://dormernotch.com/ru/privacy/", "inLanguage": "ru", "isPartOf": {"@type": "WebSite", "name": "Dormer", "url": "https://dormernotch.com/ru/"}, "publisher": {"@type": "Organization", "name": "Dormer", "url": "https://dormernotch.com/ru/", "logo": "https://dormernotch.com/icon.png", "sameAs": ["https://github.com/Zerdoxy741/dormer", "https://github.com/Zerdoxy741/homebrew-dormer"], "email": "info@dormernotch.com"}, "dateModified": "2026-12-31"}</script>
 <link rel="preload" href="/fonts/young-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/figtree-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/figtree-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
@@ -104,7 +104,7 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
 <header><div class="wrap narrow">
   <h1>Конфиденциальность</h1>
   <p class="lead">Dormer хранит почти всё на твоём Mac. Здесь точно сказано, что и когда его покидает.</p>
-  <p class="updated">Обновлено 30 декабря 2026</p>
+  <p class="updated">Обновлено 31 декабря 2026</p>
 </div></header>
 <main class="wrap narrow doc">
 <section>
@@ -216,7 +216,7 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
 <p>Сначала всё выключено. Ты сам включаешь каждый вид показа в разделе «Мой дом › Видимость» и можешь выключить его в любой момент.</p>
 <ul>
 <li><strong>Показывать себя вживую:</strong> соседи видят, где гуляет твой компаньон. История перемещений не хранится. В режиме «Незаметно» тебя не видно в деревне.</li>
-<li><strong>Чем ты занят:</strong> если включить, соседи видят песню, которую ты слушаешь, что ты сосредоточен или следишь за матчем. Песня исчезает, когда воспроизведение останавливается. Если соседи слушают вместе с тобой, Dormer говорит, сколько их, но не кто они.</li>
+<li><strong>Чем ты занят:</strong> если включить, соседи видят песню, которую ты слушаешь, что ты сосредоточен или следишь за матчем. Песня исчезает, когда воспроизведение останавливается. Если соседи слушают вместе с тобой, Dormer говорит, сколько их, но не кто они. Начиная с версии 1.4 можно также согласиться на «Даже когда деревня закрыта»: тогда соседи видят это, пока Dormer работает на твоём Mac, даже если ты не открываешь деревню, а твой дом остаётся в ней, как после визита. В приватном режиме или когда Mac заблокирован, ничего не показывается. Ничего из этого не сохраняется в истории.</li>
 <li><strong>Библиотека:</strong> во время фокуса деревня видит твой псевдоним, компаньона и оставшееся время. Название задачи — никогда. Если ты гуляешь по залу, соседи видят, куда идёт твой компаньон, пока ты сидишь в библиотеке или показываешь себя вживую. Это место не сохраняется.</li>
 <li><strong>Твои фразы:</strong> перед показом их проверяет ИИ. Затем они хранятся 24 часа на случай жалобы. Фраза, на которую пожаловались, остаётся до решения создателя Dormer.</li>
 <li><strong>Гостевая книга:</strong> ИИ проверяет и переводит твою запись, затем её видит деревня, пока ты или хозяин дома её не удалите.</li>
@@ -280,7 +280,7 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
 <li><strong>Питомец (Dormer Pro):</strong> с Apple Intelligence всё происходит на твоём Mac. С Ollama или LM Studio Dormer общается только с моделью на твоём собственном Mac (127.0.0.1).</li>
 <li><strong>Установка Codex:</strong> если ты просишь Dormer установить Codex для ChatGPT, он скачивает официальную утилиту OpenAI с GitHub.</li>
 <li><strong>Счёт матчей в реальном времени (ESPN):</strong> когда ты включаешь эту функцию, Dormer запрашивает счёт, списки команд и теннисные рейтинги напрямую у <code>site.api.espn.com</code>. В запросах указаны вид спорта и лига. Dormer фильтрует результаты по твоим избранным на твоём Mac и загружает логотипы или флаги, которые идут с результатами. Учётная запись ESPN не нужна. ESPN видит публичный IP-адрес, с которого ты подключаешься. Функцию можно отключить в <strong>Настройки › Спорт › Следить за моими командами</strong>. <a href="https://support.espn.com/hc/en-us/articles/360035445411-Privacy-Policy">Политика конфиденциальности ESPN</a>.</li>
-<li><strong>Тексты песен и обложки:</strong> название песни и исполнитель отправляются на lrclib.net и в поиск iTunes от Apple, а затем, если iTunes не находит обложку, в поиск Deezer. Для музыки, которая играет в браузере, обложка загружается с сайта, где она играет.</li>
+<li><strong>Тексты песен и обложки:</strong> название песни и исполнитель отправляются на lrclib.net и в поиск iTunes от Apple, а затем, если iTunes не находит обложку, в поиск Deezer. Для музыки, которая играет в браузере, обложка загружается с сайта, где она играет. Начиная с версии 1.4, если у песни из Spotify нет обложки, Dormer запрашивает её у Spotify и отправляет только идентификатор песни.</li>
 <li><strong>Shazam:</strong> в Shazam (Apple) отправляется отпечаток звука, а не запись, чтобы распознать песню. Затем обложка найденной песни загружается с серверов Apple.</li>
 <li><strong>Вопрос Claude или ChatGPT:</strong> вопрос проходит через инструмент Claude Code или ChatGPT, установленный на твоём Mac, с твоей собственной учётной записью. Сервера Dormer посередине нет. Снимок экрана или файл прикрепляется, только если ты его добавил или включил «видеть экран».</li>
 <li><strong>Слушать вместе и делиться поблизости:</strong> Mac общаются напрямую, с шифрованием, по локальной сети или Bluetooth. Никакой сервер не используется. Mac поблизости видят имя твоего Mac, чтобы знать, кто делится.</li>

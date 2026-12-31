@@ -29,7 +29,7 @@
 <meta property="og:site_name" content="Dormer">
 <meta property="og:locale" content="ja_JP">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "プライバシー：Macに残るデータと送信されるデータ · Dormer", "description": "Macのノッチアプリ Dormer がMacに保存するもの、インターネットに送るもの、求める権限、診断のしくみを具体的に説明します。どの機能がいつ通信するのかも分かります。", "url": "https://dormernotch.com/ja/privacy/", "inLanguage": "ja", "isPartOf": {"@type": "WebSite", "name": "Dormer", "url": "https://dormernotch.com/ja/"}, "publisher": {"@type": "Organization", "name": "Dormer", "url": "https://dormernotch.com/ja/", "logo": "https://dormernotch.com/icon.png", "sameAs": ["https://github.com/Zerdoxy741/dormer", "https://github.com/Zerdoxy741/homebrew-dormer"], "email": "info@dormernotch.com"}, "dateModified": "2026-12-30"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "プライバシー：Macに残るデータと送信されるデータ · Dormer", "description": "Macのノッチアプリ Dormer がMacに保存するもの、インターネットに送るもの、求める権限、診断のしくみを具体的に説明します。どの機能がいつ通信するのかも分かります。", "url": "https://dormernotch.com/ja/privacy/", "inLanguage": "ja", "isPartOf": {"@type": "WebSite", "name": "Dormer", "url": "https://dormernotch.com/ja/"}, "publisher": {"@type": "Organization", "name": "Dormer", "url": "https://dormernotch.com/ja/", "logo": "https://dormernotch.com/icon.png", "sameAs": ["https://github.com/Zerdoxy741/dormer", "https://github.com/Zerdoxy741/homebrew-dormer"], "email": "info@dormernotch.com"}, "dateModified": "2026-12-31"}</script>
 <link rel="preload" href="/fonts/young-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/figtree-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/figtree-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
@@ -104,7 +104,7 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
 <header><div class="wrap narrow">
   <h1>プライバシー</h1>
   <p class="lead">Dormer はほとんどすべてを Mac の中に留めます。何がいつ外に出るのかを、ここに正確に書きます。</p>
-  <p class="updated">2026年12月30日更新</p>
+  <p class="updated">2026年12月31日更新</p>
 </div></header>
 <main class="wrap narrow doc">
 <section>
@@ -216,7 +216,7 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
 <p>最初はすべてオフです。共有は「自分の家 › 公開範囲」で一つずつ自分でオンにし、いつでもオフにできます。</p>
 <ul>
 <li><strong>ライブで姿を見せる:</strong> コンパニオンが散歩している場所が近所の人に見えます。移動の履歴は残りません。「非表示」にすると、村に姿は現れません。</li>
-<li><strong>していること:</strong> オンにすると、聴いている曲、集中していること、試合を見ていることが近所の人に見えます。再生が止まると曲は消えます。近所の人が一緒に聴いているとき、わかるのは人数だけで、誰かはわかりません。</li>
+<li><strong>していること:</strong> オンにすると、聴いている曲、集中していること、試合を見ていることが近所の人に見えます。再生が止まると曲は消えます。近所の人が一緒に聴いているとき、わかるのは人数だけで、誰かはわかりません。バージョン 1.4 からは「村を閉じていても」も選べます。オンにすると、村を開かなくても、Mac で Dormer が動いている間は近所の人に見え、家は村を訪れたときと同じように残ります。プライベートモード中や Mac のロック中は何も表示されません。履歴には一切残りません。</li>
 <li><strong>図書館:</strong> 集中しているあいだ、ニックネーム、コンパニオン、残り時間が村の人に見えます。タスクの名前は決して見えません。部屋を歩くと、図書館の席についているあいだ、またはライブで姿を見せているあいだ、コンパニオンの行き先が近所の人に見えます。その場所は保存されません。</li>
 <li><strong>あなたの言葉:</strong> 表示される前に AI が確認します。その後、報告があった場合に備えて 24 時間保存されます。報告された言葉は、Dormer の開発者が判断するまで残ります。</li>
 <li><strong>ゲストブック:</strong> あなたの言葉は AI が確認して翻訳し、あなたか家の主が消すまで村の人に見えます。</li>
@@ -280,7 +280,7 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
 <li><strong>ペット（Dormer Pro）:</strong> Apple Intelligenceなら、すべてMac上で行われます。OllamaやLM Studioの場合、Dormerが話すのはご自身のMac上のモデル（127.0.0.1）だけです。</li>
 <li><strong>Codexのインストール:</strong> ChatGPT用にCodexのインストールをDormerに頼むと、OpenAIの公式ツールをGitHubからダウンロードします。</li>
 <li><strong>ライブスコア（ESPN）:</strong> この機能をオンにすると、Dormer はスコア、チーム一覧、テニスのランキングを <code>site.api.espn.com</code> に直接リクエストします。リクエストにはスポーツとリーグが含まれます。Dormer は Mac 上でお気に入りに合わせて結果を絞り込み、結果に付属するロゴや旗を読み込みます。ESPN のアカウントは不要です。ESPN には接続に使うパブリック IP アドレスが見えます。この機能は <strong>設定 › スポーツ › 自分のチームを追う</strong> でオフにできます。<a href="https://support.espn.com/hc/en-us/articles/360035445411-Privacy-Policy">ESPN のプライバシーポリシー</a></li>
-<li><strong>歌詞とジャケット:</strong> 曲名とアーティスト名が lrclib.net と Apple の iTunes 検索に送られ、iTunes でジャケットが見つからない場合は Deezer の検索にも送られます。ブラウザで再生中の音楽では、ジャケットは再生しているサイトから読み込まれます。</li>
+<li><strong>歌詞とジャケット:</strong> 曲名とアーティスト名が lrclib.net と Apple の iTunes 検索に送られ、iTunes でジャケットが見つからない場合は Deezer の検索にも送られます。ブラウザで再生中の音楽では、ジャケットは再生しているサイトから読み込まれます。バージョン 1.4 からは、Spotify の曲のジャケットがない場合、Dormer は曲の識別子だけを送って Spotify に問い合わせます。</li>
 <li><strong>Shazam:</strong> 曲を認識するために、録音ではなく音の指紋が Shazam（Apple）に送られます。見つかった曲のジャケットは、そのあと Apple のサーバから読み込まれます。</li>
 <li><strong>Claude や ChatGPT への質問:</strong> 質問は、Mac にインストールされた Claude Code や ChatGPT のツールを、あなた自身のアカウントで経由します。途中に Dormer のサーバはありません。スクリーンショットやファイルは、あなたが追加したか、「画面を見る」をオンにした場合にだけ添付されます。</li>
 <li><strong>いっしょに聴く・近くに共有:</strong> Mac どうしがローカルネットワークまたは Bluetooth で、暗号化して直接通信します。サーバは使いません。近くの Mac には、だれが共有しているかわかるよう、あなたの Mac の名前が表示されます。</li>
