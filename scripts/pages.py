@@ -280,6 +280,7 @@ PRIVACY = {
 <h2 id="idees">Tes idées et commentaires (facultatif)</h2>
 <p>Si tu proposes une idée ou écris un commentaire dans les Actualités, ton texte, ton pseudo et ton compagnon sont visibles par tout le monde une fois acceptés. Un filtre automatique chez Cloudflare les lit d'abord. S'il hésite, le créateur de Dormer décide.</p>
 <p><strong>De l'aide pour relire et répondre :</strong> Claude (Anthropic) peut aider le créateur de Dormer. Il reçoit ton texte et ton pseudo, parfois avant leur publication, jamais ton adresse e-mail ni ton adresse IP. Le créateur de Dormer valide chaque décision et chaque réponse préparées avec lui.</p>
+<p><strong>Retirer un texte :</strong> si tu retires une idée ou un commentaire, il disparaît tout de suite pour tout le monde. Le serveur en garde une copie privée 30 jours au plus, puis l'efface.</p>
 
 <h2 id="atelier">L'Atelier (facultatif)</h2>
 <p>Ce que tu fabriques dans l'Atelier reste sur ton Mac tant que tu ne le partages pas.</p>
@@ -477,6 +478,7 @@ PRIVACY = {
 <h2 id="ideas">Your ideas and comments (optional)</h2>
 <p>If you suggest an idea or write a comment in News, your text, your nickname and your companion are visible to everyone once accepted. An automatic filter at Cloudflare reads them first. When it is unsure, the maker of Dormer decides.</p>
 <p><strong>Help with reviewing and replying:</strong> Claude (Anthropic) can help the maker of Dormer. It receives your text and your nickname, sometimes before they are published, never your email address or your IP address. The maker of Dormer approves every decision and every reply prepared with it.</p>
+<p><strong>Removing a text:</strong> if you remove an idea or a comment, it disappears right away for everyone. The server keeps a private copy for 30 days at most, then deletes it.</p>
 
 <h2 id="workshop">The Workshop (optional)</h2>
 <p>What you make in the Workshop stays on your Mac until you share it.</p>

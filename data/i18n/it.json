@@ -5011,5 +5011,6 @@
  "site.privacy.a34b575156": "Aggiornato il 1º gennaio 2027",
  "site.privacy.d335cc9b3d": "Le tue idee e i tuoi commenti (facoltativo)",
  "site.privacy.e6311c52a9": "Se proponi un'idea o scrivi un commento nelle Novità, tutti vedono il tuo testo, il tuo nickname e il tuo compagno una volta accettati. Prima li legge un filtro automatico presso Cloudflare. Se ha un dubbio, decide il creatore di Dormer.",
- "site.privacy.d4f6f80ca3": "<strong>Un aiuto per revisionare e rispondere:</strong> Claude (Anthropic) può aiutare il creatore di Dormer. Riceve il tuo testo e il tuo nickname, a volte prima della pubblicazione, mai il tuo indirizzo e-mail o il tuo indirizzo IP. Il creatore di Dormer approva ogni decisione e ogni risposta preparata con il suo aiuto."
+ "site.privacy.d4f6f80ca3": "<strong>Un aiuto per revisionare e rispondere:</strong> Claude (Anthropic) può aiutare il creatore di Dormer. Riceve il tuo testo e il tuo nickname, a volte prima della pubblicazione, mai il tuo indirizzo e-mail o il tuo indirizzo IP. Il creatore di Dormer approva ogni decisione e ogni risposta preparata con il suo aiuto.",
+ "site.privacy.92014c5ff9": "<strong>Ritirare un testo:</strong> se ritiri un'idea o un commento, scompare subito per tutti. Il server ne conserva una copia privata per 30 giorni al massimo, poi la cancella."
 }
