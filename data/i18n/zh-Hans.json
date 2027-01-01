@@ -4876,7 +4876,6 @@
  "site.blog-snap-windows-mac.1248bf901b": "<a href=\"https://support.apple.com/en-gb/guide/mac-help/mchl118087b0/mac\">在 Mac 上更改窗口平铺设置（Apple 支持）</a>",
  "site.blog-snap-windows-mac.c250e68cd7": "<a href=\"https://github.com/rxhanson/Rectangle\">Rectangle, GitHub</a>",
  "site.blog-snap-windows-mac.c965e0ef59": "<a href=\"https://magnet.crowdcafe.com/\">Magnet, CrowdCafé</a>",
- "site.privacy.4dd010dc38": "更新于 2026年12月31日",
  "site.privacy.5a87681839": "<strong>你的图片：</strong>你为扩展选择的图片会留在你的 Mac 上，除非你要求附上它们。附上时，地点和日期会在发送前移除。",
  "site.privacy.8721c02b5b": "<strong>协助审核：</strong>ChatGPT（OpenAI）可以协助 Dormer 的开发者审核项目。它会收到名称、一句话介绍和内容，绝不会收到你的昵称、个人资料或图片。如果你在项目代码中写了真实姓名，它也会一并发送。",
  "site.privacy.406e279f0f": "<strong>改编：</strong>如果你允许，其他人可以制作你的项目的改编版，其中会显示你的昵称。如果你撤回原作，这些版本中的昵称也会删除。",
@@ -5008,5 +5007,9 @@
  "site.blog-color-picker-mac.40a74e1a2f": "<span>© 2026 Dormer</span> <a href=\"/\">返回 Dormer</a> <a href=\"/blog/\">博客</a> <a href=\"/compare/\">对比刘海应用</a> <a href=\"/changelog/\">版本</a> <a href=\"/privacy/\">隐私</a> <a href=\"https://github.com/Zerdoxy741/dormer\">GitHub</a>",
  "site.blog.6d615df2f8": "<a href=\"/blog/color-picker-mac/\">如何在 Mac 上使用取色器并复制十六进制代码</a>",
  "site.blog.9d6385e342": "用 Mac 自带的取色器，从屏幕任意位置复制十六进制颜色代码。了解代码为何略有偏差，并比较几款免费取色 App。",
- "site.blog.950f556dee": "2027年1月1日"
+ "site.blog.950f556dee": "2027年1月1日",
+ "site.privacy.a34b575156": "更新于 2027年1月1日",
+ "site.privacy.d335cc9b3d": "你的想法和评论（可选）",
+ "site.privacy.e6311c52a9": "如果你在新闻中提出想法或发表评论，通过后，所有人都能看到你的文字、昵称和伙伴。Cloudflare 上的自动过滤器会先读取内容。如果它无法确定，就由 Dormer 的开发者决定。",
+ "site.privacy.d4f6f80ca3": "<strong>协助审核和回复：</strong>Claude（Anthropic）可以协助 Dormer 的开发者。它会收到你的文字和昵称，有时是在发布之前，但绝不会收到你的电子邮件地址或 IP 地址。借助它准备的每个决定和每条回复，都由 Dormer 的开发者批准。"
 }

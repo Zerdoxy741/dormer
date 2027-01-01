@@ -4876,7 +4876,6 @@
  "site.blog-snap-windows-mac.1248bf901b": "<a href=\"https://support.apple.com/en-gb/guide/mac-help/mchl118087b0/mac\">Modificare le impostazioni del mosaico sul Mac, Supporto Apple</a>",
  "site.blog-snap-windows-mac.c250e68cd7": "<a href=\"https://github.com/rxhanson/Rectangle\">Rectangle, GitHub</a>",
  "site.blog-snap-windows-mac.c965e0ef59": "<a href=\"https://magnet.crowdcafe.com/\">Magnet, CrowdCafé</a>",
- "site.privacy.4dd010dc38": "Aggiornato il 31 dicembre 2026",
  "site.privacy.5a87681839": "<strong>Le tue immagini:</strong> le immagini che scegli per un'estensione restano sul tuo Mac, a meno che tu non chieda di allegarle. In quel caso luogo e data vengono tolti prima dell'invio.",
  "site.privacy.8721c02b5b": "<strong>Un aiuto per la revisione:</strong> ChatGPT (OpenAI) può aiutare il creatore di Dormer a revisionare un elemento. Riceve il nome, la frase e il contenuto, mai il tuo nickname, il tuo profilo o le tue immagini. Se scrivi il tuo vero nome nel codice dell'elemento, viene inviato anche quello.",
  "site.privacy.406e279f0f": "<strong>Remix:</strong> se lo permetti, gli altri possono fare la loro versione del tuo elemento. Mostra il tuo nickname. Se ritiri l'originale, il tuo nickname viene cancellato anche da quelle versioni.",
@@ -5008,5 +5007,9 @@
  "site.blog-color-picker-mac.40a74e1a2f": "<span>© 2026 Dormer</span> <a href=\"/\">Torna a Dormer</a> <a href=\"/blog/\">Blog</a> <a href=\"/compare/\">Confronta le app per il notch</a> <a href=\"/changelog/\">Versioni</a> <a href=\"/privacy/\">Privacy</a> <a href=\"https://github.com/Zerdoxy741/dormer\">GitHub</a>",
  "site.blog.6d615df2f8": "<a href=\"/blog/color-picker-mac/\">Come usare il contagocce su Mac e copiare un codice hex</a>",
  "site.blog.9d6385e342": "Usa il contagocce del tuo Mac per copiare un codice hex da qualsiasi punto dello schermo. Correggi i codici un po' diversi e confronta le app gratuite.",
- "site.blog.950f556dee": "1° gennaio 2027"
+ "site.blog.950f556dee": "1° gennaio 2027",
+ "site.privacy.a34b575156": "Aggiornato il 1º gennaio 2027",
+ "site.privacy.d335cc9b3d": "Le tue idee e i tuoi commenti (facoltativo)",
+ "site.privacy.e6311c52a9": "Se proponi un'idea o scrivi un commento nelle Novità, tutti vedono il tuo testo, il tuo nickname e il tuo compagno una volta accettati. Prima li legge un filtro automatico presso Cloudflare. Se ha un dubbio, decide il creatore di Dormer.",
+ "site.privacy.d4f6f80ca3": "<strong>Un aiuto per revisionare e rispondere:</strong> Claude (Anthropic) può aiutare il creatore di Dormer. Riceve il tuo testo e il tuo nickname, a volte prima della pubblicazione, mai il tuo indirizzo e-mail o il tuo indirizzo IP. Il creatore di Dormer approva ogni decisione e ogni risposta preparata con il suo aiuto."
 }

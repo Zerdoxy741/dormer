@@ -12,7 +12,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent / "docs"
 SITE = "https://dormernotch.com"
 UPDATED = {"en": "Updated November 26, 2026", "fr": "Mis à jour le 26 novembre 2026"}
-UPDATED_PRIVACY = {"en": "Updated December 31, 2026", "fr": "Mis à jour le 31 décembre 2026"}
+UPDATED_PRIVACY = {"en": "Updated January 1, 2027", "fr": "Mis à jour le 1er janvier 2027"}
 UPDATED_TERMS = {"en": "Updated December 23, 2026", "fr": "Mis à jour le 23 décembre 2026"}
 CHANGELOG_CSS = ".rel .sum code{color:var(--ink);display:block;width:fit-content;max-width:100%;box-sizing:border-box;margin-top:4px;user-select:all}"
 PRESS_CSS = """.shots{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px;margin-top:16px}
@@ -277,6 +277,10 @@ PRIVACY = {
 <h2 id="sondages">Les sondages des Actualités</h2>
 <p>Rien ne part tant que tu ne votes pas. Quand tu votes, ton Mac envoie ton choix et une clé tirée au hasard, différente pour chaque sondage. Elle sert seulement à remplacer ton vote si tu changes d'avis. Le serveur garde ton choix avec cette clé, sans ton nom ni ton adresse IP. Dormer ne montre que les totaux.</p>
 
+<h2 id="idees">Tes idées et commentaires (facultatif)</h2>
+<p>Si tu proposes une idée ou écris un commentaire dans les Actualités, ton texte, ton pseudo et ton compagnon sont visibles par tout le monde une fois acceptés. Un filtre automatique chez Cloudflare les lit d'abord. S'il hésite, le créateur de Dormer décide.</p>
+<p><strong>De l'aide pour relire et répondre :</strong> Claude (Anthropic) peut aider le créateur de Dormer. Il reçoit ton texte et ton pseudo, parfois avant leur publication, jamais ton adresse e-mail ni ton adresse IP. Le créateur de Dormer valide chaque décision et chaque réponse préparées avec lui.</p>
+
 <h2 id="atelier">L'Atelier (facultatif)</h2>
 <p>Ce que tu fabriques dans l'Atelier reste sur ton Mac tant que tu ne le partages pas.</p>
 <ul>
@@ -469,6 +473,10 @@ PRIVACY = {
 
 <h2 id="polls">Polls in News</h2>
 <p>Nothing is sent until you vote. When you vote, your Mac sends your choice and a random key, different for each poll. The key is only used to replace your vote if you change your mind. The server keeps your choice with that key, without your name or your IP address. Dormer only shows totals.</p>
+
+<h2 id="ideas">Your ideas and comments (optional)</h2>
+<p>If you suggest an idea or write a comment in News, your text, your nickname and your companion are visible to everyone once accepted. An automatic filter at Cloudflare reads them first. When it is unsure, the maker of Dormer decides.</p>
+<p><strong>Help with reviewing and replying:</strong> Claude (Anthropic) can help the maker of Dormer. It receives your text and your nickname, sometimes before they are published, never your email address or your IP address. The maker of Dormer approves every decision and every reply prepared with it.</p>
 
 <h2 id="workshop">The Workshop (optional)</h2>
 <p>What you make in the Workshop stays on your Mac until you share it.</p>
