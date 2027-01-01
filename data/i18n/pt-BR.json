@@ -5012,5 +5012,5 @@
  "site.privacy.d335cc9b3d": "Suas ideias e comentários (opcional)",
  "site.privacy.e6311c52a9": "Se você sugerir uma ideia ou escrever um comentário nas Novidades, todos veem seu texto, seu apelido e seu companheiro depois de aceitos. Primeiro, um filtro automático na Cloudflare lê tudo. Se ele tiver dúvida, o criador do Dormer decide.",
  "site.privacy.d4f6f80ca3": "<strong>Ajuda para revisar e responder:</strong> o Claude (Anthropic) pode ajudar o criador do Dormer. Ele recebe seu texto e seu apelido, às vezes antes da publicação, nunca seu e-mail nem seu endereço IP. O criador do Dormer aprova cada decisão e cada resposta preparada com essa ajuda.",
- "site.privacy.92014c5ff9": "<strong>Retirar um texto:</strong> se você retirar uma ideia ou um comentário, o texto some na hora para todos. O servidor guarda uma cópia privada por no máximo 30 dias e depois a apaga."
+ "site.privacy.8086a02565": "<strong>Retirar um texto:</strong> se você retirar uma ideia ou um comentário, o texto some na hora para todos. O servidor guarda uma cópia privada por no máximo 30 dias e depois a apaga. Um texto recusado é apagado no mesmo prazo."
 }
