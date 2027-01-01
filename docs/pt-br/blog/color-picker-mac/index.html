@@ -1,0 +1,289 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Conta-gotas no Mac: copie um código hex da tela · Dormer</title>
+<meta name="description" content="Use o conta-gotas do seu Mac para copiar um código hex de qualquer ponto da tela. Corrija códigos um pouco diferentes e compare apps gratuitos.">
+<meta name="theme-color" content="#1b2147">
+<link rel="icon" href="/favicon.ico?v=3" sizes="48x48">
+<link rel="icon" href="/favicon-96.png?v=3" type="image/png" sizes="96x96">
+<link rel="icon" href="/logo.svg?v=3" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3">
+<link rel="canonical" href="https://dormernotch.com/pt-br/blog/color-picker-mac/">
+<link rel="alternate" hreflang="en" href="https://dormernotch.com/blog/color-picker-mac/">
+<link rel="alternate" hreflang="fr" href="https://dormernotch.com/fr/blog/color-picker-mac/">
+<link rel="alternate" hreflang="de" href="https://dormernotch.com/de/blog/color-picker-mac/">
+<link rel="alternate" hreflang="es" href="https://dormernotch.com/es/blog/color-picker-mac/">
+<link rel="alternate" hreflang="it" href="https://dormernotch.com/it/blog/color-picker-mac/">
+<link rel="alternate" hreflang="pt-BR" href="https://dormernotch.com/pt-br/blog/color-picker-mac/">
+<link rel="alternate" hreflang="ru" href="https://dormernotch.com/ru/blog/color-picker-mac/">
+<link rel="alternate" hreflang="ja" href="https://dormernotch.com/ja/blog/color-picker-mac/">
+<link rel="alternate" hreflang="zh-Hans" href="https://dormernotch.com/zh/blog/color-picker-mac/">
+<link rel="alternate" hreflang="hi" href="https://dormernotch.com/hi/blog/color-picker-mac/">
+<link rel="alternate" hreflang="ar" href="https://dormernotch.com/ar/blog/color-picker-mac/">
+<link rel="alternate" hreflang="x-default" href="https://dormernotch.com/blog/color-picker-mac/">
+<link rel="alternate" type="application/rss+xml" title="Blog do Dormer" href="https://dormernotch.com/blog/feed.xml">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Como usar o conta-gotas no Mac e copiar um código hex">
+<meta property="og:description" content="Use o conta-gotas do seu Mac para copiar um código hex de qualquer ponto da tela. Corrija códigos um pouco diferentes e compare apps gratuitos.">
+<meta property="og:image" content="https://dormernotch.com/blog/color-picker-mac/cover.jpg">
+<meta property="og:url" content="https://dormernotch.com/pt-br/blog/color-picker-mac/">
+<meta property="og:site_name" content="Dormer">
+<meta property="article:published_time" content="2027-01-01">
+<meta property="article:modified_time" content="2027-01-01">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Como usar o conta-gotas no Mac e copiar um código hex", "description": "Use o conta-gotas do seu Mac para copiar um código hex de qualquer ponto da tela. Corrija códigos um pouco diferentes e compare apps gratuitos.", "image": "https://dormernotch.com/blog/color-picker-mac/cover.jpg", "datePublished": "2027-01-01", "dateModified": "2027-01-01", "inLanguage": "pt-BR", "mainEntityOfPage": "https://dormernotch.com/pt-br/blog/color-picker-mac/", "author": {"@type": "Organization", "name": "Dormer", "url": "https://dormernotch.com/pt-br/"}, "publisher": {"@type": "Organization", "name": "Dormer", "logo": {"@type": "ImageObject", "url": "https://dormernotch.com/icon.png"}}}]</script>
+<link rel="preload" href="/fonts/young-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/figtree-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/figtree-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<style>@font-face {font-family: 'Young Serif';font-style: normal;font-weight: 400;font-display: swap;src: url(/fonts/young-serif-latin-400-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}@font-face {font-family: 'Young Serif';font-style: normal;font-weight: 400;font-display: swap;src: url(/fonts/young-serif-latin-ext-400-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 400;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-400-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 400;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-ext-400-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 500;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-500-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 500;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-ext-500-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 600;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-600-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 600;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-ext-600-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 700;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-700-normal.woff2) format('woff2');unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}@font-face {font-family: 'Figtree';font-style: normal;font-weight: 700;font-stretch: 100%;font-display: swap;src: url(/fonts/figtree-latin-ext-700-normal.woff2) format('woff2');unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}</style>
+<style>
+:root{--sky:#1b2147;--sky2:#141936;--deep:#0f1330;--lamp:#ffcf70;--lamp-ink:#241c33;--ink:#f3ead8;--mist:#b3b8da;--faint:#8a91bb;--line:rgba(243,234,216,.13);--line2:rgba(243,234,216,.24);--serif:"Young Serif",Georgia,serif;--sans:"Figtree",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{overflow-x:clip;background:var(--deep);scrollbar-color:#6b4a5a var(--deep)}
+body{background:linear-gradient(180deg,var(--sky) 0,var(--sky) 900px,var(--sky2) 2200px,var(--deep) 100%);color:var(--ink);font:17px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
+::selection{background:var(--lamp);color:var(--lamp-ink)}
+:focus-visible{outline:2px solid var(--lamp);outline-offset:3px;border-radius:6px}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+.narrow{max-width:820px}
+nav{position:sticky;top:0;z-index:5;background:rgba(27,33,71,.94);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:16px;height:64px}
+.brand{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-size:21px}
+.brand img{width:30px;height:30px;border-radius:8px}
+.sp{margin-left:auto}
+.lang{display:inline-block;border:1px solid var(--line2);border-radius:8px;padding:4px 9px;font-size:13px;font-weight:600;color:var(--mist)}
+.lang:hover{color:var(--ink);border-color:var(--ink)}
+.navlink{font-size:15px;font-weight:600;color:var(--mist)}
+.navlink:hover,.navlink[aria-current]{color:var(--lamp)}
+.btn{display:inline-flex;align-items:center;gap:9px;border-radius:12px;padding:14px 22px;font-weight:600;font-size:16px;background:var(--lamp);color:var(--lamp-ink);transition:background .2s,box-shadow .2s}
+.btn:hover{background:#ffdb8f;box-shadow:0 10px 28px -8px rgba(255,207,112,.55)}
+.btn.sm{padding:9px 15px;font-size:14.5px;border-radius:10px}
+header{padding:84px 0 20px}
+h1,h2{font-family:var(--serif);font-weight:400;letter-spacing:-.012em;text-wrap:balance}
+h1{font-size:clamp(38px,5.8vw,68px);line-height:1.02;max-width:16ch}
+.lead{color:var(--mist);font-size:19px;margin-top:20px;max-width:62ch}
+section{padding:56px 0}
+h2{font-size:clamp(28px,3.4vw,38px);line-height:1.12;margin-bottom:22px}
+footer{border-top:1px solid var(--line);padding:30px 0 44px;font-size:14.5px;color:var(--faint)}
+footer .wrap{display:flex;gap:20px;flex-wrap:wrap}
+footer a:hover{color:var(--ink)}
+.doc h2{margin-top:44px}.doc h2:first-child{margin-top:0}.doc h3{font-size:18px;font-weight:600;margin-top:22px}
+.doc p,.doc li{color:var(--mist);max-width:68ch}.doc p+p{margin-top:12px}.doc ul{margin:10px 0 0 22px}.doc li{margin-top:6px}
+.doc strong{color:var(--ink);font-weight:600}.doc a{text-decoration:underline;text-underline-offset:3px}.doc a:hover{color:var(--ink)}
+.doc code{font-size:14px;background:rgba(243,234,216,.08);border-radius:6px;padding:2px 6px;word-break:break-all}
+.doc pre{background:rgba(243,234,216,.06);border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-top:10px;overflow-x:auto;font-size:14px;color:var(--ink)}
+.updated{color:var(--faint);font-size:14px;margin-top:14px}
+.rel{border-top:1px solid var(--line);padding-top:22px;margin-top:26px}.rel:first-of-type{border-top:0;margin-top:0;padding-top:0}
+.rel h3{margin-top:0;font-family:var(--serif);font-weight:400;font-size:24px}.rel .when{color:var(--faint);font-size:14px;margin-top:2px}
+.rel h4{margin:18px 0 6px;font-size:16px;font-weight:600;color:var(--lamp)}
+.rel .sum{color:var(--faint);font-size:13.5px;margin-top:10px}
+@media (max-width:640px){header{padding-top:56px}.wrap{padding:0 18px}.brand span{display:none}nav .wrap{gap:12px}}
+.doc h2{scroll-margin-top:80px}.doc ol{margin:10px 0 0 22px}.doc ol li{padding-left:4px}
+.doc figure{margin:28px 0 0}.doc figure img,.cover img{display:block;width:100%;height:auto;border-radius:14px;border:1px solid var(--line)}
+.cover{margin:26px 0 8px}.byline{color:var(--faint);font-size:14px;margin-top:14px}
+.cta{margin-top:44px;padding:22px 24px;border:1px solid var(--line);border-radius:14px;background:rgba(243,234,216,.04)}
+.cta p{margin:0}.cta a.btn{display:inline-block;margin-top:14px;background:var(--lamp,#ffcf70);color:#1b2147;font-weight:600;
+text-decoration:none;padding:10px 18px;border-radius:10px}.cta a.btn:hover{color:#1b2147;filter:brightness(1.05)}
+.posts{list-style:none;margin:0!important;padding:0}.posts li{border-top:1px solid var(--line);padding:22px 0;margin:0!important;max-width:none}
+.posts li:first-child{border-top:0;padding-top:0}.posts a{text-decoration:none!important;color:var(--ink);font-family:var(--serif);font-size:24px;line-height:1.25}
+.doc table{width:100%;border-collapse:collapse;margin-top:18px;font-size:15px}.doc th,.doc td{text-align:left;vertical-align:top;padding:10px 12px;border-bottom:1px solid var(--line)}
+.doc th{color:var(--ink);font-weight:600;border-bottom-color:var(--line2)}.doc .tbl{overflow-x:auto}
+.posts a:hover{text-decoration:underline!important}.posts p{margin-top:6px}.posts .when{color:var(--faint);font-size:14px;margin-top:6px}
+</style>
+<style id="lm-css">
+.lm{position:relative;font-size:13px;font-family:inherit}
+.lm summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:7px;border:1px solid var(--line2,rgba(243,234,216,.24));border-radius:8px;padding:4px 9px;font-weight:600;color:var(--mist,#b3b8da);user-select:none}
+.lm summary::-webkit-details-marker{display:none}
+.lm summary::after{content:"";width:5px;height:5px;border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(45deg) translateY(-2px)}
+.lm summary:hover,.lm[open] summary{color:var(--ink,#f3ead8);border-color:var(--ink,#f3ead8)}
+.lm ul{position:absolute;inset-inline-end:0;top:calc(100% + 8px);z-index:80;list-style:none;margin:0;padding:6px;min-width:200px;max-height:75vh;overflow:auto;background:#141936;border:1px solid var(--line2,rgba(243,234,216,.24));border-radius:12px;box-shadow:0 14px 34px rgba(0,0,0,.45)}
+.lm li{margin:0;padding:0}
+.lm li a{display:block;padding:9px 12px;border-radius:8px;color:var(--ink,#f3ead8);white-space:nowrap;text-decoration:none;font-size:15px}
+.lm li a:hover,.lm li a:focus-visible{background:rgba(243,234,216,.12)}
+.lm li a[aria-current]{color:var(--lamp,#ffcf70);font-weight:600}
+.mt{max-width:1120px;margin:0 auto;padding:12px 24px}
+.mt p{margin:0;padding:10px 14px;border:1px solid var(--line2,rgba(243,234,216,.24));border-inline-start:4px solid var(--lamp,#ffcf70);border-radius:10px;background:rgba(255,207,112,.1);color:var(--ink,#f3ead8);font-size:15px;line-height:1.5}
+.mt a{text-decoration:underline;text-underline-offset:3px}
+</style>
+<script>document.addEventListener('keydown',function(e){if(e.key==='Escape'){var m=document.querySelector('.lm[open]');if(m){m.open=false;m.querySelector('summary').focus()}}});
+document.addEventListener('click',function(e){var m=document.querySelector('.lm[open]');if(m&&!m.contains(e.target))m.open=false});</script>
+<style id="lx">html:lang(de) body,html:lang(ru) body,html:lang(hi) body{overflow-wrap:break-word;hyphens:auto}html:lang(de) :is(h1,h2,h3,h4,.btn,.card,li,td,th),html:lang(ru) :is(h1,h2,h3,h4,.btn,.card,li,td,th),html:lang(hi) :is(h1,h2,h3,h4,.btn,.card,li,td,th){overflow-wrap:break-word;hyphens:auto;min-width:0}html:lang(de) h1,html:lang(ru) h1,html:lang(de) h2,html:lang(ru) h2{font-size-adjust:none}</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "pt-BR", "mainEntity": [{"@type": "Question", "name": "O Mac tem um conta-gotas integrado?", "acceptedAnswer": {"@type": "Answer", "text": "Sim. O Medidor de Cor Digital fica na pasta Utilitários dentro de Aplicativos. A janela Cores de apps como o Editor de Texto e o Pages também tem um conta-gotas."}}, {"@type": "Question", "name": "Existe um atalho de teclado para o conta-gotas no Mac?", "acceptedAnswer": {"@type": "Answer", "text": "O macOS não tem um atalho que abra o Medidor de Cor Digital de qualquer lugar. Pressione Command-Espaço, digite o nome e pressione Return. Com o app aberto, Shift-Command-C copia a cor."}}, {"@type": "Question", "name": "Como obter o código hex de uma imagem no Mac?", "acceptedAnswer": {"@type": "Answer", "text": "Abra a imagem na Pré-Visualização, amplie e aponte para a cor com o Medidor de Cor Digital em hexadecimal. Qualquer conta-gotas funciona com uma imagem, porque lê a tela."}}, {"@type": "Question", "name": "A lupa do macOS pode mostrar o valor da cor?", "acceptedAnswer": {"@type": "Answer", "text": "Sim. Segundo o desenvolvedor do System Color Picker, pressionar Espaço com a lupa aberta mostra os valores RGB. Ela não mostra o hex."}}, {"@type": "Question", "name": "Por que o Medidor de Cor Digital mostra números em vez de hex?", "acceptedAnswer": {"@type": "Answer", "text": "Ele mostra valores decimais por padrão. Escolha Visualizar, Mostrar Valores e depois como Hexadecimais."}}]}</script>
+</head>
+<body>
+<style>#launchbar a{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:6px 14px;background:#ffcf70;color:#241c33;text-align:center;padding:14px 18px;font:500 17px/1.45 "Figtree",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;text-decoration:none}#launchbar strong{white-space:nowrap;text-decoration:underline;text-underline-offset:4px}.opct{display:inline-block;background:#241c33;color:#ffcf70;border-radius:8px;padding:3px 10px;font-weight:700;white-space:nowrap}.ocode{display:inline-block;border:1.5px dashed currentColor;border-radius:7px;padding:0 8px;letter-spacing:.04em}@media(max-width:640px){#launchbar a{display:block;font-size:15.5px;line-height:30px;padding:8px 12px}#launchbar .opct,#launchbar .ocode{line-height:22px}#launchbar .opct{padding:0 8px;margin-inline-end:6px}#launchbar strong{display:none}}</style><div id="launchbar" data-offer><a href="/pt-br/#pricing"><span class="opct">-25%</span><span class="otext">Dormer Pro por <b class="op">€14,99</b> com o código <b class="ocode">NEWYEAR</b> até 2 de janeiro de 2027</span> <strong>Ver a oferta →</strong></a></div><script data-bar>(function(){var n=Date.now();if(n>=Date.parse('2026-12-27T00:00:00')&&n<=Date.parse('2027-01-02T23:59:59'))return;document.querySelectorAll('[data-offer]').forEach(function(e){e.remove()});document.querySelectorAll('[data-regular]').forEach(function(e){e.hidden=false})})()</script>
+<nav><div class="wrap">
+  <a class="brand" href="/pt-br/" aria-label="Dormer"><img src="/icon-64.png?v=2" alt="Dormer logo" width="32" height="32"><span>Dormer</span></a> <span class="sp"></span> <details class="lm"><summary aria-label="Idioma: Português (Brasil)">PT</summary><ul><li><a href="/pt-br/blog/color-picker-mac/" lang="en" hreflang="en" onclick="try{localStorage.setItem('lang','en')}catch(e){}">English</a></li><li><a href="/fr/blog/color-picker-mac/" lang="fr" hreflang="fr" onclick="try{localStorage.setItem('lang','fr')}catch(e){}">Français</a></li><li><a href="/de/blog/color-picker-mac/" lang="de" hreflang="de" onclick="try{localStorage.setItem('lang','de')}catch(e){}">Deutsch</a></li><li><a href="/es/blog/color-picker-mac/" lang="es" hreflang="es" onclick="try{localStorage.setItem('lang','es')}catch(e){}">Español</a></li><li><a href="/it/blog/color-picker-mac/" lang="it" hreflang="it" onclick="try{localStorage.setItem('lang','it')}catch(e){}">Italiano</a></li><li><a href="/pt-br/blog/color-picker-mac/" lang="pt-BR" hreflang="pt-BR" aria-current="true" onclick="try{localStorage.setItem('lang','pt-BR')}catch(e){}">Português (Brasil)</a></li><li><a href="/ru/blog/color-picker-mac/" lang="ru" hreflang="ru" onclick="try{localStorage.setItem('lang','ru')}catch(e){}">Русский</a></li><li><a href="/ja/blog/color-picker-mac/" lang="ja" hreflang="ja" onclick="try{localStorage.setItem('lang','ja')}catch(e){}">日本語</a></li><li><a href="/zh/blog/color-picker-mac/" lang="zh-Hans" hreflang="zh-Hans" onclick="try{localStorage.setItem('lang','zh-Hans')}catch(e){}">简体中文</a></li><li><a href="/hi/blog/color-picker-mac/" lang="hi" hreflang="hi" onclick="try{localStorage.setItem('lang','hi')}catch(e){}">हिन्दी</a></li><li><a href="/ar/blog/color-picker-mac/" lang="ar" hreflang="ar" onclick="try{localStorage.setItem('lang','ar')}catch(e){}">العربية</a></li></ul></details> <a class="navlink" href="/pt-br/blog/">Blog</a> <a class="navlink" href="/pt-br/">Início</a>
+</div></nav>
+<header><div class="wrap narrow">
+  <h1>Como usar o conta-gotas no Mac e copiar um código hex</h1>
+  <p class="byline">Pela equipe do Dormer · <time datetime="2027-01-01">1 de janeiro de 2027</time></p>
+  <figure class="cover"><img src="/blog/color-picker-mac/cover.jpg" alt="Um conta-gotas gigante pega uma cor âmbar de uma imagem na tela, ao lado de uma fileira de amostras de cor" width="1260" height="720" fetchpriority="high"></figure>
+</div></header>
+<main class="wrap narrow doc">
+<section>
+<p>Seu Mac já vem com um conta-gotas. Ele se chama Medidor de Cor Digital e mostra o valor de qualquer cor na tela, em RGB ou hexadecimal. Este guia explica como copiar um código hex com ele, por que o código às vezes sai um pouco diferente e quando outro conta-gotas para Mac economiza seu tempo.</p>
+
+<h2 id="tldr">Resumo</h2>
+<ul>
+<li>Abra o Medidor de Cor Digital, na pasta Utilitários dentro de Aplicativos.</li>
+<li>Escolha Visualizar, Mostrar Valores, como Hexadecimais e depois “Exibir em sRGB” no menu local.</li>
+<li>Aponte para uma cor e pressione Shift-Command-C para copiar o código.</li>
+<li>No Editor de Texto, no Pages e em muitos outros apps, a janela Cores também tem um conta-gotas.</li>
+<li>O Pika é gratuito e de código aberto. O Dormer, nosso app, tem um conta-gotas gratuito que copia o código com um clique.</li>
+</ul>
+<h2 id="table-of-contents">Índice</h2>
+<ul>
+<li><a href="#built-in">Como usar o conta-gotas integrado do Mac?</a></li>
+<li><a href="#colors-window">Como pegar uma cor dentro de um app?</a></li>
+<li><a href="#wrong-color">Por que o código hex é diferente da cor original?</a></li>
+<li><a href="#formats">É melhor copiar HEX, RGB ou HSL?</a></li>
+<li><a href="#apps">Qual app de conta-gotas usar no Mac?</a></li>
+<li><a href="#dormer">Como funciona o conta-gotas do Dormer?</a></li>
+<li><a href="#faq">Perguntas frequentes</a></li>
+<li><a href="#sources">Fontes</a></li>
+</ul>
+
+<h2 id="built-in">Como usar o conta-gotas integrado do Mac?</h2>
+<p>A Apple descreve o app no <a href="https://support.apple.com/guide/digital-color-meter/welcome/mac">guia do Medidor de Cor Digital</a>. Para obter um código hex:</p>
+<ol>
+<li>Pressione Command-Espaço, digite “Medidor de Cor Digital” e pressione Return.</li>
+<li>Na barra de menus, escolha Visualizar, depois Mostrar Valores, depois como Hexadecimais. Sem essa mudança, o app mostra números decimais.</li>
+<li>No menu local da janela, escolha “Exibir em sRGB”.</li>
+<li>Coloque o cursor sobre a cor. A janela mostra uma visão ampliada e os valores.</li>
+<li>Pressione Shift-Command-C para copiar a cor como texto.</li>
+</ol>
+<p>Dois ajustes ajudam com detalhes pequenos. Arraste o controle Tamanho da Abertura para a esquerda para ler um único pixel, porque uma abertura maior dá a média de vários pixels. Pressione Command-L para bloquear a posição, e os valores não mudam quando você move o cursor.</p>
+
+<figure><img src="/blog/color-picker-mac/loupe.jpg" alt="Uma lupa amplia os pixels de uma imagem, com um pixel selecionado e sua cor mostrada num cartão" width="1600" height="900" loading="lazy" decoding="async"></figure>
+
+<h2 id="colors-window">Como pegar uma cor dentro de um app?</h2>
+<p>Muitos apps do Mac compartilham a mesma janela Cores. A Apple explica como abri-la em <a href="https://support.apple.com/guide/mac-help/use-colors-in-documents-on-mac-mchlp1190/mac">Usar cores em documentos no Mac</a>. Use-a quando quiser aplicar uma cor a um texto ou a uma forma.</p>
+<ol>
+<li>No Editor de Texto ou no Pages, pressione Shift-Command-C para abrir a janela Cores.</li>
+<li>Clique no conta-gotas na parte inferior da janela e depois em uma cor em qualquer lugar da tela.</li>
+<li>Para ler o código, clique no botão Controles de Cor no topo e escolha Controles RGB. O código hex fica no campo abaixo dos controles.</li>
+</ol>
+<p>Você também pode arrastar a cor para um dos quadrados vazios na parte inferior da janela. Ela fica ali para a próxima vez, em todos os apps que usam a janela Cores.</p>
+
+<h2 id="wrong-color">Por que o código hex é diferente da cor original?</h2>
+<p>Você pega a cor de um botão num site e o código fica a alguns dígitos do que está no CSS. A causa mais comum é o espaço de cor.</p>
+<p>Um espaço de cor diz a que cor real um conjunto de números corresponde. A maioria das cores escritas para a web está em sRGB. A tela de um MacBook recente mostra mais cores que o sRGB, então o macOS converte os números antes de exibi-los. Com “Exibir valores nativos”, o Medidor de Cor Digital dá os números convertidos. Escolha “Exibir em sRGB” para obter números próprios para a web.</p>
+<p>Se o código ainda não bater, confira estes pontos:</p>
+<ul>
+<li><strong>Transparência.</strong> Um conta-gotas lê o resultado final na tela. Um azul meio transparente sobre branco dá um azul-claro.</li>
+<li><strong>Bordas suaves.</strong> As bordas de letras e ícones contêm tons intermediários. Mire no meio da forma.</li>
+<li><strong>Fotos.</strong> Dois pixels vizinhos raramente têm a mesma cor. Use uma abertura maior para obter uma média.</li>
+<li><strong>O navegador.</strong> Num site em que você trabalha, o inspetor do navegador mostra o valor exato escrito no CSS.</li>
+</ul>
+
+<h2 id="formats">É melhor copiar HEX, RGB ou HSL?</h2>
+<p>Os três podem descrever a mesma cor. Este é o âmbar da imagem acima, escrito de quatro formas:</p>
+
+<div class="tbl"><table>
+<thead><tr><th>Formato</th><th>Exemplo</th><th>Bom para</th></tr></thead>
+<tbody>
+<tr><td>HEX</td><td><code>#F2BD55</code></td><td>Sites, Figma, Canva e a maioria dos apps de design</td></tr>
+<tr><td>RGB</td><td><code>rgb(242, 189, 85)</code></td><td>CSS, apresentações e apps de escritório que pedem três números</td></tr>
+<tr><td>HSL</td><td><code>hsl(40, 86%, 64%)</code></td><td>Criar uma versão mais clara ou mais escura de uma cor em CSS</td></tr>
+<tr><td>SwiftUI</td><td><code>Color(red: 0.949, green: 0.741, blue: 0.333)</code></td><td>Apps para Mac e iPhone escritos em Swift</td></tr>
+</tbody></table></div>
+
+<p>Se não souber qual escolher, use HEX. É curto, e quase toda ferramenta de design aceita.</p>
+
+<h2 id="apps">Qual app de conta-gotas usar no Mac?</h2>
+<p>O Medidor de Cor Digital basta se você precisa de uma cor de vez em quando. Um app ajuda se você faz isso todo dia: você pula os ajustes e reencontra as cores anteriores. Lemos as páginas dos desenvolvedores em 1º de janeiro de 2027. Nós fazemos o Dormer e não testamos os outros apps.</p>
+
+<div class="tbl"><table>
+<thead><tr><th>App</th><th>Formatos</th><th>O que acrescenta</th><th>Preço</th></tr></thead>
+<tbody>
+<tr><td>Medidor de Cor Digital</td><td>RGB em decimal, hexadecimal ou porcentagem</td><td>Média de uma área, vários espaços de cor</td><td>Incluído no macOS</td></tr>
+<tr><td><a href="https://superhighfives.com/pika">Pika</a></td><td>Oito, incluindo Hex, HSL e OKLCH</td><td>Histórico de cores, verificação de contraste entre duas cores</td><td>Gratuito no site, macOS 14 ou posterior</td></tr>
+<tr><td><a href="https://sindresorhus.com/system-color-picker">System Color Picker</a></td><td>Sete, incluindo Hex, OKLCH e CMYK</td><td>Paletas, ações do Atalhos, barra de menus</td><td>US$ 4 uma única vez, macOS 26.4 ou posterior</td></tr>
+<tr><td><a href="/pt-br/">Dormer</a></td><td>HEX, RGB, HSL, SwiftUI</td><td>Código copiado no clique, cores guardadas no histórico da área de transferência</td><td>Conta-gotas gratuito</td></tr>
+</tbody></table></div>
+
+<p>O Pika é uma boa primeira escolha para design, sobretudo se você verifica se um texto fica legível sobre o fundo. O System Color Picker serve para quem usa CMYK ou monta as próprias paletas. O Dormer faz sentido se você quer um conta-gotas rápido junto das outras ferramentas do notch. Ele não tem paletas nem verificação de contraste.</p>
+
+<h2 id="dormer">Como funciona o conta-gotas do Dormer?</h2>
+<p>O Dormer coloca pequenas ferramentas no notch do MacBook, e o conta-gotas é uma delas. Ele usa a lupa que vem com o macOS.</p>
+<ol>
+<li>Abra o notch e vá à aba Ferramentas, depois Tela.</li>
+<li>Clique em Conta-gotas. O notch se fecha e uma lupa segue o cursor.</li>
+<li>Clique na cor que você quer.</li>
+</ol>
+<p>O código já está na área de transferência. O Dormer o mostra por um instante abaixo do notch, com um ícone da cor escolhida. Você também pode pressionar Control-Option-Espaço para abrir a paleta de comandos, digitar “conta-gotas” e pressionar Return.</p>
+
+<figure><img src="/blog/color-picker-mac/notch-color.jpg" alt="Um MacBook com cartões de cor no notch aberto e um conta-gotas que pega um âmbar de uma imagem na tela" width="1600" height="900" loading="lazy" decoding="async"></figure>
+
+<h3>Escolha o formato uma vez só</h3>
+<p>Nos Ajustes, vá a Transferência e procure Conta-gotas. “Formato do código copiado” oferece HEX, RGB, HSL e SwiftUI. O Dormer passa a copiar todas as cores assim. Os valores estão em sRGB, adequados para a web.</p>
+
+<h3>Reencontre uma cor que você já pegou</h3>
+<p>Cada cor vai para o histórico da área de transferência, como um cartão preenchido com essa cor. Clique no cartão com o botão direito para copiar a mesma cor em outro formato. Isso também funciona com um código de cor copiado de um site ou de uma mensagem. Por padrão, o Dormer esquece o histórico quando você encerra o app. Nosso guia do <a href="/pt-br/blog/copy-paste-history-mac/">histórico da área de transferência no Mac</a> explica o que é guardado.</p>
+
+<h3>O que saber antes de instalar</h3>
+<ul>
+<li>O conta-gotas é gratuito. O Dormer Pro (€19,99, pagamento único) acrescenta outras funções, e você não precisa dele aqui.</li>
+<li>O Dormer precisa do macOS 14.2 ou posterior e de um Mac com chip da Apple.</li>
+<li>Para ler a cor média de uma área, use o Medidor de Cor Digital.</li>
+</ul>
+<p>Se você captura a tela com frequência no trabalho, leia nosso guia de <a href="/pt-br/blog/scrolling-screenshot-mac/">captura de tela com rolagem no Mac</a>.</p>
+
+<h2 id="faq">Perguntas frequentes</h2>
+<h3>O Mac tem um conta-gotas integrado?</h3>
+<p>Sim. O Medidor de Cor Digital fica na pasta Utilitários dentro de Aplicativos. A janela Cores de apps como o Editor de Texto e o Pages também tem um conta-gotas.</p>
+<h3>Existe um atalho de teclado para o conta-gotas no Mac?</h3>
+<p>O macOS não tem um atalho que abra o Medidor de Cor Digital de qualquer lugar. Pressione Command-Espaço, digite o nome e pressione Return. Com o app aberto, Shift-Command-C copia a cor.</p>
+<h3>Como obter o código hex de uma imagem no Mac?</h3>
+<p>Abra a imagem na Pré-Visualização, amplie e aponte para a cor com o Medidor de Cor Digital em hexadecimal. Qualquer conta-gotas funciona com uma imagem, porque lê a tela.</p>
+<h3>A lupa do macOS pode mostrar o valor da cor?</h3>
+<p>Sim. Segundo o desenvolvedor do System Color Picker, pressionar Espaço com a lupa aberta mostra os valores RGB. Ela não mostra o hex.</p>
+<h3>Por que o Medidor de Cor Digital mostra números em vez de hex?</h3>
+<p>Ele mostra valores decimais por padrão. Escolha Visualizar, Mostrar Valores e depois como Hexadecimais.</p>
+
+<h2 id="sources">Fontes</h2>
+<ul>
+<li><a href="https://support.apple.com/guide/digital-color-meter/welcome/mac">Manual do Medidor de Cor Digital, Suporte da Apple</a></li>
+<li><a href="https://support.apple.com/guide/mac-help/use-colors-in-documents-on-mac-mchlp1190/mac">Usar cores em documentos no Mac, Suporte da Apple</a></li>
+<li><a href="https://superhighfives.com/pika">Pika, Super High Fives</a></li>
+<li><a href="https://sindresorhus.com/system-color-picker">System Color Picker, Sindre Sorhus</a></li>
+</ul>
+<h2 id="related">Guias relacionados</h2>
+<ul>
+<li><a href="/pt-br/blog/snap-windows-mac/">Como encaixar janelas no Mac</a></li>
+<li><a href="/pt-br/blog/scrolling-screenshot-mac/">Como fazer uma captura de tela com rolagem no Mac</a></li>
+<li><a href="/pt-br/blog/keep-mac-awake/">Como impedir o repouso do Mac: Ajustes, Terminal e apps</a></li>
+<li><a href="/pt-br/blog/clean-mac-keyboard/">Como limpar o teclado do Mac sem digitar bobagens</a></li>
+<li><a href="/pt-br/blog/calls-mac-notch/">Ligações no Mac: como atender o iPhone pelo notch</a></li>
+<li><a href="/pt-br/blog/copy-multiple-items-mac/">Como copiar vários itens no Mac e colar em ordem</a></li>
+<li><a href="/pt-br/blog/mac-menu-bar-productivity-apps/">Apps de produtividade para a barra de menus do Mac: 8 opções por uso</a></li>
+<li><a href="/pt-br/blog/mac-notch-music-player/">Player de música no notch do Mac: 5 apps comparados e como configurar</a></li>
+<li><a href="/pt-br/blog/verification-codes-mac/">Códigos de verificação no Mac: preencher, copiar e resolver problemas</a></li>
+<li><a href="/pt-br/blog/ai-assistant-sees-screen-mac/">Assistente de IA que vê sua tela no Mac: 5 opções</a></li>
+<li><a href="/pt-br/blog/reply-to-messages-mac/">Como responder mensagens no Mac: 4 maneiras</a></li>
+<li><a href="/pt-br/blog/hide-the-notch-mac/">Como esconder o notch no Mac: 5 jeitos que funcionam</a></li>
+<li><a href="/pt-br/blog/listen-together-mac/">Ouvir juntos no Mac: SharePlay, Spotify Jam e mais</a></li>
+<li><a href="/pt-br/blog/mac-weather-widget/">Widget de clima para Mac: mesa, barra de menus e notch</a></li>
+<li><a href="/pt-br/blog/mac-menu-bar-calendar/">Calendário na barra de menus do Mac: como ver seu dia num relance</a></li>
+<li><a href="/pt-br/blog/mac-desktop-pets/">Pets de mesa para Mac: apps grátis e um pet no seu notch</a></li>
+<li><a href="/pt-br/blog/mac-desktop-widgets/">Widgets na mesa do Mac: adicione e mantenha à vista</a></li>
+<li><a href="/pt-br/blog/macbook-notch-customization/">Personalizar o notch do MacBook: disposições, widgets e cores</a></li>
+<li><a href="/pt-br/blog/mac-timer-widget/">Widget de timer para Mac: a contagem sempre à vista</a></li>
+<li><a href="/pt-br/blog/mac-file-shelf-airdrop/">Prateleira de arquivos para Mac: AirDrop direto do notch</a></li>
+<li><a href="/pt-br/blog/mac-alt-tab/">Alt Tab no Mac: troque de janela como no Windows</a></li>
+<li><a href="/pt-br/blog/mac-volume-mixer/">Mixer de volume para Mac: ajuste o volume de cada app</a></li>
+<li><a href="/pt-br/blog/copy-paste-history-mac/">Histórico da área de transferência no Mac: como ver o que você copiou</a></li>
+</ul>
+
+<div class="cta"><p><strong>Experimente o Dormer grátis.</strong> Para MacBooks com chip Apple e notch, com macOS 14.2 ou posterior. O teste de 14 dias do Dormer Pro começa quando você abre o Dormer pela primeira vez. Sem conta, sem cartão.</p><a class="btn" href="/pt-br/">Baixar o Dormer</a></div>
+</section>
+</main>
+<footer><div class="wrap">
+  <span>© 2026 Dormer</span> <a href="/pt-br/">Voltar ao Dormer</a> <a href="/pt-br/blog/">Blog</a> <a href="/pt-br/compare/">Comparar apps para o notch</a> <a href="/pt-br/changelog/">Versões</a> <a href="/pt-br/privacy/">Privacidade</a> <a href="https://github.com/Zerdoxy741/dormer">GitHub</a>
+</div></footer>
+<script src="/price.js" defer></script>
+</body>
+</html>

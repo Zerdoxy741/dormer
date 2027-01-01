@@ -1,0 +1,116 @@
+<p>Your Mac has a color picker built in. It's called Digital Color Meter, and it shows the value of any color on your screen, in RGB or in hex. This guide explains how to copy a hex code with it, why the code is sometimes a little off, and when another color picker for Mac saves you time.</p>
+
+<h2 id="tldr">TL;DR</h2>
+<ul>
+<li>Open Digital Color Meter, in the Utilities folder inside Applications.</li>
+<li>Choose View, Display Values, as Hexadecimal, then pick "Display in sRGB" in the pop-up menu.</li>
+<li>Point at a color and press Shift-Command-C to copy its code.</li>
+<li>In TextEdit, Pages and many other apps, the Colors window has an eyedropper too.</li>
+<li>Pika is free and open source. Dormer, our app, has a free color picker that copies the code in one click.</li>
+</ul>
+
+<h2 id="built-in">How do you use the built-in color picker on a Mac?</h2>
+<p>Apple describes the app in its <a href="https://support.apple.com/guide/digital-color-meter/welcome/mac">Digital Color Meter guide</a>. To get a hex code:</p>
+<ol>
+<li>Press Command-Space, type "Digital Color Meter" and press Return.</li>
+<li>In the menu bar, choose View, then Display Values, then as Hexadecimal. The app shows decimal numbers until you change this.</li>
+<li>In the pop-up menu of the window, choose "Display in sRGB".</li>
+<li>Move the pointer over the color. The window shows an enlarged view and the values.</li>
+<li>Press Shift-Command-C to copy the color as text.</li>
+</ol>
+<p>Two settings help with small details. Drag the Aperture Size slider to the left to read a single pixel, because a larger aperture gives the average of several pixels. Press Command-L to lock the position, so the values stay the same when you move the pointer.</p>
+
+<figure><img src="/blog/color-picker-mac/loupe.jpg" alt="A magnifier enlarging the pixels of a picture, with one pixel selected and its color shown on a card" width="1600" height="900" loading="lazy" decoding="async"></figure>
+
+<h2 id="colors-window">How do you pick a color inside an app?</h2>
+<p>Many Mac apps share the same Colors window. Apple explains how to open it in <a href="https://support.apple.com/guide/mac-help/use-colors-in-documents-on-mac-mchlp1190/mac">Use colors in documents on Mac</a>. Use it when you want to apply a color to some text or a shape.</p>
+<ol>
+<li>In TextEdit or Pages, press Shift-Command-C to open the Colors window.</li>
+<li>Click the eyedropper at the bottom of the window, then click a color anywhere on the screen.</li>
+<li>To read its code, click the Color Sliders button at the top and choose RGB Sliders. The hex code is in the field below the sliders.</li>
+</ol>
+<p>You can also drag the color to one of the empty squares at the bottom of the window. It stays there for next time, in every app that uses the Colors window.</p>
+
+<h2 id="wrong-color">Why is the hex code different from the original color?</h2>
+<p>You pick a button on a website, and the code you get is a few digits away from the one in the site's CSS. The usual cause is the color space.</p>
+<p>A color space says which real color a set of numbers stands for. Most colors written for the web are in sRGB. The screen of a recent MacBook can show more colors than sRGB, so macOS converts the numbers before it displays them. When Digital Color Meter is set to "Display native values", it gives you the converted numbers. Choose "Display in sRGB" to get numbers made for the web.</p>
+<p>If the code is still off, check these points:</p>
+<ul>
+<li><strong>Transparency.</strong> A color picker reads the final result on the screen. A half-transparent blue on white gives a light blue.</li>
+<li><strong>Soft edges.</strong> The edges of letters and icons contain in-between shades. Aim for the middle of the shape.</li>
+<li><strong>Photos.</strong> Two pixels side by side rarely have the same color. Use a larger aperture to get an average.</li>
+<li><strong>The browser.</strong> For a website you work on, the browser's inspector shows the exact value written in the CSS.</li>
+</ul>
+
+<h2 id="formats">Should you copy HEX, RGB or HSL?</h2>
+<p>All three can describe the same color. Here is the amber from the picture above, written four ways:</p>
+
+<div class="tbl"><table>
+<thead><tr><th>Format</th><th>Example</th><th>Good for</th></tr></thead>
+<tbody>
+<tr><td>HEX</td><td><code>#F2BD55</code></td><td>Websites, Figma, Canva, most design apps</td></tr>
+<tr><td>RGB</td><td><code>rgb(242, 189, 85)</code></td><td>CSS, slides and office apps that ask for three numbers</td></tr>
+<tr><td>HSL</td><td><code>hsl(40, 86%, 64%)</code></td><td>Making a lighter or darker version of a color in CSS</td></tr>
+<tr><td>SwiftUI</td><td><code>Color(red: 0.949, green: 0.741, blue: 0.333)</code></td><td>Apps for Mac and iPhone written in Swift</td></tr>
+</tbody></table></div>
+
+<p>If you don't know which one to take, take HEX. It's short, and almost every design tool accepts it.</p>
+
+<h2 id="apps">Which color picker app should you use on a Mac?</h2>
+<p>Digital Color Meter is enough if you need a color now and then. An app helps if you do it every day, because you can skip the setup and find your past colors again. We read the developers' pages on January 1, 2027. We make Dormer, and we didn't test the other apps.</p>
+
+<div class="tbl"><table>
+<thead><tr><th>App</th><th>Formats</th><th>What it adds</th><th>Price</th></tr></thead>
+<tbody>
+<tr><td>Digital Color Meter</td><td>RGB as decimal, hex or percentage</td><td>Average of an area, several color spaces</td><td>Included with macOS</td></tr>
+<tr><td><a href="https://superhighfives.com/pika">Pika</a></td><td>Eight, including Hex, HSL and OKLCH</td><td>Color history, contrast check between two colors</td><td>Free on its site, macOS 14 or later</td></tr>
+<tr><td><a href="https://sindresorhus.com/system-color-picker">System Color Picker</a></td><td>Seven, including Hex, OKLCH and CMYK</td><td>Palettes, Shortcuts actions, menu bar</td><td>$4 once, macOS 26.4 or later</td></tr>
+<tr><td><a href="/">Dormer</a></td><td>HEX, RGB, HSL, SwiftUI</td><td>Code copied on click, colors kept in the clipboard history</td><td>Color picker free</td></tr>
+</tbody></table></div>
+
+<p>Pika is a good first choice for design work, above all if you check that text is readable on its background. System Color Picker suits you if you use CMYK or build your own palettes. Dormer makes sense if you want a quick picker next to the other tools in your notch. It doesn't have palettes or a contrast check.</p>
+
+<h2 id="dormer">How does the color picker work in Dormer?</h2>
+<p>Dormer puts small tools in the MacBook notch, and the color picker is one of them. It uses the magnifier that comes with macOS.</p>
+<ol>
+<li>Open the notch and go to the Tools tab, then Screen.</li>
+<li>Click Color picker. The notch closes and a magnifier follows your pointer.</li>
+<li>Click the color you want.</li>
+</ol>
+<p>The code is now in your clipboard. Dormer shows it under the notch for a moment, with an icon in the color you picked. You can also press Control-Option-Space to open the command palette, type "color picker" and press Return.</p>
+
+<figure><img src="/blog/color-picker-mac/notch-color.jpg" alt="A MacBook with color cards in its open notch, and an eyedropper picking an amber from a picture on the screen" width="1600" height="900" loading="lazy" decoding="async"></figure>
+
+<h3>Choose the format once</h3>
+<p>In Settings, go to Clipboard and look for Color picker. "Copied code format" offers HEX, RGB, HSL and SwiftUI. Dormer then copies every color that way. The values are in sRGB, so they suit the web.</p>
+
+<h3>Find a color you picked earlier</h3>
+<p>Each color goes into the clipboard history, as a card filled with that color. Right-click the card to copy the same color in another format. This also works with a color code you copied from a website or a message. By default, Dormer forgets the history when you quit the app. Our guide to <a href="/blog/copy-paste-history-mac/">Mac clipboard history</a> explains what it keeps.</p>
+
+<h3>What to know before you install it</h3>
+<ul>
+<li>The color picker is free. Dormer Pro (€@PRO@, once) adds other features, and you don't need it here.</li>
+<li>Dormer needs macOS 14.2 or later and a Mac with Apple silicon.</li>
+<li>To read the average color of an area, use Digital Color Meter.</li>
+</ul>
+<p>If you often take pictures of your screen for work, read our guide to <a href="/blog/scrolling-screenshot-mac/">scrolling screenshots on Mac</a>.</p>
+
+<h2 id="faq">FAQ</h2>
+<h3>Does the Mac have a built-in color picker?</h3>
+<p>Yes. Digital Color Meter is in the Utilities folder inside Applications. The Colors window in apps such as TextEdit and Pages also has an eyedropper.</p>
+<h3>Is there a keyboard shortcut for the color picker on a Mac?</h3>
+<p>macOS has no shortcut that opens Digital Color Meter from anywhere. Press Command-Space, type its name and press Return. Once it's open, Shift-Command-C copies the color.</p>
+<h3>How do you get a hex code from an image on a Mac?</h3>
+<p>Open the image in Preview, zoom in, then point at the color with Digital Color Meter set to hexadecimal. Any color picker works on an image, because it reads the screen.</p>
+<h3>Can the macOS magnifier show the color value?</h3>
+<p>Yes. According to the developer of System Color Picker, pressing Space while the magnifier is open shows the RGB values. It doesn't show hex.</p>
+<h3>Why does Digital Color Meter show numbers instead of hex?</h3>
+<p>It shows decimal values by default. Choose View, Display Values, then as Hexadecimal.</p>
+
+<h2 id="sources">Sources</h2>
+<ul>
+<li><a href="https://support.apple.com/guide/digital-color-meter/welcome/mac">Digital Color Meter User Guide, Apple Support</a></li>
+<li><a href="https://support.apple.com/guide/mac-help/use-colors-in-documents-on-mac-mchlp1190/mac">Use colors in documents on Mac, Apple Support</a></li>
+<li><a href="https://superhighfives.com/pika">Pika, Super High Fives</a></li>
+<li><a href="https://sindresorhus.com/system-color-picker">System Color Picker, Sindre Sorhus</a></li>
+</ul>

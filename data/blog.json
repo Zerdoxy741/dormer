@@ -1,5 +1,18 @@
 [
  {
+  "slug": "color-picker-mac",
+  "title": "How to Use a Color Picker on Mac and Copy a Hex Code",
+  "desc": "Use the color picker on your Mac to copy a hex code from anywhere on screen. Fix codes that look slightly off, and compare free color picker apps.",
+  "date": "2027-01-01",
+  "cover": "cover.jpg",
+  "cover_alt": "A giant eyedropper taking an amber color from a picture on a screen, next to a row of color swatches",
+  "cover_size": [
+   1260,
+   720
+  ],
+  "seo_title": "Color Picker Mac: Copy a Hex Code From Your Screen"
+ },
+ {
   "slug": "snap-windows-mac",
   "title": "How to Snap Windows on Mac",
   "desc": "Snap windows on Mac by dragging them to an edge or with Fn-Control shortcuts. Fix tiling that won't work, and add thirds with a free app.",
