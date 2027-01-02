@@ -1,0 +1,35 @@
+# Puts a version that is already built, signed and notarized online at a chosen time (scripts/scheduled_release.py).
+# check: does everything except publish. publish: site, GitHub release, Homebrew.
+# Secret TAP_KEY: a deploy key that can write to the Homebrew tap, and nothing else.
+name: Release
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        type: choice
+        options: [check, publish]
+        default: check
+      key:
+        description: Fingerprint of the expected version
+        required: true
+permissions:
+  contents: write
+concurrency:
+  group: release
+jobs:
+  release:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAP_KEY: ${{ secrets.TAP_KEY }}
+          MODE: ${{ inputs.mode }}
+          KEY: ${{ inputs.key }}
+        run: python3 -I scripts/scheduled_release.py "$MODE" "$KEY"
