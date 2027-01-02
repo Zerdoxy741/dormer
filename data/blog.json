@@ -1,5 +1,18 @@
 [
  {
+  "slug": "teleprompter-mac",
+  "title": "How to Use a Teleprompter on a Mac and Keep Eye Contact",
+  "desc": "Set up a teleprompter on your Mac, right under the camera. Compare free apps, use your Keynote notes, and check what people see when you share your screen.",
+  "date": "2027-01-02",
+  "cover": "cover.jpg",
+  "cover_alt": "A laptop with a script scrolling under its camera, next to a studio microphone and a cat",
+  "cover_size": [
+   1260,
+   720
+  ],
+  "seo_title": "Teleprompter for Mac: Free Apps and Eye Contact Tips"
+ },
+ {
   "slug": "color-picker-mac",
   "title": "How to Use a Color Picker on Mac and Copy a Hex Code",
   "desc": "Use the color picker on your Mac to copy a hex code from anywhere on screen. Fix codes that look slightly off, and compare free color picker apps.",

@@ -1,0 +1,107 @@
+<p>A teleprompter on your Mac shows your script near the camera and scrolls it while you speak. macOS doesn't include one, but free apps do the job, and Keynote can help if you already have slides. This guide shows how to set one up, where to place the text, and what other people can see when you share your screen.</p>
+
+<h2 id="tldr">TL;DR</h2>
+<ul>
+<li>Put the text right under the camera, in a narrow block. Your eyes then stay close to the lens.</li>
+<li>If you present slides, Keynote can show your notes in a separate window.</li>
+<li>Textream and NotchPrompter are free, open source, and follow the words you say.</li>
+<li>Dormer, our app, has a free teleprompter in the MacBook notch.</li>
+<li>When you share your screen, share one window. No app can promise that its teleprompter stays hidden.</li>
+</ul>
+
+<h2 id="built-in">Does a Mac have a built-in teleprompter?</h2>
+<p>No. The closest thing from Apple is the presenter display in Keynote. It shows your notes, the current slide and the next one. The notes don't scroll on their own, so this works better for short reminders than for a full script.</p>
+<p>Apple explains it in its guide to <a href="https://support.apple.com/guide/keynote/tan72233051/mac">playing a Keynote presentation on Mac</a>. On a single screen:</p>
+<ol>
+<li>Write your notes under each slide. To see the field, choose View, then Show Presenter Notes.</li>
+<li>Choose Play, then In Window, and click the Play button in the toolbar. The slides and your notes open in two windows.</li>
+<li>If you don't see the notes, choose Play, then Show Presenter Display in Window.</li>
+<li>Drag the window with your notes to the top of the screen, in the middle, under the camera.</li>
+</ol>
+
+<h2 id="eye-contact">Where should you put the text to keep eye contact?</h2>
+<p>Put it just below the camera. In a <a href="https://graphics.stanford.edu/papers/eye_contact/paper.pdf">Stanford study of video calls</a>, people noticed very quickly when someone looked to the side of the camera or above it. They were far less sensitive when the person looked a little below. The author suggests staying within 5 degrees under the lens. If you sit 50 cm from your MacBook, that is about 4 cm.</p>
+
+<figure><img src="/blog/teleprompter-mac/eye-line.jpg" alt="Two laptops side by side: with the text under the camera the gaze stays near the lens, with the text at the bottom of the screen it drops" width="1600" height="900" loading="lazy" decoding="async"></figure>
+
+<p>Three habits help as much as the app:</p>
+<ul>
+<li><strong>Keep the lines short.</strong> With a wide block of text, your eyes move from left to right and people see it.</li>
+<li><strong>Move back a little.</strong> The farther you sit, the smaller the angle between the text and the lens. Make the text larger to compensate.</li>
+<li><strong>Write the way you talk.</strong> Use short sentences, and read the script aloud once before you record.</li>
+</ul>
+
+<h2 id="apps">Which teleprompter app should you use on a Mac?</h2>
+<p>It depends on whether you read word for word or only need reminders. We read the developers' pages on January 2, 2027. We make Dormer, and we didn't test the other apps.</p>
+
+<div class="tbl"><table>
+<thead><tr><th>App</th><th>How the text moves</th><th>Good for</th><th>Price</th></tr></thead>
+<tbody>
+<tr><td>Keynote</td><td>You move it yourself</td><td>Notes next to your slides</td><td>Free from Apple</td></tr>
+<tr><td><a href="https://github.com/f/textream">Textream</a></td><td>Follows each word, or scrolls at a fixed speed</td><td>Long scripts, a second screen, a mirror rig</td><td>Free, open source, macOS 15 or later</td></tr>
+<tr><td><a href="https://github.com/magnram/notchprompter">NotchPrompter</a></td><td>Follows each word, or scrolls at a fixed speed</td><td>Filming yourself while you read</td><td>Free, open source, macOS 15 or later</td></tr>
+<tr><td><a href="https://apps.apple.com/us/app/cuenotch-notch-teleprompter/id6760926058">CueNotch</a></td><td>Follows your voice, or scrolls at a fixed speed</td><td>Notes for each slide, rehearsing</td><td>Free to download, paid Pro version</td></tr>
+<tr><td><a href="/">Dormer</a></td><td>Fixed speed, or moves while you speak</td><td>A short script in the notch, next to your other tools</td><td>Teleprompter free</td></tr>
+</tbody></table></div>
+
+<p>If you read long scripts often, try Textream or NotchPrompter first. They recognize your words, so the text waits for you when you improvise. Dormer doesn't do that. It hears that you're speaking, but not what you say.</p>
+
+<h2 id="dormer">How do you use the teleprompter in the MacBook notch?</h2>
+<p>Dormer adds small tools to the notch, and the teleprompter is one of them. The notch surrounds the camera, so the text starts right under the lens.</p>
+<ol>
+<li>Open the notch and go to the Tools tab, then Screen.</li>
+<li>Click Teleprompter. If the tile says it's off, click once to turn it on and again to start. A black strip comes down from the notch.</li>
+<li>Click Write and type your script, or copy it from another app and click Paste.</li>
+<li>Start reading after the 3, 2, 1 countdown.</li>
+</ol>
+
+<figure><img src="/blog/teleprompter-mac/notch-prompter.jpg" alt="A MacBook with a script scrolling in its open notch, right under the camera, above a video call" width="1600" height="900" loading="lazy" decoding="async"></figure>
+
+<h3>Control the text while you read</h3>
+<p>Move the pointer over the strip and the text pauses. Scroll to go back or forward. The buttons at the bottom change the speed and the text size, and show the time left. If you put a word in brackets, like [smile], Dormer shows it in another color. It's a cue for you, not a word to read.</p>
+
+<h3>Let your voice start and stop it</h3>
+<p>In Settings, go to Tools, then Small tools. Turn on "Follow my voice". The text moves while you speak and stops when you go quiet. Dormer uses the microphone only to measure the sound level. It doesn't record or send anything.</p>
+
+<h3>What to know before you install it</h3>
+<ul>
+<li>The teleprompter is free. Dormer Pro (€@PRO@, once) adds other features, and you don't need it here.</li>
+<li>Dormer needs macOS 14.2 or later and a Mac with Apple silicon. Without a notch, the strip sits at the top of the screen.</li>
+<li>It keeps one script at a time, up to 20,000 characters. It doesn't film you and can't mirror the text.</li>
+</ul>
+<p>To see what else fits in the notch, read our guide to <a href="/blog/macbook-notch-customization/">customizing the MacBook notch</a>.</p>
+
+<h2 id="screen-share">Can people see your teleprompter when you share your screen?</h2>
+<p>They might, if you share the whole screen. Many apps, including Dormer, ask macOS to leave the teleprompter out of recordings and calls. But Apple now describes <a href="https://developer.apple.com/documentation/appkit/nswindow/sharingtype-swift.enum/none">this setting</a> as one that macOS no longer uses. The result can change with your version of macOS and your call app.</p>
+<p>So don't rely on it. Do this instead:</p>
+<ol>
+<li>In your call app, share one window, such as your slides or your browser. Don't share the whole screen.</li>
+<li>In Keynote, choose the window with the slides, not the one with your notes.</li>
+<li>Before an important call, join a test call from your phone and look at what it shows.</li>
+</ol>
+<p>If you only turn on your camera, nobody sees your screen, so nobody sees the text.</p>
+
+<h2 id="speed">How fast should a teleprompter scroll?</h2>
+<p>Slow enough that you never chase the text. As a starting point, we count 150 words a minute, so a script of 300 words takes about two minutes. Read your first paragraph at that pace. If you run out of breath, lower the speed. If you wait for the next line, raise it.</p>
+<p>A long recording can also let your screen go dark. Our guide explains how to <a href="/blog/keep-mac-awake/">keep your Mac awake</a>.</p>
+
+<h2 id="faq">FAQ</h2>
+<h3>Is there a free teleprompter for Mac?</h3>
+<p>Yes. Textream and NotchPrompter are free and open source, and need macOS 15 or later. The teleprompter in Dormer is free too, from macOS 14.2 on a Mac with Apple silicon.</p>
+<h3>Can you use a teleprompter on Zoom, Teams or Google Meet?</h3>
+<p>Yes. The teleprompter stays above the call window while you talk. If you also share your screen, share a single window so your script isn't part of it.</p>
+<h3>Can you turn an iPad into a teleprompter with a Mac?</h3>
+<p>Yes, with Textream. Its page says it can show the text on an iPad connected with Sidecar, and flip it for a mirror.</p>
+<h3>Why is teleprompter text mirrored?</h3>
+<p>Studio teleprompters reflect the text in a sheet of glass in front of the camera. The app flips the text so the reflection reads the right way. You don't need this when you read directly from your Mac.</p>
+<h3>Do people notice that you're reading?</h3>
+<p>Less when the text is narrow, close to the camera and written the way you talk. Look away from it now and then, as you would in a normal conversation.</p>
+
+<h2 id="sources">Sources</h2>
+<ul>
+<li><a href="https://support.apple.com/guide/keynote/tan72233051/mac">Play a Keynote presentation on Mac, Apple Support</a></li>
+<li><a href="https://developer.apple.com/documentation/appkit/nswindow/sharingtype-swift.enum/none">NSWindow.SharingType.none, Apple Developer</a></li>
+<li><a href="https://graphics.stanford.edu/papers/eye_contact/paper.pdf">Leveraging the Asymmetric Sensitivity of Eye Contact for Videoconferencing, Milton Chen, 2002</a></li>
+<li><a href="https://github.com/f/textream">Textream, GitHub</a></li>
+<li><a href="https://github.com/magnram/notchprompter">NotchPrompter, GitHub</a></li>
+</ul>
