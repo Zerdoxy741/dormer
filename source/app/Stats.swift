@@ -5,7 +5,11 @@ import Foundation
 /// et si tout marche bien après le premier jour.
 ///
 /// Ce qui part, et rien d'autre :
-/// - au tout premier lancement : `{"event":"install","version":"0.8.1","macos":"15.2"}`
+/// - toujours, une seule fois, pour une installation neuve : `{"event":"install","version":"0.8.1","macos":"15.2"}`.
+///   Envoyé quand la page « Ta vie privée » de la bienvenue, qui le dit, est passée ou fermée ; sinon une heure après,
+///   au réveil du Mac ou au lancement suivant
+/// - ou, une seule fois, à la mise à jour d'un Dormer jamais compté : `{"event":"existing", …}` (mêmes champs)
+/// Le reste seulement avec l'accord de la personne :
 /// - au premier lancement d'une nouvelle version : `{"event":"update", …}` (mêmes champs)
 /// - au plus une fois par jour d'utilisation : `{"event":"active", …}` (mêmes champs)
 /// - une seule fois, après 24 h : `{"ok":true|false,"version":"0.8.1"}` si la personne répond
@@ -31,6 +35,7 @@ enum Stats {
 	private static let firstLaunchKey = "stats.firstLaunch"
 	private static let feedbackDoneKey = "stats.feedbackDone"
 	private static let firstEventKey = "stats.firstEvent"
+	private static let installCountKey = "stats.installCount"
 
 	private static let base = URL(string: "https://diag.dormernotch.com")!
 	private static let defaults = UserDefaults.standard
@@ -39,6 +44,10 @@ enum Stats {
 	private static let startedAt = Date()
 	/// Dormer avait déjà des réglages sur ce Mac avant la première version avec statistiques.
 	private static var hadDormerBefore = false
+	/// Le compteur d'installations attend que la personne ait pu lire qu'il existe : page « Ta vie privée » (Mac neuf)
+	/// ou « Quoi de neuf » (mise à jour).
+	private static var waitsForWelcome = false
+	private static var sendingInstall = false
 
 	/// Désactivé sauf accord via le réglage « Envoyer des statistiques anonymes ».
 	static var isEnabled: Bool {
@@ -51,7 +60,7 @@ enum Stats {
 	                                                             infoDictionary: Bundle.main.infoDictionary,
 	                                                             bundlePath: Bundle.main.bundlePath)
 
-	private static var canSend: Bool { isEnabled && !isDevelopmentBuild }
+	private static var canSend: Bool { StatsGate.maySend(enabled: isEnabled, development: isDevelopmentBuild, installOnly: false) }
 
 	/// À appeler une fois, au lancement. Dormer reste ouvert des jours entiers : on revérifie
 	/// toutes les heures et à chaque réveil du Mac pour compter chaque jour d'utilisation.
@@ -59,8 +68,14 @@ enum Stats {
 	static func prepare() {
 		guard !defaults.bool(forKey: installSentKey) else { return }
 		// Décidé au tout premier lancement puis gardé (clé « stats. », ignorée par hasOtherDormerSettings)
-		let event = StatsGate.firstEvent(saved: defaults.string(forKey: firstEventKey),
-		                                 hasOtherSettings: hasOtherDormerSettings())
+		let others = hasOtherDormerSettings(), noted = defaults.string(forKey: firstEventKey)
+		if defaults.string(forKey: installCountKey) == nil,
+		   let count = StatsGate.installCount(saved: nil, countedBefore: false, refused: defaults.object(forKey: enabledKey) as? Bool == false,
+		                                      firstEvent: noted, hasOtherSettings: others) {
+			defaults.set(count.rawValue, forKey: installCountKey)
+			waitsForWelcome = true
+		}
+		let event = StatsGate.firstEvent(saved: noted, hasOtherSettings: others)
 		defaults.set(event, forKey: firstEventKey)
 		hadDormerBefore = event == "update"
 	}
@@ -70,10 +85,30 @@ enum Stats {
 		_ = startedAt
 		tick()
 		DispatchQueue.main.asyncAfter(deadline: .now() + StatsConsent.delay + 1) { MainActor.assumeIsolated { askConsentIfDue() } }
-		timer = Timer.scheduledTimer(withTimeInterval: 3600, repeats: true) { _ in MainActor.assumeIsolated { tick() } }
+		timer = Timer.scheduledTimer(withTimeInterval: 3600, repeats: true) { _ in
+			MainActor.assumeIsolated { waitsForWelcome = false; tick() }
+		}
 		NSWorkspace.shared.notificationCenter.addObserver(
 			forName: NSWorkspace.didWakeNotification, object: nil, queue: .main
-		) { _ in MainActor.assumeIsolated { tick() } }
+		) { _ in MainActor.assumeIsolated { waitsForWelcome = false; tick() } }
+	}
+
+	/// La page « Ta vie privée » de la bienvenue vient d'être passée, ou l'assistant fermé.
+	static func welcomeRead() {
+		guard waitsForWelcome else { return }
+		waitsForWelcome = false
+		sendInstall()
+	}
+
+	/// « Une installation de plus » (ou « un Dormer déjà là ») : sans accord à donner, une seule fois. Hors ligne, réessayé à chaque passage.
+	private static func sendInstall() {
+		guard !waitsForWelcome, !sendingInstall,
+		      let event = defaults.string(forKey: installCountKey).flatMap(StatsGate.InstallCount.init)?.event else { return }
+		sendingInstall = true
+		post("/hello", helloBody(event), installOnly: true) { ok in
+			sendingInstall = false
+			if ok { defaults.set(StatsGate.InstallCount.sent.rawValue, forKey: installCountKey) }
+		}
 	}
 
 	private static var consentPending: Bool {
@@ -100,6 +135,7 @@ enum Stats {
 		if defaults.object(forKey: firstLaunchKey) == nil {
 			defaults.set(Date(), forKey: firstLaunchKey)
 		}
+		sendInstall()
 		sendCounts()
 		if feedback { askFeedbackIfDue() }
 	}
@@ -108,7 +144,11 @@ enum Stats {
 		guard canSend else { return }
 		let version = appVersion
 		let last = defaults.string(forKey: lastVersionKey)
-		if !defaults.bool(forKey: installSentKey) {
+		if !defaults.bool(forKey: installSentKey), defaults.string(forKey: installCountKey) != nil {
+			// Installation déjà comptée à part (sendInstall) : on note seulement d'où partent les mises à jour
+			defaults.set(true, forKey: installSentKey)
+			defaults.set(version, forKey: lastVersionKey)
+		} else if !defaults.bool(forKey: installSentKey) {
 			// Première fois avec les statistiques : vraie installation, ou mise à jour depuis
 			// une ancienne version de Dormer (ses réglages sont déjà là) ?
 			let event = hadDormerBefore ? "update" : "install"
@@ -176,12 +216,16 @@ enum Stats {
 	// MARK: - Envoi
 
 	private static func hello(_ event: String, done: @escaping @MainActor (Bool) -> Void) {
-		post("/hello", ["event": event, "version": appVersion, "macos": macOSVersion], done: done)
+		post("/hello", helloBody(event), done: done)
 	}
 
-	private static func post(_ path: String, _ body: [String: Any], done: @escaping @MainActor (Bool) -> Void) {
+	private static func helloBody(_ event: String) -> [String: Any] {
+		["event": event, "version": appVersion, "macos": macOSVersion]
+	}
+
+	private static func post(_ path: String, _ body: [String: Any], installOnly: Bool = false, done: @escaping @MainActor (Bool) -> Void) {
 		// Deuxième garde : aucun envoi ne part d'un build de développement, même par un nouvel appel
-		guard canSend else { return }
+		guard StatsGate.maySend(enabled: isEnabled, development: isDevelopmentBuild, installOnly: installOnly) else { return done(false) }
 		var req = URLRequest(url: base.appendingPathComponent(path))
 		req.httpMethod = "POST"
 		req.timeoutInterval = 15

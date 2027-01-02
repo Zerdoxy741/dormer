@@ -156,7 +156,7 @@ def _page(key: str, lang: str, title: str, desc: str, h1: str, lead: str, body: 
 PRIVACY = {
 "fr": f"""<h2>L'essentiel</h2>
 <p>Pour toute question sur tes données : {CONTACT}.</p>
-<p>Dormer n'a pas de compte et pas de publicité. Il ne te suit pas : seulement si tu es d'accord, il envoie des <a href="#statistiques">compteurs anonymes</a> (« une installation de plus », « une mise à jour de plus », « un Mac de plus a utilisé Dormer aujourd'hui »), sans aucun identifiant, et tu peux les couper à tout moment. Presque tout reste sur ton Mac. Quand une fonction a besoin d'Internet, elle n'envoie que le strict nécessaire. La <a href="#internet">liste complète</a> est plus bas.</p>
+<p>Dormer n'a pas de compte et pas de publicité. Il ne te suit pas : chaque installation est <a href="#statistiques">comptée une seule fois</a>, sans identifiant. Seulement si tu es d'accord, il envoie aussi d'autres compteurs anonymes (« une mise à jour de plus », « un Mac de plus a utilisé Dormer aujourd'hui »), que tu peux couper à tout moment. Presque tout reste sur ton Mac. Quand une fonction a besoin d'Internet, elle n'envoie que le strict nécessaire. La <a href="#internet">liste complète</a> est plus bas.</p>
 
 <h2>Les autorisations demandées</h2>
 <p>macOS te demande chaque autorisation au moment où une fonction en a besoin. Tu peux en refuser : seules les fonctions concernées ne marcheront pas.</p>
@@ -219,9 +219,9 @@ PRIVACY = {
 <p><strong>Pourquoi :</strong> pour comprendre et corriger le problème que tu signales, et te répondre. C'est la seule utilisation, avec ton accord, que tu donnes en cliquant sur Envoyer. Ton e-mail ne sert qu'à ça : jamais de publicité ni de liste de diffusion.</p>
 
 <h2 id="statistiques">Statistiques anonymes</h2>
-<p>Depuis la version 1.2, ces statistiques sont éteintes tant que tu n'as pas dit oui. Avant, elles étaient allumées par défaut : si tu utilisais déjà Dormer, la version 1.2.1 te pose la question une seule fois, et n'envoie rien sans ton accord. Elles disent combien de personnes utilisent Dormer. Si tu les allumes, l'app envoie à <code>diag.dormernotch.com</code> :</p>
+<p><strong>Les installations :</strong> depuis la version 1.4, chaque installation est comptée une seule fois, même sans ton accord pour le reste. L'app envoie à <code>diag.dormernotch.com</code> « installé », ou « déjà là » si ton Dormer n'avait jamais été compté, avec la version de Dormer et de macOS. Ce compteur ne se coupe pas dans les réglages.</p>
+<p><strong>Le reste est éteint tant que tu n'as pas dit oui.</strong> Ces compteurs disent combien de personnes utilisent Dormer. Si tu les allumes, l'app envoie aussi :</p>
 <ul>
-<li>au tout premier lancement : « installé », avec la version de Dormer et de macOS ;</li>
 <li>au premier lancement après une mise à jour : « mis à jour », avec la nouvelle version ;</li>
 <li>au plus une fois par jour où tu utilises Dormer : « actif aujourd'hui », avec les mêmes versions ;</li>
 <li>si tu réponds à la question « Tout marche bien ? » posée une seule fois après ton premier jour : 👍 ou 👎, avec la version de Dormer.</li>
@@ -348,13 +348,13 @@ PRIVACY = {
 <p>Le responsable de ces données est l'éditeur de Dormer : voir les <a href="{PATHS['legal']['fr']}">mentions légales</a>.</p>
 
 <h2>Bases légales et transferts</h2>
-<p>Les diagnostics sont envoyés avec ton consentement (le bouton Envoyer) ; tu peux le retirer à tout moment en demandant leur suppression. Les statistiques anonymes sont envoyées elles aussi avec ton consentement, et tu peux les couper à tout moment. Le comptage des visites du site repose sur l'intérêt légitime de Dormer à savoir combien de personnes le visitent : il ne contient aucune donnée personnelle. La vérification de la licence Pro sert à te fournir ce que tu as acheté (le contrat).</p>
+<p>Les diagnostics sont envoyés avec ton consentement (le bouton Envoyer) ; tu peux le retirer à tout moment en demandant leur suppression. Le compteur d'installations repose sur l'intérêt légitime de Dormer à savoir combien de personnes l'installent. Les autres statistiques anonymes sont envoyées avec ton consentement, et tu peux les couper à tout moment. Le comptage des visites du site repose sur l'intérêt légitime de Dormer à savoir combien de personnes le visitent : il ne contient aucune donnée personnelle. La vérification de la licence Pro sert à te fournir ce que tu as acheté (le contrat).</p>
 <p>Polar encaisse les achats en tant que revendeur officiel : le nom, l'e-mail, l'adresse de facturation et le moyen de paiement saisis au moment de l'achat sont traités par Polar, comme responsable de traitement, selon sa propre politique de confidentialité. Dormer reçoit de Polar ton e-mail et ta clé de licence, pour pouvoir t'aider en cas de problème.</p>
 <p>Cloudflare, GitHub et Polar peuvent traiter des données aux États-Unis. Ces transferts reposent sur le cadre de protection des données UE–États-Unis (Data Privacy Framework) pour les sociétés certifiées, ou sur les clauses contractuelles types de la Commission européenne.</p>""",
 
 "en": f"""<h2>The short version</h2>
 <p>Questions about your data: {CONTACT}.</p>
-<p>Dormer has no account and no ads. It doesn't track you: only if you agree, it sends <a href="#statistics">anonymous counts</a> ("one more install", "one more update", "one more Mac used Dormer today"), with no identifier, and you can turn them off at any time. Almost everything stays on your Mac. When a feature needs the internet, it sends only what it needs. The <a href="#internet">full list</a> is below.</p>
+<p>Dormer has no account and no ads. It doesn't track you: each install is <a href="#statistics">counted just once</a>, with no identifier. Only if you agree, it also sends other anonymous counts ("one more update", "one more Mac used Dormer today"), which you can turn off at any time. Almost everything stays on your Mac. When a feature needs the internet, it sends only what it needs. The <a href="#internet">full list</a> is below.</p>
 
 <h2>Permissions</h2>
 <p>macOS asks for each permission when a feature needs it. You can say no: only the features that need it won't work.</p>
@@ -417,9 +417,9 @@ PRIVACY = {
 <p><strong>Why:</strong> to understand and fix the problem you report, and to reply to you. That's its only use, with the consent you give by clicking Send. Your email is used for nothing else: never ads or a mailing list.</p>
 
 <h2 id="statistics">Anonymous statistics</h2>
-<p>Since version 1.2, these statistics are off until you say yes. Before that, they were on by default: if you already used Dormer, version 1.2.1 asks you once, and sends nothing until you agree. They tell how many people use Dormer. If you turn them on, the app sends to <code>diag.dormernotch.com</code>:</p>
+<p><strong>Installs:</strong> since version 1.4, each install is counted just once, even if you haven't agreed to the rest. The app sends <code>diag.dormernotch.com</code> "installed", or "already there" if your Dormer was never counted, with the Dormer and macOS versions. This count can't be turned off in the settings.</p>
+<p><strong>The rest is off until you say yes.</strong> These counts tell how many people use Dormer. If you turn them on, the app also sends:</p>
 <ul>
-<li>on the very first launch: "installed", with the Dormer and macOS versions;</li>
 <li>on the first launch after an update: "updated", with the new version;</li>
 <li>at most once per day you use Dormer: "active today", with the same versions;</li>
 <li>if you answer the "Is everything working?" question, asked once after your first day: 👍 or 👎, with the Dormer version.</li>
@@ -546,7 +546,7 @@ PRIVACY = {
 <p>The controller of this data is Dormer's publisher: see the <a href="{PATHS['legal']['en']}">legal notice</a>.</p>
 
 <h2>Legal bases and transfers</h2>
-<p>Diagnostics are sent with your consent (the Send button); you can withdraw it at any time by asking for their deletion. The anonymous statistics are also sent with your consent, and you can turn them off at any time. The website's visit counts rely on Dormer's legitimate interest in knowing how many people visit it: they contain no personal data. Checking a Pro license is needed to provide what you bought (the contract).</p>
+<p>Diagnostics are sent with your consent (the Send button); you can withdraw it at any time by asking for their deletion. The install count relies on Dormer's legitimate interest in knowing how many people install it. The other anonymous statistics are sent with your consent, and you can turn them off at any time. The website's visit counts rely on Dormer's legitimate interest in knowing how many people visit it: they contain no personal data. Checking a Pro license is needed to provide what you bought (the contract).</p>
 <p>Polar processes purchases as Merchant of Record: the name, email, billing address and payment details you enter at checkout are handled by Polar as its own controller, under its own privacy policy. Dormer receives your email and license key from Polar, to help you if something goes wrong.</p>
 <p>Cloudflare, GitHub and Polar may process data in the United States. These transfers rely on the EU–US Data Privacy Framework for certified companies, or on the European Commission's standard contractual clauses.</p>""",
 }
@@ -863,6 +863,9 @@ def _press(lang: str) -> str:
 <h3>12 de plus avec Pro</h3>
 <p>⌥Tab comme sous Windows, aperçus des fenêtres au survol, barre des menus rangée, enregistrement d'écran, dictée, volume par app, ménage et désinstallation, codes 2FA, tri automatique des dossiers, scores en direct, bourse, notes de réunion.</p>
 <p>Et aussi : le code reçu par SMS ou e-mail se copie en un clic (gratuit), et les cartes Anki (Pro).</p>
+<h3>Nouveau dans la 1.4</h3>
+<p>En gratuit : DormerCraft, pour créer son propre widget en le décrivant à son IA (Claude, Codex, Antigravity ou Grok Build) ou en le dessinant, et une galerie de créations à parcourir.</p>
+<p>Avec Pro : ajouter ces créations à l'encoche, et des listes chiffrées à remplir jusqu'à cinq personnes.</p>
 <h3>Nouveau dans la 1.3</h3>
 <p>En gratuit : le village en direct avec ses voisins et sa bibliothèque, les fichiers et les rendez-vous dans la palette de commandes, l'échange de fichiers avec LocalSend, les sons de clavier mécanique.</p>
 <p>Avec Pro : le lecteur flottant, la musique sur l'écran verrouillé, l'écoute avec un voisin du village, un petit terminal, le suivi des builds Xcode, les ventes du jour de Polar et Stripe.</p>
@@ -914,6 +917,9 @@ def _press(lang: str) -> str:
 <h3>12 more with Pro</h3>
 <p>Windows-style ⌥Tab, window previews on hover, tidy menu bar, screen recording, dictation, per-app volume, cleanup and uninstaller, 2FA codes, automatic folder sorting, live scores, stocks, meeting notes.</p>
 <p>Also: codes received by text message or email copy in one click (free), and Anki cards (Pro).</p>
+<h3>New in 1.4</h3>
+<p>Free: DormerCraft, to make your own widget by describing it to your AI (Claude, Codex, Antigravity or Grok Build) or by drawing it, and a gallery of creations to browse.</p>
+<p>With Pro: add those creations to the notch, and encrypted lists that up to five people can fill in.</p>
 <h3>New in 1.3</h3>
 <p>Free: the live village with its neighbors and library, files and appointments in the command palette, file sharing with LocalSend, mechanical keyboard sounds.</p>
 <p>With Pro: the floating player, music on the lock screen, listening along with a village neighbor, a small terminal, Xcode build tracking, today's sales from Polar and Stripe.</p>

@@ -67,6 +67,9 @@ it("compte les installations et les jours actifs sans rien envoyer ailleurs", as
 	expect((await post("/hello", { event: "install", version: "0.8.1", macos: "15.2" })).status).toBe(
 		204,
 	);
+	expect((await post("/hello", { event: "existing", version: "1.4", macos: "15.2" })).status).toBe(
+		204,
+	);
 	expect((await post("/hello", { event: "active", version: "0.8.1", macos: "15.2" })).status).toBe(
 		204,
 	);
@@ -81,6 +84,8 @@ it("compte les installations et les jours actifs sans rien envoyer ailleurs", as
 	expect(results).toEqual([
 		{ metric: "active", n: 1 },
 		{ metric: "active:v0.8.1", n: 1 },
+		{ metric: "existing", n: 1 },
+		{ metric: "existing:v1.4", n: 1 },
 		{ metric: "feedback:ko", n: 1 },
 		{ metric: "feedback:ko:v0.8.1", n: 1 },
 		{ metric: "feedback:ok", n: 1 },

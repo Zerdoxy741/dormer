@@ -8,3 +8,4 @@
 [dir=rtl] #nt :is(.prog,.ctl){direction:ltr}
 [dir=rtl] #nt :is(.cal small,.secs,.cmd){unicode-bidi:isolate;direction:ltr}
 [dir=rtl] .pz{direction:rtl}[dir=rtl] .w13-st .pz :is(b,span,small,em,div){unicode-bidi:normal}[dir=rtl] .pz kbd{direction:ltr;unicode-bidi:isolate}
+[dir=rtl] .cg,[dir=rtl] .cr{direction:rtl}[dir=rtl] .w13-st :is(.cg,.cr) :is(b,span,small,em,div){unicode-bidi:normal}[dir=rtl] .cw-a b{direction:ltr}

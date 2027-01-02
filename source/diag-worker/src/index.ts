@@ -422,11 +422,12 @@ async function purgeImages(issue: number, body: string): Promise<void> {
 }
 
 // ── Statistiques anonymes ──────────────────────────────────────────────────────────────────
-// L'app envoie au plus : un « install » au tout premier lancement, un « update » quand la version
+// L'app envoie une fois « install » (Mac neuf) ou « existing » (Dormer déjà là, jamais compté, à la mise à jour),
+// même sans accord. Avec accord seulement : un « update » quand la version
 // change, un « active » par jour d'utilisation, et la réponse à « Tout marche bien ? ». Aucun identifiant, aucune adresse IP
 // gardée : on n'incrémente que des compteurs par jour (ex. 2026-11-26 / install = 4).
 
-const EVENTS = new Set(["install", "update", "active"]);
+const EVENTS = new Set(["install", "existing", "update", "active"]);
 const VERSION = /^\d{1,3}(\.\d{1,3}){0,3}$/;
 const MACOS = /^\d{2}(\.\d{1,2}){0,2}$/;
 
@@ -461,7 +462,7 @@ async function readSmall(request: Request): Promise<Record<string, unknown> | Re
 	return json({ error: "json" }, 400);
 }
 
-/// POST /hello {"event":"install"|"update"|"active","version":"0.8.1","macos":"15.2"}
+/// POST /hello {"event":"install"|"existing"|"update"|"active","version":"0.8.1","macos":"15.2"}
 async function hello(request: Request): Promise<Response> {
 	const data = await readSmall(request);
 	if (data instanceof Response) return data;

@@ -29,7 +29,7 @@
 <meta property="og:site_name" content="Dormer">
 <meta property="og:locale" content="pt_BR">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Privacidade no Mac: Dados, Permissões e Proteção no Dormer", "description": "O que o Dormer, o app de notch para Mac, guarda no seu computador, o que envia pela internet, quais permissões pede e como funciona o diagnóstico.", "url": "https://dormernotch.com/pt-br/privacy/", "inLanguage": "pt-BR", "isPartOf": {"@type": "WebSite", "name": "Dormer", "url": "https://dormernotch.com/pt-br/"}, "publisher": {"@type": "Organization", "name": "Dormer", "url": "https://dormernotch.com/pt-br/", "logo": "https://dormernotch.com/icon.png", "sameAs": ["https://github.com/Zerdoxy741/dormer", "https://github.com/Zerdoxy741/homebrew-dormer"], "email": "info@dormernotch.com"}, "dateModified": "2027-01-01"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Privacidade no Mac: Dados, Permissões e Proteção no Dormer", "description": "O que o Dormer, o app de notch para Mac, guarda no seu computador, o que envia pela internet, quais permissões pede e como funciona o diagnóstico.", "url": "https://dormernotch.com/pt-br/privacy/", "inLanguage": "pt-BR", "isPartOf": {"@type": "WebSite", "name": "Dormer", "url": "https://dormernotch.com/pt-br/"}, "publisher": {"@type": "Organization", "name": "Dormer", "url": "https://dormernotch.com/pt-br/", "logo": "https://dormernotch.com/icon.png", "sameAs": ["https://github.com/Zerdoxy741/dormer", "https://github.com/Zerdoxy741/homebrew-dormer"], "email": "info@dormernotch.com"}, "dateModified": "2027-01-02"}</script>
 <link rel="preload" href="/fonts/young-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/figtree-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/figtree-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
@@ -110,7 +110,7 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
 <section>
 <h2>O essencial</h2>
 <p>Dúvidas sobre seus dados: <a href="mailto:info@dormernotch.com">info@dormernotch.com</a>.</p>
-<p>O Dormer não tem conta nem anúncios. Ele não rastreia você: só se você concordar, envia <a href="#statistics">contagens anônimas</a> (“mais uma instalação”, “mais uma atualização”, “mais um Mac usou o Dormer hoje”), sem nenhum identificador, e você pode desativá-las a qualquer momento. Quase tudo fica no seu Mac. Quando um recurso precisa da internet, envia só o necessário. A <a href="#internet">lista completa</a> está logo abaixo.</p>
+<p>O Dormer não tem conta nem anúncios. Ele não rastreia você: cada instalação é <a href="#statistics">contada uma única vez</a>, sem identificador. Só se você concordar, ele também envia outras contagens anônimas (“mais uma atualização”, “mais um Mac usou o Dormer hoje”), que você pode desativar a qualquer momento. Quase tudo fica no seu Mac. Quando um recurso precisa da internet, envia só o necessário. A <a href="#internet">lista completa</a> está logo abaixo.</p>
 
 <h2>Permissões</h2>
 <p>O macOS pede cada permissão quando um recurso precisa dela. Você pode dizer não: só deixam de funcionar os recursos que dependem dela.</p>
@@ -173,9 +173,9 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
 <p><strong>Por quê:</strong> para entender e corrigir o problema que você relata, e responder a você. É o único uso, com o consentimento que você dá ao clicar em Enviar. Seu e-mail não é usado para mais nada: nunca publicidade nem lista de e-mails.</p>
 
 <h2 id="statistics">Estatísticas anônimas</h2>
-<p>Desde a versão 1.2, essas estatísticas ficam desativadas até você dizer sim. Antes, vinham ativadas por padrão: se você já usava o Dormer, a versão 1.2.1 pergunta uma única vez e não envia nada sem o seu acordo. Elas mostram quantas pessoas usam o Dormer. Se você as ativar, o app envia para <code>diag.dormernotch.com</code>:</p>
+<p><strong>As instalações:</strong> desde a versão 1.4, cada instalação é contada uma única vez, mesmo que você não tenha aceitado o resto. O app envia para <code>diag.dormernotch.com</code> “instalado”, ou “já estava aqui” se o seu Dormer nunca tinha sido contado, com as versões do Dormer e do macOS. Essa contagem não pode ser desativada nos ajustes.</p>
+<p><strong>O resto fica desativado até você dizer sim.</strong> Essas contagens mostram quantas pessoas usam o Dormer. Se você as ativar, o app também envia:</p>
 <ul>
-<li>na primeira abertura: “instalado”, com as versões do Dormer e do macOS;</li>
 <li>na primeira abertura após uma atualização: “atualizado”, com a nova versão;</li>
 <li>no máximo uma vez por dia em que você usa o Dormer: “ativo hoje”, com as mesmas versões;</li>
 <li>se você responder à pergunta “Está tudo funcionando?”, feita uma vez após o primeiro dia: 👍 ou 👎, com a versão do Dormer.</li>
@@ -302,7 +302,7 @@ document.addEventListener('click',function(e){var m=document.querySelector('.lm[
 <p>O responsável por esses dados é o editor do Dormer: veja o <a href="/pt-br/legal/">aviso legal</a>.</p>
 
 <h2>Bases legais e transferências</h2>
-<p>Os diagnósticos são enviados com o seu consentimento (o botão Enviar); você pode retirá-lo a qualquer momento pedindo que sejam apagados. As estatísticas anônimas também são enviadas com o seu consentimento, e você pode desativá-las a qualquer momento. A contagem de visitas do site se baseia no interesse legítimo do Dormer em saber quantas pessoas o visitam: ela não contém dados pessoais. A verificação de uma licença Pro é necessária para entregar o que você comprou (o contrato).</p>
+<p>Os diagnósticos são enviados com o seu consentimento (o botão Enviar); você pode retirá-lo a qualquer momento pedindo que sejam apagados. A contagem de instalações se baseia no interesse legítimo do Dormer em saber quantas pessoas o instalam. As outras estatísticas anônimas são enviadas com o seu consentimento, e você pode desativá-las a qualquer momento. A contagem de visitas do site se baseia no interesse legítimo do Dormer em saber quantas pessoas o visitam: ela não contém dados pessoais. A verificação de uma licença Pro é necessária para entregar o que você comprou (o contrato).</p>
 <p>A Polar processa as compras como Merchant of Record: o nome, o e-mail, o endereço de cobrança e os dados de pagamento que você informa no pagamento são tratados pela Polar como controladora própria, segundo a sua própria política de privacidade. O Dormer recebe da Polar seu e-mail e sua chave de licença, para ajudar você se algo der errado.</p>
 <p>Cloudflare, GitHub e Polar podem tratar dados nos Estados Unidos. Essas transferências se baseiam no Data Privacy Framework UE–EUA para as empresas certificadas, ou nas cláusulas contratuais-padrão da Comissão Europeia.</p>
 </section>
